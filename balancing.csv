@@ -1273,9 +1273,9 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,mp9_magazine_bottom_plate,,,,,,,,,,,,,,
 ,,bd_mp9_oem_mag_bottom_plate,BD MP9 OEM Mag,0,0.02,,,,,,,,,,0
 ,mp9_lower_receiver,,,,,,,,,,,,,,
-,,bd_mp9_foregrip_lower_receiver,BD MP9 Foregrip,1,0.3,-1,-1,,,,,,-0.090909,,750
-,,bd_mp9n_foregrip_lower_receiver,BD MP9-N Foregrip,2,0.3,-2,-2,,,,,,-0.090909,,1000
-,,bd_mp9n_lower_receiver,BD MP9-N,5,0.24,1,4,,,,,,-0.090909,,1000
+,,bd_mp9_foregrip_lower_receiver,BD MP9 Foregrip,1,0.3,-1,-1,,,,,,0.111112,,750
+,,bd_mp9n_foregrip_lower_receiver,BD MP9-N Foregrip,2,0.3,-2,-2,,,,,,0.111112,,1000
+,,bd_mp9n_lower_receiver,BD MP9-N,5,0.24,1,4,,,,,,0.111112,,1000
 ,,lowenherz_tmp_foregrip_lower_receiver,Löwenherz TMP Foregrip,0,0.32,0,0,,,,,,,,0
 ,,lowenherz_tmp_lower_receiver,Löwenherz TMP,4,0.26,2,6,,,,,,,,500
 ,mp9_upper_receiver,,,,,,,,,,,,,,

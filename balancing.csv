@@ -645,6 +645,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,northpoint_industries_supp_series_sp15m_mlok_handguard,"Northpoint Industries Suppressor Series SP15M MLOK 15""",7,0.38,-11,-18,,,,,,,,1500
 ,,northpoint_industries_supp_series_sp18m_mlok_handguard,"Northpoint Industries Suppressor Series SP18M MLOK 18""",5,0.42,-12,-20,,,,,,,,1600
 ,,hart_607_car15_triangle_7inch_handguard,"Hart 607 CAR-15 Triangle 7""",16,0.19,-8,-10,,0.03,,,,,,550
+,,hart_633_doe_handguard,Hart 633 DOE,15,0.18,-8,-9,,0.03,,,,,,600
 ,,hart_xm177_handguard_bottom_part,XM177 Carbine,17,0.2,-9,-9,,0.03,,,,,,750
 ,,hart_xm177e1_slim_plastic_handguard,XM177E1 Slim Plastic,,,,,,,,,,,,0
 ,,hart_xm177e2_slim_plastic_handguard,XM177E2 Slim Plastic,,,,,,,,,,,,0
@@ -852,6 +853,10 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,cmmg_mk9_406mm_9x19_r_barrel,"CmmG Mk9 16"" 9x19 Rifle Length",-5,0.53,-4,-4,,0,0.09,200,,,,1200
 ,,cmmg_mk9_406mm_9x19_m_barrel,"CmmG Mk9 16"" 9x19 Mid Length",-4,0.52,-3,-3,,0,0.09,200,,,,1200
 ,,cmmg_mk9_127mm_9x19_barrel,"CmmG Mk9 5"" 9x19",7,0.2,6,6,,0.2,0,-40,,,,800
+,,hart_633_doe_178mm_9x19_barrel,"Hart 633 DOE 7"" 9x19",5,0.26,4,4,,0.13,0.02,35,,,,850
+,hart_633_doe_ironsight,,,,,,,,,,,,,,
+,,hart_633_doe_ironsight,Hart 633 DOE,1,0.01,,,,,,,,,,0
+,,hart_633_doe_ironsight_folded,Hart 633 DOE Folded,1,0.01,,,,,,,,,,0
 ,fn_rear_sight,,,,,,,,,,,,,,
 ,,aft_rear_sight,AFT Standard,1,0.01,,,,,,,,,,0
 ,,aft_rear_sight_folded,AFT Standard Folded,1,0.01,,,,,,,,,,0
@@ -2719,6 +2724,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,z_rail_side_mount1,Z-Rail Side,-1,0.04,,,,,,,,,,0
 ,3lug_adapter,,,,,,,,,,,,,,
 ,,mp5_nowa_style_muzzle_brake,MPi-54 Nowa Style,-1,0.06,-9,-5,,0.1,0,20,,,,600
+,,gsd_9x19_3_lug_quick_detach_flash_hider,GSD 9x19 3-Lug QD,1,0.05,-6,-6,,0,0,0,,,0,500
 ,acog_fs,,,,,,,,,,,,,,
 ,,acog_fs,Acog Front Backup Sight,1,0.01,,,,,,,,,,0
 ,acog_rs,,,,,,,,,,,,,,
@@ -3060,6 +3066,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,hk_mp5a3_early_gen_collapsible_stock,MPi-54A3 Early Gen Collapsible,12,0.2,-9,-9,,,,,,,,0
 ,mp5_barrel,,,,,,,,,,,,,,
 ,,hk_mp5_9x19_225mm_barrel,MPi-54 225mm 9x19,0,0.31,-3,-7,,0,0.03,100,,,,0
+,,pcm_mpi54n_9x19_225mm_barrel,PCM MPi-54N 225mm 9x19,-0.5,0.32,-3,-7,,0,0.03,100,,,,750
+,,kf_spi54l_9x19_421mm_barrel,KF SPi-54L 421mm 9x19,-6,0.52,-7,-11,,-0.1,0.1,280,,,,1200
 ,hk_claw_mount,,,,,,,,,,,,,,
 ,,mfi_hk_universal_low_profile_scope_mount,MFI Universal Low Profile Scope,-1,0.07,,,,,,,,,,750
 ,,mfi_hk_universal_low_profile_scope_mount_flipped,MFI Universal Low Profile Scope Flipped,-1,0.07,,,,,,,,,,750

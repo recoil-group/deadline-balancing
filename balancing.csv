@@ -702,7 +702,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kf_416_e1_ambi_charging_handle,KF416 E1 Ambi,3,0.04,,,,,,,,,,500
 ,ar15_endplate,,,,,,,,,,,,,,
 ,,hart_m4a1_receiver_endplate,Hart M4A1 Receiver Endplate,0,0.01,,,,,,,,,,0
-,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,2,0.06,9,9,,0.55,,,,,,600
+,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,2,0.06,6,6,,0.55,,,,,,600
 ,,equinox_ex15_endplate,Equinox EX // 15 AR-15 Receiver Endplate,0,0.01,,,,,,,,,,0
 ,,hart_607_car15_buffer_tube,Hart 607 CAR-15,14,0.13,-9,-15,,,,,,,,500
 ,,hart_607_car15_stock,Hart 607 CAR-15,,0.23,,,,,,,,,,500

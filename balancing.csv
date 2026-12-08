@@ -683,7 +683,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kf_416a5_extended_castlenut,KF416A5 Extended,0.5,0.03,,,,,,,,,,100
 ,,magtap_ubr_gen2_buffer,Magtap UBR GEN2,,0.14,,,,,,,,,,400
 ,,hart_a2_buffer,Hart A2,-2,0.15,-1,-1,,,,,,,,300
-,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,3,0.08,7,10,,0.5,,,,,,250
+,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,3,0.08,5,6,,0.5,,,,,,250
 ,scr_stocks,,,,,,,,,,,,,,
 ,,strikon_scr_wooden_rifle_stock,STRIKON SCR Wooden Rifle,19,0.38,-12,-15,,,,,,,,1000
 ,,strikon_scr_high_impact_polymer_stock,STRIKON SCR High Impact Polymer,16,0.28,-13,-14,,,,,,,,1100

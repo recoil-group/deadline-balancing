@@ -2406,6 +2406,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 1140,,z_rail_side_mount1,Z-Rail Side,-1,0.04,,,,,,,,,0
 ,3lug_adapter,,,,,,,,,,,,,
 1141,,mp5_nowa_style_muzzle_brake,MP5 Nowa Style Muzzle Brake,-1,0.06,-9,-5,,0.1,0,20,,,600
+,,gsd_9x19_3_lug_quick_detach_flash_hider,GSD 9x19 3-Lug QD,1,0.05,-6,-6,,0,0,0,,,500
 ,acog_fs,,,,,,,,,,,,,
 1142,,acog_fs,Acog Front Backup Sight,1,0.01,,,,,,,,,0
 ,acog_rs,,,,,,,,,,,,,
@@ -2733,6 +2734,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,hk_mp5a3_early_gen_collapsible_stock,HK MP5A3 Early Generation Collapsible Stock,12,0.2,-9,-9,,,,,,,0
 ,mp5_barrel,,,,,,,,,,,,,
 ,,hk_mp5_9x19_225mm_barrel,HK MP5 9x19 225mm Barrel,0,0.31,-3,-7,,0,0.03,47,,,0
+,,pcm_mpi54n_9x19_225mm_barrel,PCM MPi-54N 225mm 9x19,-0.5,0.32,-3,-7,,0,0.03,47,,,750
+,,kf_spi54l_9x19_421mm_barrel,KF SPi-54L 421mm 9x19,-6,0.52,-7,-11,,-0.1,0.1,227,,,1200
 ,hk_claw_mount,,,,,,,,,,,,,
 ,,mfi_hk_universal_low_profile_scope_mount,MFI HK Universal Low Profile Scope Mount,-1,0.07,,,,,,,,,750
 ,,mfi_hk_universal_low_profile_scope_mount_flipped,MFI HK Universal Low Profile Scope Mount Flipped,-1,0.07,,,,,,,,,750

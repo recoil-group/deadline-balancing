@@ -986,7 +986,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kalis_scalar_gen3_picatinny_stock_rail,KALIS Scalar Gen III Picatinny,0,0.03,0,0,,,,,,,,100
 ,,kalis_scalar_gen3_folding_stock_hinge,KALIS Scalar Gen III Folding Stock,0,0.04,0,0,,,,,,,,500
 ,,kalis_scalar_gen3_folding_stock_mount,KALIS Scalar Gen III Folding Stock,0,0.05,0,0,,,,,,,,0
-,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,21,0.12,-7,-8,,,,,,,,1750
+,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,16,0.12,-7,-8,,,,,,,,1750
 ,,kalis_scalar_gen3_buffer_tube_adapter,KALIS Scalar Gen III Buffer Tube,0,0.07,0,0,,,,,,,,800
 ,vector_receiver_frame,,,,,,,,,,,,,,
 ,,kalis_scalar_receiver_metal_frame,KALIS Scalar Receiver,0,0.18,,,,,,,,,,0
@@ -1034,19 +1034,19 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kalis_scalar_gen1_45acp_lower_receiver,KALIS Scalar Gen I .45ACP,0,0.37,0,0,,,,,,,,0
 ,,kalis_scalar_gen2_early_45acp_lower_receiver,KALIS Scalar Gen II Early .45ACP,0,0.35,1,1,,,,,,,,2000
 ,,kalis_scalar_gen2_late_45acp_lower_receiver,KALIS Scalar Gen II Late .45ACP,0,0.34,1,0,,,,,,,,2500
-,,kalis_scalar_gen3_45acp_lower_receiver,KALIS Scalar Gen III .45ACP,-3,0.32,3,5,,,,,,,,4000
+,,kalis_scalar_gen3_45acp_lower_receiver,KALIS Scalar Gen III .45ACP,2,0.32,3,5,,,,,,,,4000
 ,vector_10mm_lower_receiver,,,,,,,,,,,,,,
 ,,kalis_scalar_gen2_early_10mm_lower_receiver,KALIS Scalar Gen II Early 10mm Auto,-1,0.35,6,6,,,,500,,,,2000
 ,,kalis_scalar_gen2_late_10mm_lower_receiver,KALIS Scalar Gen II Late 10mm Auto,-1,0.34,6,5,,,,500,,,,2500
-,,kalis_scalar_gen3_10mm_lower_receiver,KALIS Scalar Gen III 10mm Auto,-4,0.32,8,10,,,,500,,,,4000
+,,kalis_scalar_gen3_10mm_lower_receiver,KALIS Scalar Gen III 10mm Auto,1,0.32,8,10,,,,500,,,,4000
 ,vector_40sv_lower_receiver,,,,,,,,,,,,,,
 ,,kalis_scalar_gen2_early_40sv_lower_receiver,KALIS Scalar Gen II Early .40S&V,2,0.35,-11,-7,,,,300,,,,2000
 ,,kalis_scalar_gen2_late_40sv_lower_receiver,KALIS Scalar Gen II Late .40S&V,2,0.34,-11,-8,,,,300,,,,2500
-,,kalis_scalar_gen3_40sv_lower_receiver,KALIS Scalar Gen III .40S&V,-1,0.32,-8,-2,,,,300,,,,4000
+,,kalis_scalar_gen3_40sv_lower_receiver,KALIS Scalar Gen III .40S&V,4,0.32,-8,-2,,,,300,,,,4000
 ,vector_9mm_lower_receiver,,,,,,,,,,,,,,
 ,,kalis_scalar_gen2_early_9x19_lower_receiver,KALIS Scalar Gen II Early 9x19,3,0.35,-10,-10,,,,300,,,,2000
 ,,kalis_scalar_gen2_late_9x19_lower_receiver,KALIS Scalar Gen II Late 9x19,3,0.34,-10,-11,,,,300,,,,2500
-,,kalis_scalar_gen3_9x19_lower_receiver,KALIS Scalar Gen III 9x19,0,0.32,-7,-5,,,,300,,,,4000
+,,kalis_scalar_gen3_9x19_lower_receiver,KALIS Scalar Gen III 9x19,5,0.32,-7,-5,,,,300,,,,4000
 ,vector_bcg,,,,,,,,,,,,,,
 ,,kalis_scalar_std_recoil_spring,KALIS Scalar Standard.,0,0.02,,,,,,,,,,0
 ,,kalis_scalar_std_bolt_carrier_guide_shaft,KALIS Scalar Standard Bolt Carrier,0,0.01,,,,,,,,,,0

@@ -1290,11 +1290,11 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,bd_mp9n_detachable_foregrip,B&D MP9-N Detachable,0,0.06,-2,-5,,,,,,,,600
 ,mp9_stock,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,12,0.2,-8,-12,,,,,,,,750
-,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,12,0.18,-8,-11,,,,,,,,1000
+,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,14,0.18,-8,-11,,,,,,,,1000
 ,,merv_arms_tmp_stock_1913_rail_adapter,Merv Arms TMP 1913 Stock Adapter,0,0.06,0,0,,,,,,,,400
 ,,haka_tp9_stock_1913_rail_adapter,Haka TP9 1913 Stock Adapter,0,0.05,0,0,,,,,,,,500
 ,tp9_stock,,,,,,,,,,,,,,
-,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,13,0.16,-7,-10,,,,,,,,1200
+,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,15,0.16,-7,-10,,,,,,,,1200
 ,,b7_tactical_tp9_stock_buttpad,B7 Tactical TP9 Stock,,0.03,,,,,,,,,,0
 ,,b7_tactical_tp9_stock_cheek_pad,B7 Tactical TP9 Stock,,0.02,,,,,,,,,,0
 ,mp9_barrel,,,,,,,,,,,,,,

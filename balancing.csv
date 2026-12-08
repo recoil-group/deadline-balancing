@@ -6,7 +6,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,paramount_arms_slx_1.53inch_straight_spacer,"Paramount Arms SLx 1.53""",0,0.05,,,,,,,,,,100
 ,,25mm_universal_mount,25mm Universal Tactical,0,0.04,,,,,,,,,,100
 ,,firm_no5_mount,F.I.R.M. #5 Multibase,-1,0.06,,,,,,,,,,400
-,,alpha_four_tactical_angled_foregrip,Alpha Four Tactical Angled,1,0.16,-1,-7,,,,,,,,900
+,,b7_tactical_angled_foregrip,B7 Tactical Angled,1,0.16,-1,-7,,,,,,,,900
 ,,abom_cnc_works_picatinny_susat_adapter,Abom's CNC Works Picatinny SUSAT Adapter,0,0.06,,,,,,,,,,300
 ,,virticon_ac32062_mount,Virticon AC32062 DRD Mount,0,0.05,,,,,,,,,,350
 ,,equinox_ex15_front_sight_base,Equinox EX // 15 Base,0,0.02,,,,,,,,,,400
@@ -986,7 +986,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kalis_scalar_gen3_picatinny_stock_rail,KALIS Scalar Gen III Picatinny,0,0.03,0,0,,,,,,,,100
 ,,kalis_scalar_gen3_folding_stock_hinge,KALIS Scalar Gen III Folding Stock,0,0.04,0,0,,,,,,,,500
 ,,kalis_scalar_gen3_folding_stock_mount,KALIS Scalar Gen III Folding Stock,0,0.05,0,0,,,,,,,,0
-,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,21,0.12,-7,-8,,,,,,,,1750
+,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,16,0.12,-7,-8,,,,,,,,1750
 ,,kalis_scalar_gen3_buffer_tube_adapter,KALIS Scalar Gen III Buffer Tube,0,0.07,0,0,,,,,,,,800
 ,vector_receiver_frame,,,,,,,,,,,,,,
 ,,kalis_scalar_receiver_metal_frame,KALIS Scalar Receiver,0,0.18,,,,,,,,,,0
@@ -1034,19 +1034,19 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kalis_scalar_gen1_45acp_lower_receiver,KALIS Scalar Gen I .45ACP,0,0.37,0,0,,,,,,,,0
 ,,kalis_scalar_gen2_early_45acp_lower_receiver,KALIS Scalar Gen II Early .45ACP,0,0.35,1,1,,,,,,,,2000
 ,,kalis_scalar_gen2_late_45acp_lower_receiver,KALIS Scalar Gen II Late .45ACP,0,0.34,1,0,,,,,,,,2500
-,,kalis_scalar_gen3_45acp_lower_receiver,KALIS Scalar Gen III .45ACP,-3,0.32,3,5,,,,,,,,4000
+,,kalis_scalar_gen3_45acp_lower_receiver,KALIS Scalar Gen III .45ACP,2,0.32,3,5,,,,,,,,4000
 ,vector_10mm_lower_receiver,,,,,,,,,,,,,,
 ,,kalis_scalar_gen2_early_10mm_lower_receiver,KALIS Scalar Gen II Early 10mm Auto,-1,0.35,6,6,,,,500,,,,2000
 ,,kalis_scalar_gen2_late_10mm_lower_receiver,KALIS Scalar Gen II Late 10mm Auto,-1,0.34,6,5,,,,500,,,,2500
-,,kalis_scalar_gen3_10mm_lower_receiver,KALIS Scalar Gen III 10mm Auto,-4,0.32,8,10,,,,500,,,,4000
+,,kalis_scalar_gen3_10mm_lower_receiver,KALIS Scalar Gen III 10mm Auto,1,0.32,8,10,,,,500,,,,4000
 ,vector_40sv_lower_receiver,,,,,,,,,,,,,,
 ,,kalis_scalar_gen2_early_40sv_lower_receiver,KALIS Scalar Gen II Early .40S&V,2,0.35,-11,-7,,,,300,,,,2000
 ,,kalis_scalar_gen2_late_40sv_lower_receiver,KALIS Scalar Gen II Late .40S&V,2,0.34,-11,-8,,,,300,,,,2500
-,,kalis_scalar_gen3_40sv_lower_receiver,KALIS Scalar Gen III .40S&V,-1,0.32,-8,-2,,,,300,,,,4000
+,,kalis_scalar_gen3_40sv_lower_receiver,KALIS Scalar Gen III .40S&V,4,0.32,-8,-2,,,,300,,,,4000
 ,vector_9mm_lower_receiver,,,,,,,,,,,,,,
 ,,kalis_scalar_gen2_early_9x19_lower_receiver,KALIS Scalar Gen II Early 9x19,3,0.35,-10,-10,,,,300,,,,2000
 ,,kalis_scalar_gen2_late_9x19_lower_receiver,KALIS Scalar Gen II Late 9x19,3,0.34,-10,-11,,,,300,,,,2500
-,,kalis_scalar_gen3_9x19_lower_receiver,KALIS Scalar Gen III 9x19,0,0.32,-7,-5,,,,300,,,,4000
+,,kalis_scalar_gen3_9x19_lower_receiver,KALIS Scalar Gen III 9x19,5,0.32,-7,-5,,,,300,,,,4000
 ,vector_bcg,,,,,,,,,,,,,,
 ,,kalis_scalar_std_recoil_spring,KALIS Scalar Standard.,0,0.02,,,,,,,,,,0
 ,,kalis_scalar_std_bolt_carrier_guide_shaft,KALIS Scalar Standard Bolt Carrier,0,0.01,,,,,,,,,,0
@@ -1265,6 +1265,79 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,steyr_aug_para_mp88_9x19_25r_mag,Löwenherz AUG MP88 9x19 25R,0,0.34,,,25,,,,,,,500
 ,,steyr_mpi_69_81_9x19_32r_mag,Löwenherz MPi 69/81 9x19 32R,-4,0.39,,,32,,,,,,,750
 ,,roch_custom_steyr_aug_9x19_40r_mag,Roch Custom Löwenherz AUG Para 9x19 40R,-8,0.5,,,40,,,,,,,1000
+,magazine_9x19_mp9,,,,,,,,,,,,,,
+,,bd_mp9_9x19_15r_mag,BD MP9 9x19 15R,6,0.18,,,15,,,,,,,200
+,,bd_mp9_9x19_20r_mag,BD MP9 9x19 20R,4,0.24,,,20,,,,,,,300
+,,bd_mp9_9x19_25r_mag,BD MP9 9x19 25R,2,0.3,,,25,,,,,,,400
+,,bd_mp9_9x19_30r_mag,BD MP9 9x19 30R,0,0.36,,,30,,,,,,,0
+,mp9_magazine_bottom_plate,,,,,,,,,,,,,,
+,,bd_mp9_oem_mag_bottom_plate,BD MP9 OEM Mag,0,0.02,,,,,,,,,,0
+,mp9_lower_receiver,,,,,,,,,,,,,,
+,,bd_mp9_foregrip_lower_receiver,B&D MP9 Foregrip,1,0.3,0,1,,,,,,-0.08,,750
+,,bd_mp9n_foregrip_lower_receiver,B&D MP9-N Foregrip,2,0.3,1,2,,,,,,-0.08,,1000
+,,bd_mp9n_lower_receiver,B&D MP9-N,0,0.24,0,0,,,,,,-0.08,,1000
+,,lowenherz_tmp_foregrip_lower_receiver,Löwenherz TMP Foregrip,0,0.32,0,0,,,,,,-0.16,,500
+,,lowenherz_tmp_lower_receiver,Löwenherz TMP,4,0.26,2,6,,,,,,-0.16,,0
+,mp9_upper_receiver,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_upper_receiver,Löwenherz TMP OEM,0,0.3,,,,,,,,,,0
+,,bd_mp9_oem_upper_receiver,B&D MP9 OEM,0,0.29,,,,,,,,,,750
+,,bd_mp9_side_rail_cut_upper_receiver,B&D MP9 Side Rail Cut,0,0.3,,,,,,,,,,1500
+,mp9_accessory_rail,,,,,,,,,,,,,,
+,,bd_mp9n_bottom_accessory_rail,B&D MP9-N Bottom,-1,0.03,,,,,,,,,,300
+,,bd_mp9_left_lateral_accessory_rail,B&D MP9 Left Lateral,0,0.01,,,,,,,,,,0
+,,bd_mp9_right_lateral_accessory_rail,B&D MP9 Right Lateral,0,0.01,,,,,,,,,,0
+,mp9_foregrip,,,,,,,,,,,,,,
+,,bd_mp9n_detachable_foregrip,B&D MP9-N Detachable,0,0.06,-2,-5,,,,,,,,600
+,mp9_stock,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,12,0.2,-8,-12,,,,,,,,750
+,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,13,0.18,-8,-11,,,,,,,,1000
+,,merv_arms_tmp_stock_1913_rail_adapter,Merv Arms TMP 1913 Stock Adapter,0,0.06,0,0,,,,,,,,400
+,,haka_tp9_stock_1913_rail_adapter,Haka TP9 1913 Stock Adapter,0,0.05,0,0,,,,,,,,500
+,tp9_stock,,,,,,,,,,,,,,
+,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,14,0.16,-7,-10,,,,,,,,1200
+,,b7_tactical_tp9_stock_buttpad,B7 Tactical TP9 Stock,,0.03,,,,,,,,,,0
+,,b7_tactical_tp9_stock_cheek_pad,B7 Tactical TP9 Stock,,0.02,,,,,,,,,,0
+,mp9_barrel,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_130mm_9x19_barrel,Löwenherz TMP/MP9 130mm 9x19,0,0.2,0,0,,0,0,0,,,,0
+,,lowenherz_spp_sdf_432mm_9x19_barrel,Löwenherz SPP SDF 432mm 9x19,-8,0.5,-12,-12,,-0.16,0.13,240,,,,1300
+,mp9_barrel_guide,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_barrel_guide,Löwenherz TMP OEM,0,0.04,,,,,,,,,,0
+,,bd_mp9_oem_barrel_guide,B&D MP9 OEM,0,0.05,,,,,,,,,,300
+,,bd_mp9_tri_collar_barrel_guide,B&D MP9 Tri-Collar,0,0.04,,,,,,,,,,500
+,mp9_suppressor_mount,,,,,,,,,,,,,,
+,,bd_mp9_suppressor_mount,B&D MP9 Suppressor Mount,0,0.03,,,,,,,,,,500
+,mp9_suppressor,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_9x19_suppressor,Löwenherz TMP OEM 9x19,-5,0.22,-7,-10,,-0.07,0.11,60,,,-0.2,1500
+,,bd_mp9_rbs_9x19_suppressor,B&D MP9 RBS 9x19,-6,0.24,-10,-13,,-0.08,0.15,80,,,-0.18,2000
+,,bd_mp9_rbs_compact_9x19_suppressor,B&D MP9 RBS Compact 9x19,-3,0.16,-7,-9,,-0.05,0.1,50,,,-0.12,1500
+,mp9_bolt,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_9x19_bolt,Löwenherz TMP OEM 9x19,0,0.12,,,,,,,,,,0
+,,bd_mp9_oem_9x19_bolt,B&D MP9 OEM 9x19,0,0.12,,,,,,,,,,300
+,mp9_recoil_spring,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_oem_recoil_spring,Löwenherz TMP/MP9 OEM,0,0.02,,,,,,,,,,0
+,mp9_bolt_release,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_oem_bolt_release,Löwenherz TMP/MP9 OEM,0,0.01,,,,,,,,,,0
+,,bd_mp9n_oem_bolt_release,B&D MP9-N OEM,0.5,0.01,,,,,,,,,,200
+,mp9_charging_handle,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_oem_charging_handle,Löwenherz TMP/MP9 OEM,0,0.02,,,,,,,,,,0
+,mp9_fire_selector,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_oem_fire_selector,Löwenherz TMP/MP9 OEM,0,0.01,,,,,,,,,,0
+,,bd_mp9n_oem_fire_selector,B&D MP9-N OEM,0.5,0.01,,,,,,,,,,200
+,mp9_mag_release,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_oem_mag_release,Löwenherz TMP/MP9 OEM,0,0.01,,,,,,,,,,0
+,,bd_mp9n_oem_mag_release,B&D MP9-N OEM,0.5,0.01,,,,,,,,,,200
+,mp9_trigger,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_trigger,Löwenherz TMP OEM,0,0.02,,,,,,,,,,0
+,,bd_mp9_oem_trigger,B&D MP9 OEM,0.5,0.02,,,,,,,,,,400
+,,bd_mp9_oem_trigger_safety,B&D MP9 OEM Trigger Safety,0,0.01,,,,,,,,,,0
+,mp9_front_sight,,,,,,,,,,,,,,
+,,lowenherz_tmp_mp9_oem_front_sight,Löwenherz TMP/MP9 OEM,1,0.01,,,,,,,,,,0
+,mp9_rear_sight,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_rear_sight,Löwenherz TMP OEM,1,0.01,,,,,,,,,,0
+,,bd_mp9_oem_rear_sight,B&D MP9 OEM,1,0.01,,,,,,,,,,300
+,mp9_top_rail,,,,,,,,,,,,,,
+,,lowenherz_tmp_oem_top_rail_adapter,Löwenherz TMP OEM Top Rail Adapter,0,0.04,,,,,,,,,,300
+,,merv_arms_tmp_top_rail_adapter,Merv Arms TMP Top Rail Adapter,0,0.03,,,,,,,,,,600
 ,magazine_7.62x51_fn_fal,,,,,,,,,,,,,,
 ,,rsa_sg58_far_metric_magazine_5r,RSA FAR SG58 U.S. Made Metric 5R,11,0.16,,,5,,,,,,,200
 ,,rsa_sg58_far_metric_magazine_10r,RSA FAR SG58 U.S. Made Metric 10R,7,0.32,,,10,,,,,,,500
@@ -3342,6 +3415,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,MK9,AR-9,30,0,55,70,0,1.05,1,1200,,,1,20000
 ,,UMP,KF UMC-45,60,0,80,90,0,1.05,1,900,,,1,15000
 ,,AK_9,Kazarov Group PP-19-01,30,0,50,50,0,0.9,1,1200,,,1,11000
+,,TMP,Löwenherz TMP,45,0,50,60,0,1.1,1,1050,,,1,25000
 ,turret,,,,,,,,,,,,,,
 ,,Turret,Handheld turret,30,3,60,40,200,1.6,1,600,,,1,100
 ,placer,,,,,,,,,,,,,,

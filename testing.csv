@@ -2834,6 +2834,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,hk_mp5_hk94_sef_metal_trigger_housing,HK MP5/HK94 SEF Metal Trigger Housing,-1,0.34,2,4,,,,,,,1750
 ,mp5_stock,,,,,,,,,,,,,
 ,,hk_mp5a2_plastic_fixed_stock,HK MP5A2 Plastic Fixed Stock,8,0.25,-10,-12,,,,,,,0
+,,kfp_mpi54_ar_buffer_adapter,KFP MPi-54 AR Buffer Tube,-2,0.05,0,0,,,,,,,1000
 ,hk_mp5_hk94_choate_stock,,,,,,,,,,,,,
 ,,hk_mp5_hk94_cartman_stock_base,HK MP5/HK94 Cartman Stock Base,0,0.05,,,,,,,,,750
 ,,hk_mp5_hk94_cartman_stock,HK MP5/HK94 Cartman Stock,9,0.12,-8,-13,,,,,,,0

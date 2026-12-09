@@ -1722,12 +1722,13 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kazarov_akm_wooden_6p1_sb6_1_lower_handguard_alt,Kazarov AKM Wooden 6P1 Sb.6-1,15,0.12,-7,-9,,,,,,,,0
 ,,kazarov_ak74_polymer_6p20_sb9_lower_handguard_alt,Kazarov AK-74 Polymer 6P20 Sb.9,15,0.1,-7,-8,,,,,,,,0
 ,,kazarov_ak100_series_polymer_railed_lower_handguard_alt,Kazarov AK-100 series Polymer Railed,13,0.12,-5,-5,,,,,,,,800
-,,caf_wasr_10_63_wooden_bottom_handguard_alt,Wooden CAF WASR 10-63 Bottom,13,0.2,-9,-12,,,,,,,,300
+,,cugir_pm_md63_wooden_bottom_handguard_alt,Cugir PM MD63 Wooden Bottom,13,0.2,-9,-12,,,,,,,,300
+,,cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin Bottom,17,0.15,-9,-8,,,,,,,,900
 ,,tdiarms_ak_akm_l_lower_handguard_alt,TDI Arms AKM-L,12,0.09,-6,-5,,,,,,,,1000
 ,,magtap_ak_zhukov_u_lower_handguard_alt,AK Magtap ZHUKOV-U,16,0.3,-4,-6,,,,,,,,1500
 ,,magtap_ak_moe_lower_handguard_alt,AK Magtap MOE,15,0.14,-3,-4,,,,,,,,500
 ,,kazarov_ak74_polymer_6p20_sb9_upper_handguard,Kazarov AK-74 Polymer 6P20 Sb.9,0,0.04,-1,-1,,,,,,,,300
-,,was_woodworks_lower_ak_handguard_with_handstop_alt,WAS Woodworks Lower w/ Handstop and MLOK,16,0.15,-8,-7,,,,,,,,1000
+,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin MLOK Bottom,17,0.15,-9,-8,,,,,,,,1500
 ,,veles_b_10m_gen1_lower_handguard_alt,Veles B-10M Gen 1 Lower,13,0.15,-6,-5,,,,,,,,1000
 ,,veles_b_10l_sport_lower_handguard_alt,"Veles B-10L ""Sport"" Lower",11,0.09,-7,-6,,,,,,,,1100
 ,,tas_rs47_lower_handguard_alt,TAS RS47 Lower,10,0.14,-7,-7,,,,,,,,750
@@ -1911,7 +1912,6 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kosch_default_mag_catch,KOSCH Default Magazine Catch,0,0.01,,,,,,,,,,0
 ,,kosch_ambidextrous_mag_catch,KOSCH Ambidextrous Magazine Catch,0.5,0.02,,,,,,,,,,200
 ,glock_mag_13r_45acp_plate,,,,,,,,,,,,,,
-,,pf940_13r_plate,Magazine,0,0.02,,,,,,,,,,0
 ,,9x19_kriss_magex2_vector,9x19 KALIS MagEx2 For PF940 (+23 Rounds),-8,0.3,,,23,,,,,,,1000
 ,glock20_barrel,,,,,,,,,,,,,,
 ,,kosch_10mm_114mm_barrel,KOSCH 10mm Auto 114mm,0,0.11,10,20,,0.1,0,0,,,,2000
@@ -2766,6 +2766,10 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,rsa_sg58_holland_type_sight,RSA SG58 Holland Type,1,0.02,,,,,,,,,,200
 ,,rsa_sg58_para_rear_sight,RSA SG58 Metric PARA,1,0.02,,,,,,,,,,0
 ,,rsa_sg58_rear_sight_picatinny_mount,RSA SG58 Rear Sight Picatinny,0.5,0.02,,,,,,,,,,500
+,,rsa_sg58_ramp_rear_sight_base,RSA SG58 Ramp Rear Sight Base,0,0.01,,,,,,,,,,300
+,sa58_ramp_rear_sight,,,,,,,,,,,,,,
+,,rsa_sg58_ramp_ghost_ring_rear_sight,RSA SG58 Ramp Ghost Ring,1,0.01,,,,,,,,,,300
+,,rsa_sg58_ramp_tall_rear_sight,RSA SG58 Ramp Tall,1,0.01,,,,,,,,,,300
 ,sa58_stock,,,,,,,,,,,,,,
 ,,rsa_sg58_para_fold_assembly,RSA SG58 Para Fold Assembly,0,0.06,0,0,,,,,,,,500
 ,,rsa_sg58_polymer_humpback_stock,RSA Humpback Polymer Fixed,10,0.36,-10,-10,,,,,,,,0

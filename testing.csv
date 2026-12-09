@@ -1549,12 +1549,13 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kazarov_akm_wooden_6p1_sb6_1_lower_handguard_alt,Izhmash AKM Wooden 6P1 Sb.6-1,15,0.12,-7,-9,,,,,,,0
 ,,kazarov_ak74_polymer_6p20_sb9_lower_handguard_alt,Izhmask AK-74 Polymer 6P20 Sb.9,15,0.1,-7,-8,,,,,,,0
 ,,kazarov_ak100_series_polymer_railed_lower_handguard_alt,Izhmash AK-100 Series Polymer Railed,13,0.12,-5,-5,,,,,,,800
-717,,caf_wasr_10_63_wooden_bottom_handguard_alt,Wooden CAF WASR 10-63 Bottom Handguard,13,0.2,-9,-12,,,,,,,300
+,,cugir_pm_md63_wooden_bottom_handguard_alt,Wooden CAF WASR 10-63 Bottom,13,0.2,-9,-12,,,,,,,300
+,,cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin Bottom,17,0.15,-9,-8,,,,,,,900
 718,,tdiarms_ak_akm_l_lower_handguard_alt,TDI Arms AKM-L Handguard,12,0.09,-6,-5,,,,,,,1000
 719,,magtap_ak_zhukov_u_lower_handguard_alt,AK Magpul ZHUKOV-U,16,0.3,-4,-6,,,,,,,1500
 720,,magtap_ak_moe_lower_handguard_alt,AK Magpul MOE,15,0.14,-3,-4,,,,,,,500
 721,,kazarov_ak74_polymer_6p20_sb9_upper_handguard,Izhmask AK-74 Polymer 6P20 Sb.9 Upper Handguard,0,0.04,-1,-1,,,,,,,300
-,,was_woodworks_lower_ak_handguard_with_handstop_alt,WAS Woodworks Lower AK Handguard with Handstop,16,0.15,-8,-7,,,,,,,1000
+,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,WAS Woodworks Lower AK w/ Handstop and MLOK,16,0.15,-8,-7,,,,,,,1000
 ,,veles_b_10m_gen1_lower_handguard_alt,Zenitco B-10M Gen 1 Lower,13,0.15,-6,-5,,,,,,,1000
 ,,veles_b_10l_sport_lower_handguard_alt,"Zenitco B-10L ""Sport"" Lower",11,0.09,-7,-6,,,,,,,1100
 ,,tas_rs47_lower_handguard_alt,CAA RS47 Lower Handguard,10,0.14,-7,-7,,,,,,,750
@@ -1738,7 +1739,6 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,glock17_gen5_mag_release,Glock 17 Gen5 Magazine Release,0,0.01,,,,,,,,,0
 ,glock_mag_13r_45acp_plate,,,,,,,,,,,,,
 801,,kalis_kosch_45acp_17r_magex2,.45 ACP KRISS MagEx2 For Glock (+17 Rounds),-8,0.33,,,17,,,,,,1000
-802,,pf940_13r_plate,Magazine,0,0.02,,,,,,,,,0
 803,,vector_17r_plate,Magazine,0,0.02,,,0,,,,,,1000
 804,,9x19_kriss_magex2_vector,9x19 KRISS MagEx2 For PF940 (+23 Rounds),-8,0.3,,,23,,,,,,1000
 ,glock20_barrel,,,,,,,,,,,,,
@@ -2455,6 +2455,10 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 1129,,rsa_sg58_holland_type_sight,DSA SA-58 Holland Type,1,0.03,,,,,,,,,200
 1130,,rsa_sg58_para_rear_sight,DSA SA-58 Metric PARA,1,0.03,,,,,,,,,0
 ,,rsa_sg58_rear_sight_picatinny_mount,DSA SA-58 Rear Sight Picatinny Mount,-1,0.03,,,,,,,,,500
+,,rsa_sg58_ramp_rear_sight_base,RSA SG58 Ramp Rear Sight Base,0,0.01,,,,,,,,,300
+,sa58_ramp_rear_sight,,,,,,,,,,,,,
+,,rsa_sg58_ramp_ghost_ring_rear_sight,RSA SG58 Ramp Ghost Ring,1,0.01,,,,,,,,,300
+,,rsa_sg58_ramp_tall_rear_sight,RSA SG58 Ramp Tall,1,0.01,,,,,,,,,300
 ,sa58_stock,,,,,,,,,,,,,
 1131,,rsa_sg58_para_fold_assembly,DSA SA-58 Para Fold Assembly,0,0.06,0,0,,,,,,,500
 1132,,rsa_sg58_polymer_humpback_stock,DSA Humpback Polymer Fixed,10,0.35,-10,-10,,,,,,,0

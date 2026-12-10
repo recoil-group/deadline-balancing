@@ -802,6 +802,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,"Ex-Call Custom 18"" Spiral 6 Groove Mid Length Gastube .223 Wylde",-7,0.72,-9,-9,,-0.13,0.15,131,,-0.03,,1800
 ,,whtnls_m4a1_5.56x45_406mm_govt_m_barrel,"Whitnalls Government 16"" Mid Length Gastube 5.56x45",-4,0.68,-7,-7,,-0.05,0.08,108,,-0.03,,1100
 ,,whtnls_m4a1_5.56x45_406mm_socom_c_barrel,"Whitnalls Socom 16"" Carbine Length Gastube 5.56x45",-3,0.71,-6,-6,,-0.07,0.1,78,,,,1200
+,,fristadt_arms_5.56x45_406mm_oracle_barrel,"Fristadt Arms Oracle 16"" 5.56x45",-5,0.72,-7,-8,,-0.06,0.09,80,,-0.03,,1600
 ,,hart_m4a1_5.56x45_368mm_socom_c_barrel,"Hart Socom 14.5"" Carbine Length Gastube 5.56x45",-1,0.65,-5,-5,,-0.02,0.04,45,,,,800
 ,,hart_m4a1_5.56x45_368mm_govt_c_barrel,"Hart Government 14.5"" Carbine Length Gastube 5.56x45",0,0.61,-4,-4,,0,0.02,33,,,,0
 ,,pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,"PAC KS-1 (L403A1) Heavy Dimpled 13.7"" Mid Length Gastube 5.56x45",1,0.61,-4,-4,,0.04,0.01,37,,-0.03,,2000
@@ -811,6 +812,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,hart_m4a1_5.56x45_190mm_govt_p_barrel,"Hart Government 7.5"" Pistol Length Gastube 5.56x45",4,0.35,-1,0,,0.3,-0.13,-266,,0.03,,1300
 ,,quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,"Quix Tacticals AR-15 Nitride 5"" Custom Length Gastube 5.56x45",5,0.24,0,1,,0.4,-0.18,-450,,0.063,,1400
 ,,custom_2inch_ar15_barrel,"Custom 2"" AR-15 5.56x45",6,0.12,5,5,,5,-0.4,-866,,0.125,,2000
+,fristadt_arms_oracle_suppressor,,,,,,,,,,,,,,
+,,fristadt_arms_46cal_oracle_suppressor,Fristadt Arms Oracle .46 Cal,-3,0.15,-13,-15,,-0.09,0.11,60,,,-0.17,2500
 ,m4_gasblock_mount,,,,,,,,,,,,,,
 ,,target_sports_mt026_mount,Target Sports MT026 Tri-Rail,0,0.1,,,,,,,,,,400
 ,,diemaco_tri_ad_i_mount,Diemaco TRI-AD I,0,0.06,,,,,,,,,,600
@@ -851,6 +854,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,cmmg_mk9_406mm_9x19_c_barrel,"CmmG Mk9 16"" 9x19 Carbine Length",-3,0.51,-2,-2,,0,0.09,200,,,,0
 ,,cmmg_mk9_406mm_9x19_r_barrel,"CmmG Mk9 16"" 9x19 Rifle Length",-5,0.53,-4,-4,,0,0.09,200,,,,1200
 ,,cmmg_mk9_406mm_9x19_m_barrel,"CmmG Mk9 16"" 9x19 Mid Length",-4,0.52,-3,-3,,0,0.09,200,,,,1200
+,,fristadt_arms_9x19_406mm_oracle_barrel,"Fristadt Arms Oracle 16"" 9x19",-5,0.55,-3,-4,,-0.02,0.09,180,,,,1500
 ,,cmmg_mk9_127mm_9x19_barrel,"CmmG Mk9 5"" 9x19",7,0.2,6,6,,0.2,0,-40,,,,800
 ,fn_rear_sight,,,,,,,,,,,,,,
 ,,aft_rear_sight,AFT Standard,1,0.01,,,,,,,,,,0

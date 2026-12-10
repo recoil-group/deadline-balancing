@@ -1672,6 +1672,17 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 783,,tt_virginia_gear_tactical_lam_module_tt33,TT DLP Tactical Precision LAM-module,-2,0.08,,,,,,,,,600
 ,tt33_upper_rail_adapter,,,,,,,,,,,,,
 784,,tt_c_optic_rail,TT-C Optic,-0.5,0.04,,,,,,,,,1000
+,model_213_frame,,,,,,,,,,,,,
+,,sanxian_model_213_frame,Sanxian Model 213,0,0.32,,,,,,,,,0
+,model_213_fire_selector,,,,,,,,,,,,,
+,,sanxian_model_213_fire_selector,Sanxian Model 213,0,0.01,,,,,,,,,0
+,model_213_stock,,,,,,,,,,,,,
+,,sanxian_model_213_knife_sleeve_stock,Sanxian Model 213 Knife Sleeve,-6,0.1,-3,-7,,-0.03,,,,,800
+,model_213_knife,,,,,,,,,,,,,
+,,sanxian_model_213_knife,Sanxian Model 213,-2,0.15,,,,,,,,,0
+,,sanxian_model_213_knife_alt,Sanxian Model 213,-2,0.15,,,,,,,,,0
+,model_213_knife_handle,,,,,,,,,,,,,
+,,sanxian_model_213_knife_handle,Sanxian Model 213,0,0.04,,,,,,,,,0
 ,pm_makarov_mag_bottomplate,,,,,,,,,,,,,
 785,,izhevsk_pm_mag_bottomplate,Izhevsk PM Magazine Bottom Plate,0,0.01,,,,,,,,,0
 787,,fireline_+2r_ext_pm_mag_plate,FireLine PM Makarov (+2 Round),-2,0.04,,,2,,,,,,1000

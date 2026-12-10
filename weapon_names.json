@@ -975,5 +975,22 @@
 				]
 			]
 		}
+	],
+	"TMP": [
+		{
+			"name": "B&D MP9",
+			"required_attachments": [
+					"bd_mp9_foregrip_lower_receiver"
+			]
+		},
+		{
+			"name": "B&D MP9-N",
+			"required_attachments":[
+				[
+					"bd_mp9n_foregrip_lower_receiver",
+					"bd_mp9n_lower_receiver"
+				]
+			]
+		}
 	]
 }

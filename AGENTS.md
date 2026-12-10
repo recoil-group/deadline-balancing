@@ -134,3 +134,4 @@ Superthread hosts the balancing team's task tracking. Treat it as read-only by d
 ## Other Notes
 
 - Keep private source code, server-only implementation details, credentials, unreleased content, and proprietary Studio data out of this public repo unless the user explicitly requests publication.
+- Avoid explicit copyright and trademark references, to avoid legal trouble. In PR titles and descriptions, commit messages, issues, and committed docs, refer to items only by their in-game names (`name` and `pretty_name`). Don't name the real-world manufacturers, products, or trademarks that in-game items are based on, and don't link to their product pages. Real-world specs can still guide balancing ("realism" in `knowledge/balancing.md`). Keep the real-world source mapping in chat or private notes, and describe the stats themselves in the repo.

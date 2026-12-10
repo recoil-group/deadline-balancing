@@ -1273,9 +1273,9 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,mp9_magazine_bottom_plate,,,,,,,,,,,,,,
 ,,bd_mp9_oem_mag_bottom_plate,BD MP9 OEM Mag,0,0.02,,,,,,,,,,0
 ,mp9_lower_receiver,,,,,,,,,,,,,,
-,,bd_mp9_foregrip_lower_receiver,B&D MP9 Foregrip,1,0.3,0,1,,,,,,-0.08,,750
-,,bd_mp9n_foregrip_lower_receiver,B&D MP9-N Foregrip,2,0.3,1,2,,,,,,-0.08,,1000
-,,bd_mp9n_lower_receiver,B&D MP9-N,0,0.24,0,0,,,,,,-0.08,,1000
+,,bd_mp9_foregrip_lower_receiver,B&D MP9 Foregrip,0,0.3,-4,-6,,,,,,-0.08,,750
+,,bd_mp9n_foregrip_lower_receiver,B&D MP9-N Foregrip,-1,0.24,-1,-1,,,,,,-0.08,,1000
+,,bd_mp9n_lower_receiver,B&D MP9-N,2,0.24,2,0,,,,,,-0.08,,1000
 ,,lowenherz_tmp_foregrip_lower_receiver,Löwenherz TMP Foregrip,0,0.32,0,0,,,,,,-0.16,,500
 ,,lowenherz_tmp_lower_receiver,Löwenherz TMP,4,0.26,2,6,,,,,,-0.16,,0
 ,mp9_upper_receiver,,,,,,,,,,,,,,
@@ -1287,19 +1287,19 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,bd_mp9_left_lateral_accessory_rail,B&D MP9 Left Lateral,0,0.01,,,,,,,,,,0
 ,,bd_mp9_right_lateral_accessory_rail,B&D MP9 Right Lateral,0,0.01,,,,,,,,,,0
 ,mp9_foregrip,,,,,,,,,,,,,,
-,,bd_mp9n_detachable_foregrip,B&D MP9-N Detachable,0,0.06,-2,-5,,,,,,,,600
+,,bd_mp9n_detachable_foregrip,B&D MP9-N Detachable,0,0.06,-4,-5,,,,,,,,600
 ,mp9_stock,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,12,0.2,-8,-12,,,,,,,,750
-,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,13,0.18,-8,-11,,,,,,,,1000
+,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,14,0.18,-8,-11,,,,,,,,1000
 ,,merv_arms_tmp_stock_1913_rail_adapter,Merv Arms TMP 1913 Stock Adapter,0,0.06,0,0,,,,,,,,400
 ,,haka_tp9_stock_1913_rail_adapter,Haka TP9 1913 Stock Adapter,0,0.05,0,0,,,,,,,,500
 ,tp9_stock,,,,,,,,,,,,,,
-,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,14,0.16,-7,-10,,,,,,,,1200
+,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,15,0.16,-7,-10,,,,,,,,1200
 ,,b7_tactical_tp9_stock_buttpad,B7 Tactical TP9 Stock,,0.03,,,,,,,,,,0
 ,,b7_tactical_tp9_stock_cheek_pad,B7 Tactical TP9 Stock,,0.02,,,,,,,,,,0
 ,mp9_barrel,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_130mm_9x19_barrel,Löwenherz TMP/MP9 130mm 9x19,0,0.2,0,0,,0,0,0,,,,0
-,,lowenherz_spp_sdf_432mm_9x19_barrel,Löwenherz SPP SDF 432mm 9x19,-8,0.5,-12,-12,,-0.16,0.13,240,,,,1300
+,,lowenherz_spp_sdf_432mm_9x19_barrel,Löwenherz SPP SDF 432mm 9x19,-8,0.5,-12,-12,,-0.12,0.13,240,,,,1300
 ,mp9_barrel_guide,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_barrel_guide,Löwenherz TMP OEM,0,0.04,,,,,,,,,,0
 ,,bd_mp9_oem_barrel_guide,B&D MP9 OEM,0,0.05,,,,,,,,,,300
@@ -3415,7 +3415,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,MK9,AR-9,30,0,55,70,0,1.05,1,1200,,,1,20000
 ,,UMP,KF UMC-45,60,0,80,90,0,1.05,1,900,,,1,15000
 ,,AK_9,Kazarov Group PP-19-01,30,0,50,50,0,0.9,1,1200,,,1,11000
-,,TMP,Löwenherz TMP,45,0,50,60,0,1.1,1,1050,,,1,25000
+,,TMP,Löwenherz TMP,45,0,50,60,0,1.1,0.95,1050,,,1,25000
 ,turret,,,,,,,,,,,,,,
 ,,Turret,Handheld turret,30,3,60,40,200,1.6,1,600,,,1,100
 ,placer,,,,,,,,,,,,,,

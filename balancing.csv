@@ -2792,8 +2792,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,rsa_sg58_305mm_barrel,"RSA SG58 12""",8,0.67,6,6,,0.15,-0.06,-131,,,,750
 ,,rsa_sg58_330mm_barrel,"RSA SG58 13""",5,0.72,4,4,,0.1,-0.04,-81,,,,500
 ,,rsa_sg58_406mm_barrel,"RSA SG58 16""",0,0.93,0,0,,0,0,71,,,,0
-,,rsa_sg58_457mm_barrel,"RSA SG58 18""",-5,1.03,-4,-5,,-0.1,0.03,143,,,,750
-,,rsa_sg58_533mm_barrel,"RSA SG58 21""",-10,1.13,-7,-8,,-0.25,0.08,238,,,,1000
+,,rsa_sg58_457mm_barrel,"RSA SG58 18""",-5,1.03,-4,-5,,-0.15,0.03,143,,,,750
+,,rsa_sg58_533mm_barrel,"RSA SG58 21""",-10,1.13,-7,-8,,-0.35,0.08,238,,,,1000
 ,,rsa_sg58_406mm_fluted_barrel,"RSA SG58 16"" Fluted",2,0.86,1,2,,0,0,46,,,,400
 ,sa58_gas_piston,,,,,,,,,,,,,,
 ,,rsa_sg58_pistol_gas_piston,RSA SG58 Pistol Length,2,0.01,-1,-2,,,,,,,,100

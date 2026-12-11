@@ -2757,6 +2757,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,sg58_std_grip,RSA SG58 Standard,1,0.08,-5,-5,,,,,,,,0
 ,,rsa_sg58_m249_saw_style_pistol_grip,RSA SG58 SAW Style,3,0.1,-5,-4,,,,,,,,1500
 ,,protac_ergonomic_ag_far_pistol_grip,PRO Tactical Ergonomic AG-FAR,1,0.1,-7,-5,,,,,,,,750
+,,fit_far_truegrip_pistol_grip,FIT FAR TrueGrip,2,0.1,-6,-5,,,,,,,,1000
 ,,rsa_sg58_wooden_grip,RSA SG58 Wooden,0,0.11,-8,-6,,,,,,,,750
 ,sa58_handguard,,,,,,,,,,,,,,
 ,,rsa_sg58_belgian_style_full_length_handguard,RSA SG58 Belgian Style Full Length,8,0.3,-16,-17,,0.03,,,,,,0

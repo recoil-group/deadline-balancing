@@ -2782,6 +2782,9 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,rsa_sg58_holland_type_sight,RSA SG58 Holland Type,1,0.02,,,,,,,,,,200
 ,,rsa_sg58_para_rear_sight,RSA SG58 Metric PARA,1,0.02,,,,,,,,,,0
 ,,rsa_sg58_rear_sight_picatinny_mount,RSA SG58 Rear Sight Picatinny,0.5,0.02,,,,,,,,,,500
+,,rsa_sg58_ramp_rear_sight_base,RSA SG58 Ramp Base,0,0.01,,,,,,,,,,200
+,,rsa_sg58_ramp_ghost_ring_rear_sight,RSA SG58 Ramp Ghost Ring,1,0.01,,,,,,,,,,200
+,,rsa_sg58_ramp_tall_rear_sight,RSA SG58 Ramp Tall,1,0.01,,,,,,,,,,200
 ,sa58_stock,,,,,,,,,,,,,,
 ,,rsa_sg58_para_fold_assembly,RSA SG58 Para Fold Assembly,0,0.06,0,0,,,,,,,,500
 ,,rsa_sg58_polymer_humpback_stock,RSA Humpback Polymer Fixed,10,0.36,-10,-10,,,,,,,,0

@@ -47,6 +47,7 @@ Arm/leg multipliers are set by projectile type, relative to a 0.30 / 0.50 baseli
 | AP (−0.05) | 0.25 | 0.45 |
 | Tungsten-carbide subcaliber AP (−0.10) | 0.20 | 0.40 |
 | "Super JHP" | 0.40 | 0.60 |
+| G2 Research RIP (all calibers) | 0.45 | 0.65 |
 
 **Tungsten-carbide AP** (7N39, M995, 7N37, DVC12) takes a double limb penalty on purpose. Otherwise its penetration would make it too strong.
 
@@ -56,7 +57,7 @@ Arm/leg multipliers are set by projectile type, relative to a 0.30 / 0.50 baseli
 
 Outliers in the current sheet. Check these before copying them:
 
-- `9x19_s2_research_9mm_rip_92gr_fhp` sits above the super-JHP tier at 0.45 / 0.65. It was set that way in `changes/9mm-ammo-super.xlsx` to offset the RIP's weak torso damage (cap 42), near-zero penetration (0–0.15) and heavy `velocity_drop` (0.75). Its value is still under review.
+- **RIP loads** (9×19, .40 S&W, .45 ACP, .50 AE) sit above the super-JHP tier at 0.45 / 0.65. The 9×19 RIP got it first in `changes/9mm-ammo-super.xlsx` to offset its weak torso damage (cap 42), near-zero penetration (0–0.15) and heavy `velocity_drop` (0.75); every RIP was moved to match in Dec 2026, and this is now the rule for all RIP loads, along with +0.15 deviation (see below). The superchange `strength` score ignores limb multipliers, so this buff doesn't show up there.
 - The magnum families (.357, .44, .50 AE) still have temporary stats from the Dec 2026 starter move: every load in a family shares the same damage curve. Their limbs follow the ladder, but none has a super JHP yet. They need a full superchange.
 
 ### Caliber positioning
@@ -93,7 +94,8 @@ Distance reference: about 200 studs ≈ 80–100 m. This is an approximation use
 Exceptions are fine but should be written down in the sheet. Current examples:
 
 - **Frangibles** are deliberately accurate low-damage rounds in game, although real frangibles are inaccurate and low-damage.
-- **Tracer** accuracy penalties are a known placeholder ("tracer logic") marked for rework.
+- **Tracers** get a fixed `barrel_deviation` penalty by caliber class: **pistol-caliber tracers +0.15**, **rifle-caliber tracers +0.10**. Exception: `5.8x42_sanxian_dbx10_71gr_tracer_apbt` (AP tracer) stays at +0.05. Shotgun rows flagged `is_tracer` (bean bag, Accutip slug) are not tracers and don't follow this rule.
+- **RIP** loads get a fixed `barrel_deviation` of **+0.15** in every caliber, to pay for their 0.45 / 0.65 limb multipliers. `50ae_custom_290gr_rip` has no `balancing.csv` row yet; give it +0.15 when the .50 AE superchange adds one.
 
 Counterintuitive real-world facts that have tripped up past research:
 

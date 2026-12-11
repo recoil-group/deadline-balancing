@@ -2032,7 +2032,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,7.62x39_kazarov_7n23_bp_gzh_122gr,Kazarov 7N23 BP gzh 122gr,-2,-0.05,2,1,,-0.1,,100,,,0,5000
 ,ammo_5.45x39,,,,,,,,,,,,,,
 ,,5.45x39_kazarov_7n6_53gr_ps,Kazarov 7N6 53gr PS,0,0,0,0,,0,,0,,,,0
-,,5.45x39_kazarov_7t3_49gr_red_tracer,Kazarov 7T3 49gr Red Tracer,2,-0.02,-1,-1,,0.15,,25,,,,500
+,,5.45x39_kazarov_7t3_49gr_red_tracer,Kazarov 7T3 49gr Red Tracer,2,-0.02,-1,-1,,0.1,,25,,,,500
 ,,5.45x39_kazarov_7n10_56gr,Kazarov 7N10 56gr PP,-1,0.02,0,1,,-0.05,,-25,,,,750
 ,,5.45x39_barnaul_7n22_57gr_bp,Barnaul 7N22 57gr BP,0,0.02,0,0,,0,,-25,,,,1250
 ,,5.45x39_polar_bear_60gr_fmj,Polar Bear 60gr FMJ,0,0.03,1,1,,0.05,,-75,,,,1000
@@ -2044,7 +2044,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,ammo_9x18,,,,,,,,,,,,,,
 ,,9x18_novosibirsk_57_n_181s_92gr_pst,Novosibirsk 57-N-181S 92gr PST,0,0,0,0,,0,,0,,,,0
 ,,9x18_hawthorne_xtp_95gr_jhpfb,Hawthorne XTP 95gr JHPFB,-1,0.01,2,2,,0,,50,,,,1500
-,,9x18_novosibirsk_57_t_181_56gr_red_tracer,Novosibirsk 57-T-181 56gr Red Tracer,1,-0.04,-1,-1,,0.1,,100,,,,500
+,,9x18_novosibirsk_57_t_181_56gr_red_tracer,Novosibirsk 57-T-181 56gr Red Tracer,1,-0.04,-1,-1,,0.15,,100,,,,500
 ,,9x18_underworld_xtreme_penetrator_95gr_sm,Underworld Xtreme Penetrator 95gr SM,-1,0.01,1,1,,-0.05,,50,,,,1000
 ,,9x18_kazarov_7n25_pbm_56gr_ap,Kazarov 7N25 PBM 56gr AP,1,-0.04,1,-1,,-0.1,,600,,,0.1,2000
 ,,9x18_bison_caliber_115gr_hcfn,Bison Caliber 115gr HCFN +P,-2,0.03,32,65,,0.05,,150,,,,1500
@@ -2056,9 +2056,9 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,9x19_appalachian_m882_124gr_fmj,Appalachian M882 124gr FMJ +P,0,0.02,2,1,,-0.05,,50,,,,1250
 ,,9x19_appalachian_m1152_115gr_fmjfn,Appalachian M1152 115gr FMJ-FN +P+,-2,0,3,2,,-0.2,,200,,,,3000
 ,,9x19_zfm_luger_154gr_fmjfp_subsonic,ZFM Luger 154gr FMJ-FP Subsonic,3,0.1,0,0,,0.05,,-250,,,-0.6,2750
-,,9x19_pulsar_119gr_green_tracer,Pulsar 119gr Green Tracer,2,0.01,-1,-1,,0.1,,0,,,,500
+,,9x19_pulsar_119gr_green_tracer,Pulsar 119gr Green Tracer,2,0.01,-1,-1,,0.15,,0,,,,500
 ,,9x19_novosibirsk_7n21_80gr_pst,Novosibirsk 7N21 80gr PST,-1,-0.09,-1,-1,,-0.1,,300,,,,2000
-,,9x19_s2_research_9mm_rip_92gr_fhp,S2 Research RIP 92gr FHP,1,-0.06,0,-2,,0.05,,100,,,,1500
+,,9x19_s2_research_9mm_rip_92gr_fhp,S2 Research RIP 92gr FHP,1,-0.06,0,-2,,0.15,,100,,,,1500
 ,,9x19_kazarov_7n31_pbp_gzh_64gr,Kazarov 7N31 PBP gzh 64gr +P+,-2,-0.12,-1,0,,-0.15,,500,,,,2500
 ,,9x19_btv_scorpio_nato_115gr_fmj,BVT Scorpio NATO 115gr FMJ +P,-1,0,1,1,,-0.1,,100,,,,1000
 ,ammo_10mm,,,,,,,,,,,,,,
@@ -2079,7 +2079,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,45acp_appalachian_service_grade_230gr_fmj,.45 ACP Appalachian Service Grade 230gr FMJ,0,0,0,0,,0,,0,,,-0.6,0
 ,,45acp_lance_lawman_230gr_tmj,.45 ACP Lance Lawman 230gr TMJ,-1,0,-1,-1,,-0.15,,-35,,,-0.6,2500
 ,,45acp_federal_defense_185gr_fmj,.45 ACP Federal Defense 185gr FMJ SWC,-2,-0.09,-1,0,,-0.25,,-95,,,-0.6,3000
-,,45acp_s2_research_162gr_rip,.45 ACP S2 Research 162gr RIP,1,-0.11,-1,-1,,0.05,,95,,,-0.6,2000
+,,45acp_s2_research_162gr_rip,.45 ACP S2 Research 162gr RIP,1,-0.11,-1,-1,,0.15,,95,,,-0.6,2000
 ,,45acp_lance_gold_dot_230gr_bjhp,.45 ACP Lance Gold Dot 230gr BJHP,-1,0,1,3,,0.05,,25,,,-0.6,3500
 ,,45acp_federal_defense_230gr_hst_jhp,.45 ACP Federal Defense 230gr HST JHP,-2,0,4,5,,0.05,,25,,,-0.6,4500
 ,,45acp_underworld_255gr_hcfn,.45 ACP Underworld 255gr Hardcast Flat Nose,-2,0.05,3,4,,-0.05,,60,,,-0.6,2000
@@ -2091,10 +2091,10 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,45acp_bison_bore_185gr_jhp,.45 ACP Bison Bore 185gr JHP,2,-0.09,2,3,,0.1,,285,,,,1750
 ,ammo_40sv,,,,,,,,,,,,,,
 ,,40sv_federal_american_eagle_180gr_fmj,Federal American Eagle 180gr FMJ,0,0,0,0,,0,,0.02,,,,0
-,,40sv_federal_streak_180gr_tmj_tracer,Federal STREAK 180gr TMJ Tracer,3,0,-1,0,,0.05,,-50,,,,1250
+,,40sv_federal_streak_180gr_tmj_tracer,Federal STREAK 180gr TMJ Tracer,3,0,-1,0,,0.15,,-50,,,,1250
 ,,40sv_federal_cartridge_mk309_mod0_155gr_ball,Federal Cartridge Mk.309 Mod 0 155gr Ball,1,-0.05,0,1,,-0.05,,120,,,,3000
 ,,40sv_lance_lawman_125gr_rht,Lance Lawman 125gr RHT,1,-0.1,-2,-3,,-0.1,,30,,,,1000
-,,40sv_s2_research_rip_115gr_fhp,S2 Research RIP 115gr FHP,1,-0.12,-1,-1,,0.05,,70,,,,1500
+,,40sv_s2_research_rip_115gr_fhp,S2 Research RIP 115gr FHP,1,-0.12,-1,-1,,0.15,,70,,,,1500
 ,,40sv_lance_gold_dot_180gr_gdhp,Lance Gold Dot 180gr GDHP,0,0.01,1,2,,0.05,,20,,,,1750
 ,,40sv_federal_premium_180gr_hst,Federal Premium 180gr HST,-1,0,2,2,,0.1,,0.02,,,,2250
 ,,40sv_appalachian_ranger_tseries_180gr_jhp,Appalachian Ranger T-Series 180gr JHP,-1,-0.01,2,3,,0.05,,-20,,,,2500
@@ -2114,7 +2114,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,5.8x42_sanxian_dvf18_76gr_hp,Sanxian DVF18 76gr HP,1,0.08,0,1,,-0.05,,-100,,,0,2500
 ,ammo_762x25,,,,,,,,,,,,,,
 ,,7.62x25_s&b_85gr_fmj,7.62x25 Sellier & Bellot 85gr FMJ,0,0.01,0,0,,0,,0,,,,0
-,,7.62x25_kazarov_57t133_90gr_red_tracer,7.62x25 Tula 57-T-133 90gr Red Tracer,0,0.01,1,1,,0,,-50,,,,1000
+,,7.62x25_kazarov_57t133_90gr_red_tracer,7.62x25 Tula 57-T-133 90gr Red Tracer,0,0.01,1,1,,0.15,,-50,,,,1000
 ,,7.62x25_kazarov_57n134s_85gr_pst,7.62x25 Tula 57-N-134S 85gr Pst,-1,0.01,1,3,,-0.1,,100,,,,1500
 ,,7.62x25_kazarov_57t132p_85gr_fmj,7.62x25 57-T-132 P 85gr FMJ,0,0.01,1,1,,0,,50,,,,500
 ,,7.62x25_pga_defense_line_85gr_jhp,7.62x25 PPU Defense Line 85gr JHP,0,0.01,2,4,,0,,0,,,,1500

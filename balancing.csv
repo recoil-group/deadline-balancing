@@ -2765,6 +2765,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,10,0.21,-13,-14,,0.03,,,,,,750
 ,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",6,0.14,-9,-10,,,,,,,,1500
 ,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,9,0.22,-10,-12,,,,,,,,1000
+,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,7,0.32,-13,-15,,,,,,,,1250
 ,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,4,0.14,-10,-9,,,,,,,,1750
 ,,rsa_sg58_metric_mlok_full_length_top_handguard,RSA SG58 Metric MLOK Full Length Picatinny,3,0.12,-3,-3,,,,,,,,250
 ,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,10,0.11,-7,-6,,,,,,,,1500

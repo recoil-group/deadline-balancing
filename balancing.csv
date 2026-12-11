@@ -713,8 +713,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,behemoth_tacticals_featureless_grip,Behemoth tacticals featureless,0,0.05,-6,-2,,,,,,,,700
 ,,hera_arms_cqr_gen1_pistol_grip_stock,CQR PGS,10,0.45,-13,-18,,,,,,,,2000
 ,,gral_s_pistol_grip,Gral-S,3,0.07,-4,-5,,,,,,,,500
-,,fit_deluxe_ar15_suregrip,FIT Deluxe AR-15 Suregrip,7,0.08,-1,0,,,,,,,,1500
-,,fit_deluxe_suregrip_palm_shelf,FIT Deluxe Suregrip,3,0.06,0,0,,,,,,,,200
+,,fit_deluxe_ar15_truegrip,FIT Deluxe AR-15 Suregrip,7,0.08,-1,0,,,,,,,,1500
+,,fit_deluxe_truegrip_palm_shelf,FIT Deluxe Suregrip,3,0.06,0,0,,,,,,,,200
 ,,pmm_scar_modified_grip_rogue,Everetts Machining FANG Modified Rogue Non-Beavertail,6,0.08,-2,-6,,,,,,,,600
 ,,mcs_premier_avp_grip,MCS Premier AVP,9,0.06,0,-1,,,,,,,,700
 ,,kf_ar15_battlegrip,KF AR-15 Battlegrip,5,0.08,-5,-4,,,,,,,,800
@@ -2764,7 +2764,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,rsa_sg58_wood_full_length_handguard,SG58 Wood Full Length,9,0.5,-18,-19,,0.03,,,,,,1000
 ,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,10,0.21,-13,-14,,0.03,,,,,,750
 ,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",6,0.14,-9,-10,,,,,,,,1500
-,,rsa_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,9,0.22,-10,-12,,,,,,,,1000
+,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,9,0.22,-10,-12,,,,,,,,1000
 ,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,4,0.14,-10,-9,,,,,,,,1750
 ,,rsa_sg58_metric_mlok_full_length_top_handguard,RSA SG58 Metric MLOK Full Length Picatinny,3,0.12,-3,-3,,,,,,,,250
 ,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,10,0.11,-7,-6,,,,,,,,1500

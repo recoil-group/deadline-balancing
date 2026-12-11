@@ -2772,7 +2772,10 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,rsa_sg58_metric_mlok_pistol_length_top_handguard,RSA SG58 Metric MLOK Pistol Length Picatinny,1,0.06,-1,-1,,,,,,,,150
 ,,rsa_sg58_tactical_pistol_v2_handguard,RSA SG58 Tactical Pistol V2,14,0.15,-8,-9,,0.03,,,,,,2000
 ,sa58_lower_receiver,,,,,,,,,,,,,,
-,,sg58_std_lower_receiver,RSA SG58 7.62x51,0,0.37,,,,,,,,,,0
+,,sg58_std_lower_receiver,RSA SG58 7.62x51,0,0.35,,,,,,,,,,0
+,sa58_trigger_guard,,,,,,,,,,,,,,
+,,rsa_sg58_std_trigger_guard,RSA SG58 Standard,0,0.02,,,,,,,,,,0
+,,rsa_sg58_enhanced_extended_trigger_guard,RSA SG58 Enhanced Extended,0.5,0.03,,,,,,,,,,200
 ,sa58_rear_sight,,,,,,,,,,,,,,
 ,,rsa_sg58_holland_type_sight,RSA SG58 Holland Type,1,0.02,,,,,,,,,,200
 ,,rsa_sg58_para_rear_sight,RSA SG58 Metric PARA,1,0.02,,,,,,,,,,0

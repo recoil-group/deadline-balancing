@@ -163,3 +163,8 @@ id,name,aim_fov,brightness_default,brightness_nv,eye_relief_sensitivity,is_black
 161,kf_std_picatinny_rear_diopter_sight,not_magnified, , , ,false,false
 162,rsa_sg58_ramp_ghost_ring_rear_sight,not_magnified, , , ,false,false
 163,rsa_sg58_ramp_tall_rear_sight,not_magnified, , , ,false,false
+164,ak12_std_415mm_barrel,not_magnified, , , ,false,false
+165,kazarov_group_std_rpk16_559mm_barrel,not_magnified, , , ,false,false
+166,kazarov_group_ak12k_314mm_barrel,not_magnified, , , ,false,false
+167,ak308_std_415mm_barrel,not_magnified, , , ,false,false
+168,custom_ak308_7.62x51_415mm_threaded_barrel,not_magnified, , , ,false,false

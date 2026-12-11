@@ -24,11 +24,13 @@ Contains information about stats, gameplay, mechanics, and more.
 
 - [Balancing guide](knowledge/balancing.md): goals and design priorities.
 - [Stat reference](knowledge/stats.md): stat behavior, units, formulas, and interactions.
+- [Ammunition guide](knowledge/ammunition.md): damage-curve and body-part conventions, real-world translation, superchange sheet layout.
 
 ## demos
 
 - [Shotgun spread demo](demos/shotgun-spread/)
 - [Ammo damage curve demo](demos/ammo-damage/)
+- [Strength table demo](demos/strength-table/)
 
 ## repo guide
 

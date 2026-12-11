@@ -17,6 +17,7 @@ The root balancing CSVs are authoritative for the stats and fields they define; 
 - `README.md`: quick overview and local script usage.
 - `knowledge/balancing.md`: balancing goals and design priorities. Read before proposing or reviewing balance changes.
 - `knowledge/stats.md`: balance-facing stat behavior, units, formulas, and interactions. Read when a task changes or compares stats.
+- `knowledge/ammunition.md`: damage-curve formula, head/limb multiplier conventions, real-world-to-stat translation, sourcing standards, and superchange sheet layout. Read before any ammunition or caliber work.
 - `balancing.csv`: primary attachment stats sheet.
 - `testing.csv`: testing/dev import sheet; ignore unless specifically asked to use it.
 - Root CSVs loaded into Studio include `calibers.csv`, `optics.csv`, `lasers.csv`, `flashlights.csv`, `camo.csv`, and `progression.csv`.

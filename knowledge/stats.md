@@ -1,6 +1,6 @@
 # Deadline stat reference
 
-This document explains the stats relevant to balancing. See [balancing.md](balancing.md) for the general balancing goals.
+This document explains the stats relevant to balancing. See [balancing.md](balancing.md) for the general balancing goals and [ammunition.md](ammunition.md) for ammunition conventions and real-world translation.
 
 ## General stats: `balancing.csv`
 
@@ -65,6 +65,8 @@ average_recoil = (horizontal_recoil + vertical_recoil) / 2
 
 The ratio between horizontal and vertical recoil affects shot direction. More horizontal recoil relative to vertical recoil produces more sideways and diagonal movement. Horizontal recoil is usually more valuable to reduce because sideways movement is harder to compensate for.
 
+When a change needs to add recoil as a cost, put most of it into `vertical_recoil`. Horizontal recoil is worth much more per point.
+
 Average recoil maps into weapon-specific traits that control camera movement, sway, roll, knockback, animation strength, direction continuity, and progressive recoil. Equal displayed stats can therefore feel different across weapons.
 
 ### Magazine capacity
@@ -125,7 +127,13 @@ Price is not a primary balancing knob and does not justify a large strength gap.
 
 ### Damage curves
 
-The `damage_*` fields define damage by body part and distance. The completed weapon's `bullet_damage` multiplier is applied after evaluating this curve.
+The `damage_*` fields define damage by body part and distance. Each body part has four coefficients, `a` to `d`:
+
+```text
+damage(distance) = max(min(a * distance + b, c) * d, 0) * completed bullet_damage multiplier
+```
+
+`a` is the slope per stud, `b` the intercept, `c` the close-range cap, and `d` the body-part multiplier. Torso `d` is `1`. Body parts normally share `a`, `b` and `c`. The completed weapon's `bullet_damage` multiplier is applied after evaluating this curve. See [ammunition.md](ammunition.md#body-part-multipliers) for the head and limb multiplier conventions.
 
 Players have 100 health. All body parts can be penetrated, so one projectile can cause multiple damage events. Evaluate the full curve when comparing different weapons or ammunition.
 
@@ -143,7 +151,7 @@ The editor displays both average and maximum deviation.
 
 `bullet_penetration_ability` controls how much material a projectile can penetrate. Material and impact conditions also affect the result.
 
-Many ammunition entries derive penetration ability from the completed weapon's `bullet_velocity`, so velocity modifiers can change penetration indirectly.
+Many ammunition entries derive penetration ability from the completed weapon's `bullet_velocity`, so velocity modifiers can change penetration indirectly. The form `stat(bullet_velocity;LOW;HIGH;V_LOW;V_HIGH)` interpolates linearly from `LOW` at `V_LOW` to `HIGH` at `V_HIGH` and clamps outside that range. `velocity` normally uses `stat(bullet_velocity;direct)`.
 
 ### Suppression
 

@@ -288,7 +288,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,al_qadissiya_tabuk_sniper_wooden_stock,Al-Qadissiya Tabuk Sniper Wooden,21,0.32,-6,-6,,,,,,,,600
 ,ak_stock_pad,,,,,,,,,,,,,,
 ,,al_qadissiya_tabuk_sniper_buttpad,Al-Qadissiya Tabuk Sniper,,0.05,,,,,,,,,,0
-,,al_qadissiya_tabuk_sniper_cloth,Stock,,0.01,,,,,,,,,,0
+,,al_qadissiya_tabuk_sniper_cloth,Stock,,0,,,,,,,,,,0
 ,,kazarov_ak74m_metallic_stock_buttpad,Kazarov AK Metallic Stock,0,0.05,,,,,,,,,,0
 ,,kazarov_ak_metallic_stock_buttpad,Kazarov AK Metallic Stock,0,0.05,,,,,,,,,,0
 ,,atg_ak_rb_k7btp01_combat_rubber_stock_buttpad_ak74,ATG AK RB-K7BTP01 Combat Rubber Stock,1,0.09,-1,-1,,,,,,,,600

@@ -118,7 +118,7 @@
 	"AUG_A3": [
 		{
 			"name": "Löwenherz AUG A1",
-			"required_attachments": ["lowenherz_aug_a1_stg77_1_5x_scoped_receiver"]
+			"required_attachments": ["lowenherz_aug_a1_stg77_1_5x_scoped_receiver", "aug_a1_std_charging_handle"]
 		},
 		{
 			"name": "Löwenherz AUG A3",

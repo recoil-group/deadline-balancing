@@ -34,6 +34,7 @@ The root balancing CSVs are authoritative for the stats and fields they define; 
 
 ## Balancing Repo Notes
 
+- `.357 Magnum` ammo rows in `balancing.csv` intentionally have `bullet_velocity` set +100 studs/s above their realism-derived values, as a balancing buff. Do not "fix" them back toward realism unless the user asks.
 - `name` is the primary key used to match items across CSVs and Studio.
 - `fire_rate`, `bullet_damage`, `muzzle_loudness` are fractional modifiers applied to base weapon or ammo stats. so `0.1` damage means increase damage by 10% of the gun's base damage.
 - The scripts use `utf-8-sig` CSV handling. This standard should apply to all CSVs.

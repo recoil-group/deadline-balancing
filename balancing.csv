@@ -2144,7 +2144,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,357mag_bison_heavy_outdoorsman_180gr_hcfn,.357 Magnum Bison Heavy Outdoorsman 180gr HCFN,-2,0.11,3,5,,0,0,100,,0,0,3000
 ,,357mag_ord_180gr_tcsb_tc,.357 Magnum ORD 180gr TCSB TC,-3,0.11,4,7,,-0.15,0,300,,0,0,6000
 ,,357mag_inceptor_86gr_arx,.357 Magnum Inceptor Preferred Defense 86gr ARX,1,-0.06,-3,-4,,-0.1,0,225,,0,0,1500
-,,357mag_hsm_magnuforce_230gr_lfn_subsonic,.357 Magnum HSM Magnuforce 230gr LFN Subsonic,3,0.2,-2,-1,,0.1,0,-200,,0,-0.6,2000
+,,357mag_hsm_magnuforce_230gr_lfn_subsonic,.357 Magnum HSM Magnuforce 230gr LFN Subsonic,3,0.2,-2,-1,,0.1,0,-300,,0,-0.6,2000
 ,ammo_44_mag,,,,,,,,,,,,,,
 ,,test_44mag,,0,0.03,0,1,,0,,0,,,,0
 ,ammo_50_action_express,,,,,,,,,,,,,,

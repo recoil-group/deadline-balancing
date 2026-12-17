@@ -7,22 +7,23 @@ x2 lean pass; nothing leans by weight.
 
 The part's value V is its old ergonomics (or the row's `value`, when the old number is a known
 anomaly), less what it already carries as reload_time (reload hardware outside the magazine
-families) or fire_rate (cycling parts). The profile splits V:
+families) or fire_rate (cycling parts). Handling and stability count the same: a split keeps
+h + s = 1.87 V. The profile splits V:
 
-    even                     h = s = 0.935 V                   (EV kept)
+    even                     h = s = 0.935 V
     handling, optic_compact,
-    mount, barrel            h = V, s = 0                      (today's ADS effect; EV 0.6 V)
+    mount, barrel            h = V, s = 0                      (today's ADS effect)
     optic_scope              h = V, s = 0.2 V
     stock_precision,
-    grip_vertical, grip_pod  h = 0.5 V,  s = 1.49 V            (EV kept)
-    stock_fixed              h = 0.75 V, s = 1.17 V
+    grip_vertical, grip_pod  h = 0.5 V,  s = 1.37 V
+    stock_fixed              h = 0.75 V, s = 1.12 V
     stock_adjustable         even
     stock_compact,
-    grip_angled              h = 1.15 V, s = 0.66 V
-    handguard_long           h = 0.8 V,  s = 1.11 V
-    handguard_short          h = 1.1 V,  s = 0.72 V
-    cheek_riser              h = 0.25 V, s = 1.81 V
-    buttpad                  s = 2.13 V
+    grip_angled              h = 1.15 V, s = 0.72 V
+    handguard_long           h = 0.8 V,  s = 1.07 V
+    handguard_short          h = 1.1 V,  s = 0.77 V
+    cheek_riser              h = 0.25 V, s = 1.62 V
+    buttpad                  s = 1.87 V
     reload_only, zero        h = s = 0
     magazine                 the magazine rule's handling, never a bonus (large magazines cost a
                              little handling, short and standard ones none; a drum is no handier
@@ -35,8 +36,8 @@ families) or fire_rate (cycling parts). The profile splits V:
 
 A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock, a
 bulky vertical grip, a long handguard are slow to bring up, not unsteady), but the part still
-steadies: since round 8 it keeps stability max(2, -V) and handling takes the rest, so its EV is
-0.6 V as for a handling part (grip-pod legs -3 / +2 collapsed, -5 / +3 extended). A penalty on a
+steadies: it keeps stability max(2, -V) and handling takes the rest, so h + s = V as for a
+handling part. A penalty on a
 handling-leaning profile splits evenly. optic_scope stability is 0.2 min(V, 0): a scope accessory
 with a positive value does not cancel the magnification tax.
 
@@ -44,8 +45,8 @@ Handling-only parts keep h = V rather than the 1.67 V that EV-neutrality would g
 ergonomics was their ADS effect, and the reload and draw it also bought were never physical for a
 sight, a muzzle device or a barrel.
 
-Roles are an EV-neutral swing on top of the profile, the same size for every part of a class:
-marksman  h - H, s + 1.28 H;  compact  h + H, s - 1.28 H;  H = 3 on major parts (stocks, barrels,
+Roles are a point-for-point swing on top of the profile, the same size for every part of a class:
+marksman  h - H, s + H;  compact  h + H, s - H;  H = 3 on major parts (stocks, barrels,
 handguards, receivers, and parts on a barrel, stock or handguard profile filed elsewhere), 1.5 on
 the rest, 1.5x when the row asks for `strong`.
 
@@ -64,8 +65,11 @@ W_H, W_S = 0.60, 0.47
 EVEN = 1 / (W_H + W_S)
 
 
-def _ev_kept(a_h):
-    return (a_h, (1 - W_H * a_h) / W_S)
+TOTAL = 2 * EVEN  # h + s per point of V
+
+
+def _split(a_h):
+    return (a_h, TOTAL - a_h)
 
 
 COEF = {
@@ -76,16 +80,16 @@ COEF = {
     "mount": (1.0, 0.0),
     "barrel": (1.0, 0.0),
     "optic_scope": (1.0, 0.2),
-    "stock_precision": _ev_kept(0.5),
-    "grip_vertical": _ev_kept(0.5),
-    "grip_pod": _ev_kept(0.5),
-    "stock_fixed": _ev_kept(0.75),
-    "stock_compact": _ev_kept(1.15),
-    "grip_angled": _ev_kept(1.15),
-    "handguard_long": _ev_kept(0.8),
-    "handguard_short": _ev_kept(1.1),
-    "cheek_riser": _ev_kept(0.25),
-    "buttpad": _ev_kept(0.0),
+    "stock_precision": _split(0.5),
+    "grip_vertical": _split(0.5),
+    "grip_pod": _split(0.5),
+    "stock_fixed": _split(0.75),
+    "stock_compact": _split(1.15),
+    "grip_angled": _split(1.15),
+    "handguard_long": _split(0.8),
+    "handguard_short": _split(1.1),
+    "cheek_riser": _split(0.25),
+    "buttpad": _split(0.0),
     "reload_only": (0.0, 0.0),
     "zero": (0.0, 0.0),
 }
@@ -97,7 +101,7 @@ PROFILES = set(COEF) | SPECIAL
 ROLE_SWING = {"major": 3.0, "minor": 1.5}
 STRONG = 1.5
 MAJOR_FAMILIES = {"stock", "barrel", "handguard", "receiver"}
-ROLE_S_PER_H = W_H / W_S
+ROLE_S_PER_H = 1.0
 
 # family -> default profile for a part with no row
 DEFAULT = {
@@ -179,9 +183,8 @@ def apply(item, vals, ctx=None):
     else:
         a_h, a_s = COEF[p]
         if v < 0 and p in STABILITY_LEANING:
-            # round 8: still steadier, the cost goes to handling (EV 0.6 V, as for a handling part)
             s = max(NEG_SUPPORT, -v)
-            h = v - s * W_S / W_H
+            h = v - s
         else:
             if v < 0 and p in HANDLING_LEANING:
                 a_h, a_s = EVEN, EVEN

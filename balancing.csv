@@ -2147,8 +2147,26 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,357mag_hsm_magnuforce_230gr_lfn_subsonic,.357 Magnum HSM Magnuforce 230gr LFN Subsonic,3,0.2,-2,-1,,0.1,0,-300,,0,-0.6,2000
 ,ammo_44_mag,,,,,,,,,,,,,,
 ,,test_44mag,,0,0.03,0,1,,0,,0,,,,0
+,,44mag_cliptech_240gr_fmj,.44 Magnum Cliptech 240gr FMJ-FN,0,0.03,0,0,,0,0,0,,0,0,0
+,,44mag_bison_anti_personnel_180gr_jhp,.44 Magnum Bison Anti-Personnel 180gr JHP,0,-0.08,-1,-1,,0.05,0,50,,0,0,2000
+,,44mag_byrnes_mat_rx _225gr_shp,.44 Magnum Byrnes MAT-RX 225gr SHP,-1,0,1,2,,0.05,0,-125,,0,0,1000
+,,44mag_roosevelt_240gr_center_lock_hp,.44 Magnum Roosevelt Center-Lock 240gr HP,-2,0.03,2,5,,0.05,0,-100,,0,0,4000
+,,44mag_roosevelt_umc_180gr_jsp,.44 Magnum Roosevelt UMC 180gr JSP,1,-0.08,-1,0,,-0.2,0,100,,0,0,1500
+,,44mag_hawthorne_leverocity_225gr_pte,.44 Magnum Hawthorne LEVERocity 225gr PTE,0,0,0,1,,-0.3,0,0,,0,0,3500
+,,44mag_canescent_bear_load_300gr_wfngc,.44 Magnum Canescent Bear Load 300gr WFNGC,-3,0.14,3,6,,0,0,0,,0,0,3000
+,,44mag_hawthorne_300gr_xtp_subsonic,.44 Magnum Hawthorne 300gr XTP Subsonic,3,0.14,-2,-1,,0.1,0,-300,,0,-0.6,2000
+,,44mag_underworld_220gr_xtreme_penetrator,.44 Magnum Underworld 220gr Xtreme Penetrator,-3,-0.01,3,5,,-0.15,0,75,,0,0,6000
+,,44mag_phoenix_pest_control_9shot_shotshell,.44 Magnum Phoenix Pest Control #9 Shotshell,-6,-0.05,-3,-5,,0.3,0,-200,,0,0,500
 ,ammo_50_action_express,,,,,,,,,,,,,,
 ,,test_50ae,,0,0.05,1,1,,0,,0,,,,0
+,,50ae_underworld_300gr_fmj,.50 AE Underworld 300gr FMJ-FN,0,0.05,0,0,,0,0,0,,0,0,0
+,,50ae_vulcan_skull_crusher_325gr_sfp,.50 AE Vulcan Skull Crusher 325gr SFP,-2,0.1,2,4,,-0.1,0,-100,,0,0,1500
+,,50ae_federal_unison_300gr_sp,.50 AE Federal Unison 300gr SP,-1,0.05,2,5,,0.05,0,-25,,0,0,1000
+,,50ae_hawthorne_300gr_jhp,.50 AE Hawthorne 300gr XTP JHP,1,0.05,-1,-1,,0.05,0,-75,,0,0,1500
+,,50ae_underworld_300gr_bonded_jhp,.50 AE Underworld 300gr Bonded JHP,-2,0.05,3,6,,0.05,0,0,,0,0,3500
+,,50ae_vulcan_350gr_jsp,.50 AE Vulcan 350gr JSP,-1,0.14,1,3,,-0.25,0,-150,,0,0,3000
+,,50ae_imi_300gr_ap_fn,.50 AE IMI 300gr AP-FN,-3,0.05,3,6,,-0.15,0,150,,0,0,6000
+,,50ae_tii_armory_460gr_wfngc_subsonic,.50 AE Tii Armory 460gr WFNGC Subsonic,3,0.34,-1,0,,0.1,0,-300,,0,-0.6,2000
 ,ump_upper_receiver,,,,,,,,,,,,,,
 ,,hk_ump45_upper_receiver,UMK-45 .45 ACP,0,0.39,,,,,,,,,,
 ,,hk_ump9_upper_receiver,UMK-9 9x19,7,0.37,-25,-23,,,,300,,0.25,,4000

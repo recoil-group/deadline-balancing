@@ -123,6 +123,9 @@ class Optimizer:
                 continue
             cands = self.t.candidates(e, self.w)
             is_rail = self.t.is_rail(e)
+            d = e.get("default")
+            if d in self.t.att and d not in cands and not is_rail:
+                cands = cands + [d]  # the game mounts a slot's default even where the mount filter would drop it (MK9 upper)
             if is_rail:
                 if in_rail:
                     continue

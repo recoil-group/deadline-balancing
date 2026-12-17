@@ -23,10 +23,10 @@ the larger, the more a build has to give up one stat to reach another (flagged a
 | AUG_A3 | 10 | 70 | 0% | +2.2% | 54 | 68 | 68/0%/50 | 123/-19.0%/89 | 18/+16.0%/43 | 53% | 16.5 |
 | EDC_X9 | 1 | 90 | 0% | 0% | 50 | 90 | 90/0%/50 | 96/0%/56 | 70/+8.0%/45 | 50% | 2.0 |
 | G3 | 7 | 63 | 0% | 0% | 53 | 65 | 51/0%/46 | 113/-8.0%/114 | -6/+4.0%/7 | 41% | 15.0 |
-| KF416 | 4 | 67 | -4.5% | 0% | 50 | 65 | 72/-2.0%/52 | 92/-20.0%/78 | 2/+16.0%/20 | 42% | 29.0 |
+| KF416 | 4 | 67 | -4.5% | 0% | 50 | 65 | 72/-2.0%/52 | 92/-20.0%/78 | 2/+16.0%/23 | 42% | 29.0 |
 | KOSCH | 1 | 73 | 0% | 0% | 50 | 73 | 75/0%/52 | 84/-5.0%/65 | 34/+16.0%/41 | 60% | 8.2 |
 | M4A1 | 12 | 62 | -1.0% | 0% | 50 | 62 | 61/0%/48 | 126/-22.0%/115 | -12/+16.0%/-1 | 31% | 0.0 |
-| MK9 | 1 | 88 | -0.5% | 0% | 50 | 85 | 65/0%/36 | 82/-7.0%/68 | 31/0%/-7 | 56% | 10.5 |
+| MK9 | 1 | 88 | -0.5% | 0% | 50 | 85 | 65/0%/36 | 130/-19.0%/94 | 14/+4.0%/-10 | 54% | 35.0 |
 | MP133 | 1 | 61 | 0% | 0% | 50 | 60 | 61/0%/50 | 82/0%/67 | 44/0%/21 | 71% | 1.0 |
 | MP5 | 2 | 50 | 0% | 0% | 50 | 50 | 59/0%/55 | 90/-2.0%/86 | 28/+12.0%/31 | 50% | 10.0 |
 | Makarov | 1 | 76 | 0% | +0.1% | 50 | 76 | 76/0%/50 | 82/0%/57 | 61/+16.0%/48 | 86% | 2.0 |
@@ -39,22 +39,22 @@ the larger, the more a build has to give up one stat to reach another (flagged a
 | Remington700 | 5 | 70 | 0% | 0% | 53 | 70 | 67/0%/31 | 117/-3.0%/87 | 34/+8.0%/-5 | 65% | 1.0 |
 | Remington870 | 2 | 76 | 0% | -1.8% | 34 | 62 | 69/0%/51 | 106/0%/80 | 23/0%/15 | 57% | 4.0 |
 | SA58 | 7 | 49 | 0% | +0.1% | 53 | 50 | 34/0%/51 | 104/-11.0%/94 | -8/+16.0%/19 | 42% | 21.5 |
-| SCALAR | 7 | 46 | +8.0% | 0% | 50 | 45 | 60/0%/56 | 88/0%/100 | 17/+16.0%/25 | 72% | 18.0 |
+| SCALAR | 7 | 50 | +8.0% | +1.5% | 56 | 50 | 60/0%/56 | 88/0%/123 | 17/+16.0%/28 | 58% | 18.0 |
 | SCAR47 | 1 | 70 | -7.0% | 0% | 50 | 68 | 75/0%/40 | 123/-12.0%/94 | 35/+4.0%/3 | 59% | 13.7 |
 | SCARH | 2 | 33 | -5.5% | +2.4% | 65 | 40 | 33/0%/44 | 98/-16.0%/105 | -16/+16.0%/8 | 56% | 24.7 |
 | SCARL | 1 | 68 | -10.0% | +0.1% | 50 | 64 | 71/0%/43 | 114/-23.0%/84 | 21/+16.0%/8 | 55% | 22.0 |
-| TT33 | 1 | 77 | 0% | 0% | 50 | 77 | 77/0%/50 | 89/0%/61 | 61/+8.0%/47 | 94% | 0.0 |
+| TT33 | 1 | 77 | 0% | 0% | 50 | 77 | 77/0%/50 | 90/0%/62 | 61/+8.0%/47 | 94% | 0.0 |
 | Turret | 1 | 24 | 0% | 0% | 50 | 29 | 24/0%/50 | 28/0%/54 | 24/0%/50 | 100% | 0.0 |
-| UMP | 1 | 84 | 0% | 0% | 50 | 84 | 78/0%/43 | 107/0%/66 | 52/0%/35 | 68% | 0.0 |
+| UMP | 1 | 79 | 0% | -1.3% | 48 | 80 | 73/0%/41 | 102/0%/64 | 53/0%/36 | 68% | 2.0 |
 
 ## Checks
 
-Optimiser builds that break an item-level incompatibility rule: 113 of 288 (marked in the weapon tables; the clamped check below uses legal builds only, for its maxima too). Slot-level `incompatible_with_when_mounted` rules are not checked.
+Optimiser builds that break an item-level incompatibility rule: 116 of 288 (marked in the weapon tables; the clamped check below uses legal builds only, for its maxima too). Slot-level `incompatible_with_when_mounted` rules are not checked.
 
 ### Realistic builds (stock, references) outside the clamp (handling and stability 0-100, reload parts -40%..+60%): 0
 - none
 
-### Per-stat best past the clamp (handling or stability above 100, reload parts below -40%): 17
+### Per-stat best past the clamp (handling or stability above 100, reload parts below -40%): 19
 - AK_545: max handling 102.0
 - AK_545_Carbine: max handling 110.0
 - AK_762: max handling 108.0
@@ -64,14 +64,16 @@ Optimiser builds that break an item-level incompatibility rule: 113 of 288 (mark
 - G3: max stability 114.0
 - M4A1: max handling 125.5
 - M4A1: max stability 115.0
+- MK9: max handling 129.5
 - MosinNagant: max handling 104.0
 - Remington700: max handling 117.0
 - Remington870: max handling 106.0
 - SA58: max handling 103.5
+- SCALAR: max stability 123.0
 - SCAR47: max handling 123.0
 - SCARH: max stability 105.0
 - SCARL: max handling 114.5
-- UMP: max handling 107.0
+- UMP: max handling 102.0
 
 ### Per-stat worst past the clamp (handling or stability below 0, reload parts above +60%): 12
 - AK_545: min handling -20.0
@@ -80,7 +82,7 @@ Optimiser builds that break an item-level incompatibility rule: 113 of 288 (mark
 - G3: min handling -6.0
 - M4A1: min handling -12.0
 - M4A1: min stability -1.0
-- MK9: min stability -7.0
+- MK9: min stability -10.0
 - PSRL: min handling -7.0
 - RPG7: min handling -4.0
 - Remington700: min stability -5.0
@@ -95,9 +97,9 @@ Optimiser builds that break an item-level incompatibility rule: 113 of 288 (mark
 - P226: handling within 3 points of every per-stat best (h 80.0 / reload -6.0% / s 57.0)
 - PSRL: handling, all_round within 3 points of every per-stat best (h 18.0 / reload 0% / s 58.0)
 - RPG7: reload, all_round within 3 points of every per-stat best (h 14.0 / reload 0% / s 54.0)
-- TT33: handling, stability, all_round within 3 points of every per-stat best (h 89.0 / reload 0% / s 61.0)
+- TT33: handling, stability, all_round within 3 points of every per-stat best (h 90.0 / reload 0% / s 62.0)
 - Turret: handling, reload, stability, recoil, all_round within 3 points of every per-stat best (h 28.0 / reload 0% / s 54.0)
-- UMP: handling within 3 points of every per-stat best (h 107.0 / reload 0% / s 66.0)
+- UMP: handling within 3 points of every per-stat best (h 102.0 / reload 0% / s 64.0)
 
 ### A single legal build within 10 points of every clamped per-stat best (handling and stability: min(max over legal builds, 100); reload: the fastest legal parts sum on that weapon): 14
 - AK308: `blend 0.333333/1/0.333333` is within 2.0 of every clamped per-stat maximum (h 77 / reload -10.0% / s 74)
@@ -111,9 +113,9 @@ Optimiser builds that break an item-level incompatibility rule: 113 of 288 (mark
 - QBZ95: `blend 0.333333/1/0.333333` is within 3.0 of every clamped per-stat maximum (h 95 / reload 0% / s 71)
 - RPG7: `reload` is within 2.0 of every clamped per-stat maximum (h 14 / reload 0% / s 54)
 - Remington870: `all_round` is within 4.0 of every clamped per-stat maximum (h 90 / reload 0% / s 80)
-- TT33: `handling` is within 0.0 of every clamped per-stat maximum (h 89 / reload 0% / s 61)
+- TT33: `handling` is within 0.0 of every clamped per-stat maximum (h 90 / reload 0% / s 62)
 - Turret: `handling` is within 0.0 of every clamped per-stat maximum (h 28 / reload 0% / s 54)
-- UMP: `blend 0.333333/0.333333/1` is within 0.0 of every clamped per-stat maximum (h 100 / reload 0% / s 74)
+- UMP: `blend 0.333333/0.333333/1` is within 2.0 of every clamped per-stat maximum (h 100 / reload 0% / s 72)
 
 ### Inconclusive: near every legal maximum, but the legal maxima fall well short of the optimiser's (illegal) ones: 3
 - KOSCH: `stock` is within 8.2 of the legal maxima, but the optimiser found no legal build near the stability ceiling (legal h 75 / reload -3.0% / s 52 against h 84 / reload -5.0% / s 65 including illegal builds)
@@ -133,9 +135,112 @@ Optimiser builds that break an item-level incompatibility rule: 113 of 288 (mark
 | MosinNagant | 50 | 50.0 | 50 | 50.5 (illegal) | 50.0 (illegal) |
 | Remington700 | 50 | 50.0 | 50 | 50.0 | 50.0 |
 
-### Strict dominations inside competing sets: 165 items dominated by a not-more-expensive like-for-like alternative (old sheet, with ergonomics in all three: 150)
+### Strict dominations inside competing sets: 203 items dominated by a not-more-expensive like-for-like alternative (old sheet, with ergonomics in all three: 188)
 
 Compared on handling, reload, stability, capacity, velocity, damage, weight, recoil, deviation and loudness; items hosting different child slots are not compared.
+- `357mag_cliptech_125gr_fmj` dominates `357mag_bison_heavy_outdoorsman_180gr_hcfn` in class:ammo_357_mag (price 0 vs 3000)
+- `357mag_cliptech_125gr_fmj` dominates `357mag_federal_classic_158gr_jhp` in class:ammo_357_mag (price 0 vs 1500)
+- `357mag_cliptech_125gr_fmj` dominates `357mag_vmc_bronze_158gr_jsp` in class:ammo_357_mag (price 0 vs 500)
+- `357mag_hawthorne_leverocity_140gr_pte` dominates `357mag_bison_heavy_outdoorsman_180gr_hcfn` in class:ammo_357_mag (price 2000 vs 3000)
+- `357mag_inceptor_86gr_arx` dominates `357mag_bison_heavy_outdoorsman_180gr_hcfn` in class:ammo_357_mag (price 1500 vs 3000)
+- `357mag_inceptor_86gr_arx` dominates `357mag_federal_classic_158gr_jhp` in class:ammo_357_mag (price 1500 vs 1500)
+- `357mag_inceptor_86gr_arx` dominates `357mag_roosevelt_htp_125gr_sjhp` in class:ammo_357_mag (price 1500 vs 3500)
+- `357mag_laccio_142gr_fmj_tc` dominates `357mag_bison_heavy_outdoorsman_180gr_hcfn` in class:ammo_357_mag (price 750 vs 3000)
+- `357mag_laccio_142gr_fmj_tc` dominates `357mag_federal_classic_158gr_jhp` in class:ammo_357_mag (price 750 vs 1500)
+- `357mag_roosevelt_wheelgun_158gr_lswc` dominates `357mag_federal_classic_158gr_jhp` in class:ammo_357_mag (price 1250 vs 1500)
+- `44mag_bison_anti_personnel_180gr_jhp` dominates `44mag_roosevelt_240gr_center_lock_hp` in class:ammo_44_mag (price 2000 vs 4000)
+- `44mag_cliptech_240gr_fmj` dominates `44mag_canescent_bear_load_300gr_wfngc` in class:ammo_44_mag (price 0 vs 3000)
+- `44mag_cliptech_240gr_fmj` dominates `44mag_roosevelt_240gr_center_lock_hp` in class:ammo_44_mag (price 0 vs 4000)
+- `44mag_cliptech_240gr_fmj` dominates `test_44mag` in class:ammo_44_mag (price 0 vs 0)
+- `44mag_hawthorne_leverocity_225gr_pte` dominates `44mag_roosevelt_240gr_center_lock_hp` in class:ammo_44_mag (price 3500 vs 4000)
+- `44mag_roosevelt_umc_180gr_jsp` dominates `44mag_canescent_bear_load_300gr_wfngc` in class:ammo_44_mag (price 1500 vs 3000)
+- `44mag_roosevelt_umc_180gr_jsp` dominates `44mag_roosevelt_240gr_center_lock_hp` in class:ammo_44_mag (price 1500 vs 4000)
+- `44mag_roosevelt_umc_180gr_jsp` dominates `44mag_underworld_220gr_xtreme_penetrator` in class:ammo_44_mag (price 1500 vs 6000)
+- `test_44mag` dominates `44mag_canescent_bear_load_300gr_wfngc` in class:ammo_44_mag (price 0 vs 3000)
+- `test_44mag` dominates `44mag_roosevelt_240gr_center_lock_hp` in class:ammo_44_mag (price 0 vs 4000)
+- `45acp_lance_gold_dot_230gr_plus_p` dominates `45acp_underworld_255gr_hcfn` in class:ammo_45acp (price 2000 vs 2000)
+- `50ae_underworld_300gr_fmj` dominates `50ae_federal_unison_300gr_sp` in class:ammo_50_action_express (price 0 vs 1000)
+- `50ae_underworld_300gr_fmj` dominates `50ae_underworld_300gr_bonded_jhp` in class:ammo_50_action_express (price 0 vs 3500)
+- `50ae_underworld_300gr_fmj` dominates `test_50ae` in class:ammo_50_action_express (price 0 vs 0)
+- `test_50ae` dominates `50ae_federal_unison_300gr_sp` in class:ammo_50_action_express (price 0 vs 1000)
+- `test_50ae` dominates `50ae_underworld_300gr_bonded_jhp` in class:ammo_50_action_express (price 0 vs 3500)
+- `7.62x25_fiocchi_85gr_fmj` dominates `7.62x25_wolf_gold_85gr_jhp` in class:ammo_762x25 (price 250 vs 1250)
+- `7.62x25_handload_frangible` dominates `7.62x25_steinel_90gr_xtp_jhp` in class:ammo_762x25 (price 750 vs 2500)
+- `7.62x25_handload_frangible` dominates `7.62x25_wolf_gold_85gr_jhp` in class:ammo_762x25 (price 750 vs 1250)
+- `7.62x25_norinco_type51_86gr_fmj` dominates `7.62x25_steinel_90gr_xtp_jhp` in class:ammo_762x25 (price 250 vs 2500)
+- `7.62x25_norinco_type51_86gr_fmj` dominates `7.62x25_wolf_gold_85gr_jhp` in class:ammo_762x25 (price 250 vs 1250)
+- `glock17l_front_sight` dominates `truglo_glock_tfx_fs` in class:glock_front_sight (price 100 vs 500)
+- `glock17l_front_sight` dominates `virticon_glock_supp_height_front_sights_wh_sf` in class:glock_front_sight (price 100 vs 300)
+- `glock20_front_sight` dominates `truglo_glock_tfx_fs` in class:glock_front_sight (price 0 vs 500)
+- `glock20_front_sight` dominates `virticon_glock_supp_height_front_sights_wh_sf` in class:glock_front_sight (price 0 vs 300)
+- `iwrm_vulcan_paragon_357mag_9r_mag` dominates `iwrm_vulcan_paragon_44mag_8r_mag` in class:magazine_vulcan_paragon (price 0 vs 500)
+- `iwrm_vulcan_paragon_357mag_9r_mag` dominates `iwrm_vulcan_paragon_50ae_7r_mag` in class:magazine_vulcan_paragon (price 0 vs 750)
+- `iwrm_vulcan_paragon_44mag_8r_mag` dominates `iwrm_vulcan_paragon_50ae_7r_mag` in class:magazine_vulcan_paragon (price 500 vs 750)
+- `bd_mp9_left_lateral_accessory_rail` dominates `bd_mp9n_bottom_accessory_rail` in class:mp9_accessory_rail (price 0 vs 300)
+- `bd_mp9_right_lateral_accessory_rail` dominates `bd_mp9n_bottom_accessory_rail` in class:mp9_accessory_rail (price 0 vs 300)
+- `lowenherz_tmp_oem_barrel_guide` dominates `bd_mp9_oem_barrel_guide` in class:mp9_barrel_guide (price 0 vs 300)
+- `bd_mp9_oem_trigger_safety` dominates `lowenherz_tmp_oem_trigger` in class:mp9_trigger (price 0 vs 0)
+- `bd_mp9_oem_upper_receiver` dominates `bd_mp9_side_rail_cut_upper_receiver` in class:mp9_upper_receiver (price 750 vs 1500)
+- `paramount_arms_slx_1.53inch_straight_spacer_alt` dominates `paramount_arms_slx_1x_microprism_acss_g2_scope_alt` in class:picatinny (price 100 vs 1300)
+- `paramount_arms_slx_1.53inch_straight_spacer_alt` dominates `stupid_camera` in class:picatinny (price 100 vs 4000)
+- `paramount_arms_slx_1.53inch_straight_spacer_alt` dominates `um_3_wilson` in class:picatinny (price 100 vs 300)
+- `paramount_arms_slx_1x_microprism_acss_g2_scope_alt` dominates `stupid_camera` in class:picatinny (price 1300 vs 4000)
+- `um_3_wilson` dominates `paramount_arms_slx_1x_microprism_acss_g2_scope_alt` in class:picatinny (price 300 vs 1300)
+- `um_3_wilson` dominates `stupid_camera` in class:picatinny (price 300 vs 4000)
+- `b7_tactical_tp9_stock_cheek_pad` dominates `b7_tactical_tp9_stock_buttpad` in class:tp9_stock (price 0 vs 0)
+- `iwrm_vulcan_paragon_L5_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_L6_357mag_barrel` dominates `iwrm_vulcan_paragon_L5_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_L6_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_L6_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_L6_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_L6_50ae_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_mk19_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_mk1_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_44mag_barrel` dominates `iwrm_vulcan_paragon_mk7_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_L5_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_L6_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_mk1_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_10inch_50ae_barrel` dominates `iwrm_vulcan_paragon_mk7_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_357mag_barrel` dominates `iwrm_vulcan_paragon_L5_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_357mag_barrel` dominates `iwrm_vulcan_paragon_L6_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_357mag_barrel` dominates `iwrm_vulcan_paragon_mk1_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_mk1_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_44mag_barrel` dominates `iwrm_vulcan_paragon_mk7_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_50ae_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_50ae_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel` dominates `iwrm_vulcan_paragon_mk7_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_357mag_barrel` dominates `iwrm_vulcan_paragon_L5_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_357mag_barrel` dominates `iwrm_vulcan_paragon_L6_357mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_44mag_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_44mag_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_44mag_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_44mag_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk1_44mag_barrel` dominates `iwrm_vulcan_paragon_mk7_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk7_50ae_barrel` dominates `iwrm_vulcan_paragon_L5_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk7_50ae_barrel` dominates `iwrm_vulcan_paragon_L6_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
+- `iwrm_vulcan_paragon_mk7_50ae_barrel` dominates `iwrm_vulcan_paragon_mk19_50ae_barrel` in class:vulcan_paragon_barrel (price 0 vs 0)
 - `veles_b_2l_34mm_rail_grips` dominates `veles_b_2u_75mm_rail_grips` in rail:basis:optic#354a8e (price 100 vs 400)
 - `veles_b_2l_34mm_rail_top` dominates `veles_b_2u_75mm_rail_top` in rail:basis:optic#7cf7b5 (price 100 vs 400)
 - `veles_b_2l_34mm_rail_grips` dominates `veles_b_2u_75mm_rail_side` in rail:basis:optic#b609fe (price 100 vs 400)
@@ -239,15 +344,15 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `pac_mlok_3inch_5_slot_rail_section_side` dominates `ddg_qd_7slot_rail_side` in rail:mlok:handguard#619033 (price 500 vs 500)
 - `pac_mlok_3inch_5_slot_rail_section_side` dominates `generic_11_slot_mlok_rail_side` in rail:mlok:handguard#619033 (price 500 vs 500)
 - `pac_mlok_3inch_5_slot_rail_section_side` dominates `generic_13_slot_mlok_rail_side` in rail:mlok:handguard#619033 (price 500 vs 600)
-- `axtell_defense_rubber_overmolding_vertical_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 500 vs 800)
-- `ecm_gunslinger_mod3_picatinny_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 300 vs 800)
-- `ecm_gunslinger_mod3_picatinny_foregrip_flipped` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 300 vs 800)
-- `magtap_rcp_mag412_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 300 vs 800)
-- `mission_first_folding_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 400 vs 800)
-- `pts_validus_shift_tactical_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 600 vs 800)
-- `rtm_pillau_tactical_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 300 vs 800)
-- `timber_creek_enforcer_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 700 vs 800)
-- `viking_tactical_uvg_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#9c3fb7 (price 800 vs 800)
+- `axtell_defense_rubber_overmolding_vertical_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 500 vs 800)
+- `ecm_gunslinger_mod3_picatinny_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
+- `ecm_gunslinger_mod3_picatinny_foregrip_flipped` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
+- `magtap_rcp_mag412_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
+- `mission_first_folding_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 400 vs 800)
+- `pts_validus_shift_tactical_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 600 vs 800)
+- `rtm_pillau_tactical_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
+- `timber_creek_enforcer_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 700 vs 800)
+- `viking_tactical_uvg_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 800 vs 800)
 - `axtell_defense_3inch_picatinny_rail_panel` dominates `pac_6rib_railpanel` in rail:picatinny:handguard#6da5fd (price 300 vs 400)
 - `axtell_defense_5inch_picatinny_rail_panel` dominates `pac_11rib_railpanel` in rail:picatinny:handguard#6da5fd (price 500 vs 600)
 - `pac_5rib_railpanel` dominates `pac_6rib_railpanel` in rail:picatinny:handguard#6da5fd (price 300 vs 400)
@@ -307,15 +412,11 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `10mm_roosevelt_umc_180gr_fmj` dominates `10mm_federal_fusion_200gr_bsp` in slot:ammo_10mm|#2b9bbe (price 0 vs 2500)
 - `10mm_roosevelt_umc_180gr_fmj` dominates `10mm_federal_hst_175gr_jhp` in slot:ammo_10mm|#2b9bbe (price 0 vs 4000)
 - `10mm_roosevelt_umc_180gr_fmj` dominates `10mm_polar_cartridge_220gr_hcfp` in slot:ammo_10mm|#2b9bbe (price 0 vs 3250)
-- `10mm_underworld_xtp_180gr_jhp` dominates `10mm_federal_hst_175gr_jhp` in slot:ammo_10mm|#2b9bbe (price 3500 vs 4000)
 - `12g_federal_game_load_275_4shot_152x` dominates `12g_phoenix_hellfire_300_dragons_breath` in slot:ammo_12g|#c63274 (price 1000 vs 4000)
 - `40sv_federal_american_eagle_180gr_fmj` dominates `40sv_federal_premium_180gr_hst` in slot:ammo_40sv|#2f802b (price 0 vs 2250)
 - `40sv_lance_lawman_125gr_rht` dominates `40sv_appalachian_ranger_tseries_180gr_jhp` in slot:ammo_40sv|#2f802b (price 1000 vs 2500)
 - `40sv_lance_lawman_125gr_rht` dominates `40sv_federal_premium_180gr_hst` in slot:ammo_40sv|#2f802b (price 1000 vs 2250)
 - `40sv_lance_lawman_125gr_rht` dominates `40sv_lance_gold_dot_180gr_gdhp` in slot:ammo_40sv|#2f802b (price 1000 vs 1750)
-- `40sv_s2_research_rip_115gr_fhp` dominates `40sv_appalachian_ranger_tseries_180gr_jhp` in slot:ammo_40sv|#2f802b (price 1500 vs 2500)
-- `40sv_s2_research_rip_115gr_fhp` dominates `40sv_federal_premium_180gr_hst` in slot:ammo_40sv|#2f802b (price 1500 vs 2250)
-- `40sv_s2_research_rip_115gr_fhp` dominates `40sv_lance_gold_dot_180gr_gdhp` in slot:ammo_40sv|#2f802b (price 1500 vs 1750)
 - `40sv_sierra9_barrier_blind_77gr_apc` dominates `40sv_appalachian_ranger_tseries_180gr_jhp` in slot:ammo_40sv|#2f802b (price 1500 vs 2500)
 - `40sv_sierra9_barrier_blind_77gr_apc` dominates `40sv_federal_cartridge_mk308_mod0_155gr_jhp` in slot:ammo_40sv|#2f802b (price 1500 vs 3500)
 - `40sv_sierra9_barrier_blind_77gr_apc` dominates `40sv_federal_premium_180gr_hst` in slot:ammo_40sv|#2f802b (price 1500 vs 2250)
@@ -327,8 +428,6 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `45acp_lance_lawman_155gr_rht_frangible` dominates `45acp_levi_defense_200gr_xtreme_penetrator` in slot:ammo_45acp|#7382db (price 1000 vs 4000)
 - `45acp_lance_lawman_155gr_rht_frangible` dominates `45acp_s2_research_162gr_rip` in slot:ammo_45acp|#7382db (price 1000 vs 2000)
 - `45acp_levi_defense_200gr_xtreme_penetrator` dominates `45acp_federal_defense_230gr_hst_jhp` in slot:ammo_45acp|#7382db (price 4000 vs 4500)
-- `45acp_s2_research_162gr_rip` dominates `45acp_federal_defense_230gr_hst_jhp` in slot:ammo_45acp|#7382db (price 2000 vs 4500)
-- `45acp_s2_research_162gr_rip` dominates `45acp_lance_gold_dot_230gr_bjhp` in slot:ammo_45acp|#7382db (price 2000 vs 3500)
 - `5.45x39_fox_performance_55gr_hpbt` dominates `5.45x39_tsniiitekhmash_7n39_63gr` in slot:ammo_5.45x39|#3352fa (price 2000 vs 4000)
 - `5.45x39_hawthorne_black_60gr_vmax` dominates `5.45x39_kazarov_7n40_64gr` in slot:ammo_5.45x39|#3352fa (price 2500 vs 4000)
 - `5.45x39_kazarov_7n6_53gr_ps` dominates `5.45x39_barnaul_7n22_57gr_bp` in slot:ammo_5.45x39|#3352fa (price 0 vs 1250)
@@ -340,8 +439,8 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `5.69x44_laccio_223rose_field_dynamics_40gr_vmax` dominates `5.56x45_jgsdf_j3_62gr` in slot:ammo_556x45|#4274bb (price 1250 vs 2000)
 - `7.62x54r_norilsk_7n1_151gr_ps` dominates `7.62x54r_norilsk_7n14_152gr_snb` in slot:ammo_7.62x54r|#e6c91d (price 2500 vs 4000)
 - `7.62x54r_tsniitekhmash_57_n_323s_148gr_lps` dominates `7.62x54r_norilsk_b32m_164gr_api` in slot:ammo_7.62x54r|#e6c91d (price 0 vs 3000)
+- `7.62x25_kazarov_57n134s_85gr_pst` dominates `7.62x25_pga_defense_line_85gr_jhp` in slot:ammo_762x25|#c7561b (price 1500 vs 1500)
 - `7.62x25_kazarov_57t132p_85gr_fmj` dominates `7.62x25_pga_defense_line_85gr_jhp` in slot:ammo_762x25|#c7561b (price 500 vs 1500)
-- `7.62x25_s&b_85gr_fmj` dominates `7.62x25_kazarov_57t133_90gr_red_tracer` in slot:ammo_762x25|#c7561b (price 0 vs 1000)
 - `7.62x25_s&b_85gr_fmj` dominates `7.62x25_pga_defense_line_85gr_jhp` in slot:ammo_762x25|#c7561b (price 0 vs 1500)
 - `7.62x39_kazarov_57n231_ps_gzh_123gr` dominates `7.62x39_tsniitekhmash_8m3_124gr_hp` in slot:ammo_762x39|#04cd60 (price 0 vs 2000)
 - `7.62x39_pga_rifle_123gr_jsp` dominates `7.62x39_tsniitekhmash_8m3_124gr_hp` in slot:ammo_762x39|#04cd60 (price 1000 vs 2000)
@@ -357,7 +456,7 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `kf_416c_endplate` dominates `kf_416a5_sling_eyelet_endplate` in slot:ar15_endplate|#13d665 (price 100 vs 200)
 - `kf_416d_endplate` dominates `kf_416a5_sling_eyelet_endplate` in slot:ar15_endplate|#13d665 (price 0 vs 200)
 - `pmm_scar_modified_grip_rogue` dominates `hera_arms_cqr_gen2_pistol_grip` in slot:ar15_pistol_grip|lss_gen2#268de3 (price 600 vs 1200)
-- `timber_creek_enforcer_pistol_grip` dominates `hera_arms_cqr_gen2_pistol_grip` in slot:ar15_pistol_grip|m4a1#862d6a (price 900 vs 1200)
+- `timber_creek_enforcer_pistol_grip` dominates `hera_arms_cqr_gen2_pistol_grip` in slot:ar15_pistol_grip|m4a1#dcd4b0 (price 900 vs 1200)
 - `kf_416_trigger` dominates `hart_m4a1_std_trigger` in slot:ar15_trigger|#c98cdd (price 0 vs 0)
 - `azimuth_micro_spacer_low_30mm` dominates `azimuth_micro_spacer_high_39mm` in slot:azimuth_t_series|amm#ff81c8 (price 200 vs 200)
 - `sic_sturmer_scipio5_gen2_elite_sight` dominates `sic_sturmer_scipio4b_sight` in slot:azimuth_t_series|amm#ff81c8 (price 1000 vs 1000)
@@ -519,7 +618,7 @@ Base reload factor (weapon row): -10.0%.
 | preset:ak105 | 64.0 | 0% | +4.8% | 58.0 | 2.79 | 28/23 | 66.0 |
 | preset:ak74m | 60.0 | 0% | +3.3% | 58.0 | 2.97 | 24/18 | 62.0 |
 | preset:veles_ak74m_leader | 52.0 | -2.0% | -3.3% | 42.0 | 3.16 | 22/33 | 49.0 |
-| opt:handling (breaks 6 incompatibility rules) | 102.0 | -11.0% | -2.3% | 45.0 | 5.85 | 25/25 | 80.0 |
+| opt:handling (breaks 6 incompatibility rules) | 102.0 | -11.0% | -2.3% | 45.0 | 5.85 | 23/21 | 80.0 |
 | opt:reload (breaks 4 incompatibility rules) | 58.5 | -13.0% | -5.3% | 85.5 | 6.17 | -7/-13 | 77.2 |
 | opt:stability (breaks 6 incompatibility rules) | 49.5 | +4.0% | +6.7% | 97.5 | 6.57 | 17/19 | 60.0 |
 | opt:recoil (breaks 12 incompatibility rules) | 38.5 | -13.0% | -12.9% | 66.5 | 6.08 | -15/-33 | 53.0 |
@@ -527,7 +626,7 @@ Base reload factor (weapon row): -10.0%.
 | opt:reload_time | 38.0 | -13.0% | -15.9% | 29.0 | 2.25 | 44/47 | 43.5 |
 | opt:handling_min (breaks 2 incompatibility rules) | -20.0 | +16.0% | -6.0% | 22.0 | 5.58 | 23/13 | -37.5 |
 | opt:reload_time_min | 32.0 | +16.0% | -0.6% | 29.0 | 3.15 | 44/47 | 13.0 |
-| opt:stability_min | 52.0 | +4.0% | -9.8% | 5.0 | 3.16 | 54/55 | 16.0 |
+| opt:stability_min | 52.0 | +4.0% | -9.8% | 5.0 | 3.16 | 52/51 | 16.0 |
 
 ## AK_545_Carbine
 
@@ -558,8 +657,8 @@ Base reload factor (weapon row): -8.7%.
 |---|---|---|---|---|---|---|---|
 | stock | 62.0 | 0% | +2.3% | 39.0 | 3.25 | 29/34 | 55.0 |
 | setup:magtap_akmn | 62.5 | -3.0% | -0.5% | 45.0 | 3.39 | 32/48 | 56.0 |
-| setup:tabuk | 55.0 | -4.0% | +0.4% | 55.0 | 3.90 | 30/42 | 61.5 |
-| opt:handling (breaks 5 incompatibility rules) | 108.0 | -11.0% | -1.7% | 30.0 | 6.03 | 30/43 | 77.5 |
+| setup:tabuk | 55.0 | -4.0% | +0.4% | 55.0 | 3.89 | 30/42 | 61.5 |
+| opt:handling (breaks 5 incompatibility rules) | 108.0 | -11.0% | -1.7% | 30.0 | 6.03 | 28/39 | 77.5 |
 | opt:reload (breaks 4 incompatibility rules) | 60.5 | -13.0% | -7.5% | 61.5 | 6.59 | 10/-21 | 66.2 |
 | opt:stability (breaks 6 incompatibility rules) | 52.5 | 0% | +5.2% | 85.5 | 7.08 | 20/31 | 63.0 |
 | opt:recoil (breaks 12 incompatibility rules) | 37.5 | -13.0% | -13.6% | 53.5 | 6.85 | 2/-41 | 47.0 |
@@ -567,7 +666,7 @@ Base reload factor (weapon row): -8.7%.
 | opt:reload_time | 45.0 | -13.0% | -15.0% | 14.0 | 2.53 | 47/61 | 42.5 |
 | opt:handling_min (breaks 2 incompatibility rules) | -19.0 | +16.0% | -4.7% | 9.0 | 6.60 | 25/21 | -38.5 |
 | opt:reload_time_min | 40.0 | +16.0% | +3.4% | 14.0 | 3.58 | 47/61 | 19.0 |
-| opt:stability_min | 59.0 | 0% | -10.5% | -12.0 | 3.15 | 59/70 | 20.0 |
+| opt:stability_min | 59.0 | 0% | -10.5% | -12.0 | 3.15 | 57/66 | 20.0 |
 
 ## AK_9
 
@@ -622,13 +721,13 @@ Base reload factor (weapon row): -20.6%.
 | stock | 90.0 | 0% | 0% | 50.0 | 0.78 | 25/45 | 90.0 |
 | opt:handling | 96.0 | +4.0% | +5.4% | 54.0 | 0.98 | 27/47 | 94.0 |
 | opt:reload | 83.0 | 0% | -2.2% | 51.0 | 0.97 | 12/35 | 83.0 |
-| opt:stability | 86.0 | +8.0% | +6.3% | 56.0 | 1.25 | 20/38 | 85.0 |
+| opt:stability | 86.0 | +8.0% | +6.3% | 56.0 | 1.27 | 20/38 | 85.0 |
 | opt:recoil | 83.0 | 0% | -2.2% | 51.0 | 0.97 | 12/35 | 83.0 |
 | opt:all_round | 94.0 | 0% | +1.3% | 54.0 | 0.97 | 22/41 | 94.0 |
 | opt:reload_time | 87.0 | 0% | -0.9% | 49.0 | 0.83 | 27/48 | 87.0 |
-| opt:handling_min | 70.0 | +8.0% | +0.8% | 45.0 | 1.16 | 18/39 | 69.0 |
-| opt:reload_time_min | 86.0 | +8.0% | +6.0% | 49.0 | 0.89 | 27/48 | 84.0 |
-| opt:stability_min | 82.0 | +8.0% | +5.0% | 45.0 | 0.81 | 28/47 | 81.0 |
+| opt:handling_min | 70.0 | +8.0% | +0.8% | 45.0 | 1.18 | 18/39 | 69.0 |
+| opt:reload_time_min | 86.0 | +8.0% | +6.0% | 49.0 | 0.91 | 27/48 | 84.0 |
+| opt:stability_min | 82.0 | +8.0% | +5.0% | 45.0 | 0.83 | 28/47 | 81.0 |
 
 ## G3
 
@@ -644,7 +743,7 @@ Base reload factor (weapon row): -12.9%.
 | preset:ferro_ordnance_group_kg_51c | 75.0 | 0% | +1.0% | 46.0 | 3.10 | 52/79 | 65.0 |
 | preset:ferro_ordnance_group_kg_51sd | 77.0 | 0% | +2.8% | 53.0 | 3.25 | 58/82 | 70.0 |
 | preset:kf_kg_31a4 | 61.0 | 0% | -3.1% | 44.0 | 3.65 | 34/60 | 53.0 |
-| opt:handling | 113.0 | 0% | +6.4% | 34.0 | 3.33 | 76/105 | 80.5 |
+| opt:handling | 113.0 | 0% | +6.4% | 34.0 | 3.33 | 74/101 | 80.5 |
 | opt:reload | 60.0 | -8.0% | -2.7% | 90.0 | 4.92 | 23/-11 | 78.5 |
 | opt:stability | 70.0 | 0% | +10.1% | 114.0 | 5.04 | 41/51 | 91.0 |
 | opt:recoil | 48.0 | -8.0% | -9.8% | 62.0 | 4.86 | 9/-18 | 56.5 |
@@ -652,7 +751,7 @@ Base reload factor (weapon row): -12.9%.
 | opt:reload_time | 61.0 | -8.0% | -6.7% | 53.0 | 3.36 | 26/40 | 66.0 |
 | opt:handling_min (breaks 1 incompatibility rule) | -6.0 | +4.0% | -18.5% | 28.0 | 5.21 | 30/57 | -10.0 |
 | opt:reload_time_min | 37.0 | +4.0% | -5.8% | 51.0 | 4.32 | 45/72 | 35.0 |
-| opt:stability_min | 56.0 | 0% | -13.2% | 7.0 | 3.70 | 61/91 | 24.0 |
+| opt:stability_min | 56.0 | 0% | -13.2% | 7.0 | 3.70 | 59/87 | 24.0 |
 
 ## KF416
 
@@ -673,7 +772,7 @@ Base reload factor (weapon row): -3.9%.
 | opt:reload_time | 49.0 | -20.0% | -17.0% | 35.0 | 2.33 | 54/58 | 60.0 |
 | opt:handling_min | 2.0 | +16.0% | +0.3% | 33.0 | 4.63 | 19/38 | -15.0 |
 | opt:reload_time_min | 39.0 | +16.0% | +6.3% | 35.0 | 3.32 | 54/58 | 18.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 39.0 | +7.0% | +0.7% | 20.0 | 3.21 | 47/71 | 26.5 |
+| opt:stability_min (breaks 1 incompatibility rule) | 40.0 | +7.0% | +1.3% | 23.0 | 3.21 | 46/67 | 28.5 |
 
 ## KOSCH
 
@@ -712,7 +811,7 @@ Base reload factor (weapon row): -11.2%.
 | preset:m4a1_urg_i | 51.0 | 0% | -1.6% | 45.5 | 3.17 | 19/39 | 52.0 |
 | preset:m4a1_usgi | 61.5 | 0% | +2.0% | 51.5 | 3.14 | 25/44 | 62.2 |
 | preset:novacek_n4_gen3 | 67.0 | -5.5% | 0% | 55.0 | 2.69 | 23/46 | 73.0 |
-| opt:handling (breaks 3 incompatibility rules) | 125.5 | -20.0% | -7.6% | 62.0 | 4.09 | 60/65 | 110.5 |
+| opt:handling (breaks 3 incompatibility rules) | 125.5 | -20.0% | -7.6% | 62.0 | 4.09 | 58/61 | 110.5 |
 | opt:reload (breaks 4 incompatibility rules) | 51.0 | -22.0% | -15.9% | 80.0 | 6.73 | -12/-18 | 78.5 |
 | opt:stability (breaks 2 incompatibility rules) | 51.5 | +4.0% | +7.3% | 115.0 | 6.60 | 31/41 | 65.5 |
 | opt:recoil (breaks 3 incompatibility rules) | 48.0 | -20.0% | -14.9% | 79.0 | 6.67 | -18/-19 | 74.5 |
@@ -720,7 +819,7 @@ Base reload factor (weapon row): -11.2%.
 | opt:reload_time (breaks 1 incompatibility rule) | 44.0 | -22.0% | -21.6% | 36.0 | 2.41 | 46/54 | 58.0 |
 | opt:handling_min (breaks 2 incompatibility rules) | -12.0 | +16.0% | -7.3% | 30.0 | 5.77 | 11/28 | -29.0 |
 | opt:reload_time_min (breaks 2 incompatibility rules) | 40.0 | +16.0% | +2.2% | 45.0 | 3.06 | 42/81 | 23.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 53.0 | +7.0% | -8.2% | -1.0 | 2.77 | 62/87 | 16.5 |
+| opt:stability_min (breaks 1 incompatibility rule) | 53.0 | +7.0% | -8.2% | -1.0 | 2.77 | 60/83 | 16.5 |
 
 ## MK9
 
@@ -730,15 +829,15 @@ Base reload factor (weapon row): -11.8%.
 |---|---|---|---|---|---|---|---|
 | stock | 65.0 | 0% | -5.4% | 36.0 | 2.38 | 32/43 | 68.0 |
 | setup:ar9 | 87.5 | -0.5% | 0% | 50.0 | 2.83 | 28/46 | 85.0 |
-| opt:handling | 82.0 | -7.0% | -13.1% | 22.0 | 1.12 | 56/69 | 65.0 |
-| opt:reload (breaks 1 incompatibility rule) | 61.0 | -7.0% | -10.4% | 42.0 | 1.81 | 28/31 | 73.0 |
-| opt:stability (breaks 1 incompatibility rule) | 61.5 | -2.0% | -3.5% | 68.0 | 1.30 | 48/58 | 79.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 53.5 | -5.0% | -10.2% | 36.0 | 1.63 | 25/30 | 68.0 |
-| opt:all_round (breaks 1 incompatibility rule) | 75.0 | -7.0% | -7.8% | 41.0 | 1.48 | 34/42 | 81.0 |
-| opt:reload_time | 48.0 | -7.0% | -17.3% | 23.0 | 1.00 | 42/45 | 52.0 |
-| opt:handling_min | 31.0 | 0% | -18.9% | 3.0 | 0.67 | 47/66 | 30.0 |
-| opt:reload_time_min | 46.0 | 0% | -12.5% | 23.0 | 0.85 | 42/45 | 48.0 |
-| opt:stability_min | 60.5 | -2.0% | -18.4% | -7.0 | 0.60 | 56/78 | 36.0 |
+| opt:handling (breaks 2 incompatibility rules) | 129.5 | -10.0% | -4.7% | 46.0 | 3.71 | 55/58 | 112.0 |
+| opt:reload (breaks 3 incompatibility rules) | 60.5 | -19.0% | -17.8% | 59.0 | 5.66 | -12/-15 | 87.5 |
+| opt:stability (breaks 4 incompatibility rules) | 77.0 | -5.0% | +0.5% | 94.0 | 4.94 | 29/33 | 100.5 |
+| opt:recoil (breaks 3 incompatibility rules) | 53.0 | -17.0% | -17.3% | 53.0 | 5.49 | -15/-16 | 82.5 |
+| opt:all_round (breaks 2 incompatibility rules) | 115.5 | -19.0% | -14.3% | 70.0 | 4.12 | 24/26 | 135.5 |
+| opt:reload_time | 52.5 | -19.0% | -23.1% | 22.0 | 1.83 | 47/50 | 69.0 |
+| opt:handling_min (breaks 2 incompatibility rules) | 14.0 | +4.0% | -22.2% | 10.0 | 3.81 | 13/25 | 12.0 |
+| opt:reload_time_min | 47.0 | +4.0% | -9.7% | 22.0 | 1.98 | 47/50 | 46.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 63.0 | -5.0% | -19.4% | -10.0 | 1.65 | 58/76 | 40.5 |
 
 ## MP133
 
@@ -910,7 +1009,7 @@ Base reload factor (weapon row): -17.1%.
 | preset:mcs_lss_xl_gen2 | 75.0 | 0% | +0.6% | 53.0 | 2.92 | 76/84 | 79.0 |
 | preset:mcs_rev21_gen2 | 69.5 | +5.0% | 0% | 49.0 | 3.27 | 65/72 | 69.0 |
 | preset:pi_at_aics_2 | 82.0 | 0% | +4.1% | 58.0 | 3.26 | 72/82 | 85.5 |
-| opt:handling | 117.0 | 0% | +2.2% | 20.0 | 3.42 | 73/81 | 82.0 |
+| opt:handling | 117.0 | 0% | +2.2% | 20.0 | 3.42 | 71/77 | 82.0 |
 | opt:reload (breaks 1 incompatibility rule) | 78.5 | -3.0% | +0.6% | 64.0 | 4.55 | 44/5 | 84.8 |
 | opt:stability (breaks 1 incompatibility rule) | 86.5 | -3.0% | +8.6% | 87.0 | 4.21 | 57/62 | 102.8 |
 | opt:recoil (breaks 1 incompatibility rule) | 75.5 | -3.0% | -2.0% | 59.0 | 4.79 | 39/4 | 79.8 |
@@ -918,7 +1017,7 @@ Base reload factor (weapon row): -17.1%.
 | opt:reload_time | 54.5 | -3.0% | -18.1% | 15.0 | 2.63 | 71/72 | 49.0 |
 | opt:handling_min | 34.5 | +5.0% | -23.2% | 14.0 | 3.43 | 42/52 | 28.0 |
 | opt:reload_time_min | 78.0 | +8.0% | +9.2% | 60.0 | 3.31 | 75/84 | 80.0 |
-| opt:stability_min | 82.5 | -3.0% | -17.6% | -5.0 | 2.50 | 75/89 | 50.0 |
+| opt:stability_min | 82.5 | -3.0% | -17.6% | -5.0 | 2.50 | 73/85 | 50.0 |
 
 ## Remington870
 
@@ -945,23 +1044,23 @@ Base reload factor (weapon row): -2.0%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 34.0 | 0% | -4.4% | 51.0 | 3.95 | 35/50 | 35.0 |
-| setup:sg58_para | 49.0 | -3.0% | +0.1% | 59.0 | 4.78 | 42/54 | 50.5 |
-| setup:sg58_osw | 57.5 | +4.0% | +5.7% | 53.0 | 4.62 | 46/66 | 47.5 |
-| preset:far_50_00 | 33.0 | 0% | -4.4% | 53.0 | 4.23 | 29/48 | 35.0 |
-| preset:far_50_63_para | 42.0 | 0% | -2.5% | 49.0 | 3.83 | 36/51 | 39.0 |
-| preset:sg58_osw | 59.0 | 0% | +5.4% | 50.0 | 3.53 | 52/65 | 55.0 |
-| preset:sg58_pistol | 83.0 | 0% | +7.3% | 28.0 | 2.76 | 77/93 | 59.0 |
-| preset:sg58_spr | 40.0 | -4.0% | -1.2% | 61.0 | 3.74 | 36/58 | 50.0 |
-| opt:handling (breaks 1 incompatibility rule) | 103.5 | -7.0% | +10.4% | 43.0 | 3.66 | 76/96 | 82.2 |
-| opt:reload (breaks 2 incompatibility rules) | 37.5 | -11.0% | -8.6% | 65.0 | 4.69 | 32/12 | 49.5 |
-| opt:stability | 61.5 | -7.0% | +10.7% | 94.0 | 4.21 | 62/86 | 83.0 |
-| opt:recoil | 27.5 | -11.0% | -12.3% | 57.0 | 4.55 | 28/9 | 41.0 |
-| opt:all_round (breaks 3 incompatibility rules) | 82.5 | -11.0% | +11.8% | 80.0 | 3.79 | 59/53 | 96.2 |
-| opt:reload_time (breaks 1 incompatibility rule) | 35.5 | -11.0% | -9.7% | 46.0 | 2.93 | 62/74 | 47.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | -8.0 | +16.0% | -9.1% | 35.0 | 5.22 | 35/50 | -19.0 |
-| opt:reload_time_min (breaks 1 incompatibility rule) | 32.0 | +16.0% | +2.9% | 46.0 | 4.24 | 62/74 | 21.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 50.5 | -7.0% | -12.5% | 19.0 | 2.76 | 77/102 | 32.0 |
+| stock | 34.0 | 0% | -4.4% | 51.0 | 3.93 | 35/50 | 35.0 |
+| setup:sg58_para | 49.0 | -3.0% | +0.1% | 59.0 | 4.76 | 42/54 | 50.5 |
+| setup:sg58_osw | 57.5 | +4.0% | +5.7% | 53.0 | 4.60 | 46/66 | 47.5 |
+| preset:far_50_00 | 33.0 | 0% | -4.4% | 53.0 | 4.21 | 29/48 | 35.0 |
+| preset:far_50_63_para | 42.0 | 0% | -2.5% | 49.0 | 3.81 | 36/51 | 39.0 |
+| preset:sg58_osw | 59.0 | 0% | +5.4% | 50.0 | 3.51 | 52/65 | 55.0 |
+| preset:sg58_pistol | 83.0 | 0% | +7.3% | 28.0 | 2.74 | 77/93 | 59.0 |
+| preset:sg58_spr | 40.0 | -4.0% | -1.2% | 61.0 | 3.72 | 36/58 | 50.0 |
+| opt:handling (breaks 1 incompatibility rule) | 103.5 | -7.0% | +10.4% | 43.0 | 3.64 | 74/92 | 82.2 |
+| opt:reload (breaks 2 incompatibility rules) | 37.5 | -11.0% | -8.6% | 65.0 | 4.67 | 32/12 | 49.5 |
+| opt:stability | 61.5 | -7.0% | +10.7% | 94.0 | 4.19 | 62/86 | 83.0 |
+| opt:recoil | 27.5 | -11.0% | -12.3% | 57.0 | 4.53 | 28/9 | 41.0 |
+| opt:all_round (breaks 3 incompatibility rules) | 82.5 | -11.0% | +11.8% | 80.0 | 3.77 | 59/53 | 96.2 |
+| opt:reload_time (breaks 1 incompatibility rule) | 35.5 | -11.0% | -9.7% | 46.0 | 2.91 | 62/74 | 47.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | -8.0 | +16.0% | -9.1% | 35.0 | 5.20 | 35/50 | -19.0 |
+| opt:reload_time_min (breaks 1 incompatibility rule) | 32.0 | +16.0% | +2.9% | 46.0 | 4.22 | 62/74 | 21.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 50.5 | -7.0% | -12.5% | 19.0 | 2.74 | 75/98 | 32.0 |
 
 ## SCALAR
 
@@ -972,20 +1071,20 @@ Base reload factor (weapon row): -10.5%.
 | stock | 60.0 | 0% | -1.6% | 56.0 | 2.40 | 53/51 | 66.5 |
 | preset:kalis_scalar_crb_gen1 | 51.0 | +12.0% | +5.3% | 59.0 | 3.08 | 44/40 | 50.0 |
 | preset:kalis_scalar_crb_gen2 | 52.0 | +8.0% | +1.5% | 62.0 | 3.08 | 30/26 | 50.0 |
-| preset:kalis_scalar_crb_gen3 | 31.5 | +8.0% | -2.6% | 52.5 | 2.91 | 50/54 | 36.0 |
+| preset:kalis_scalar_crb_gen3 | 36.5 | +8.0% | -1.1% | 57.5 | 2.91 | 50/54 | 41.0 |
 | preset:kalis_scalar_sbr_enhanced_gen2 | 37.0 | +8.0% | -1.7% | 45.0 | 2.67 | 63/60 | 39.0 |
-| preset:kalis_scalar_sbr_gen3 | 42.5 | +12.0% | +3.4% | 47.5 | 2.45 | 57/62 | 44.0 |
+| preset:kalis_scalar_sbr_gen3 | 47.5 | +12.0% | +5.0% | 52.5 | 2.45 | 57/62 | 49.0 |
 | preset:kalis_scalar_sdp_gen2 | 67.0 | +4.0% | -1.1% | 34.0 | 2.10 | 56/59 | 54.0 |
-| preset:kalis_scalar_sdp_gen3 | 45.5 | +8.0% | 0% | 50.5 | 2.32 | 47/52 | 45.0 |
-| opt:handling (breaks 1 incompatibility rule) | 88.0 | 0% | -0.3% | 52.0 | 3.35 | 55/53 | 71.2 |
+| preset:kalis_scalar_sdp_gen3 | 50.5 | +8.0% | +1.5% | 55.5 | 2.32 | 47/52 | 50.0 |
+| opt:handling (breaks 1 incompatibility rule) | 88.0 | 0% | -0.3% | 52.0 | 3.35 | 53/49 | 71.2 |
 | opt:reload (breaks 2 incompatibility rules) | 47.0 | 0% | -3.1% | 76.0 | 4.22 | 17/6 | 60.8 |
-| opt:stability (breaks 1 incompatibility rule) | 52.0 | 0% | +0.6% | 100.0 | 4.53 | 32/27 | 74.8 |
+| opt:stability (breaks 1 incompatibility rule) | 69.0 | 0% | +6.5% | 123.0 | 3.54 | 33/34 | 96.8 |
 | opt:recoil | 44.0 | 0% | -4.0% | 74.0 | 3.79 | 11/5 | 57.5 |
-| opt:all_round (breaks 2 incompatibility rules) | 74.0 | 0% | +1.8% | 81.0 | 3.82 | 30/22 | 79.2 |
+| opt:all_round (breaks 1 incompatibility rule) | 73.0 | 0% | +6.8% | 121.0 | 3.53 | 34/33 | 97.8 |
 | opt:reload_time | 55.0 | 0% | -2.9% | 55.0 | 2.24 | 52/50 | 61.5 |
-| opt:handling_min (breaks 1 incompatibility rule) | 17.0 | +12.0% | -3.5% | 43.0 | 3.46 | 42/36 | 21.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | 17.0 | +8.0% | -6.9% | 43.0 | 3.67 | 53/52 | 21.0 |
 | opt:reload_time_min | 49.0 | +16.0% | +9.0% | 58.0 | 3.12 | 38/37 | 50.0 |
-| opt:stability_min | 55.0 | +4.0% | -5.3% | 25.0 | 1.91 | 63/73 | 39.0 |
+| opt:stability_min | 58.0 | 0% | -8.2% | 28.0 | 2.24 | 74/77 | 42.0 |
 
 ## SCAR47
 
@@ -995,7 +1094,7 @@ Base reload factor (weapon row): -8.1%.
 |---|---|---|---|---|---|---|---|
 | stock | 75.0 | 0% | +5.7% | 40.0 | 3.39 | 47/54 | 62.5 |
 | setup:mk76 | 70.5 | -7.0% | 0% | 50.0 | 4.02 | 39/48 | 67.5 |
-| opt:handling (breaks 5 incompatibility rules) | 123.0 | -10.0% | +4.7% | 49.0 | 5.82 | 55/62 | 91.5 |
+| opt:handling (breaks 5 incompatibility rules) | 123.0 | -10.0% | +4.7% | 49.0 | 5.82 | 53/58 | 91.5 |
 | opt:reload (breaks 3 incompatibility rules) | 84.0 | -12.0% | +0.2% | 63.0 | 5.87 | 28/-2 | 84.8 |
 | opt:stability (breaks 4 incompatibility rules) | 87.0 | 0% | +16.2% | 94.0 | 6.25 | 50/59 | 91.0 |
 | opt:recoil (breaks 1 incompatibility rule) | 75.0 | -12.0% | -2.3% | 61.0 | 5.47 | 26/-8 | 77.0 |
@@ -1003,7 +1102,7 @@ Base reload factor (weapon row): -8.1%.
 | opt:reload_time | 64.0 | -12.0% | -8.0% | 26.0 | 2.81 | 55/63 | 59.5 |
 | opt:handling_min | 35.0 | +4.0% | -6.5% | 26.0 | 4.70 | 32/31 | 19.5 |
 | opt:reload_time_min | 60.0 | +4.0% | +1.5% | 26.0 | 3.15 | 55/63 | 40.5 |
-| opt:stability_min | 82.0 | 0% | -2.4% | 3.0 | 3.00 | 65/74 | 40.5 |
+| opt:stability_min | 82.0 | 0% | -2.4% | 3.0 | 3.00 | 63/70 | 40.5 |
 
 ## SCARH
 
@@ -1014,7 +1113,7 @@ Base reload factor (weapon row): +2.2%.
 | stock | 33.0 | 0% | +3.6% | 44.0 | 3.51 | 51/52 | 28.5 |
 | setup:aft_mk17 | 38.5 | -7.0% | 0% | 53.0 | 4.21 | 49/54 | 38.0 |
 | preset:aft_mk20_ssr | 27.0 | -4.0% | +4.8% | 77.0 | 4.22 | 67/71 | 42.0 |
-| opt:handling (breaks 4 incompatibility rules) | 98.5 | -7.0% | +13.5% | 56.0 | 5.77 | 75/77 | 73.5 |
+| opt:handling (breaks 4 incompatibility rules) | 98.5 | -7.0% | +13.5% | 56.0 | 5.77 | 73/73 | 73.5 |
 | opt:reload (breaks 3 incompatibility rules) | 40.5 | -16.0% | -5.8% | 69.0 | 6.07 | 40/5 | 49.2 |
 | opt:stability (breaks 4 incompatibility rules) | 41.0 | +16.0% | +27.1% | 105.0 | 7.53 | 65/69 | 43.0 |
 | opt:recoil (breaks 1 incompatibility rule) | 28.5 | -16.0% | -9.5% | 64.0 | 5.65 | 38/-2 | 38.5 |
@@ -1022,7 +1121,7 @@ Base reload factor (weapon row): +2.2%.
 | opt:reload_time | 37.5 | -16.0% | -10.2% | 32.0 | 2.88 | 79/80 | 36.5 |
 | opt:handling_min | -16.0 | +16.0% | +6.7% | 31.0 | 5.64 | 43/39 | -30.5 |
 | opt:reload_time_min | 34.0 | +16.0% | +13.1% | 32.0 | 3.77 | 79/82 | 13.5 |
-| opt:stability_min | 49.5 | +11.0% | +5.0% | 8.0 | 3.85 | 87/91 | 6.5 |
+| opt:stability_min | 49.5 | +11.0% | +5.0% | 8.0 | 3.85 | 85/87 | 6.5 |
 
 ## SCARL
 
@@ -1032,7 +1131,7 @@ Base reload factor (weapon row): -4.0%.
 |---|---|---|---|---|---|---|---|
 | stock | 71.0 | 0% | +10.0% | 43.0 | 2.79 | 38/40 | 61.5 |
 | setup:aft_mk16 | 68.0 | -10.0% | +0.1% | 50.0 | 3.57 | 39/43 | 64.5 |
-| opt:handling (breaks 4 incompatibility rules) | 114.5 | -22.0% | -5.2% | 39.0 | 4.72 | 55/53 | 91.5 |
+| opt:handling (breaks 4 incompatibility rules) | 114.5 | -22.0% | -5.2% | 39.0 | 4.72 | 53/49 | 91.5 |
 | opt:reload (breaks 3 incompatibility rules) | 73.0 | -23.0% | -9.5% | 61.0 | 5.26 | 15/10 | 81.0 |
 | opt:stability (breaks 3 incompatibility rules) | 74.5 | +7.0% | +22.6% | 84.0 | 5.87 | 52/54 | 73.5 |
 | opt:recoil (breaks 1 incompatibility rule) | 63.0 | -23.0% | -11.9% | 59.0 | 4.89 | 10/6 | 73.0 |
@@ -1040,7 +1139,7 @@ Base reload factor (weapon row): -4.0%.
 | opt:reload_time | 62.0 | -23.0% | -14.1% | 28.0 | 2.13 | 58/61 | 65.5 |
 | opt:handling_min | 21.0 | +16.0% | +0.2% | 31.0 | 5.03 | 32/30 | -6.5 |
 | opt:reload_time_min | 51.0 | +16.0% | +8.9% | 28.0 | 3.04 | 59/61 | 19.5 |
-| opt:stability_min | 78.5 | +7.0% | +6.6% | 8.0 | 3.09 | 68/72 | 34.5 |
+| opt:stability_min | 78.5 | +7.0% | +6.6% | 8.0 | 3.09 | 66/68 | 34.5 |
 
 ## TT33
 
@@ -1048,16 +1147,16 @@ Base reload factor (weapon row): -17.2%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 77.0 | 0% | 0% | 50.0 | 0.92 | 35/36 | 77.0 |
-| opt:handling | 89.0 | 0% | +3.8% | 61.0 | 1.12 | 36/36 | 88.5 |
-| opt:reload (breaks 1 incompatibility rule) | 80.0 | 0% | +0.9% | 61.0 | 1.37 | 24/18 | 79.5 |
-| opt:stability | 88.0 | 0% | +3.7% | 61.0 | 1.10 | 36/36 | 88.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 73.0 | 0% | -1.5% | 54.0 | 1.28 | 23/15 | 72.5 |
-| opt:all_round (breaks 1 incompatibility rule) | 88.0 | 0% | +3.5% | 61.0 | 1.21 | 31/22 | 87.5 |
+| stock | 77.0 | 0% | 0% | 50.0 | 0.91 | 35/36 | 77.0 |
+| opt:handling | 90.0 | 0% | +4.2% | 62.0 | 1.19 | 35/36 | 89.5 |
+| opt:reload (breaks 1 incompatibility rule) | 81.0 | 0% | +1.2% | 62.0 | 1.44 | 23/18 | 80.5 |
+| opt:stability | 89.0 | 0% | +4.0% | 62.0 | 1.17 | 35/36 | 89.0 |
+| opt:recoil (breaks 1 incompatibility rule) | 74.0 | 0% | -1.1% | 55.0 | 1.35 | 22/15 | 73.5 |
+| opt:all_round (breaks 1 incompatibility rule) | 89.0 | 0% | +3.8% | 62.0 | 1.28 | 30/22 | 88.5 |
 | opt:reload_time | 77.0 | 0% | 0% | 50.0 | 0.75 | 35/36 | 77.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | 61.0 | +8.0% | +0.5% | 47.0 | 1.23 | 23/20 | 56.0 |
-| opt:reload_time_min | 75.0 | +8.0% | +5.5% | 50.0 | 0.94 | 35/36 | 70.0 |
-| opt:stability_min | 74.0 | 0% | -1.0% | 47.0 | 0.85 | 35/39 | 74.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | 61.0 | +8.0% | +0.5% | 47.0 | 1.21 | 25/21 | 56.0 |
+| opt:reload_time_min | 75.0 | +8.0% | +5.5% | 50.0 | 0.93 | 35/36 | 70.0 |
+| opt:stability_min | 74.0 | 0% | -1.0% | 47.0 | 0.83 | 37/40 | 74.0 |
 
 ## Turret
 
@@ -1082,15 +1181,15 @@ Base reload factor (weapon row): -19.0%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 78.0 | 0% | -2.0% | 43.0 | 2.32 | 68/77 | 77.5 |
-| preset:kf_umk_9 | 84.0 | 0% | 0% | 50.0 | 2.21 | 44/55 | 83.5 |
-| opt:handling | 107.0 | 0% | +5.3% | 69.0 | 2.65 | 41/53 | 105.5 |
-| opt:reload | 81.0 | 0% | -0.4% | 63.0 | 2.92 | 23/35 | 82.5 |
-| opt:stability | 89.0 | 0% | +2.2% | 66.0 | 2.95 | 38/47 | 90.5 |
-| opt:recoil | 81.0 | 0% | -0.4% | 63.0 | 2.93 | 23/35 | 82.5 |
-| opt:all_round | 103.0 | 0% | +5.3% | 71.0 | 2.73 | 34/47 | 102.5 |
+| stock | 73.0 | 0% | -3.3% | 41.0 | 2.32 | 68/77 | 73.5 |
+| preset:kf_umk_9 | 79.0 | 0% | -1.3% | 48.0 | 2.21 | 44/55 | 79.5 |
+| opt:handling | 102.0 | 0% | +5.3% | 67.0 | 2.65 | 41/53 | 101.5 |
+| opt:reload | 76.0 | 0% | -1.7% | 61.0 | 2.92 | 23/35 | 78.5 |
+| opt:stability | 84.0 | 0% | +0.9% | 64.0 | 2.95 | 38/47 | 86.5 |
+| opt:recoil | 76.0 | 0% | -1.7% | 61.0 | 2.93 | 23/35 | 78.5 |
+| opt:all_round | 98.0 | 0% | +4.8% | 69.0 | 2.73 | 34/47 | 98.5 |
 | opt:reload_time | 77.0 | 0% | -1.8% | 48.0 | 2.02 | 47/57 | 78.0 |
-| opt:handling_min | 52.0 | 0% | -9.4% | 38.0 | 2.62 | 58/59 | 54.5 |
+| opt:handling_min | 53.0 | 0% | -9.1% | 39.0 | 2.56 | 58/60 | 55.5 |
 | opt:reload_time_min | 77.0 | 0% | -1.8% | 48.0 | 2.02 | 47/57 | 78.0 |
-| opt:stability_min | 65.0 | 0% | -5.7% | 35.0 | 1.97 | 71/76 | 66.0 |
+| opt:stability_min | 66.0 | 0% | -5.4% | 36.0 | 1.91 | 71/77 | 67.0 |
 

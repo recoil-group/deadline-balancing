@@ -18,10 +18,10 @@ camo_066,experience_based,7000,,camo camo 66
 camo_091,experience_based,7000,,camo camo 91
 camo_092,experience_based,7000,,camo camo 92
 camo_093,experience_based,7000,,camo camo 93
-cloth_black,experience_based,5000,,cloth black
-cloth_olive,experience_based,5000,,cloth olive
-cloth_coyote,experience_based,5500,,cloth coyote
-cloth_white,experience_based,6500,,cloth white
+cloth_black,always_available,,,cloth black
+cloth_olive,experience_based,2000,,cloth olive
+cloth_coyote,experience_based,2500,,cloth coyote
+cloth_white,experience_based,3000,,cloth white
 cloth_leather,experience_based,9000,,cloth leather
 teddy_cream,experience_based,12000,,curly_teddy cream
 teddy_gray,experience_based,11000,,curly_teddy gray
@@ -63,11 +63,11 @@ paracord_olive,experience_based,9000,,paracord olive
 paracord_coyote,experience_based,9500,,paracord coyote
 paracord_orange,experience_based,11000,,paracord orange
 paracord_rubber,experience_based,10000,,paracord charcoal
-rubber_band_tan,experience_based,1000,,rubber tan
-rubber_band_black,experience_based,1000,,rubber black
-rubber_band_red,experience_based,1500,,rubber red
-rubber_band_green,experience_based,1250,,rubber green
-rubber_band_blue,experience_based,1500,,rubber blue
+rubber_band_tan,experience_based,6000,,rubber tan
+rubber_band_black,experience_based,6000,,rubber black
+rubber_band_red,experience_based,7000,,rubber red
+rubber_band_green,experience_based,6500,,rubber green
+rubber_band_blue,experience_based,7000,,rubber blue
 wool_boucle_cream,experience_based,13000,,wool_boucle cream
 wool_boucle_charcoal,experience_based,12000,,wool_boucle charcoal
 wool_boucle_olive,experience_based,12500,,wool_boucle olive

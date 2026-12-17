@@ -5,7 +5,7 @@
     python stat-rework/generate.py --calibrate     # recompute weapon base values (see weapons.py)
 
 Inputs (all in stat-rework/):
-    data/source_balancing.csv   the old sheet (main at ec0e059), never edited
+    data/source_balancing.csv   the old sheet (main at 622a0b9), never edited
     data/raw/*.json             Studio dumps (tree, weapons, official setups)
     rules/__init__.py           pricing and default family splits
     rules/<family>.py           per-family rules

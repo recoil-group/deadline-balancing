@@ -65,11 +65,13 @@ python3 stat-rework/check_family.py stock        # drift, dominations, spreads f
 python3 stat-rework/simulate.py --weapon M4A1    # builds for one weapon, printed
 python3 stat-rework/generate.py --calibrate      # recompute weapon_bases.csv (then --write again)
 python3 stat-rework/spread.py                    # handling spread vs ergonomics spread per family
+python3 stat-rework/check_sheet.py               # rows and other columns against the source sheet
 ```
 
 Pipeline:
 
-1. `data/source_balancing.csv` (main at `ec0e059`) is the input and is never edited.
+1. `data/source_balancing.csv` (main at `622a0b9`) is the input and is never edited by hand; to take a
+   newer main, copy its `balancing.csv` here, regenerate, and run `check_sheet.py`.
 2. `rules/__init__.py` holds the pricing and the default split vector of each family.
 3. `rules/<family>.py` refines the split per item from what the part physically is.
    `reload_scope.py` then sets every part's reload from its kind (magazines by capacity, controls
@@ -101,6 +103,11 @@ taken read-only from the Staging place on 2026-11-21. They are kept out of this 
 `data/tree.json` is the reduced version; the tools use it automatically when `data/raw/` is absent, with the same results. To refresh the dumps,
 run `data/dump_studio.luau` in Edit mode (it only reads) and save its three strings as described
 at the top of that file, then run `python3 stat-rework/tree.py` to rewrite `data/tree.json`.
+
+Parts added to the sheet after the dump are not in the tree. A renamed part (`../renames.csv`) takes
+its old record. Any other missing part takes the family of the `profiles/` file its row is in and
+competes only with the other missing parts of its sheet class; it has no weapons, so the simulation
+never mounts it, and weapons missing from the tree (TMP, PARAGON) are not simulated or calibrated.
 
 ### Old change sheets
 

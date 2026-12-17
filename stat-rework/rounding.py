@@ -71,12 +71,12 @@ def candidates(h, s, step):
                                         round(abs(p[0] - h) + abs(p[1] - s), 9), abs(p[0]) + abs(p[1]), p))
 
 
-def apply(ctx, out):
-    """Round handling and stability of every part in `out` in place. Returns {name: note}."""
+def apply(ctx, out, skip=()):
+    """Round handling and stability of every part in `out` except `skip` in place. Returns {name: note}."""
     raw = {}
     for n, v in out.items():
         it = ctx.items[n]
-        if it["family"] == "weapon" or v.get("handling") is None or v.get("stability") is None:
+        if it["family"] == "weapon" or n in skip or v.get("handling") is None or v.get("stability") is None:
             continue
         if _explicit_reload_part(n):
             continue  # reload parts with explicit handling keep it at the sheet's half-point precision

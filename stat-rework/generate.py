@@ -10,6 +10,7 @@ Inputs (all in stat-rework/):
     rules/__init__.py           pricing and default family splits
     rules/<family>.py           per-family rules
     overrides/<family>.csv      hand-tuned values, one note per row
+    values/*.csv                final values for named parts; nothing after them changes them
     weapon_bases.csv            base handling / reload_time / stability for weapon rows
 """
 
@@ -74,6 +75,24 @@ def load_overrides():
                 if n in out:
                     raise SystemExit(f"{n} overridden twice ({out[n]['_source']} and {src})")
                 out[n] = {"values": vals, "note": (r.get("note") or "").strip(), "_source": src}
+    return out
+
+
+def load_values():
+    """values/*.csv: name -> {column: value, "why", "_source"} for parts whose values are set by hand."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(HERE, "values", "*.csv"))):
+        src = os.path.basename(path)
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                n = (r.get("name") or "").strip()
+                if not n:
+                    continue
+                if n in out:
+                    raise SystemExit(f"{n} has fixed values twice ({out[n]['_source']} and {src})")
+                vals = {k: r[k].strip() for k in ("handling", "reload_time", "stability", "barrel_deviation")
+                        if (r.get(k) or "").strip() != ""}
+                out[n] = dict(vals, why=(r.get("why") or "").strip(), _source=src)
     return out
 
 
@@ -154,6 +173,7 @@ def generate(ctx=None, families=None):
 
     ctx = ctx or Context()
     overrides = load_overrides()
+    fixed = {n: v for n, v in load_values().items() if n in ctx.items}
     bases = load_weapon_bases()
     out = {}
     rules_of = {}
@@ -217,12 +237,21 @@ def generate(ctx=None, families=None):
                 if scope:
                     note += "; " + scope
             rule = (rule + "; " if rule else "") + f"override ({o['_source']})"
+        f = fixed.get(n)
+        if f:
+            for k in NEW_STATS:
+                if k in f:
+                    vals[k] = float(f[k])
+            if "barrel_deviation" in f:
+                vals["barrel_deviation"] = f["barrel_deviation"]
+            note = f["why"]
+            rule = f"fixed value (values/{f['_source']})"
         for k in OTHER_COLUMNS:
             if str(vals[k]) != str(raw.get(k, "")):
                 log.append({"name": n, "column": k, "old": raw.get(k, ""), "new": vals[k], "why": note or rule})
         vals["_rule"] = rule
         vals["_note"] = note
-    for n, why in rounding.apply(ctx, out).items():  # round 8: whole numbers, half points only where needed
+    for n, why in rounding.apply(ctx, out, skip=fixed).items():  # round 8: whole numbers, half points only where needed
         out[n]["_rule"] += "; " + why
         out[n]["_half"] = why
     return ctx, out, log
@@ -320,9 +349,10 @@ def review_rows(ctx, out, fam):
 
 def check_reload_scope(ctx, out):
     """Warn about any part whose reload_time is not the value reload_scope.py gives its kind."""
+    fixed = load_values()
     for n, v in sorted(out.items()):
         it, rt = ctx.items[n], v["reload_time"] or 0.0
-        if it["family"] == "weapon":
+        if it["family"] == "weapon" or n in fixed:
             continue
         want = reload_scope.reload_of(it, ctx)[0] or 0.0
         if abs(rt - want) > 1e-9:

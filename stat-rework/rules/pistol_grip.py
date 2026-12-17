@@ -42,7 +42,7 @@ KIND = {
     "magtap_moa_k2_ar15_pistol_grip": "cqb",
     "magtap_moa_k2_scar_pistol_grip": "cqb",
     "mcs_premier_avp_grip": "cqb",
-    "fit_deluxe_ar15_suregrip": "support",
+    "fit_deluxe_ar15_truegrip": "support",
     "kf_ar15_battlegrip_beavertail": "support",
     "axtell_defense_pistol_grip_with_trigger_guard": "support",
     "equinox_ex15_orion_pistol_grip": "support",

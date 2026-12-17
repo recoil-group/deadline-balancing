@@ -1,10 +1,10 @@
 name,profile,role,role_strength,value,handling,stability,counterpart,confidence,why,flags
-alpha_four_tactical_angled_foregrip,grip_angled,,,,,,angled foregrip (unidentified),none,Angled foregrip; family default,
 atg_ms_qd_foregrip,grip_vertical,,,,,,QD vertical foregrip (generic),low,Quick-detach vertical grip; stability lean,
 atg_super_slim_vertical_foregrip,grip_vertical,,,,,,slim vertical foregrip (generic),low,Slim vertical rail grip (not a chassis grip); stability lean,
 aug_a3_std_foregrip,grip_vertical,,,,,,Steyr AUG A3 folding vertical foregrip (deployed),high,Factory vertical grip deployed; stability lean,
 aug_a3_std_foregrip_folded,handling,,,,,,Steyr AUG A3 folding vertical foregrip (folded),high,Folded grip gives a bare handguard hold: handier and less steady Round 8: a folded grip steadies nothing; on grip_angled it was steadier than the deployed grip.,special: shares child aug_grip_wrap with deployed state
 axtell_defense_rubber_overmolding_vertical_foregrip,grip_vertical,,,,,,Daniel Defense-style rubber overmolded vertical foregrip (Picatinny),medium,Vertical grip; stability lean,
+b7_tactical_angled_foregrip,grip_angled,,,,,,angled foregrip (unidentified),none,Angled foregrip; family default,
 dd_enhanced_mvg,grip_vertical,,,,,,Daniel Defense M-LOK Vertical Foregrip,medium,Full vertical grip; stability lean,
 ecm_gunslinger_kag,grip_angled,,,,,,BCM Gunfighter KAG (Kinesthetic Angled Grip) M-LOK,high,Angled grip for a natural extended-arm hold; handling lean,
 ecm_gunslinger_mod3_mlok_foregrip,grip_vertical,,,,,,BCM Gunfighter Vertical Grip Mod 3 M-LOK,high,Full vertical grip; stability lean,

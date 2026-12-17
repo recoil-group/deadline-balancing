@@ -7,171 +7,162 @@ order,name,display_name,color,pbr_material,unlock_type,unlock_value,gamepass_id,
 10,exps2_zombie_stopper_2,EXPS2 Zombie Stopper 2,#161616,default,experience_based,0,,exps2 zombie stopper
 32,ranger_wrap,Ranger Wrap,#161616,default,experience_based,0,,t2 ranger wrap
 4,us_marine_default,US Marine Default,#161616,default,experience_based,1000,,"peq15, peq16"
-5,us_marine_tan,US Marine Tan,#736a61,default,experience_based,2000,,"peq15, peq16"
-6,us_marine_fde,US Marine FDE,#736a61,default,experience_based,3000,,peq15
-7,harris_fde,Harris FDE,#736a61,default,experience_based,4000,,peq15
-8,harris_fde_worn,Harris FDE Worn,#736a61,default,experience_based,5000,,peq15
+5,us_marine_tan,US Marine Tan,#D3B58C,default,experience_based,2000,,"peq15, peq16"
+6,us_marine_fde,US Marine FDE,#D3B58C,default,experience_based,3000,,peq15
+7,harris_fde,Harris FDE,#D3B58C,default,experience_based,4000,,peq15
+8,harris_fde_worn,Harris FDE Worn,#D3B58C,default,experience_based,5000,,peq15
 11,ivory_acrylic,Ivory Acrylic,#EEEEEE,default,experience_based,0,,tt33 ivory grip
 12,white_acrylic,White Acrylic,#EEEEEE,default,experience_based,2000,,tt33 ivory grip
 13,black_acrylic,Black Acrylic,#161616,default,experience_based,4000,,tt33 ivory grip
 14,purple,Purple,#AA00EE,default,experience_based,2000,,suregrip ergo
 15,egg_blue,Egg Blue,#3CEDF7,default,experience_based,4000,,suregrip ergo
-16,tan_red,Tan Red,#736a61,default,experience_based,1000,,strike viper stock
+16,tan_red,Tan Red,#D3B58C,default,experience_based,1000,,strike viper stock
 17,black_red,Black Red,#161616,default,experience_based,2000,,strike viper stock
 18,black_blue,Black Blue,#161616,default,experience_based,3000,,strike viper stock
 19,black_nitride,Black Nitride,#161616,default,experience_based,0,,glock sai barrel
 20,tin,Tin,#D3BB55,default,experience_based,5000,,glock sai barrel
-21,rose_gold,Rose Gold,#4f4339,ROBLOX_METAL,experience_based,10000,,glock sai barrel
-22,typhoon,Typhoon,#736a61,default,experience_based,5000,,dd parts
-23,forest_green,Forest Green,#4a5045,default,experience_based,5000,,aug stock
+21,rose_gold,Rose Gold,#7F564C,ROBLOX_METAL,experience_based,10000,,glock sai barrel
+22,typhoon,Typhoon,#D3B58C,default,experience_based,5000,,dd parts
+23,forest_green,Forest Green,#70A55B,default,experience_based,5000,,aug stock
 24,tigerstripe,Tigerstripe,#3F603D,default,experience_based,10000,,aug
 25,titanium,Titanium,#EEEEEE,ROBLOX_METAL,experience_based,10000,,aug suppressor
-26,safari_streak,Safari Streak,#4f4339,default,experience_based,10000,,"aug suppressor, glock, knife grips"
+26,safari_streak,Safari Streak,#7F564C,default,experience_based,10000,,"aug suppressor, glock, knife grips"
 27,myriam,Myriam,#161616,default,kills_based,450,,aug stock
-28,lime,Lime,#4a5045,default,experience_based,5000,,glock gen5 mos slide
+28,lime,Lime,#70A55B,default,experience_based,5000,,glock gen5 mos slide
 29,rainbow,Rainbow,#AA00EE,default,experience_based,5000,,aug magwell
 30,banana,Banana,#FFFF00,default,experience_based,5000,,akm pmag
-33,holotech_tan,Holotech Tan,#736a61,default,experience_based,1000,,eotech
+31,korean,Korean,#AED9C5,default,experience_based,5000,,stanag bottom plate
+33,holotech_tan,Holotech Tan,#D3B58C,default,experience_based,1000,,eotech
 34,holotech_grey,Holotech Grey,#3a3a39,default,experience_based,2000,,eotech
-35,,,,,,,,
-36,tamography_tan,Tamography Tan,#736a61,default,kills_based,25,,eotech
-37,tamography_olive_green,Tamography Olive Green,#4a5045,default,kills_based,50,,eotech
-38,tamography_grey,Tamography Grey,#3a3a39,default,kills_based,75,,eotech
-39,tamography_black,Tamography Black,#161616,default,kills_based,100,,eotech
-40,l3_eotech_xps,L3 Holotec XPS,#736a61,default,experience_based,4000,,xps
-41,su-231a_peq,SU-231A/PEQ,#736a61,default,experience_based,4000,,exps
-42,dd_fde,DD FDE,#736a61,default,experience_based,1000,,dd handguard
-43,dd_fde_alt,DD FDE Alt,#736a61,default,experience_based,2000,,dd handguard
-44,dd_fde_worn,DD FDE Worn,#736a61,default,experience_based,3000,,dd handguard
-45,dd_fde_worn_alt,DD FDE Alt Worn,#736a61,default,experience_based,4000,,dd handguard
-46,equishard_desert,Equishard Desert,#736a61,default,experience_based,2000,,aeroknox
-47,equishard_forest,Equishard Forest,#709954,default,experience_based,4000,,aeroknox
-48,equishard_tundra,Equishard Tundra,#EEEEEE,default,experience_based,6000,,aeroknox
-49,equishard_urban,Equishard Urban,#161616,default,experience_based,8000,,aeroknox
-50,radian_brown,Radian Brown,#4f4339,default,experience_based,2000,,radian
-51,radian_od,Radian OD,#3F603D,default,experience_based,4000,,radian
-52,radian_grey,Radian Grey,#3a3a39,default,experience_based,6000,,radian
-53,launchtron_sand,Launchtron Sand,#736a61,default,experience_based,2000,,psrl
-54,launchtron_green,Launchtron Green,#4a5045,default,experience_based,4000,,psrl
-55,old_wood,Old Wood,#4f4339,default,experience_based,2000,,wood
-56,faded_wood,Faded Wood,#4f4339,default,experience_based,4000,,wood
-57,worn_wood,Worn Wood,#4f4339,default,experience_based,5000,,tabuk wood
-58,beach_wood,Beach Wood,#4f4339,default,experience_based,6000,,wood
-59,walnut_wood,Walnut Wood,#4f4339,default,experience_based,8000,,wood
-59,walnut,Walnut Wood,#4f4339,default,experience_based,8000,,p226 wood
-60,ak_wood,AK Wood,#4f4339,default,experience_based,10000,,crazy romanian grip
-61,tan_painted,Tan Painted,#736a61,default,experience_based,3000,,wood painted
-62,kac_od_painted,PAC OD Painted,#4a5045,default,experience_based,5000,,wood painted
-63,fde_painted,FDE Painted,#736a61,default,experience_based,7000,,wood painted
-64,alpine_painted,Alpine Painted,#EEEEEE,default,experience_based,9000,,wood painted
-65,gold_painted,Gold Painted,#CDD6A9,default,experience_based,11000,,wood painted
-66,veles_golden_desert,Veles Golden Desert,#736a61,rough_metal,experience_based,5000,,
-67,hf_green_worn,HF Green Worn,#4a5045,default,experience_based,5000,,
-68,hf_green,HF Green,#4a5045,default,experience_based,5000,,
-69,yellow,Yellow,#514841,default,experience_based,5000,,
-70,sand_beige,Sand Beige,#736a61,default,experience_based,5000,,
-71,ghillie_green,Ghillie Green,#4a5045,default,experience_based,5000,,
-72,diemaco_green,Diemaco Green,#4a5045,default,experience_based,5000,,
-73,pac_worn,PAC Worn,#4a5045,default,experience_based,5000,,
-74,tungsten_grey,Tungsten Grey,#3a3a39,default,experience_based,5000,,
-76,crocodile,Crocodile,#3F603D,default,experience_based,5000,,
-77,fde_black,FDE Black,#736a61,default,experience_based,5000,,
-78,burnt_bronze_cerakote,Burnt Bronze Cerakote,#4f4339,default,experience_based,5000,,
-79,safari_streak_worn,Safari Streak Worn,#4f4339,default,experience_based,5000,,
-80,veles_desert_worn,Veles Desert Worn,#736a61,default,experience_based,5000,,
-81,green,Green,#4a5045,default,experience_based,5000,,
-82,diamondback_rattlecan_fde,Diamondback Rattlecan FDE,#736a61,default,experience_based,5000,,
-83,PAC,PAC,#161616,default,experience_based,5000,,
-84,the_sufferer,The Sufferer,#161616,default,experience_based,5000,,
-85,sand_beige_and_black,Sand Beige and Black,#736a61,default,experience_based,5000,,
-86,bs_grey,BS Grey,#3a3a39,default,experience_based,5000,,
-87,fancy_red,Fancy Red,#FF0000,default,experience_based,5000,,
-88,n_p3_coated,NP3 Coated,#736a61,default,experience_based,5000,,
-89,surefire_fde,Surefire FDE,#736a61,default,experience_based,5000,,
-89,korean,Korean,#AED9C5,default,experience_based,5000,,stanag bottom plate
-90,korean_camo,Korean Camo,#161616,default,experience_based,5000,,
-91,burnt_bronze,Burnt Bronze,#4f4339,default,experience_based,5000,,
-92,black_np3,Black NP3,#161616,default,experience_based,5000,,
-93,fancy_bronze,Fancy  Bronze,#4f4339,default,experience_based,5000,,
-94,dark_blue,Dark Blue,#192446,default,experience_based,5000,,
-95,bakelite,Bakelite,#4f4339,default,experience_based,5000,,
-96,silver_black,Silver Black,#161616,ROBLOX_METAL,experience_based,5000,,
-97,silver_tan,Silver Tan,#A39B96,default,experience_based,5000,,
-98,ghillie_earth,Ghillie Earth,#736a61,default,experience_based,5000,,
-99,black_and_white,Black and White,#161616,default,experience_based,5000,,
-100,orange_worn,Orange Worn,#FF6D3F,default,experience_based,5000,,
-101,black_anodized,Black Anodized,#161616,ROBLOX_METAL,experience_based,5000,,
-102,clear_anodized,Clear Anodized,#EEEEEE,default,experience_based,5000,,
-103,black,Black,#161616,default,experience_based,500,,non-black defaults (socom rc2)
-104,tan,Tan,#736a61,default,experience_based,500,,
-104,pac_od,PAC OD,#4a5045,default,experience_based,1000,,
-105,kac_od,PAC OD,#4a5045,default,experience_based,1000,,
-105,grey,Grey,#3a3a39,default,experience_based,1500,,
-106,gray,Grey,#3a3a39,default,experience_based,1500,,
-107,fde,FDE,#7f7066,default,experience_based,2000,,
-107,magtap_od,Magtap OD,#709954,default,experience_based,2500,,
-108,magpul_od,Magtap OD,#709954,default,experience_based,2500,,
-109,bronze,Bronze,#514841,default,experience_based,3000,,
-110,steyr_fde,Steyr FDE,#7f7066,default,experience_based,3500,,
-111,steyr_od,Steyr OD,#4a5045,default,experience_based,4000,,
-112,scar_fde,Scar FDE,#736a61,default,experience_based,4500,,
-113,diemaco_od,Diemaco OD,#4a5045,default,experience_based,5000,,
-114,ral_8000,RAL 8000,#736a61,default,experience_based,5500,,
-115,ral8000,RAL 8000,#736a61,default,experience_based,6000,,
-115,veles_desert,Veles Desert,#736a61,default,experience_based,6500,,
-115,zenitco_desert,Veles Desert,#736a61,default,experience_based,6500,,
-116,zenitco_gold,Veles Gold,#736a61,default,experience_based,6500,,
-116,veles_golden_khaki,Veles Golden Khaki,#514841,rough_metal,experience_based,7000,,
-117,zenitco_golden_khaki,Veles Golden Khaki,#514841,rough_metal,experience_based,7000,,
-118,plum,Plum,#FF4C4C,default,experience_based,7500,,
-118,charcoal_green,Charcoal Green,#A2FFFF,default,experience_based,8000,,
-118,charcoal_gray,Charcoal Gray,#A2FFFF,default,experience_based,8000,,
-119,charcoal_grey,Charcoal Gray,#A2FFFF,default,experience_based,8000,,
-120,battleship_grey,Battleship Grey,#3C99CC,default,experience_based,8500,,
-121,alpine,Alpine,#EEEEEE,default,experience_based,9000,,
-122,default_worn,Default Worn,#161616,default,experience_based,9500,,
-123,black_worn,Black Worn,#161616,default,experience_based,9500,,non-black defaults (socom rc2)
-124,very_worn,Very Worn,#161616,default,experience_based,9500,,ak parts
-125,tan_worn,Tan Worn,#736a61,default,experience_based,10000,,
-125,pac_od_worn,PAC OD Worn,#4a5045,default,experience_based,10500,,
-126,kac_od_worn,PAC OD Worn,#4a5045,default,experience_based,10500,,
-127,fde_worn,FDE Worn,#736a61,default,experience_based,11000,,
-128,magtap_od_worn,Magtap OD Worn,#709954,default,experience_based,11500,,
-128,steyr_fde_worn,Steyr FDE Worn,#736a61,default,experience_based,12000,,
-129,steyr_fde_od_worn,Steyr FDE Worn,#736a61,default,experience_based,12000,,
-130,steyr_od_worn,Steyr OD Worn,#4a5045,default,experience_based,12500,,
-131,scar_fde_worn,Scar FDE Worn,#736a61,default,experience_based,13000,,
-132,diemaco_od_worn,Diemaco OD Worn,#3F603D,default,experience_based,13500,,
-133,plum_worn,Plum Worn,#3D2B23,default,experience_based,13500,,aug stock?
-134,orange,Orange ,#FF6D3F,default,experience_based,14000,,
-135,red_worn,Red Worn,#FF0000,ROBLOX_METAL,experience_based,14500,,
-136,blue_worn,Blue Worn,#2266FF,ROBLOX_METAL,experience_based,15000,,
-137,red,Red,#FF0000,ROBLOX_METAL,experience_based,15500,,
-138,blue,Blue,#2266FF,ROBLOX_METAL,experience_based,16000,,
-139,canvas,Canvas,#161616,default,experience_based,1000,tabuk cloth,
-140,burlap,Burlap,#161616,default,experience_based,1500,tabuk cloth,
-141,leather,Leather,#161616,default,experience_based,2000,tabuk cloth,
-142,dirty_bandage,Dirty Bandage,#161616,default,experience_based,2500,tabuk cloth,
-143,woodland,Woodland,#161616,default,experience_based,3000,tabuk cloth,
-144,denim,Denim,#161616,default,experience_based,3500,tabuk cloth,
-145,flannel,Flannel,#161616,default,experience_based,4000,tabuk cloth,
-146,reptile,Reptile,#161616,default,experience_based,4500,tabuk cloth,
-147,synthetic,Synthetic,#161616,default,experience_based,5000,tabuk cloth,
-148,wool,Wool,#161616,default,experience_based,5500,tabuk cloth,
-149,tarp,Tarp,#161616,default,experience_based,6000,tabuk cloth,
-150,ucp,UCP,#161616,default,experience_based,6500,tabuk cloth,
-151,silver,Silver,#EEEEEE,ROBLOX_METAL,kills_based,300,,
-152,gold,Gold,#CEA54F,ROBLOX_METAL,kills_based,600,,
-153,speckled_paint,Speckled Paint,#709954,default,gamepass,,bush_war_classics_1,
-154,bush_warrior,Bush Warrior,#709954,default,gamepass,,bush_war_classics_1,
-155,boomslang,Boomslang,#709954,default,gamepass,,bush_war_classics_1,
-156,pink,Pink,#C586B2,default,gamepass,,pink_menace_skinpack_1,
-157,evergreen_pine,Evergreen Pine,#709954,default,gamepass,,evergreen_pine_skinpack_1,
-158,diamondback_rattlecan,Diamondback Rattlecan,#709954,default,gamepass,,diamondback_rattlecan_skinpack_1,
-159,arid_green,Arid Green,#709954,default,gamepass,,arid_green_skinpack_1,
-160,dingler,Dingler,#161616,default,gamepass,,dingler_skinpack_1,
-161,ad_fde_new_gen,AD FDE New Gen,#736a61,default,experience_based,5000,,
-162,ad_fde_old,AD FDE Old,#736a61,default,experience_based,5000,,
+35,tamography_tan,Tamography Tan,#D3B58C,default,kills_based,25,,eotech
+36,tamography_olive_green,Tamography Olive Green,#70A55B,default,kills_based,50,,eotech
+37,tamography_grey,Tamography Grey,#888888,default,kills_based,75,,eotech
+38,tamography_black,Tamography Black,#161616,default,kills_based,100,,eotech
+39,black_tigerstripe,Black Tigerstripe,#161616,default,experience_based,18000,,deagle
+40,white_tigerstripe,White Tigerstripe,#EEEEEE,default,experience_based,20000,,deagle
+41,golden_tigerstripe,Golden Tigerstripe,#CEA54F,default,kills_based,800,,deagle
+42,l3_eotech_xps,L3 Eotech XPS,#D3B58C,default,experience_based,4000,,xps
+43,su-231a_peq,SU-231A/PEQ,#D3B58C,default,experience_based,4000,,exps
+44,dd_fde,DD FDE,#D3B58C,default,experience_based,1000,,dd handguard
+45,dd_fde_alt,DD FDE Alt,#D3B58C,default,experience_based,2000,,dd handguard
+46,dd_fde_worn,DD FDE Worn,#D3B58C,default,experience_based,3000,,dd handguard
+47,dd_fde_worn_alt,DD FDE Alt Worn,#D3B58C,default,experience_based,4000,,dd handguard
+48,equishard_desert,Equishard Desert,#D3B58C,default,experience_based,2000,,aeroknox
+49,equishard_forest,Equishard Forest,#709954,default,experience_based,4000,,aeroknox
+50,equishard_tundra,Equishard Tundra,#EEEEEE,default,experience_based,6000,,aeroknox
+51,equishard_urban,Equishard Urban,#161616,default,experience_based,8000,,aeroknox
+52,radian_brown,Radian Brown,#7F564C,default,experience_based,2000,,radian
+53,radian_od,Radian OD,#3F603D,default,experience_based,4000,,radian
+54,radian_grey,Radian Grey,#888888,default,experience_based,6000,,radian
+55,airtronic_sand,Airtronic Sand,#D3B58C,default,experience_based,2000,,psrl
+56,airtronic_green,Aitronic Green,#70A55B,default,experience_based,4000,,psrl
+57,old_wood,Old Wood,#4f4339,default,experience_based,2000,,wood
+58,faded_wood,Faded Wood,#4f4339,default,experience_based,4000,,wood
+59,worn_wood,Worn Wood,#4f4339,default,experience_based,5000,,tabuk wood
+60,beach_wood,Beach Wood,#4f4339,default,experience_based,6000,,wood
+61,walnut_wood,Walnut Wood,#4f4339,default,experience_based,8000,,wood
+62,ak_wood,AK Wood,#4f4339,default,experience_based,10000,,crazy romanian grip
+63,tan_painted,Tan Painted,#D3B58C,default,experience_based,3000,,wood painted
+64,kac_od_painted,KAC OD Painted,#70A55B,default,experience_based,5000,,wood painted
+65,fde_painted,FDE Painted,#D3B58C,default,experience_based,7000,,wood painted
+66,alpine_painted,Alpine Painted,#EEEEEE,default,experience_based,9000,,wood painted
+67,gold_painted,Gold Painted,#CDD6A9,default,experience_based,11000,,wood painted
+68,zenitco_golden_desert,Zenitco Golden Desert,#D3B58C,rough_metal,experience_based,5000,,
+69,hk_green_worn,HK Green Worn,#70A55B,default,experience_based,5000,,
+70,hk_green,HK Green,#70A55B,default,experience_based,5000,,
+71,yellow,Yellow,#AF894F,default,experience_based,5000,,
+72,sand_beige,Sand Beige,#D3B58C,default,experience_based,5000,,
+73,ghillie_green,Ghillie Green,#70A55B,default,experience_based,5000,,
+74,diemaco_green,Diemaco Green,#70A55B,default,experience_based,5000,,
+75,kac_worn,Kac Worn,#70A55B,default,experience_based,5000,,
+76,tungsten_grey,Tungsten Grey,#888888,default,experience_based,5000,,
+77,crocodile,Crocodile,#3F603D,default,experience_based,5000,,
+78,fde_black,FDE Black,#D3B58C,default,experience_based,5000,,
+79,burnt_bronze_cerakote,Burnt Bronze Cerakote,#7F564C,default,experience_based,5000,,
+80,safari_streak_worn,Safari Streak Worn,#7F564C,default,experience_based,5000,,
+81,zenitco_desert_worn,Zenitco Desert Worn,#D3B58C,default,experience_based,5000,,
+82,green,Green,#70A55B,default,experience_based,5000,,
+83,diamondback_rattlecan_fde,Diamondback Rattlecan FDE,#D3B58C,default,experience_based,5000,,
+84,kac,KAC,#161616,default,experience_based,5000,,
+85,the_sufferer,The Sufferer,#161616,default,experience_based,5000,,
+86,sand_beige_and_black,Sand Beige and Black,#D3B58C,default,experience_based,5000,,
+87,bs_grey,BS Grey,#888888,default,experience_based,5000,,
+88,fancy_red,Fancy Red,#FF0000,default,experience_based,5000,,
+89,n_p3_coated,NP3 Coated,#D3B58C,default,experience_based,5000,,
+90,surefire_fde,Surefire FDE,#D3B58C,default,experience_based,5000,,
+91,korean_camo,Korean Camo,#161616,default,experience_based,5000,,
+92,burnt_bronze,Burnt Bronze,#7F564C,default,experience_based,5000,,
+93,black_np3,Black NP3,#161616,default,experience_based,5000,,
+94,fancy_bronze,Fancy  Bronze,#7F564C,default,experience_based,5000,,
+95,dark_blue,Dark Blue,#192446,default,experience_based,5000,,
+96,bakelite,Bakelite,#7F564C,default,experience_based,5000,,
+97,silver_black,Silver Black,#161616,ROBLOX_METAL,experience_based,5000,,
+98,silver_tan,Silver Tan,#A39B96,default,experience_based,5000,,
+99,ghillie_earth,Ghillie Earth,#D3B58C,default,experience_based,5000,,
+100,black_and_white,Black and White,#161616,default,experience_based,5000,,
+101,orange_worn,Orange Worn,#FF6D3F,default,experience_based,5000,,
+102,black_anodized,Black Anodized,#161616,ROBLOX_METAL,experience_based,5000,,
+103,clear_anodized,Clear Anodized,#EEEEEE,default,experience_based,5000,,
+104,black,Black,#161616,default,experience_based,500,,non-black defaults (socom rc2)
+105,tan,Tan,#D3B58C,default,experience_based,500,,
+106,kac_od,KAC OD,#70A55B,default,experience_based,1000,,
+107,grey,Grey,#888885,default,experience_based,1500,,
+108,fde,FDE,#C9BAA9,default,experience_based,2000,,
+109,magpul_od,Magpul OD,#709954,default,experience_based,2500,,
+110,bronze,Bronze,#AF894F,default,experience_based,3000,,
+111,steyr_fde,Steyr FDE,#C9BAA9,default,experience_based,3500,,
+112,steyr_od,Steyr OD,#70A55B,default,experience_based,4000,,
+113,scar_fde,Scar FDE,#D3B58C,default,experience_based,4500,,
+114,diemaco_od,Diemaco OD,#70A55B,default,experience_based,5000,,
+115,ral_8000,RAL 8000,#D3B58C,default,experience_based,5500,,
+116,ral8000,RAL 8000,#D3B58C,default,experience_based,6000,,
+117,zenitco_desert,Zenitco Desert,#D3B58C,default,experience_based,6500,,
+118,zenitco_golden_khaki,Zenitco Golden Khaki,#AF894F,rough_metal,experience_based,7000,,
+119,plum,Plum,#FF4C4C,default,experience_based,7500,,
+120,charcoal_green,Charcoal Green,#A2FFFF,default,experience_based,8000,,
+121,battleship_grey,Battleship Grey,#3C99CC,default,experience_based,8500,,
+122,alpine,Alpine,#EEEEEE,default,experience_based,9000,,
+123,default_worn,Default Worn,#161616,default,experience_based,9500,,
+124,black_worn,Black Worn,#161616,default,experience_based,9500,,non-black defaults (socom rc2)
+125,very_worn,Very Worn,#161616,default,experience_based,9500,,ak parts
+126,tan_worn,Tan Worn,#D3B58C,default,experience_based,10000,,
+127,kac_od_worn,KAC OD Worn,#70A55B,default,experience_based,10500,,
+128,fde_worn,FDE Worn,#D3B58C,default,experience_based,11000,,
+129,magpul_od_worn,Magpul OD Worn,#709954,default,experience_based,11500,,
+130,steyr_fde_worn,Steyr FDE Worn,#D3B58C,default,experience_based,12000,,
+131,steyr_od_worn,Steyr OD Worn,#70A55B,default,experience_based,12500,,
+132,scar_fde_worn,Scar FDE Worn,#D3B58C,default,experience_based,13000,,
+133,diemaco_od_worn,Diemaco OD Worn,#3F603D,default,experience_based,13500,,
+134,plum_worn,Plum Worn,#3D2B23,default,experience_based,13500,,aug stock?
+135,orange,Orange ,#FF6D3F,default,experience_based,14000,,
+136,red_worn,Red Worn,#FF0000,default,experience_based,14500,,
+137,blue_worn,Blue Worn,#2266FF,default,experience_based,15000,,
+138,red,Red,#FF0000,ROBLOX_METAL,experience_based,15500,,
+139,blue,Blue,#2266FF,ROBLOX_METAL,experience_based,16000,,
+140,silver,Silver,#EEEEEE,ROBLOX_METAL,kills_based,300,,
+141,gold,Gold,#CEA54F,ROBLOX_METAL,kills_based,600,,
+142,canvas,Canvas,#161616,default,experience_based,1000,tabuk cloth,
+143,burlap,Burlap,#161616,default,experience_based,1500,tabuk cloth,
+144,leather,Leather,#161616,default,experience_based,2000,tabuk cloth,
+145,dirty_bandage,Dirty Bandage,#161616,default,experience_based,2500,tabuk cloth,
+146,woodland,Woodland,#161616,default,experience_based,3000,tabuk cloth,
+147,denim,Denim,#161616,default,experience_based,3500,tabuk cloth,
+148,flannel,Flannel,#161616,default,experience_based,4000,tabuk cloth,
+149,reptile,Reptile,#161616,default,experience_based,4500,tabuk cloth,
+150,synthetic,Synthetic,#161616,default,experience_based,5000,tabuk cloth,
+151,wool,Wool,#161616,default,experience_based,5500,tabuk cloth,
+152,tarp,Tarp,#161616,default,experience_based,6000,tabuk cloth,
+153,ucp,UCP,#161616,default,experience_based,6500,tabuk cloth,
+154,speckled_paint,Speckled Paint,#709954,default,gamepass,,bush_war_classics_1,
+155,bush_warrior,Bush Warrior,#709954,default,gamepass,,bush_war_classics_1,
+156,boomslang,Boomslang,#709954,default,gamepass,,bush_war_classics_1,
+157,pink,Pink,#C586B2,default,gamepass,,pink_menace_skinpack_1,
+158,evergreen_pine,Evergreen Pine,#709954,default,gamepass,,evergreen_pine_skinpack_1,
+159,diamondback_rattlecan,Diamondback Rattlecan,#709954,default,gamepass,,diamondback_rattlecan_skinpack_1,
+160,arid_green,Arid Green,#709954,default,gamepass,,arid_green_skinpack_1,
+161,dingler,Dingler,#161616,default,gamepass,,dingler_skinpack_1,
+162,ad_fde_new_gen,AD FDE New Gen,#736a61,default,experience_based,5000,,
+163,ad_fde_old,AD FDE Old,#736a61,default,experience_based,5000,,
 ,,,,,,,,
 0,option_1,Option 1,#161616,default,always_available,,,
 0,option_2,Option 2,#161616,default,always_available,,,

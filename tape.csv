@@ -1,0 +1,76 @@
+tape,Tue 15 Dec 2026 19:48:28 GMT,,,
+name,unlock_type,unlock_value,gamepass_id,notes
+camo_014,experience_based,7000,,camo camo 14
+camo_026,experience_based,7000,,camo camo 26
+camo_027,experience_based,7000,,camo camo 27
+camo_028,experience_based,7000,,camo camo 28
+camo_029,experience_based,7000,,camo camo 29
+camo_030,experience_based,7000,,camo camo 30
+camo_031,experience_based,7000,,camo camo 31
+camo_032,experience_based,7000,,camo camo 32
+camo_033,experience_based,7000,,camo camo 33
+camo_034,experience_based,7000,,camo camo 34
+camo_040,experience_based,7000,,camo camo 40
+camo_063,experience_based,7000,,camo camo 63
+camo_064,experience_based,7000,,camo camo 64
+camo_065,experience_based,7000,,camo camo 65
+camo_066,experience_based,7000,,camo camo 66
+camo_091,experience_based,7000,,camo camo 91
+camo_092,experience_based,7000,,camo camo 92
+camo_093,experience_based,7000,,camo camo 93
+cloth_black,always_available,,,cloth black
+cloth_olive,experience_based,2000,,cloth olive
+cloth_coyote,experience_based,2500,,cloth coyote
+cloth_white,experience_based,3000,,cloth white
+cloth_leather,experience_based,9000,,cloth leather
+teddy_cream,experience_based,12000,,curly_teddy cream
+teddy_gray,experience_based,11000,,curly_teddy gray
+teddy_brown,experience_based,13000,,curly_teddy brown
+tape,experience_based,2500,,duct_tape gray
+duct_black,experience_based,2500,,duct_tape black
+duct_olive,experience_based,3000,,duct_tape olive
+duct_tan,experience_based,3000,,duct_tape tan
+duct_white,experience_based,4000,,duct_tape white
+black,experience_based,2000,,electrical_tape black
+gray,experience_based,2000,,electrical_tape gray
+olive,experience_based,2000,,electrical_tape olive
+tan,experience_based,3000,,electrical_tape orange
+brown,experience_based,2250,,electrical_tape brown
+red,experience_based,2750,,electrical_tape red
+electrical_green,experience_based,2750,,electrical_tape green
+blue,experience_based,2750,,electrical_tape blue
+white,experience_based,3000,,electrical_tape white
+yellow,experience_based,3500,,electrical_tape yellow
+foil,experience_based,6000,,electrical_tape foil
+fabric_pattern_natural,experience_based,7500,,fabric_pattern natural
+fabric_pattern_olive,experience_based,8500,,fabric_pattern olive
+ghillie_mud,experience_based,18000,,ghillie_hessian mud
+ghillie_brown,experience_based,18000,,ghillie_hessian brown
+ghillie_olive,experience_based,17000,,ghillie_hessian olive
+ghillie_moss,experience_based,19000,,ghillie_hessian moss
+ghillie_tan,experience_based,17000,,ghillie_hessian tan
+ghillie_dead_grass,experience_based,20000,,ghillie_hessian dead grass
+hessian_natural,experience_based,4000,,hessian natural
+hessian_olive,experience_based,4500,,hessian olive
+hessian_umber,experience_based,5000,,hessian umber
+ziptie_black,experience_based,1500,,nylon black
+ziptie_white,experience_based,2000,,nylon white
+ziptie_tan,experience_based,1750,,nylon tan
+ziptie_olive,experience_based,1750,,nylon olive
+ziptie_red,experience_based,2500,,nylon red
+paracord_black,experience_based,9000,,paracord black
+paracord_olive,experience_based,9000,,paracord olive
+paracord_coyote,experience_based,9500,,paracord coyote
+paracord_orange,experience_based,11000,,paracord orange
+paracord_rubber,experience_based,10000,,paracord charcoal
+rubber_band_tan,experience_based,6000,,rubber tan
+rubber_band_black,experience_based,6000,,rubber black
+rubber_band_red,experience_based,7000,,rubber red
+rubber_band_green,experience_based,6500,,rubber green
+rubber_band_blue,experience_based,7000,,rubber blue
+wool_boucle_cream,experience_based,13000,,wool_boucle cream
+wool_boucle_charcoal,experience_based,12000,,wool_boucle charcoal
+wool_boucle_olive,experience_based,12500,,wool_boucle olive
+wool_boucle_navy,experience_based,13500,,wool_boucle navy
+wool_boucle_rust,experience_based,14000,,wool_boucle rust
+wool_boucle_mustard,experience_based,15000,,wool_boucle mustard

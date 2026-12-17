@@ -98,7 +98,7 @@ misfiled,misc,adron_kobra_ekp_8_sunshade,Kobra EKP-8 sunshade,optic accessory
 misfiled,misc,akm_rear_sight_6p1_sb2_1,AKM rear sight leaf 6P1 Sb.2-1,iron sight
 misfiled,misc,azimuth_t2_cordura_fabric_wrap,Aimpoint Micro T-2/H-2 Cordura cover,optic cosmetic
 misfiled,misc,deltapoint_attachment,Leupold DeltaPoint Pro rear cap / cover,optic accessory cover
-misfiled,misc,fit_deluxe_suregrip_palm_shelf,Ergo Grip Deluxe SureGrip palm shelf,pistol grip accessory
+misfiled,misc,fit_deluxe_truegrip_palm_shelf,Ergo Grip Deluxe SureGrip palm shelf,pistol grip accessory
 misfiled,misc,glock17l_front_sight,Glock 17L factory front sight,iron sight
 misfiled,misc,glock20_front_sight,Glock 20 factory front sight,iron sight
 misfiled,misc,glock20_std_magazine_release,Glock standard magazine release,magazine control
@@ -224,9 +224,6 @@ misfiled,stock,moe_stock_pad,Magpul MOE stock butt pad,buttpad not stock
 misfiled,tactical,pm_laser_ltsu_pm_laser,PM-Laser LTsU Makarov laser grip,pistol grip (laser grip) not tactical
 other,ammo,10mm_chicago_ammunition_220gr_rnfp,generic 10mm 220gr hardcast RNFP (maker unidentified),recoil -4/-2 looks wrong for a 220gr load
 other,ammo,10mm_chicago_ammunition_220gr_rnfp,generic 10mm 220gr hardcast RNFP (maker unidentified),"(round 8) Recoil -4/-2 is implausible for a 220gr hardcast (sister Polar 220gr is +3/+5), once fixed, its +1 ergo against Polar's -3 inverts too."
-other,ammo,45acp_munitions_incorporated_230gr_subsonic_tmj,.45 ACP 230gr subsonic TMJ (maker unidentified),loudness empty while every 230gr .45 in the slot has -0.6
-other,ammo,45acp_munitions_incorporated_230gr_subsonic_tmj,.45 ACP 230gr subsonic TMJ (maker unidentified),"(round 8) Loudness empty while every 230gr .45 has -0.6, a subsonic load should be at least that quiet (orphan, moot unless wired up)."
-other,ammo,45acp_phoenix_brass_230gr_fmj,CCI Blazer Brass .45 ACP 230gr FMJ,loudness empty while every 230gr .45 in the slot has -0.6
 other,ammo,7.62x54r_tsniitekhmash_7n37_182gr_bs,7.62x54R 7N37 BS tungsten AP,velocity +200 likely high
 other,ammo,7.62x54r_tsniitekhmash_7n37_182gr_bs,7.62x54R 7N37 BS tungsten AP,"(round 8) Velocity +200 looks high, real 7N37 runs about LPS speed with a heavier bullet (round-7 flag, still open)."
 other,ammo,7.82x51_hawthorne_308_sub_x_190gr_subsonic,Hornady Subsonic .308 Win 190gr Sub-X,velocity -400 far too small for a subsonic (real ~1050 vs ~2750 fps)

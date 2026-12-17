@@ -75,7 +75,7 @@ REAL_FAMILY = {
     "sno_vulkan_rpg_7_wooden_shoulder_padding": STOCK,
     "launchtron_psrl_2_tube_shoulder_padding": STOCK,
     # grips
-    "fit_deluxe_suregrip_palm_shelf": GRIP,
+    "fit_deluxe_truegrip_palm_shelf": GRIP,
     "pachmayr_tactical_glock_grip_glove": GRIP,
     "pachmayr_rubber_grip_for_g20": GRIP,
     "sno_vulkan_rpg_7_rear_grip": GRIP,

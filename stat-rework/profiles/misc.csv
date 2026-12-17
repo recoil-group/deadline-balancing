@@ -10,7 +10,7 @@ akm_rear_sight_6p1_sb2_1,handling,,,,,,AKM rear sight leaf 6P1 Sb.2-1,high,Iron 
 azimuth_t2_cordura_fabric_wrap,zero,,,,,,Aimpoint Micro T-2/H-2 Cordura cover,high,Cosmetic fabric wrap for a red dot; no effect,misfiled: optic cosmetic
 compact_length_gas_system,zero,,,,,,HK416 gas system (compact),high,Hidden internal set by the barrel; only choice with no effect,
 deltapoint_attachment,zero,,,,,,Leupold DeltaPoint Pro rear cap / cover,medium,Default cosmetic cap on the optic's rear attachment slot; no value,misfiled: optic accessory cover
-fit_deluxe_suregrip_palm_shelf,even,marksman,,,,,Ergo Grip Deluxe SureGrip palm shelf,medium,Palm shelf for a target hold on a pistol grip; built for set-up precision shooting,misfiled: pistol grip accessory
+fit_deluxe_truegrip_palm_shelf,even,marksman,,,,,Ergo Grip Deluxe SureGrip palm shelf,medium,Palm shelf for a target hold on a pistol grip; built for set-up precision shooting,misfiled: pistol grip accessory
 glock17l_front_sight,handling,,,,,,Glock 17L factory front sight,high,Iron sight; handling,misfiled: iron sight;special: not in any set and reaches no weapon; currently unused
 glock20_front_sight,handling,,,,,,Glock 20 factory front sight,high,Iron sight; handling,misfiled: iron sight;special: not in any set and reaches no weapon; currently unused
 glock20_std_magazine_release,reload_only,,,,,,Glock standard magazine release,high,"Standard mag release, old 0",misfiled: magazine control;special: not in any set and reaches no weapon; currently unused

@@ -118,7 +118,7 @@
 	"AUG_A3": [
 		{
 			"name": "Löwenherz AUG A1",
-			"required_attachments": ["lowenherz_aug_a1_stg77_1_5x_scoped_receiver"]
+			"required_attachments": ["lowenherz_aug_a1_stg77_1_5x_scoped_receiver", "aug_a1_std_charging_handle"]
 		},
 		{
 			"name": "Löwenherz AUG A3",
@@ -972,6 +972,23 @@
 					"sic_sturmer_p229_legacy_9x19_slide",
 					"sic_sturmer_p229_elite_legacy_9x19_slide",
 					"sic_sturmer_p229_elite_9x19_slide"
+				]
+			]
+		}
+	],
+	"TMP": [
+		{
+			"name": "B&D MP9",
+			"required_attachments": [
+					"bd_mp9_foregrip_lower_receiver"
+			]
+		},
+		{
+			"name": "B&D MP9-N",
+			"required_attachments":[
+				[
+					"bd_mp9n_foregrip_lower_receiver",
+					"bd_mp9n_lower_receiver"
 				]
 			]
 		}

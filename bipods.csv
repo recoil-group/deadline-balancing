@@ -35,3 +35,5 @@ id,name,traverse,elevation,prone_traverse,prone_elevation,deploy_sway_penalty,re
 33,KOSCH,0,0,0,0,0,0,0,0,0,0
 34,P320,0,0,0,0,0,0,0,0,0,0
 35,P226,0,0,0,0,0,0,0,0,0,0
+36,PARAGON,0,0,0,0,0,0,0,0,0,0
+37,TMP,60,30,30,30,0,0.3,0.5,0.7,0,0

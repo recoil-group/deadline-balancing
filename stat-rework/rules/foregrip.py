@@ -68,7 +68,7 @@ HANDSTOPS = {
 }
 ANGLED_GRIPS = {
     "magtap_afg_2_grip", "magtap_mlok_afg_grip", "ecm_gunslinger_kag", "smite_industries_cobra_tactical_foregrip",
-    "si_link_curved_mlok_fg", "alpha_four_tactical_angled_foregrip", "veles_rk4",
+    "si_link_curved_mlok_fg", "b7_tactical_angled_foregrip", "veles_rk4",
 }
 STUBBY_GRIPS = {
     "ecm_gunslinger_mod3_picatinny_shortened_foregrip", "ecm_gunslinger_mod3_picatinny_shortened_foregrip_flipped",

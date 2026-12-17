@@ -17,6 +17,7 @@ The root balancing CSVs are authoritative for the stats and fields they define; 
 - `README.md`: quick overview and local script usage.
 - `knowledge/balancing.md`: balancing goals and design priorities. Read before proposing or reviewing balance changes.
 - `knowledge/stats.md`: balance-facing stat behavior, units, formulas, and interactions. Read when a task changes or compares stats.
+- `knowledge/ammunition.md`: damage-curve formula, head/limb multiplier conventions, real-world-to-stat translation, sourcing standards, and superchange sheet layout. Read before any ammunition or caliber work.
 - `balancing.csv`: primary attachment stats sheet.
 - `testing.csv`: testing/dev import sheet; ignore unless specifically asked to use it.
 - Root CSVs loaded into Studio include `calibers.csv`, `optics.csv`, `lasers.csv`, `flashlights.csv`, `camo.csv`, and `progression.csv`.
@@ -33,6 +34,7 @@ The root balancing CSVs are authoritative for the stats and fields they define; 
 
 ## Balancing Repo Notes
 
+- `.357 Magnum` ammo rows in `balancing.csv` intentionally have `bullet_velocity` set +100 studs/s above their realism-derived values, as a balancing buff, except the subsonic `357mag_hsm_magnuforce_230gr_lfn_subsonic`, which stays at its realism value. Do not "fix" them back toward realism unless the user asks.
 - `name` is the primary key used to match items across CSVs and Studio.
 - `fire_rate`, `bullet_damage`, `muzzle_loudness` are fractional modifiers applied to base weapon or ammo stats. so `0.1` damage means increase damage by 10% of the gun's base damage.
 - The scripts use `utf-8-sig` CSV handling. This standard should apply to all CSVs.

@@ -10,6 +10,9 @@ optional role in `profiles/<family>.csv`, and `profiles.py` computes the two sta
 describe the earlier split (family rules with weight-in-set leans, then a ×2 lean pass) and are
 kept as history; where they say how handling and stability are split, section 15 now decides.
 
+**Since rebalance 2, handling and stability count the same**, and reload parts, handguards, stocks
+and the stockless options take final values from `values/` (section 17).
+
 ## 1. What the three stats own
 
 | Stat | Owns | Physical drivers (better →) |
@@ -55,6 +58,11 @@ reload ≈ 30%, stability priced at ≈ 35%), normalised so that `h = r = E, s =
   physical correction, the CAG tilt, fixing an old oddity, or a deliberate trade-off).
 - A family's default split vector has EV ≈ 1, so the first pass neither inflates nor deflates.
 - Typical builds therefore keep their old total value, and weapon-to-weapon balance survives.
+
+Rebalance 2 compares parts without the EV weights: handling and stability count the same and 1% of
+reload time counts as one point. A part with both stats should have (h + s) / 1.87 close to its old
+ergonomics; a handling-only or reload part should have h + s + % reload saved close to it. EV is
+still what `rounding.py` and the review sheets' `ev` column use.
 
 ## 3. Weight: no double charge to remove
 
@@ -140,8 +148,8 @@ reload_time:          1 + base = (1 + identity offset) / median over reference b
   each reference build comes from its old ergonomics on the place's own reload range (stored in
   `data/tree.json`), so the median reference build reloads exactly as long as today (to the 0.1%
   rounding of the base). There are no reload anchors in points any more.
-- Identity offsets (`weapon_identity.csv`) are small, deliberate and roughly EV-neutral, each
-  with a note. `offset_rt` is a fraction of reload time (bullpups +0.022, which is the −6 reload
+- Identity offsets (`weapon_identity.csv`) are small and deliberate, each with a note. They also
+  lift stock builds to stability 45 or more where the parts do not (section 17). `offset_rt` is a fraction of reload time (bullpups +0.022, which is the −6 reload
   points of before).
 - Range conversion (contract v4): ADS (0.8 → 0.25) uses one range on every weapon. Where a
   weapon's place range differed, its handling anchor is converted so the typical build keeps
@@ -255,6 +263,9 @@ check gains one weapon each while the number of parts pushed to the share limit 
 37. Setting the factors to 1 switches the pass off.
 
 ## 13. Reload is re-statted per kind of part (round 5)
+
+Parts in `values/reload.csv` (section 17) take that file's values; of the reload parts, only the
+Noveske Gen3 lowers still come from this section.
 
 `reload_scope.py`, applied in `rules.restat` and to override values. A part either has a real
 reason to change the reload or holds 0. A part with a reason gets a value sized by how much it
@@ -381,38 +392,38 @@ outside the magazine families) or as cycling fire rate. The profile splits it:
 | `even` | 0.935 V | 0.935 V | the default: pistol grips, handguards, rail panels, receivers, triggers, gas blocks, pump forends, ammunition, adjustable stocks |
 | `handling`, `optic_compact`, `mount`, `barrel` | V | 0 | sights, mounts, compact optics (3× and under), controls, barrel length, muzzle devices, lasers, lights, bayonets |
 | `optic_scope` | V | 0.2 min(V, 0) | magnified optics above 3× and LPVOs: a small stability tax on magnification, never a bonus (round 8) |
-| `stock_precision`, `grip_vertical`, `grip_pod` | 0.5 V | 1.49 V | precision stocks, vertical foregrips, bipod grips |
-| `stock_fixed` | 0.75 V | 1.17 V | fixed rifle stocks |
-| `stock_compact`, `grip_angled` | 1.15 V | 0.66 V | minimal, PDW, wire stocks and braces; angled grips and handstops |
-| `handguard_long` / `handguard_short` | 0.8 V / 1.1 V | 1.11 V / 0.72 V | only the clearly longest and shortest handguard of a set |
-| `cheek_riser` | 0.25 V | 1.81 V | cheek risers |
-| `buttpad` | 0 | 2.13 V | pads, butt plates, length-of-pull spacers |
+| `stock_precision`, `grip_vertical`, `grip_pod` | 0.5 V | 1.37 V | precision stocks, vertical foregrips, bipod grips |
+| `stock_fixed` | 0.75 V | 1.12 V | fixed rifle stocks |
+| `stock_compact`, `grip_angled` | 1.15 V | 0.72 V | minimal, PDW, wire stocks and braces; angled grips and handstops |
+| `handguard_long` / `handguard_short` | 0.8 V / 1.1 V | 1.07 V / 0.77 V | only the clearly longest and shortest handguard of a set |
+| `cheek_riser` | 0.25 V | 1.62 V | cheek risers |
+| `buttpad` | 0 | 1.87 V | pads, butt plates, length-of-pull spacers |
 | `stockless` | handiest stock on its weapons + 2 | what is left of V, between −12 and −4 | the "no stock" options |
 | `magazine` | the magazine rule's handling, never a bonus; 0 at the standard capacity; a drum no handier than the least handy stick (round 8) | 0 | magazines and capacity extensions; shotgun tubes 0.5 per old point |
 | `reload_only`, `zero` | 0 | 0 | magwells, releases, assists, bolt catches, enhanced charging handles; containers and cosmetics |
 
-- Every profile keeps EV, except the handling-only ones: they keep **h = V**, today's ADS effect,
-  rather than the 1.67 V that EV-neutrality would give, since the reload and draw that their old
-  ergonomics also bought were never physical for a sight, a muzzle device or a barrel. Their EV is
-  0.6 V; most are penalties, so they cost a little less EV than before, and builds aim as today.
+- Every split keeps **h + s = 1.87 V** (rebalance 2), except the handling-only ones: they keep
+  **h = V**, today's ADS effect, since the reload and draw that their old ergonomics also bought
+  were never physical for a sight, a muzzle device or a barrel. Builds aim as today.
 - A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock or a
-  bulky vertical grip is slow to bring up, not unsteady), but since round 8 the part still steadies:
-  stability max(2, −V), handling the rest, EV 0.6 V. On a handling-leaning profile it splits evenly.
+  bulky vertical grip is slow to bring up, not unsteady), but the part still steadies: stability
+  max(2, −V), handling the rest, h + s = V as for a handling part. On a handling-leaning profile it
+  splits evenly.
+- Stocks, handguards and the stockless options take `values/handguard_stock.csv` (section 17); for
+  them the profile only labels the part.
 - Stocks lean by type; a stock gets a role on top only where its type cannot express it (a
   precision stock worth E 1, a stock with a negative value).
 
-**Roles** are an EV-neutral swing on top of the profile: **marksman** handling −H, stability
-+1.28 H; **compact** the reverse. **H = 3 on major parts** (stocks, barrels, handguards, receivers,
+**Roles** are a point-for-point swing on top of the profile: **marksman** handling −H, stability
++H; **compact** the reverse. **H = 3 on major parts** (stocks, barrels, handguards, receivers,
 and since round 8 any part on a barrel, stock or handguard profile filed in another family)
-and **1.5 on the rest**, 1.5× for `strong`. At 4/2 a fully kitted marksman G3 sat 26 handling
-below today; at 3/1.5 it sits 24 below with stability 90, which is the steer the role is meant to
-give. A role part's EV is unchanged by the swing; where its old ergonomics only compensated its
-weight (the Mk20 upper), the role now turns that value into stability.
+and **1.5 on the rest**, 1.5× for `strong`. A role part's h + s is unchanged by the swing; where
+its old ergonomics only compensated its weight (the Mk20 upper), the role turns that value into
+stability.
 
-**Stockless** options are the handiest choice on their weapon and clearly unsteady: handling 2
-above the handiest stock that weapon can mount, stability from what is left of V, kept between
-−12 and −4. This fixes the earlier bug where the lean pass's clamp left them less handy than a
-stocked build.
+**Stockless** options are set in `values/handguard_stock.csv` (section 17). `profiles.finalize`
+still holds the earlier rule (handling 2 above the handiest stock, stability between −12 and −4)
+for a stockless part without fixed values; none is left.
 
 **Open questions recorded with their defaults** (SPLIT_PROPOSAL): large scopes keep the small
 stability cost; ammunition splits evenly (`rules/ammo.py`'s zero switch no longer applies, set
@@ -422,7 +433,7 @@ ammunition rows to `zero` instead); handguards are even with the mild long/short
 ## 16. Whole numbers and the sense check (round 8)
 
 **Whole numbers** (`rounding.py`, the last step of the generator). Every part's handling and
-stability are rounded to whole points: of the whole pairs around the part's two values, the one
+stability, except the fixed values of section 17, are rounded to whole points: of the whole pairs around the part's two values, the one
 with the lowest cost wins, where cost is how far the part's value moves (EV) plus 0.5 EV per point
 the furthest-moved stat travels. The value stays close without pushing one stat far from its own
 number, and nothing is always rounded up or down. An even part gets the same integer for both.
@@ -440,9 +451,8 @@ keeps the nearest half-point pair that resolves the conflict. `review/half_point
 remaining half value and the part it is kept apart from; the rule column says the same.
 
 - **Weapon base rows** are whole numbers (`weapons.py`); they compete with nothing.
-- **Part reload_time** comes from the section 13 tables, which are whole percents except the
-  enhanced charging handles: those are rounded to the whole percent, or to the half percent where
-  two handles of one set at least 0.5% apart would round alike. Weapon base factors stay at 0.1%.
+- **Part reload_time** comes from `values/reload.csv`, in steps of 0.5%, or for the Noveske lowers
+  from the section 13 tables. Weapon base factors stay at 0.1%.
 
 **Calibration** (`weapon_identity.csv`, `exclude_refs`): a reference build that turns the gun into
 another class is left out of the median that sets the weapon base, so the base lands on one kind of
@@ -464,3 +474,25 @@ parts would say the number makes sense. The fixes are in `profiles/<family>.csv`
 
 Judgment calls were left as they are and are listed in the balancing report.
 
+## 17. Final values and stock builds (rebalance 2)
+
+`values/*.csv` hold final handling, stability, reload_time and, for stockless parts,
+barrel_deviation, one row per part with its reason. The generator sets them after every rule and
+override, and rounding skips them. Their rules:
+
+- **Reload parts** (`values/reload.csv`): magazines get reload by capacity tier and handling for
+  length and shape; releases, assists, plates, magwells and charging handles mostly reload, with a
+  little handling for bulky or obstructing parts; shotgun tubes keep handling = old E. Total
+  h + s + % reload saved stays near the old ergonomics against the slot's default.
+- **Handguards** (`values/handguard_stock.csv`): the gun's standard handguard splits evenly; for
+  the others 4/5 of the difference from it goes to handling, 1/5 to stability, keeping
+  h + s = 1.87 E. Panels and covers use half points with h + s = 2 E.
+- **Stocks**: handling kept, stability = 1.87 E − h. The R700's default BDL stock takes a
+  precision split (17/47) so the stock rifle starts steady.
+- **Stockless**: handling 2 above the handiest real stock of the main gun, stability −20 (−12 on
+  shotguns), and the old +0.2 to +0.55 barrel deviation removed (`review/other_column_changes.csv`).
+
+**Stock builds** start at stability 45 or more. Where they did not after calibration, the weapon
+row's stability offset in `weapon_identity.csv` rises by 2 to 6, and its handling offset falls by
+about half of that (all of it on battle rifles, none on SMGs). Reference builds rise by the same
+amount.

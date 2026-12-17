@@ -66,3 +66,7 @@ Handling and stability now come from each part's row in `profiles/mag_control.cs
 Magwells, releases and assists are `reload_only`: their value is their reload (section 13). Added in round 7: the P226 two-piece magwell grip has a flared magwell, so it gets −3% reload like the others.
 
 Profiles: reload_only 49, zero 27, magazine 13, even 2. Unidentified counterparts: 0.
+
+## Rebalance 2
+
+Every part listed in `../values/reload.csv` now takes its handling, reload and stability from there (RULES.md section 17); the few left out are plain defaults at zero.

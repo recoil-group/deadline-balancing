@@ -149,3 +149,7 @@ Role parts:
 - `kf_416c_handguard`: compact, HK416C handguard
 - `mcs_rev21_gen2_15inch_r700_mlok_handguard`: marksman, MDT TAC21 Gen2 chassis 15in forend
 - `quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg`: compact, unidentified 4in ultralight free-float M-LOK AR handguard
+
+## Rebalance 2
+
+Every handguard now takes its values from `../values/handguard_stock.csv` (RULES.md section 17); the profiles above only label the parts.

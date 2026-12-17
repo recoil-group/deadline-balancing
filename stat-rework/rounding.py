@@ -1,7 +1,7 @@
 """Round 8: whole numbers by default in handling and stability.
 
-Every part's handling and stability are rounded to whole points as the last step of the
-generator. For each part the candidates are the integers just below and above each stat, and the
+Every part's handling and stability, except parts with values in values/*.csv, are rounded to
+whole points as the last step of the generator. For each part the candidates are the integers just below and above each stat, and the
 pair with the lowest cost wins: how far the part's value (EV, 0.60 h + 0.47 s) moves, plus half a
 point of EV per point the furthest-moved stat travels, so the value is kept without pushing one
 stat far from its own number (a cheek riser at 0.4 / 2.7 becomes 0 / 3, not 1 / 2). A tie goes to

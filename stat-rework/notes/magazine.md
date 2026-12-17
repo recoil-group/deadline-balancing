@@ -97,3 +97,7 @@ Handling and stability now come from each part's row in `profiles/magazine.csv` 
 Magazines keep the magazine rule's handling, never as a bonus: large ones cost a little handling and short ones gain none, so magazines average 1.7 EV below their old ergonomics. Shotgun tube extensions cost 0.5 handling per old point against the standard tube. Stability 0. Reload fix in round 7: the TT-33 has no default magazine, so its 8-round magazine is now the standard and the 16-round stick is +8%.
 
 Profiles: magazine 140, zero 1. Unidentified counterparts: 1.
+
+## Rebalance 2
+
+Every part listed in `../values/reload.csv` now takes its handling, reload and stability from there (RULES.md section 17); the few left out are plain defaults at zero.

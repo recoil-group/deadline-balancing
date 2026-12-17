@@ -15,13 +15,14 @@ category agents, validated only by build simulation. Nothing here has been playt
 | `../balancing.csv` | The full sheet in the new column layout. Every non-split column is byte-identical to the old sheet unless listed in `review/other_column_changes.csv`. |
 | `review/<family>.csv` | One sheet per family. Each item's old ergonomics next to its new three stats, grouped by competing set, with its EV, the team's strength score before and after, the rule that produced it, and its profile, role, real-world counterpart, confidence and one line of why. Start here. |
 | `profiles/<family>.csv` | Round 7's source of truth for handling and stability: each part's profile, role and research (RULES.md section 15). Edit a row here to change how a part splits. |
+| `values/*.csv` | Final values for reload parts, handguards, stocks and stockless options (rebalance 2, RULES.md section 17). They override the profiles and every rule; edit a row here to change one of these parts. |
 | `review/research_flags.csv` | What the round-7 review found outside handling and stability: other-column values that look wrong, reload and cycling questions, misfiled parts. For the team; nothing in it was applied unless the notes say so. |
 | `review/sense_check.csv` | Every round-8 sense-check finding: what the reviewer found, what was proposed and what happened (applied, applied in the lead's version, left as a judgment call, or flagged for the team). |
 | `review/half_points.csv` | Every half point left after the round-8 whole-number rounding, with the part it is kept apart from (RULES.md section 16). |
 | `review/spread.csv` | Per competing set, how far handling and stability spread against how far ergonomics did (`spread.py`). |
 | `review/weapon.csv` | Weapon base rows. |
 | `review/simulation_report.md` | Stock, reference (official setups and presets) and optimised builds for every weapon, plus the validation checks. |
-| `review/other_column_changes.csv` | Every change outside the three new columns, with the reason (the five cycling parts' `fire_rate`, round 6). |
+| `review/other_column_changes.csv` | Every change outside the three new columns, with the reason (the five cycling parts' `fire_rate`, round 6; the stockless parts' `barrel_deviation`, rebalance 2). |
 | `RULES.md` | The rules the rebalance follows: what each stat owns, value accounting, weight, trade-offs, magnitudes, weapon base values, ammunition. |
 | `notes/<family>.md` | Each family's split rules, in a few lines per sub-category, and its open questions; the round-7 section at the end is how the family splits now. |
 | `AGENT_BRIEF_R7.md` | The brief the round-7 reviewers classified every part from. |
@@ -32,16 +33,19 @@ category agents, validated only by build simulation. Nothing here has been playt
 
 ### Reading a value
 
-- **EV** (`0.60·h + 0.40·r + 0.47·s`) is a part's value in old ergonomics points, with `r` the
-  reload points its `reload_time` is worth (1% less time ≈ 2.75 points); it should sit near the old
-  ergonomics. A big gap always has a note.
+- **Total.** Handling and stability count the same, and 1% less reload time counts as one point:
+  (h + s) / 1.87 for a part with both stats, or h + s + % reload saved for a handling-only or
+  reload part, should sit near the old ergonomics. The review sheets' **EV** column
+  (`0.60·h + 0.40·r + 0.47·s`, `r` in old reload points) is the earlier measure, still used by rounding.
 - **reload_time** is a fraction of the weapon's base reload time; lower is better. `-0.03` is 3%
   less time, which the review sheets also show as `reload_pct`. Part values are the earlier reload
-  points converted (`RULES.md` section 2), so the default magazine of every set is 0. Reload is
+  points converted (`RULES.md` section 2), so the default magazine of every set is 0. Reload parts
+  now take `values/reload.csv` (only the Noveske lowers still use the tables). Reload is
   re-statted per kind of part (`reload_scope.py`, `RULES.md` section 13): magazines by capacity,
   magazine controls and reload hardware by kind; every other part holds 0, and the reload share it
   had was moved into its handling and stability.
-- **Handling and stability** come from the part's profile (round 7): even by default, a family
+- **Handling and stability** come from `values/` for reload parts, handguards, stocks and stockless
+  options, and otherwise from the part's profile (round 7), with h + s = 1.87 per old point: even by default, a family
   lean only where every member shares a reason (stocks by type, foregrips by shape, optics and
   other front-end parts handling only), and marksman or compact roles on the parts built for one
   kind of gun. Nothing leans by weight.
@@ -49,7 +53,8 @@ category agents, validated only by build simulation. Nothing here has been playt
   reload), not just the size.
 - Weapon rows hold the platform: a typical build of each weapon lands at its old ergonomics for
   handling and at 50 stability (today's feel), before identity offsets. The ADS range is universal,
-  so the launchers and turret carry converted handling anchors that keep today's ADS time. The
+  so the launchers and turret carry converted handling anchors that keep today's ADS time. Where a
+  stock build would start below stability 45, the weapon's identity offset raises its stability. The
   weapon row's `reload_time` is the base factor on the native reload animation, calibrated so the
   typical build reloads exactly as long as today; `weapon_bases.csv` shows the working.
 
@@ -86,13 +91,14 @@ Pipeline:
 5. `lean.py` (the ×2 lean pass of earlier rounds) is switched off. `overrides/lead.csv` is empty;
    the round-6 overrides only compensated the weight leans and were removed.
 6. `rounding.py` rounds every part's handling and stability to whole numbers, keeping a half point
-   only where it keeps an order or a distinction inside a set (round 8).
+   only where it keeps an order or a distinction inside a set (round 8). Parts in `values/*.csv`
+   take those values instead and are not rounded.
 7. `weapon_identity.csv` holds each weapon's anchor, identity offsets and the reference builds left
    out of calibration (`exclude_refs`); `--calibrate` turns them
    into `weapon_bases.csv`, which is what the weapon rows get.
 
-To retune handling and stability: change a part's row in `profiles/` (or a profile's coefficients,
-the role swing or the stockless margin in `profiles.py`), run `--write`, and check `simulate.py`
+To retune handling and stability: change a part's row in `values/` if it has one, else in `profiles/`
+(or a profile's coefficients or the role swing in `profiles.py`), run `--write`, and check `simulate.py`
 and `spread.py`. If parts change a lot, run `--calibrate` and `--write` again so weapon bases follow.
 
 ### Studio data

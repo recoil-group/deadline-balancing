@@ -22,6 +22,11 @@ axtell_defense_m4_carbine_lower_receiver_ar9,even,,,,,,Daniel Defense M4 lower r
 axtell_defense_m4a1_upper_receiver,even,,,,,,Daniel Defense M4A1 upper,high,Standard carbine upper; even.,
 axtell_defense_mk12_upper_receiver,even,marksman,,,,,Daniel Defense MK12 SPR upper,high,MK12 is the 18in SPR marksman upper; already carries velocity and deviation gains.,other: h/v recoil +1/+2 (worse) is odd for a free-floated SPR upper
 axtell_defense_mk18_upper_receiver,even,compact,,,,,Daniel Defense MK18 upper receiver group,high,MK18 is the 10.3in CQB upper; already carries short-barrel deviation and velocity loss.,
+bd_mp9_foregrip_lower_receiver,grip_vertical,,,,,,B&T MP9 lower with integral folding foregrip,low,Lower whose value is its integral vertical foregrip; grip shape as for railscales_rsb_vg,
+bd_mp9_oem_upper_receiver,even,,,,,,B&T MP9 upper receiver,high,Generation upper variant with no value; even,
+bd_mp9_side_rail_cut_upper_receiver,even,,,,,,B&T MP9 upper with side rail cuts,high,Upper variant that hosts side rails; no value,
+bd_mp9n_foregrip_lower_receiver,grip_vertical,,,,,,B&T MP9-N lower with integral foregrip,low,Lower whose value is its integral vertical foregrip; penalty goes to handling as for bulky grips,
+bd_mp9n_lower_receiver,even,,,,,,B&T MP9-N lower without foregrip,medium,Grip-less lower variant; receiver default even,
 cartesia_productions_scar_h_x17_trigger_module_lower_receiver,even,,,,,,"unidentified (aftermarket SCAR 17 billet trigger module, Handl Defense / Imperial Arms style)",low,"Aftermarket SCAR-H lower that keeps SCAR mags; general upgrade, no role reason; even",
 cmmg_mk9_dust_cover,zero,,,,,,CMMG Mk9 ejection port dust cover,high,Ejection port cover is cosmetic; no effect on either stat.,special: old +1 E has no basis; no set/weapons listed
 cmmg_mk9_lower_receiver,even,,,,,,CMMG MK9 dedicated 9mm lower,high,"Dedicated 9mm AR lower, set default; even",
@@ -147,6 +152,9 @@ lowenherz_aug_a1_stg77_1_5x_scoped_receiver,even,,,,,,Steyr AUG A1 / StG 77 rece
 lowenherz_aug_a3_m1_receiver,even,,,,,,Steyr AUG A3 M1 receiver,high,"AUG A3 M1 receiver with rails, set default; even",
 lowenherz_aug_a3_sa_receiver,even,,,,,,Steyr AUG A3 SA receiver,high,Standard AUG A3 receiver; even,
 lowenherz_stg77_receiver,even,,,,,,Steyr StG 77 receiver,high,Austrian service AUG receiver; even,
+lowenherz_tmp_foregrip_lower_receiver,grip_vertical,,,,,,Steyr TMP lower with integral foregrip,low,Lower whose value is its integral vertical foregrip; penalty goes to handling as for bulky grips,
+lowenherz_tmp_lower_receiver,even,,,,,,Steyr TMP lower without foregrip,medium,Default grip-less lower; receiver default even,
+lowenherz_tmp_oem_upper_receiver,even,,,,,,Steyr TMP upper receiver,high,Default upper; no value,
 m4a1_std_dust_cover,zero,,,,,,Colt M4 ejection port cover,high,"Standard dust cover; no stat reason. Round 8: the slot is optional, so a stock dust cover beat an empty port by +1/+1.","special: only choice with V=1, effectively base; could be zeroed into the weapon base"
 mcs_lss_gen2_carbine_chassis,even,,,,,,MDT LSS-XL Gen2 Carbine-interface chassis,high,Lightweight hunting/precision chassis taking separate AR buffer-tube stock; stock carries the trade; even,misfiled: sits in stock slot but stock is a separate child (castle nut); keep even
 mcs_rev21_gen2_r700_lower_receiver,even,,,,,,MDT TAC21 Gen2 chassis lower section (likely),low,Chassis lower in stock slot; real stock attaches separately via the upper adapter; even,misfiled: competes as a stock/chassis in the R700 stock slot but has no integral stock so keep even not stock-typed

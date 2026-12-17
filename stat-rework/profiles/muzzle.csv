@@ -19,6 +19,9 @@ alr_rifleworks_sr47_single_port_muzzle_brake,handling,,,,,,unidentified AK singl
 annihilator_556,handling,,,,,,Yankee Hill Machine Annihilator flash hider,medium,YHM flash hider/can mount; handling only,
 ardian_kosch_catalyst_micro_compensator,handling,,,,,,unidentified pistol micro compensator,low,"Pistol micro comp; muzzle default, V 0",special: only choice in its mount slot
 axom_a2_9x19_flashhider,handling,,,,,,A2-style 9mm flash hider (generic),medium,A2 birdcage; muzzle default,
+bd_mp9_rbs_9x19_suppressor,handling,,,,,,B&T MP9 suppressor,high,Suppressor; muzzle default,
+bd_mp9_rbs_compact_9x19_suppressor,handling,,,,,,B&T MP9 compact suppressor,high,Suppressor; muzzle default,
+bd_mp9_suppressor_mount,handling,,,,,,B&T MP9 suppressor mount,medium,Muzzle mount; muzzle default (V 0),
 bd_umk45_45acp_flanged_suppressor,handling,,,,,,B&T UMP45 suppressor (flanged),high,Suppressor; length and mass at the muzzle cost handling,special: only choice in its slot
 centrefire_socom556_rc2_suppressor,handling,,,,,,SureFire SOCOM556-RC2,high,Fast-attach 5.56 suppressor; muzzle default,
 centrefire_socom556_sfmb_muzzle_brake,handling,,,,,,SureFire SFMB muzzle brake (SOCOM556 mount),high,SureFire can-mount brake; handling only,
@@ -65,6 +68,7 @@ krn_10mm_kosch_thread_protector,handling,,,,,,KRISS Vector 10mm thread protector
 lantac_dgn762b_asr_muzzle_brake,handling,,,,,,Lantac Dragon DGN762B ASR brake,high,ASR-mount muzzle brake; muzzle default,special: hosts the ASR mount slot
 lantac_dgnak47b_7.62x39_muzzle_brake,handling,,,,,,LANTAC Dragon AK47 brake,high,Aggressive AK brake; handling only,
 lowenherz_breezer_ums_5.56x45_aug_suppressor,handling,,,,,,unidentified AUG 5.56 suppressor,low,AUG-specific suppressor; muzzle default,special: only choice on AUG muzzle mount
+lowenherz_tmp_oem_9x19_suppressor,handling,,,,,,Steyr TMP suppressor,high,Suppressor; muzzle default,
 mp5_nowa_style_muzzle_brake,handling,,,,,,Nowa-style MP5 3-lug brake,medium,Duplicate of the _th variant; muzzle default,"special: no slot/set, likely orphan duplicate of mp5_nowa_style_muzzle_brake_th"
 mp5_nowa_style_muzzle_brake_th,handling,,,,,,Nowa-style MP5 3-lug brake,medium,3-lug SMG brake; muzzle default,
 noxtec_5.56x45_qd_flash_hider,handling,,,,,,unidentified QD suppressor-mount flash hider,low,QD flash hider hosting a can; handling only,

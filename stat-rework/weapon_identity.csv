@@ -11,6 +11,7 @@ KOSCH,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contrac
 Glock20,0,0,0,,,60,-0.123,50,,"not in the Studio place: copied from its old ergonomics (60) for handling, reload_time -0.123 (the base factor giving the 1.14x playback of 60 reload points, with no parts), stability 50 like every other weapon's typical build"
 P320,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)"
 P226,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)"
+PARAGON,0,0,0,,,50,-0.091,50,,"not in the tree dump: copied from its old ergonomics (50) for handling, reload_time -0.091 (the base factor giving the 1.10x playback of 50 reload points, with no parts), stability 50; not calibrated"
 KF416,0,0,0,,,,,,,no identity offset: typical build keeps today's feel
 AUG_A3,1,0.022,4,,,,,,,bullpup: magazine sits behind the grip and is slower to index (+2.2% reload time); mass at the shoulder steadies the hold (+4 stability); compact (+1 handling)
 AK12,0,0,0,,,,,,rpk16;kazarov_group_rpk16,no identity offset: typical build keeps today's feel
@@ -34,6 +35,7 @@ SCALAR,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contra
 MK9,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)"
 UMP,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)"
 AK_9,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)"
+TMP,0,0,0,,,45,-0.074,50,,"not in the tree dump: copied from its old ergonomics (45) for handling, reload_time -0.074 (the base factor giving the 1.08x playback of 45 reload points, with no parts), stability 50; not calibrated"
 Turret,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel; range conversion (contract v4), not an identity offset: the place ADS range mapped over stat 10-90, so the handling anchor is converted to keep today's ADS time on the universal 0.8-0.25 range"
 PlacingTool,0,0,0,,,,,,,
 RPG7,0,0,0,,,,,,,"no identity offset: typical build keeps today's feel; range conversion (contract v4), not an identity offset: the place ADS range was 0.9-0.6, so the handling anchor is converted to keep today's ADS time on the universal 0.8-0.25 range"

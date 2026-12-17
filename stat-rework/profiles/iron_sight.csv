@@ -18,6 +18,7 @@ axtell_defense_fixed_sight_front_post,handling,,,,,,Daniel Defense fixed front p
 axtell_defense_fixed_sight_rear_aperture,handling,,,,,,Daniel Defense fixed rear aperture,high,fixed rear aperture; handling,special: only choice
 axtell_defense_rock_lock_a1.5_fixed_rear_sight,zero,,,,,,Daniel Defense Rock & Lock A1.5 fixed rear,high,rail clamp for fixed aperture child; value on child,
 axtell_defense_rock_lock_rail_mounted_fixed_front_sight,zero,,,,,,Daniel Defense Rock & Lock fixed front sight,high,rail clamp for fixed post child; value on child post,
+bd_mp9_oem_rear_sight,handling,,,,,,B&T MP9 rear sight,high,Factory rear sight; handling,
 cosmotac_vism_carry_handle_front_sight,handling,,,,,,NcStar VISM carry handle sight,medium,carry handle sight; handling,
 cosmotac_vism_carry_handle_front_sight_folded,handling,,,,,,NcStar VISM carry handle sight (folded),medium,folded sight; handling,
 cosmotac_vism_gen2_carry_handle,handling,,,,,,NcStar VISM carry handle,medium,"detachable carry handle with irons and top rail; sight clutter, handling",
@@ -91,6 +92,8 @@ launchtron_psrl_front_ironsight,handling,,,,,,Airtronic USA PSRL front sight,hig
 launchtron_psrl_front_ironsight_folded,handling,,,,,,"Airtronic USA PSRL front sight, folded",high,Stowed launcher front sight; handling,
 launchtron_psrl_rear_ironsight,handling,,,,,,Airtronic USA PSRL rear sight,high,Launcher folding rear sight; handling,
 launchtron_psrl_rear_ironsight_folded,handling,,,,,,"Airtronic USA PSRL rear sight, folded",high,Stowed launcher rear sight; handling,
+lowenherz_tmp_mp9_oem_front_sight,handling,,,,,,Steyr TMP / B&T MP9 front sight,high,Factory front sight; handling,
+lowenherz_tmp_oem_rear_sight,handling,,,,,,Steyr TMP rear sight,high,Factory rear sight; handling,
 magtap_mbus_gen2_base,zero,,,,,,Magpul MBUS Gen2 base,high,sight base/rail clamp; value sits on child sight; no effect itself,
 magtap_mbus_gen2_front_top,handling,,,,,,Magpul MBUS Gen2 front,high,"Polymer flip-up BUIS; sight picture only, handling",
 magtap_mbus_gen2_front_top_folded,handling,,,,,,"Magpul MBUS Gen2 front, folded",high,Stowed flip-up BUIS; handling,

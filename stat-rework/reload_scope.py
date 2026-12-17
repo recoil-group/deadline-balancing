@@ -76,6 +76,8 @@ EXT_BASE = {
     "nexa_tactical_p226_4r_mag_extension": 15,
     "9x19_kriss_magex2_vector": 17,
     "custom_hart_smg_9x19_50r_extension": 32,
+    "custom_paragon_50ae_1r_extension": 7,
+    "custom_paragon_357_44mag_2r_extension": 8,
 }
 # magazines whose set has no default (or no set at all): the standard they are judged against
 REF_CAP = {
@@ -83,6 +85,9 @@ REF_CAP = {
     "banan_magazine": 30, "glock20_10mm_15r": 15, "hart_32rd": 32, "pf940_gen5_9x19_17r_magazine": 17,
     "custom_hart_smg_9x19_50r_mag": 32, "evermag_hart_ar9_10r_mag": 32, "evermag_hart_ar9_20r_mag": 32,
     "tt33_std_8rnd": 8, "tt33_extended_16r_mag": 8,  # the TT-33 magazine set has no default
+    # not in the tree dump
+    "bd_mp9_9x19_15r_mag": 30, "bd_mp9_9x19_20r_mag": 30, "bd_mp9_9x19_25r_mag": 30, "bd_mp9_9x19_30r_mag": 30,
+    "iwrm_vulcan_paragon_357mag_9r_mag": 9, "iwrm_vulcan_paragon_44mag_8r_mag": 8, "iwrm_vulcan_paragon_50ae_7r_mag": 7,
 }
 
 LARGE_FUNNEL = -0.05

@@ -5,6 +5,7 @@ aug_a3_std_foregrip,grip_vertical,,,,,,Steyr AUG A3 folding vertical foregrip (d
 aug_a3_std_foregrip_folded,handling,,,,,,Steyr AUG A3 folding vertical foregrip (folded),high,Folded grip gives a bare handguard hold: handier and less steady Round 8: a folded grip steadies nothing; on grip_angled it was steadier than the deployed grip.,special: shares child aug_grip_wrap with deployed state
 axtell_defense_rubber_overmolding_vertical_foregrip,grip_vertical,,,,,,Daniel Defense-style rubber overmolded vertical foregrip (Picatinny),medium,Vertical grip; stability lean,
 b7_tactical_angled_foregrip,grip_angled,,,,,,angled foregrip (unidentified),none,Angled foregrip; family default,
+bd_mp9n_detachable_foregrip,grip_vertical,,,,,,B&T MP9-N detachable vertical foregrip,high,Bolt-on vertical grip under the MP9-N; foregrip family default,
 dd_enhanced_mvg,grip_vertical,,,,,,Daniel Defense M-LOK Vertical Foregrip,medium,Full vertical grip; stability lean,
 ecm_gunslinger_kag,grip_angled,,,,,,BCM Gunfighter KAG (Kinesthetic Angled Grip) M-LOK,high,Angled grip for a natural extended-arm hold; handling lean,
 ecm_gunslinger_mod3_mlok_foregrip,grip_vertical,,,,,,BCM Gunfighter Vertical Grip Mod 3 M-LOK,high,Full vertical grip; stability lean,

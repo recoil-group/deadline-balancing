@@ -60,6 +60,21 @@ ips_5.56x45_4inch_barrel_extension,handling,,,,,,generic 4in 5.56 barrel extensi
 ips_7.62x51_1inch_barrel_extension,handling,,,,,,generic 1in 7.62 barrel extension,low,Barrel extension; length at the muzzle costs handling only.,misfiled: muzzle device (barrel extension) filed under barrel
 ips_7.62x51_2inch_barrel_extension,handling,,,,,,generic 2in 7.62 barrel extension,low,Barrel extension; length at the muzzle costs handling only.,misfiled: muzzle device (barrel extension) filed under barrel
 ips_7.62x51_4inch_barrel_extension,handling,,,,,,generic 4in 7.62 barrel extension,low,Barrel extension; length at the muzzle costs handling only.,misfiled: muzzle device (barrel extension) filed under barrel
+iwrm_vulcan_paragon_L5_357mag_barrel,barrel,,,,,,Desert Eagle L5 .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_L5_44mag_barrel,barrel,,,,,,Desert Eagle L5 .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_L5_50ae_barrel,barrel,,,,,,Desert Eagle L5 .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_L6_357mag_barrel,barrel,,,,,,Desert Eagle L6 .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_L6_44mag_barrel,barrel,,,,,,Desert Eagle L6 .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_L6_50ae_barrel,barrel,,,,,,Desert Eagle L6 .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,barrel,,,,,,Desert Eagle Mk XIX 10in .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,barrel,,,,,,Desert Eagle Mk XIX 10in .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk19_357mag_barrel,barrel,,,,,,Desert Eagle Mk XIX 6in .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk19_44mag_barrel,barrel,,,,,,Desert Eagle Mk XIX 6in .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk19_50ae_barrel,barrel,,,,,,Desert Eagle Mk XIX 6in .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,barrel,,,,,,Desert Eagle Mk XIX 6in .50 AE threaded barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk1_357mag_barrel,barrel,,,,,,Desert Eagle Mk I 6in .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk1_44mag_barrel,barrel,,,,,,Desert Eagle Mk I 6in .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_mk7_50ae_barrel,barrel,,,,,,Desert Eagle Mk VII 6in .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
 izhevsk_pm_9x18_94mm_barrel,barrel,,,,,,Makarov PM factory barrel,high,"Stock PM barrel; default, zero value.",
 kalis_scalar_140mm_10mm_threaded_barrel,barrel,,,,,,KRISS Vector 5.5in threaded 10mm barrel,high,Standard SMG barrel; length rule baseline.,
 kalis_scalar_140mm_40sv_threaded_barrel,barrel,,,,,,KRISS Vector 5.5in threaded .40S&W barrel,high,Standard SMG barrel; length rule baseline.,
@@ -102,6 +117,8 @@ krn_10mm_117mm_kosch_match_barrel,barrel,,,,,,KKM Precision Glock 10mm match bar
 krn_10mm_132mm_kosch_match_threaded_barrel,barrel,,,,,,KKM Precision Glock 10mm threaded match barrel,medium,Extended threaded 10mm barrel; length and muzzle device host cost handling.,
 launchtron_psrl_2_tube,zero,,,,,,AirTronic USA PSRL-2 (RPG-7 clone) tube,high,Launcher tube container with no ergonomics value; value sits on children.,special: only-choice container; old ergonomics is empty
 lowenherz_aug_hbar_620mm_heavy_barrel,barrel,marksman,,,,,Steyr AUG HBAR 24.4in heavy barrel,high,LSW/marksman heavy barrel with bipod; built for set-up shooting.,special: hosts aug_hbar_bipod child slot
+lowenherz_spp_sdf_432mm_9x19_barrel,barrel,,,,,,Steyr SPP 17in carbine barrel,medium,Long carbine barrel; length costs handling (barrel profile),
+lowenherz_tmp_mp9_130mm_9x19_barrel,barrel,,,,,,Steyr TMP / B&T MP9 5.1in barrel,high,Standard barrel; zero baseline,
 mosin_514mm_barrel,barrel,,,,,,Mosin M38/M44 carbine barrel,high,Carbine-length Mosin barrel; length pays handling.,
 mosin_730mm_barrel,barrel,,,,,,Mosin 91/30 barrel,high,Standard 91/30 barrel; default.,
 mosin_bramit_7.62x54r_suppressor,handling,,,,,,Bramit (BraMit) Mosin suppressor,high,"Muzzle suppressor; length and mass at the muzzle cost handling, family default.","special: only choice in its slot; other: round-6 note classed it as flash_hider, should use suppressor treatment"

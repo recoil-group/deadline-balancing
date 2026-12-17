@@ -268,6 +268,7 @@ other,iron_sight,vism_pro_rear_600m,"NcSTAR VISM Pro flip-up rear, 600m aperture
 other,mag_control,cosmotac_blastar_vkarmw_magwell,VISM Blast AR magwell funnel,"(round 8) Recoil -1/-1 on a plain clamp-on funnel, while the Rhino R-23 (a real magwell grip) has none, FANG magwells also carry -1 to -2 recoil. Check intent."
 other,mag_control,mp133_+2r_mag_ex,Baikal MP-133 +2 magazine tube extension,magazine_capacity is blank for tube extensions
 other,mag_control,mp133_+4r_mag_ex,Baikal MP-133 +4 magazine tube extension,magazine_capacity is blank for tube extensions
+other,mag_control,proclip_paragon_mag_bottom_plate,Desert Eagle floorplate with carry clip,deagle-stats (unmerged) proposes -1 -> +0.5
 other,magazine,5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,Lancer L5AWM 30rd opaque,"(round 8) Weight 0.28 dw equals the PMAG 20R, a real L5AWM 30R weighs about the same as a PMAG 30 (0.41). Translucent twin too."
 other,magazine,5.56x45_kf_416_gen_3_magazine,HK416 Gen 3 steel 30rd magazine,"(round 8) HK steel 30R weighs 0.41 dw, the same as the polymer PMAG 30, a steel HK mag is clearly heavier in reality."
 other,magazine,7.62x39_rkm_korean_ak_10r_mag,Korean (RKM) AK 7.62x39 10R,pretty name reads ProClip AK-47 Polymer 40R but the item is the Korean RKM 10R (capacity 10)

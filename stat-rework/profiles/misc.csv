@@ -8,6 +8,8 @@ acog_rs,handling,,,,,,Trijicon ACOG backup rear sight,medium,Backup iron sight o
 adron_kobra_ekp_8_sunshade,zero,,,,,,Kobra EKP-8 sunshade,high,Sight hood on a red dot; affects only the sight picture Round 8: a sunshade does nothing for handling; +1 on an optional part was a free bonus on 30 weapons.,misfiled: optic accessory
 akm_rear_sight_6p1_sb2_1,handling,,,,,,AKM rear sight leaf 6P1 Sb.2-1,high,Iron sight; handling,misfiled: iron sight;special: not in any set and reaches no weapon; currently unused
 azimuth_t2_cordura_fabric_wrap,zero,,,,,,Aimpoint Micro T-2/H-2 Cordura cover,high,Cosmetic fabric wrap for a red dot; no effect,misfiled: optic cosmetic
+bd_mp9_oem_barrel_guide,zero,,,,,,B&T MP9 barrel guide,medium,Structural part with no value; holds the muzzle slot,
+bd_mp9_tri_collar_barrel_guide,zero,,,,,,B&T MP9 tri-lug barrel collar,medium,Structural part with no value; hosts the suppressor mount,
 compact_length_gas_system,zero,,,,,,HK416 gas system (compact),high,Hidden internal set by the barrel; only choice with no effect,
 deltapoint_attachment,zero,,,,,,Leupold DeltaPoint Pro rear cap / cover,medium,Default cosmetic cap on the optic's rear attachment slot; no value,misfiled: optic accessory cover
 fit_deluxe_truegrip_palm_shelf,even,marksman,,,,,Ergo Grip Deluxe SureGrip palm shelf,medium,Palm shelf for a target hold on a pistol grip; built for set-up precision shooting,misfiled: pistol grip accessory
@@ -39,9 +41,12 @@ kazarov_ak_cleaning_rod,zero,,,,,,Kalashnikov AK-74 cleaning rod,high,Cleaning r
 kazarov_ak_short_cleaning_rod,zero,,,,,,Kalashnikov AK-105 short cleaning rod,high,Cleaning rod under the barrel; no handling or stability effect,misfiled: barrel accessory/cosmetic; other: v_recoil -1 and deviation +0.01 on a cleaning rod look unjustified
 kosch_default_slide_cover_plate,mount,,,,,,Glock MOS slide cover plate,high,Optic-cut cover plate in the sight mounting system; mount family,misfiled: optic mount plate; special: V 0
 launchtron_psrl_2_tube_shoulder_padding,zero,,,,,,AirTronic USA PSRL-1/2 launch tube shoulder pad,medium,"Fixed shoulder rest on launcher tube; no old value, only choice","misfiled: buttpad on a launcher;special: only choice, no value"
+lowenherz_tmp_oem_barrel_guide,zero,,,,,,Steyr TMP barrel guide,medium,Structural part with no value; holds the muzzle slot,
+lowenherz_tmp_oem_top_rail_adapter,mount,,,,,,Steyr TMP top Picatinny rail,medium,"Optic rail; mount, handling only (as hk_ump_top_rail)",
 maxwell_grip,zero,,,,,,generic (Maxwell cat meme figurine),high,Pure cosmetic joke cat on a rail; no handling or stability effect,misfiled: cosmetic rail charm not a misc stat part; other: weight 4 dw (4.7 kg) and price 10000 look deliberate joke values - confirm the weight penalty is intended
 mcs_lss_nv_hood,mount,,,,,,MDT LSS chassis night vision hood (forward top rail),medium,"Chassis forend cover extending top Picatinny forward for clip-on NV; a rail mount, handling only","misfiled: mount (rail bridge), not handguard"
 mcs_lss_xl_nv_hood_oversize,mount,,,,,,MDT LSS-XL Gen2 night vision hood oversized,medium,"Larger NV hood with M-LOK and Picatinny; rail mount bulk, handling only","misfiled: mount (rail bridge), not handguard;other: same old E as the small hood despite more weight and an extra M-LOK slot, maybe -2.5"
+merv_arms_tmp_top_rail_adapter,mount,,,,,,TMP top Picatinny rail adapter,medium,"Optic rail; mount, handling only (as hk_ump_top_rail)",
 mk10_bottom_adapter_large,mount,,,,,,generic M-LOK Picatinny rail section (long),medium,"Longer rail section to host accessories; mount bulk, handling only","misfiled: mount (rail section);other: same E as small at 2.5x weight; +2 h/v recoil on bottom only, check intent"
 mk10_bottom_adapter_small,mount,,,,,,generic M-LOK Picatinny rail section (short),medium,"Short rail section to host accessories; mount bulk, handling only","misfiled: mount (rail section);other: bottom adapters carry +2 h/v recoil while side/top do not; check intent; other: (round 8) Both MK10 bottom adapters (small and large) carry +2 h/v recoil while identical side and top adapters carry none, check intent."
 mk10_side_adapter_large,mount,,,,,,generic M-LOK Picatinny rail section (long),medium,"Long side rail section; mount bulk, handling only",misfiled: mount (rail section)

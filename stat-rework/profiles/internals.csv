@@ -37,6 +37,11 @@ aug_a3_std_gasblock,zero,,,,,,Steyr AUG A3 gas block,high,Only-choice container 
 aug_a3_std_trigger,even,,,,,,Steyr AUG A3 trigger,high,Factory trigger; family default even,
 axtell_defense_mk12_low_profile_gasblock,even,,,,,,PRI MK12 low-profile gas block,low,Gas block family even; zero value,
 b3nd3rze3_mechanical_advantage_aug_a3_trigger,even,,,,,,B3ND3RZE3 Mechanical Advantage AUG trigger (3D printed),medium,Leverage trigger that lightens the AUG pull; nicer at both,
+bd_mp9_oem_9x19_bolt,zero,,,,,,B&T MP9 bolt,high,Hidden internal with no value,
+bd_mp9_oem_trigger,even,,,,,,B&T MP9 trigger,medium,Trigger default even,
+bd_mp9_oem_trigger_safety,zero,,,,,,B&T MP9 trigger safety,high,Small control with no value,
+bd_mp9n_oem_bolt_release,reload_only,,,,0.5,,B&T MP9-N bolt release,medium,Bolt release; reload part with half its old ergonomics as handling (E0.5 keeps 0.5),
+bd_mp9n_oem_fire_selector,handling,,,,,,B&T MP9-N selector,medium,Fire selector you operate; handling (as the Vector selectors),
 cerberus_arms_aug_raptor_charging_handle,reload_only,,,,1,,Manticore Arms Raptor charging handle for Steyr AUG,high,Horizontal extended AUG charging handle; value is faster charging on reloads,
 cjam_ak_gbc13_gasblock,even,,,,,,JMAC Customs GBC-13 gas block combo,high,"Copy of East German 74NK front sight gas block combo; no stat reason to lean, even.",
 combat_arms_rack_charging_handle,reload_only,,,,2.25,,unidentified enhanced AR-15 charging handle,low,Enhanced charging handle; value is its reload,
@@ -163,6 +168,12 @@ launchtron_psrl_2_trigger,zero,,,,,,AirTronic PSRL-1 trigger,medium,Only-choice 
 lockwood_impact_700_safety,handling,,,,,,Timney Impact 700 safety,high,Safety lever you operate; control default is handling.,special: only choice on Remington700
 lockwood_impact_700_trigger,even,,,,,,Timney Impact 700 trigger,high,Drop-in precision trigger; trigger default even; only choice so a marksman role would steer nothing.,special: only choice on Remington700; marksman role would only shift base values
 lockwood_trigger,even,,,,,,unidentified AR-15 drop-in trigger,low,Drop-in trigger changes the shot break; neither stat,
+lowenherz_tmp_mp9_oem_bolt_release,reload_only,,,,,,Steyr TMP / B&T MP9 bolt release,high,Standard bolt release; reload part with no value,
+lowenherz_tmp_mp9_oem_charging_handle,zero,,,,,,Steyr TMP / B&T MP9 charging handle,high,Standard control with no value,
+lowenherz_tmp_mp9_oem_fire_selector,handling,,,,,,Steyr TMP / B&T MP9 selector,high,Fire selector you operate; handling (as the Vector selectors),
+lowenherz_tmp_mp9_oem_recoil_spring,zero,,,,,,Steyr TMP / B&T MP9 recoil spring,high,Hidden internal with no value,
+lowenherz_tmp_oem_9x19_bolt,zero,,,,,,Steyr TMP bolt,high,Hidden internal with no value,
+lowenherz_tmp_oem_trigger,even,,,,,,Steyr TMP trigger,high,Trigger default even (V 0),
 m4a1_556_bolt,even,,,,,,Colt M4 standard BCG,high,"Carrier family even; set default, zero value",
 m4a1_std_bolt_catch,reload_only,,,,,,Colt M4 standard bolt catch,high,Bolt catch; value is reload; zero today,
 m4a1_std_fire_selector,handling,,,,,,Colt M4 standard selector,high,Selector is an operated control; handling; zero today,
@@ -191,8 +202,10 @@ roosevelt_model_700_firing_pin,zero,,,,,,Remington 700 firing pin,high,"Hidden o
 roosevelt_walker_model_700_safety,zero,,,,,,Remington 700 Walker safety,high,Factory safety with no value; nothing to split.,special: only choice on Remington700
 roosevelt_walker_model_700_trigger,zero,,,,,,Remington 700 Walker trigger,high,Factory trigger with no value.,special: only choice on Remington700
 rsa_sg58_7.62x51_bolt,zero,,,,,,DSA SA58 bolt,high,Hidden carrier/bolt with no value; hosts gas piston.,special: container hosting sa58_gas_piston
+rsa_sg58_enhanced_extended_trigger_guard,even,,,,,,DSA SA58 extended trigger guard,medium,Enlarged glove-friendly guard; simply nicer at both (as kf_416a5_trigger_guard),
 rsa_sg58_pistol_gas_piston,even,compact,,,,,DSA SA58 pistol-length gas system,medium,Gas system made for short-barrel SA58 pistols and carbines; a CQB-length build part.,special: only makes sense with a short SA58 barrel; consider tying to barrel choice
 rsa_sg58_rifle_gas_piston,even,,,,,,DSA SA58 rifle-length gas system,high,Default rifle-length gas system; no value.,
+rsa_sg58_std_trigger_guard,even,,,,,,DSA SA58 trigger guard,high,Standard trigger guard; family default even,
 sanxian_qbz95_bolt,zero,,,,,,Norinco QBZ-95 bolt carrier,high,Hidden carrier with no value.,
 sanxian_qbz95_fire_selector,zero,,,,,,Norinco QBZ-95 selector,high,Factory selector with no value.,
 sanxian_qbz95_gasblock,zero,,,,,,Norinco QBZ-95 gas block,high,Gas block with no value; hosts front sight post.,special: container hosting front iron sight post

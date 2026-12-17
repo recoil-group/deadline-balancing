@@ -32,6 +32,9 @@ aug_a3sf_top_rail_1,zero,,,,,,generic AUG A3 SF scope-rail segment,medium,No sta
 axtell_defense_3inch_picatinny_rail_panel,even,,,,,,BCM-style picatinny rail panel,low,"Picatinny rail panel; grip texture, even by family default.",
 axtell_defense_5inch_picatinny_rail_panel,even,,,,,,BCM-style picatinny rail panel,low,"Picatinny rail panel; grip texture, even by family default.",
 axtell_defense_7inch_picatinny_rail_panel,even,,,,,,BCM-style picatinny rail panel,low,"Picatinny rail panel; grip texture, even by family default.",
+bd_mp9_left_lateral_accessory_rail,zero,,,,,,B&T MP9 side rail,medium,Rail section with zero ergonomics; no effect,
+bd_mp9_right_lateral_accessory_rail,zero,,,,,,B&T MP9 side rail,medium,Rail section with zero ergonomics; no effect,
+bd_mp9n_bottom_accessory_rail,handling,,,,,,B&T MP9-N bottom rail,medium,Bolt-on rail whose small penalty is bulk under the gun; handling only (as hk_ump_bottom_handguard_rail),
 bt_bt21343_3x_nar_mp5sd_handguard,even,,,,,,B&T MP5SD handguard with 3 rails,high,"Railed MP5SD handguard, same length; even",
 bt_bt401003_tl99_3x_nar_mp5_handguard,even,,,,,,B&T TL-99 MP5 handguard with 3 rails,high,Standard-length railed MP5 handguard; even,
 caf_wasr_10_63_wooden_bottom_handguard_alt,even,,,,,,Century Arms WASR-10/63 (Cugir) wood lower handguard,high,Standard-length wood lower; even,
@@ -267,6 +270,7 @@ railscales_rsb_vg,grip_vertical,,,,,,RailScales rail scale with integral vertica
 resolute_ind_mi24c_mount,mount,,,,,,unidentified Mosin 91/30 rear-sight scout/optic rail (MI-24C extended model),low,Picatinny rail replacing Mosin rear sight for optics; bulk costs handling only,"misfiled: optic mount (Rail System on mosin_mount), not a handguard"
 rsa_sg58_belgian_style_full_length_handguard,handguard_long,,,,,,DSA SA58 Belgian-style full-length handguard,medium,Standard full-length rifle handguard and set default; in the longest tier,
 rsa_sg58_belgian_style_mid_length_handguard,even,,,,,,DSA SA58 Belgian-style mid-length handguard,medium,Mid-length Belgian-style handguard; not an extreme,
+rsa_sg58_metric_long_quadrail_handguard,handguard_long,,,,,,DSA SA58 long (rifle-length) quad rail,medium,Rifle-length quad rail; in the longest tier of the SA58 set,
 rsa_sg58_metric_mlok_full_length_bottom_handguard,handguard_long,,,,,,DSA SA58 full-length M-LOK handguard,medium,Full rifle-length M-LOK handguard; in the longest tier of the SA58 set,
 rsa_sg58_metric_mlok_full_length_top_handguard,handguard_long,,,,,,DSA SA58 full-length M-LOK handguard top half,medium,Top half of the full-length DSA M-LOK handguard; matches its long lower half,special: forced by the full-length lower (sub-tagged set of 1); profile mirrors the lower so the combined handguard leans consistently
 rsa_sg58_metric_mlok_mid_length_bottom_handguard,even,,,,,,DSA SA58 mid-length M-LOK handguard,medium,Mid-length option; neither extreme of the set,

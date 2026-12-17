@@ -23,6 +23,10 @@ atg_ak_rb_k7btp01_combat_rubber_stock_buttpad_pp19,buttpad,,,,,,UTG/Leapers AK c
 aug_a3_stock_buttpad,buttpad,,,,,,Steyr AUG A3 factory butt plate,high,Factory butt plate; shoulder contact only,special: only-choice part
 axtell_defense_collapsible_milspec_buttstock,stock_adjustable,,,,,,Daniel Defense collapsible buttstock,high,Ordinary collapsible carbine stock,
 axtell_defense_concave_buttpad,buttpad,,,,,,Daniel Defense buttpad,medium,Concave rubber butt pad; shoulder contact only,
+b7_tactical_tp9_folding_stock,stock_compact,,,,,,B&T TP9 folding stock,medium,"Slim folding SMG stock: folding-minimal, handling first (as the UMP and Vector stocks)",
+b7_tactical_tp9_stock_buttpad,zero,,,,,,B&T TP9 stock buttpad,medium,Child of the TP9 stock with blank stats; value sits on the stock,
+b7_tactical_tp9_stock_cheek_pad,zero,,,,,,B&T TP9 stock cheek pad,medium,Child of the TP9 stock with blank stats; value sits on the stock,
+bd_mp9_oem_folding_stock,stock_compact,,,,,,B&T MP9 folding stock,high,"Slim side-folding SMG stock: folding-minimal, handling first (as the UMP and Vector stocks)",
 bt_mp5/ump_folding_stock,stock_compact,,,,,,B&T MP5 folding stock with adapter,high,"Fixed-length polymer side-folder, shorter LOP than the UMP stock; folding-minimal compact type",special: no slot and no weapons (orphan row)
 cf_rubber_buttpad,buttpad,,,,,,Colt XM177 / CAR-15 rubber buttpad,medium,Shoulder pad; stability only,
 custom_3d_printed_fixed_acr_stock_adapter,stock_adjustable,,,,,,Custom ACR stock adapter (Remington ACR stock body),low,Acts as the ACR stock body hosting LOP and cheek parts; ACR stock is an ordinary adjustable stock.,special: carries value 4 while hosting acr_stock_moving_part and cheek pad; check value is not double-counted with children
@@ -39,6 +43,7 @@ gxw_tailhook_mod1_brace_big,stock_compact,,,,,,Gear Head Works Tailhook Mod 1 br
 gxw_tailhook_mod1_brace_small,stock_compact,,,,,,Gear Head Works Tailhook Mod 1 brace,high,Minimal pistol brace; brace goes to compact type,special: only choice in its slot; competes with stocks through its host
 haga_defense_hk_g3_acr_stock_adapter,zero,,,,,,HAGA Defense G3 ACR stock adapter,high,Adapter host; value sits on the ACR stock child,
 haga_defense_scar_acr_tailhook_adapter,zero,,,,,,generic tailhook adapter for KDG SAS/ACR stock (maker unidentified),low,Adapter replacing the ACR stock extension; brace value belongs on its tailhook_brace child,"special: brace stand-in for the SAS ACR stock; value sits on tailhook_brace child, which should be stock_compact"
+haka_tp9_stock_1913_rail_adapter,zero,,,,,,TP9 Picatinny stock adapter,medium,Stock host rail; value sits on child stock,
 hart_607_car15_buffer_tube,stock_compact,,,,,,Colt 607 CAR-15 buffer tube / sliding stock,medium,Early minimal two-position sliding CAR-15 stock assembly; minimal type,special: value sits on the tube while it hosts hart_607_stock; check the child is not double-counted
 hart_607_car15_stock,zero,,,,,,Colt 607 CAR-15 sliding stock,medium,Early two-position sliding CAR stock with no value; stock_compact if ever valued,"special: blank E only-choice part, price 500; if valued it is stock_compact"
 hart_a2_buffer,even,,,,,,Colt A2 rifle buffer tube,high,Rifle-length buffer tube host with small negative value; no lean.,
@@ -118,6 +123,7 @@ lmt_sopmod,stock_adjustable,,,,,,LMT SOPMOD stock,high,Collapsible carbine stock
 lowenherz_aug_a3_austrian_stock,even,,,,,,Steyr AUG A3 stock (Steyr-magazine housing),high,"Whole bullpup housing (stock, grip, trigger group, magwell); treated like a receiver","special: whole gun body; any lean shifts the entire AUG, stock_fixed would be the alternative if the lead wants AUG bodies treated as stocks"
 lowenherz_aug_a3_nato_stock,even,,,,,,Steyr AUG A3 NATO stock (STANAG housing),high,Whole bullpup housing differing only by STANAG magwell; even like a receiver,special: whole gun body and set default; same treatment as the Austrian housing
 lowenherz_aug_a3_para_9x19_stock,even,compact,,,,,Steyr AUG Para 9x19 conversion,high,9mm SMG conversion housing built for close range; whole body with compact role,special: whole gun body with its own barrel and carrier; role carries the SMG character instead of a weight lean
+lowenherz_tmp_oem_shoulder_stock,stock_compact,,,,,,Steyr TMP folding stock,medium,"Slim side-folding SMG stock: folding-minimal, handling first (as the UMP and Vector stocks)",
 magtap_hunter700_short_action,stock_precision,,,,,,Magpul Hunter 700 stock (short action),high,Fixed precision stock with adjustable cheek riser and LOP spacers; precision type covers it,special: whole gun body; hosts cheek riser pad mlok magwell and receiver mount
 magtap_moa_a_frame_fixed_ak_stock,stock_fixed,,,,,,Magpul MOE AK fixed stock,high,Solid fixed polymer AK stock.,
 magtap_moa_a_frame_stock_buttpad,buttpad,,,,,,Magpul MOE AK stock buttpad,medium,Butt pad for the MOE AK stock; shoulder contact only,
@@ -141,6 +147,7 @@ mcs_rev21_gen2_r700_buffer_tube_adapter,even,,,,,,MDT chassis buffer tube adapte
 mcs_v5_skeleton_rifle_stock,stock_precision,,,,,,MDT Skeleton Rifle Stock V5,high,Billet precision chassis stock with adjustable LOP and cheek; precision type,
 mcs_v5_skeleton_rifle_stock_short,stock_precision,,,,,,MDT Skeleton Rifle Stock V5 Short,high,Billet precision chassis stock with adjustable LOP and cheek; skeleton look but precision type,
 me_adapter,zero,,,,,,unidentified AK buffer tube adapter,low,AR buffer tube mount host; value sits on children.,
+merv_arms_tmp_stock_1913_rail_adapter,zero,,,,,,TMP Picatinny stock adapter,medium,Stock host rail; value sits on child stock,
 mesa_tactical_faro_scar_buffer_tube_adapter,even,,,,,,Mesa Tactical Faro SCAR buffer tube adapter,high,Adapter whose negative value is extra length and joints; keep in both stats,special: negative adapter cost; hosts ar15_endplate so the AR stockless/stock choice lives downstream
 moe_stock_pad,buttpad,,,,,,Magpul MOE stock butt pad,medium,Buttpad by name filed as a stock; stability only,misfiled: buttpad not stock; special: no slot and no weapons (orphan row)
 mosin_carbine_stock,stock_fixed,compact,,,,,Mosin-Nagant M38/M44 carbine stock,high,"Cut-down wooden carbine stock, a whole gun body; built for the short carbine, so compact role over fixed",special: whole gun body (one-piece wood stock); without the role it is strictly worse than the sniper stock at both stats

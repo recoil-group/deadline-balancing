@@ -1266,35 +1266,35 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,steyr_mpi_69_81_9x19_32r_mag,Löwenherz MPi 69/81 9x19 32R,-1,0.04,0,0.39,,,32,,,,,,,750
 ,,roch_custom_steyr_aug_9x19_40r_mag,Roch Custom Löwenherz AUG Para 9x19 40R,-2,0.04,0,0.5,,,40,,,,,,,1000
 ,magazine_9x19_mp9,,,,,,,,,,,,,,,,
-,,bd_mp9_9x19_15r_mag,BD MP9 9x19 15R,0,0,0,0.18,,,15,,,,,,,200
-,,bd_mp9_9x19_20r_mag,BD MP9 9x19 20R,0,0,0,0.24,,,20,,,,,,,300
-,,bd_mp9_9x19_25r_mag,BD MP9 9x19 25R,0,0,0,0.3,,,25,,,,,,,400
+,,bd_mp9_9x19_15r_mag,BD MP9 9x19 15R,0,-0.04,0,0.18,,,15,,,,,,,200
+,,bd_mp9_9x19_20r_mag,BD MP9 9x19 20R,0,-0.04,0,0.24,,,20,,,,,,,300
+,,bd_mp9_9x19_25r_mag,BD MP9 9x19 25R,0,-0.04,0,0.3,,,25,,,,,,,400
 ,,bd_mp9_9x19_30r_mag,BD MP9 9x19 30R,0,0,0,0.36,,,30,,,,,,,0
 ,mp9_magazine_bottom_plate,,,,,,,,,,,,,,,,
 ,,bd_mp9_oem_mag_bottom_plate,BD MP9 OEM Mag,0,0,0,0.02,,,,,,,,,,0
 ,mp9_lower_receiver,,,,,,,,,,,,,,,,
 ,,bd_mp9_foregrip_lower_receiver,B&D MP9 Foregrip,0,0,0,0.3,-6,-6,,,,,,-0.08,,750
-,,bd_mp9n_foregrip_lower_receiver,B&D MP9-N Foregrip,-1,0,-1,0.24,-1,-1,,,,,,-0.08,,1000
+,,bd_mp9n_foregrip_lower_receiver,B&D MP9-N Foregrip,-3,0,2,0.24,-1,-1,,,,,,-0.08,,1000
 ,,bd_mp9n_lower_receiver,B&D MP9-N,2,0,2,0.24,2,0,,,,,,-0.08,,1000
-,,lowenherz_tmp_foregrip_lower_receiver,Löwenherz TMP Foregrip,-3,0,-3,0.32,-4,-5,,,,,,-0.16,,500
+,,lowenherz_tmp_foregrip_lower_receiver,Löwenherz TMP Foregrip,-5,0,3,0.32,-4,-5,,,,,,-0.16,,500
 ,,lowenherz_tmp_lower_receiver,Löwenherz TMP,0,0,0,0.26,0,0,,,,,,-0.16,,0
 ,mp9_upper_receiver,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_upper_receiver,Löwenherz TMP OEM,0,0,0,0.3,,,,,,,,,,0
 ,,bd_mp9_oem_upper_receiver,B&D MP9 OEM,0,0,0,0.29,,,,,,,,,,750
 ,,bd_mp9_side_rail_cut_upper_receiver,B&D MP9 Side Rail Cut,0,0,0,0.3,,,,,,,,,,1500
 ,mp9_accessory_rail,,,,,,,,,,,,,,,,
-,,bd_mp9n_bottom_accessory_rail,B&D MP9-N Bottom,-1,0,-1,0.03,,,,,,,,,,300
+,,bd_mp9n_bottom_accessory_rail,B&D MP9-N Bottom,-1,0,0,0.03,,,,,,,,,,300
 ,,bd_mp9_left_lateral_accessory_rail,B&D MP9 Left Lateral,0,0,0,0.01,,,,,,,,,,0
 ,,bd_mp9_right_lateral_accessory_rail,B&D MP9 Right Lateral,0,0,0,0.01,,,,,,,,,,0
 ,mp9_foregrip,,,,,,,,,,,,,,,,
 ,,bd_mp9n_detachable_foregrip,B&D MP9-N Detachable,0,0,0,0.06,-4,-5,,,,,,,,600
 ,mp9_stock,,,,,,,,,,,,,,,,
-,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,11,0,11,0.2,-8,-12,,,,,,,,750
-,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,13,0,13,0.18,-8,-11,,,,,,,,1000
+,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,14,0,8,0.2,-8,-12,,,,,,,,750
+,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,16,0,9,0.18,-8,-11,,,,,,,,1000
 ,,merv_arms_tmp_stock_1913_rail_adapter,Merv Arms TMP 1913 Stock Adapter,0,0,0,0.06,0,0,,,,,,,,400
 ,,haka_tp9_stock_1913_rail_adapter,Haka TP9 1913 Stock Adapter,0,0,0,0.05,0,0,,,,,,,,500
 ,tp9_stock,,,,,,,,,,,,,,,,
-,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,14,0,14,0.16,-7,-10,,,,,,,,1200
+,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,17,0,10,0.16,-7,-10,,,,,,,,1200
 ,,b7_tactical_tp9_stock_buttpad,B7 Tactical TP9 Stock,,,,0.03,,,,,,,,,,0
 ,,b7_tactical_tp9_stock_cheek_pad,B7 Tactical TP9 Stock,,,,0.02,,,,,,,,,,0
 ,mp9_barrel,,,,,,,,,,,,,,,,
@@ -1317,24 +1317,24 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,lowenherz_tmp_mp9_oem_recoil_spring,Löwenherz TMP/MP9 OEM,0,0,0,0.02,,,,,,,,,,0
 ,mp9_bolt_release,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_bolt_release,Löwenherz TMP/MP9 OEM,0,0,0,0.01,,,,,,,,,,0
-,,bd_mp9n_oem_bolt_release,B&D MP9-N OEM,0.5,0,0.5,0.01,,,,,,,,,,200
+,,bd_mp9n_oem_bolt_release,B&D MP9-N OEM,0.5,0,0,0.01,,,,,,,,,,200
 ,mp9_charging_handle,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_charging_handle,Löwenherz TMP/MP9 OEM,0,0,0,0.02,,,,,,,,,,0
 ,mp9_fire_selector,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_fire_selector,Löwenherz TMP/MP9 OEM,0,0,0,0.01,,,,,,,,,,0
-,,bd_mp9n_oem_fire_selector,B&D MP9-N OEM,0.5,0,0.5,0.01,,,,,,,,,,200
+,,bd_mp9n_oem_fire_selector,B&D MP9-N OEM,1,0,0,0.01,,,,,,,,,,200
 ,mp9_mag_release,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_mag_release,Löwenherz TMP/MP9 OEM,0,0,0,0.01,,,,,,,,,,0
-,,bd_mp9n_oem_mag_release,B&D MP9-N OEM,0.5,0,0.5,0.01,,,,,,,,,,200
+,,bd_mp9n_oem_mag_release,B&D MP9-N OEM,0.5,0,0,0.01,,,,,,,,,,200
 ,mp9_trigger,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_trigger,Löwenherz TMP OEM,0,0,0,0.02,,,,,,,,,,0
 ,,bd_mp9_oem_trigger,B&D MP9 OEM,0.5,0,0.5,0.02,,,,,,,,,,400
 ,,bd_mp9_oem_trigger_safety,B&D MP9 OEM Trigger Safety,0,0,0,0.01,,,,,,,,,,0
 ,mp9_front_sight,,,,,,,,,,,,,,,,
-,,lowenherz_tmp_mp9_oem_front_sight,Löwenherz TMP/MP9 OEM,1,0,1,0.01,,,,,,,,,,0
+,,lowenherz_tmp_mp9_oem_front_sight,Löwenherz TMP/MP9 OEM,1,0,0,0.01,,,,,,,,,,0
 ,mp9_rear_sight,,,,,,,,,,,,,,,,
-,,lowenherz_tmp_oem_rear_sight,Löwenherz TMP OEM,1,0,1,0.01,,,,,,,,,,0
-,,bd_mp9_oem_rear_sight,B&D MP9 OEM,1,0,1,0.01,,,,,,,,,,300
+,,lowenherz_tmp_oem_rear_sight,Löwenherz TMP OEM,1,0,0,0.01,,,,,,,,,,0
+,,bd_mp9_oem_rear_sight,B&D MP9 OEM,1,0,0,0.01,,,,,,,,,,300
 ,mp9_top_rail,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_top_rail_adapter,Löwenherz TMP OEM Top Rail Adapter,0,0,0,0.04,,,,,,,,,,300
 ,,merv_arms_tmp_top_rail_adapter,Merv Arms TMP Top Rail Adapter,0,0,0,0.03,,,,,,,,,,600
@@ -2784,7 +2784,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,9,0,9,0.21,-13,-14,,0.03,,,,,,750
 ,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",6,0,6,0.14,-9,-10,,,,,,,,1500
 ,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,8,0,8,0.22,-10,-12,,,,,,,,1000
-,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,7,0,7,0.32,-13,-15,,,,,,,,1250
+,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,6,0,7,0.32,-13,-15,,,,,,,,1250
 ,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,3,0,5,0.14,-10,-9,,,,,,,,1750
 ,,rsa_sg58_metric_mlok_full_length_top_handguard,RSA SG58 Metric MLOK Full Length Picatinny,2,0,4,0.12,-3,-3,,,,,,,,250
 ,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,9,0,9,0.11,-7,-6,,,,,,,,1500
@@ -3406,9 +3406,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,iwrm_vulcan_paragon_50ae_7r_mag,Vulcan Paragon .50 Action Express 8R,0,0,0,0.28,,,7,,,,,,,750
 ,magazine_plate_vulcan_paragon,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_mag_bottom_plate,IWRM Vulcan Paragon,,,,0.04,,,,,,,,,,0
-,,proclip_paragon_mag_bottom_plate,ProClip Paragon Bottom Plate,0,0,0,0,,,,,,,,,,100
+,,proclip_paragon_mag_bottom_plate,ProClip Paragon Bottom Plate,-1,0,-1,0,,,,,,,,,,100
 ,,custom_paragon_50ae_1r_extension,Custom Paragon .50AE 1R Extension,0,0,0,0.15,,,1,,,,,,,1000
-,,custom_paragon_357_44mag_2r_extension,Custom Paragon .357/44Mag 2r Extension,0,0,0,0.12,,,2,,,,,,,1500
+,,custom_paragon_357_44mag_2r_extension,Custom Paragon .357/44Mag 2r Extension,-1,0.04,0,0.12,,,2,,,,,,,1500
 ,throwable,,,,,,,,,,,,,,,,
 ,,F1,F1 Grenade,,,,0.2,,,,,,,,,,10000
 ,,M67,M67 Grenade,,,,0.2,,,,,,,,,,0
@@ -3423,7 +3423,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,Glock20,Glock 20,60,-0.123,50,0.4,40,70,0,1.1,1,1000,,,1,10000
 ,,P320,Sic Stürmer P320,72,-0.172,47,0,25,35,0,1,1,1200,,,1,25000
 ,,P226,Sic Stürmer P226,63,-0.164,44,0,20,25,0,1,1,1200,,,1,30000
-,,PARAGON,IWRM Vulcan Paragon,50,0,50,0,30,40,0,0.8,1,1300,,,1,75000
+,,PARAGON,IWRM Vulcan Paragon,50,-0.091,50,0,30,40,0,0.8,1,1300,,,1,75000
 ,rifle,,,,,,,,,,,,,,,,
 ,,KF416,KF 416,34,-0.039,19,0,65,80,0,0.55,1,2450,,,1,30000
 ,,AUG_A3,Löwenherz AUG A3,47,-0.123,26,0,55,65,0,0.5,1,2450,,,1,42000
@@ -3450,7 +3450,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,MK9,AR-9,31,-0.118,3,0,55,70,0,1.05,1,1200,,,1,20000
 ,,UMP,KF UMC-45,57,-0.19,32,0,80,90,0,1.05,1,900,,,1,15000
 ,,AK_9,Kazarov Group PP-19-01,35,-0.111,5,0,50,50,0,0.9,1,1200,,,1,11000
-,,TMP,Löwenherz TMP,45,0,45,0,50,60,0,1.05,1,1050,,,1,25000
+,,TMP,Löwenherz TMP,45,-0.074,50,0,50,60,0,1.05,1,1050,,,1,25000
 ,turret,,,,,,,,,,,,,,,,
 ,,Turret,Handheld turret,25,0.005,51,3,60,40,200,1.6,1,600,,,1,100
 ,placer,,,,,,,,,,,,,,,,

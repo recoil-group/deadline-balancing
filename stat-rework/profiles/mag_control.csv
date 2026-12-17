@@ -9,7 +9,11 @@ arid_concepts_aug_improved_mag_release,reload_only,,,,0.5,,Arid Defense AUG impr
 arid_concepts_aug_mag_release_large_paddle,reload_only,,,,0.5,,"Arid Defense AUG improved mag release, large paddle",high,Larger paddle is easier to hit; reload only,
 arid_concepts_aug_mag_release_std_paddle,reload_only,,,,0.25,,"Arid Defense AUG improved mag release, standard paddle",high,"Standard paddle for the improved release; reload only, standard is 0","reload: default paddle with old E0.5 that the current rule moved into handling 1.0; reload_only drops it to 0, which is right for the standard option"
 aug_a3_std_mag_release,reload_only,,,,,,Steyr AUG A3 standard mag release,high,"Standard mag release; reload only, standard is 0",
+bd_mp9_oem_mag_bottom_plate,zero,,,,,,B&T MP9 magazine floorplate,high,"Magazine floorplate, cosmetic; no effect",
+bd_mp9n_oem_mag_release,reload_only,,,,0.5,,B&T MP9-N mag release,medium,Mag release; reload part with half its old ergonomics as handling (E0.5 keeps 0.5),
 cosmotac_blastar_vkarmw_magwell,reload_only,,,,0.5,,VISM Blast AR magwell funnel,medium,Clamp-on AR magwell funnel; reload only,"other: (round 8) Recoil -1/-1 on a plain clamp-on funnel, while the Rhino R-23 (a real magwell grip) has none, FANG magwells also carry -1 to -2 recoil. Check intent."
+custom_paragon_357_44mag_2r_extension,magazine,,,,,,Desert Eagle .357/.44 +2 base pad,medium,Capacity extension (8+2 on the .44); magazine rule,
+custom_paragon_50ae_1r_extension,magazine,,,,,,Desert Eagle .50 AE +1 base pad,medium,Capacity extension (7+1); magazine rule,
 dante_freelance_hart_smg_10r_mag_extension,magazine,,,,,,Taylor Freelance Colt 9mm +10 base pad,high,Capacity extension on the Colt 32R; magazine rule,special: no set and no weapons; appears unreachable
 dante_freelance_kosch_40sv_10r_carbine_magex,magazine,,,,,,unidentified (.40 Glock-pattern +10 basepad extension),low,Capacity extension for the .40 mag; magazine rule,
 dante_freelance_kosch_40sv_10r_pistol_magex,magazine,,,,,,unidentified (.40 Glock-pattern +10 basepad extension),low,Capacity extension for the .40 mag; magazine rule,
@@ -27,6 +31,7 @@ hk_mp5_std_mag_release,reload_only,,,,,,HK MP5 standard mag release,high,"Standa
 hk_ump_paddle_mag_release,reload_only,,,,,,HK UMP paddle mag release,high,"Standard ambi paddle; reload part, no value",
 hpf_concepts_rcm_ar15_milspec_magwell,reload_only,,,,1,,HRF Concepts Rifle Combat Magwell (RCM),high,Clamp-on flared polymer magwell funnel; reload only,
 iron_claw_tactical_gen2_ak_magwell_system,reload_only,,,,1,,"unidentified (AK flared magwell funnel, Gen2)",low,Flared AK magwell funnel speeds mag insertion; reload only,
+iwrm_vulcan_paragon_mag_bottom_plate,zero,,,,,,Desert Eagle magazine floorplate,high,Default floorplate with blank stats; no effect,
 izhevsk_pm_mag_bottomplate,zero,,,,,,Makarov PM factory floorplate,high,Standard floorplate; no effect,
 izhevsk_pm_mag_release_spring,reload_only,,,,,,Makarov PM magazine release spring,high,Standard heel release; reload part with no value,"special: only-choice standard part, no values set"
 kalis_kosch_10mm_18r_magex2,magazine,,,,,,KRISS MagEx2 10mm +18 (Glock 20),high,Capacity extension sleeve turning a pistol mag into a long stick; magazine rule,
@@ -45,6 +50,7 @@ kazarov_pp-19-01_vityaz_mag_release,reload_only,,,,,,PP-19-01 Vityaz magazine ca
 kazarov_pp-19-01_vityaz_magwell,zero,,,,,,PP-19-01 Vityaz 9mm magwell,high,Container hosting the mag release and magazine slots; no effect of its own,special: container; value sits on child parts
 kf_416_mag_release,reload_only,,,,,,HK416 standard mag release,high,"Standard mag release; reload only, standard is 0",
 kf_416a5_ambi_mag_release,reload_only,,,,0.5,,HK416A5 ambidextrous mag release,high,Ambi release reachable by either hand; reload only,
+lowenherz_tmp_mp9_oem_mag_release,reload_only,,,,,,Steyr TMP / B&T MP9 mag release,high,Standard mag release; reload part with no value,
 m4a1_std_mag_release,reload_only,,,,,,Colt M4A1 mag release,high,"Standard mag release; reload only, standard is 0",
 m4a1_std_mag_release_scar,reload_only,,,,,,AR-pattern mag release (SCAR fit),high,"Standard mag release; reload only, standard is 0",
 magtap_223_mag_assist_l7awm,reload_only,,,,0.5,,The Original Magpul 5.56 (Lancer L7AWM fit),high,Rubber pull loop for faster mag extraction from a pouch; reload only,
@@ -68,6 +74,7 @@ pmm_scar_17_magwell_type1,reload_only,,,,1,,Parker Mountain Machine SCAR 17 magw
 pmm_scar_17_magwell_type2,reload_only,,,,1.25,,Parker Mountain Machine SCAR 17 magwell (SR-25 mag),medium,Flared magwell; value is reload,
 pmm_scar_oversized_mag_release_button,reload_only,,,,0.5,,unidentified (SCAR oversized mag release button),medium,Oversized release button speeds mag drop; reload only,
 precision_intercontinental_at_aics_gen2_mag_release,reload_only,,,,,,Accuracy International AT AICS mag release,high,"Standard chassis mag release; reload only, standard is 0",
+proclip_paragon_mag_bottom_plate,even,,,,,,Desert Eagle floorplate with carry clip,low,"Clip floorplate; its small penalty is bulk, no stat favoured",other: deagle-stats (unmerged) proposes -1 -> +0.5
 r870_shell_carrier,zero,,,,,,Remington 870 factory shell carrier (internal lifter),medium,"Internal lifter, not a side saddle; only choice, no effect",
 ravaryn_arms_sic_p_series_extended_mag_release,reload_only,,,,0.5,,SIG P-series extended mag release (aftermarket),medium,Extended button; value is reload,
 rsa_sg58_enhanced_bumper_magazine_bottom_plate,reload_only,,,,0.5,,Enhanced bumper FAL mag floorplate,medium,Bumper plate speeds the seat/strip; value is reload,

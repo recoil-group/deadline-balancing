@@ -10,6 +10,7 @@ summing with the game's stacking rules (count_stats.ts).
 import csv
 import json
 import os
+import re
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -163,6 +164,45 @@ class Tree:
                 continue
             p = d.get("preset") or {}
             self.setups.append({"name": g["name"], "weapon": d.get("code"), "map": p.get("map", []) if isinstance(p, dict) else []})
+        self._apply_renames()
+
+    def _apply_renames(self):
+        """Parts renamed on the sheet after the dump (../renames.csv) take their old record."""
+        path = os.path.join(REPO, "renames.csv")
+        if not os.path.exists(path):
+            return
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            step = {r["old_name"]: r["new_name"] for r in csv.DictReader(f)}
+        ren = {}
+        for old in step:
+            new, seen = step[old], {old}
+            while new in step and new not in seen:
+                seen.add(new)
+                new = step[new]
+            if old in self.att and new not in self.att:
+                ren[old] = new
+        if not ren:
+            return
+        for old, new in ren.items():
+            self.att[new] = dict(self.att.pop(old), name=new)
+        for c in self.classes.values():
+            c["members"] = [ren.get(m, m) for m in c["members"]]
+
+        def fix(x):
+            if isinstance(x, dict):
+                return {k: (ren.get(v, v) if k in ("name", "default") and isinstance(v, str) else fix(v)) for k, v in x.items()}
+            if isinstance(x, list):
+                return [fix(v) for v in x]
+            return x
+        token = re.compile(r"(?<![\w.+/#-])(" + "|".join(map(re.escape, ren)) + r")(?![\w.+/#-])")
+        for a in self.att.values():
+            a["map"] = fix(a["map"])
+            a["incompatible_attachments"] = [token.sub(lambda m: ren[m.group(1)], p) if isinstance(p, str) else p
+                                             for p in a["incompatible_attachments"]]
+        for w in self.weapons.values():
+            for k in ("map", "default", "presets"):
+                w[k] = fix(w[k])
+        self.setups = fix(self.setups)
 
     @staticmethod
     def _place_ranges(markers):
@@ -183,6 +223,7 @@ class Tree:
             a.setdefault("global_flag_values", {})
         self.weapons = {n: dict(w, markers=[]) for n, w in d["weapons"].items()}
         self.setups = d["official_setups"]
+        self._apply_renames()
 
     @staticmethod
     def _map_entry(m):

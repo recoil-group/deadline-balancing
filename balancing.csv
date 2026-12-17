@@ -1317,18 +1317,18 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,lowenherz_tmp_mp9_oem_recoil_spring,Löwenherz TMP/MP9 OEM,0,0,0,0.02,,,,,,,,,,0
 ,mp9_bolt_release,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_bolt_release,Löwenherz TMP/MP9 OEM,0,0,0,0.01,,,,,,,,,,0
-,,bd_mp9n_oem_bolt_release,B&D MP9-N OEM,0,0,0,0.01,,,,,,,,,,200
+,,bd_mp9n_oem_bolt_release,B&D MP9-N OEM,0.5,0,0.5,0.01,,,,,,,,,,200
 ,mp9_charging_handle,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_charging_handle,Löwenherz TMP/MP9 OEM,0,0,0,0.02,,,,,,,,,,0
 ,mp9_fire_selector,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_fire_selector,Löwenherz TMP/MP9 OEM,0,0,0,0.01,,,,,,,,,,0
-,,bd_mp9n_oem_fire_selector,B&D MP9-N OEM,0,0,0,0.01,,,,,,,,,,200
+,,bd_mp9n_oem_fire_selector,B&D MP9-N OEM,0.5,0,0.5,0.01,,,,,,,,,,200
 ,mp9_mag_release,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_mag_release,Löwenherz TMP/MP9 OEM,0,0,0,0.01,,,,,,,,,,0
-,,bd_mp9n_oem_mag_release,B&D MP9-N OEM,0,0,0,0.01,,,,,,,,,,200
+,,bd_mp9n_oem_mag_release,B&D MP9-N OEM,0.5,0,0.5,0.01,,,,,,,,,,200
 ,mp9_trigger,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_trigger,Löwenherz TMP OEM,0,0,0,0.02,,,,,,,,,,0
-,,bd_mp9_oem_trigger,B&D MP9 OEM,0,0,0,0.02,,,,,,,,,,400
+,,bd_mp9_oem_trigger,B&D MP9 OEM,0.5,0,0.5,0.02,,,,,,,,,,400
 ,,bd_mp9_oem_trigger_safety,B&D MP9 OEM Trigger Safety,0,0,0,0.01,,,,,,,,,,0
 ,mp9_front_sight,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_mp9_oem_front_sight,Löwenherz TMP/MP9 OEM,1,0,1,0.01,,,,,,,,,,0
@@ -2796,7 +2796,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,sg58_std_lower_receiver,RSA SG58 7.62x51,0,0,0,0.35,,,,,,,,,,0
 ,sa58_trigger_guard,,,,,,,,,,,,,,,,
 ,,rsa_sg58_std_trigger_guard,RSA SG58 Standard,0,0,0,0.02,,,,,,,,,,0
-,,rsa_sg58_enhanced_extended_trigger_guard,RSA SG58 Enhanced Extended,0,0,0,0.03,,,,,,,,,,200
+,,rsa_sg58_enhanced_extended_trigger_guard,RSA SG58 Enhanced Extended,0.5,0,0.5,0.03,,,,,,,,,,200
 ,sa58_rear_sight,,,,,,,,,,,,,,,,
 ,,rsa_sg58_holland_type_sight,RSA SG58 Holland Type,1,0,0,0.02,,,,,,,,,,200
 ,,rsa_sg58_para_rear_sight,RSA SG58 Metric PARA,1,0,0,0.02,,,,,,,,,,0

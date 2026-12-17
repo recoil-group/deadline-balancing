@@ -20,6 +20,9 @@ internals,apex_bolt_handle_for_scar,1,0,
 internals,aquila_defensio_aug_case_deflector,2.5,2.5,half point kept: stays distinct from steyr_aug_case_deflector (2.5/2.5 vs 2/2 at half points)
 internals,ardian_weapons_ar15_extended_bolt_catch,0.5,0,
 internals,ardian_weapons_raptor_ambi_ar15_charging_handle,2.5,0,
+internals,bd_mp9_oem_trigger,0.5,0.5,half point kept: stays distinct from bd_mp9_oem_trigger_safety (0.5/0.5 vs 0/0 at half points)
+internals,bd_mp9n_oem_bolt_release,0.5,0.5,half point kept: stays distinct from lowenherz_tmp_mp9_oem_bolt_release (0.5/0.5 vs 0/0 at half points)
+internals,bd_mp9n_oem_fire_selector,0.5,0.5,half point kept: stays distinct from lowenherz_tmp_mp9_oem_fire_selector (0.5/0.5 vs 0/0 at half points)
 internals,combat_arms_rack_charging_handle,2.5,0,
 internals,corvus_mounts_m4_trigger_guard,3.5,0,
 internals,diemaco_c7_ambi_charging_handle,1.5,0,
@@ -32,6 +35,7 @@ internals,kfp_knurled_extended_mpi54_charging_handle,0.5,0,
 internals,kosch_ambidextrous_mag_catch,0.5,0,
 internals,lockwood_trigger,2.5,2.5,half point kept: stays distinct from hart_m4a1_std_trigger (2.5/2.5 vs 2/2 at half points)
 internals,magtap_ar15_bar_lever,0.5,0,
+internals,rsa_sg58_enhanced_extended_trigger_guard,0.5,0.5,half point kept: stays distinct from rsa_sg58_std_trigger_guard (0.5/0.5 vs 0/0 at half points)
 internals,talvern_enhanced_ar15_trigger_guard,2.5,2.5,half point kept: stays distinct from hart_m4a1_trigger_guard (2.5/2.5 vs 2/2 at half points)
 internals,tc_enforcer_charging_handle,2,0,
 internals,tc_enforcer_small_charging_handle,1.5,0,
@@ -60,6 +64,7 @@ mag_control,rsa_sg58_enhanced_bumper_magazine_bottom_plate,0.5,0,
 mag_control,sig_sauer_p320_mag_long_sleeve,1.5,1.5,half point kept: stays distinct from sig_sauer_p320_mag_short_sleeve (1.5/1.5 vs 1/1 at half points)
 mag_control,tactispec_rhino_r23_tactical_magwell,1.5,0,
 magazine,dragoon_systems_lsx_3rnd_extension,-1.5,0,half point kept: stays distinct from dragoon_systems_lsx_2rnd_extension (-1.5/0 vs -1/0 at half points)
+misc,bd_mp9n_oem_mag_release,0.5,0.5,half point kept: stays distinct from lowenherz_tmp_mp9_oem_mag_release (0.5/0.5 vs 0/0 at half points)
 misc,sig_sauer_p320_x_mag_funnel,0.5,0,
 muzzle,st_dtkai_mb,-1.5,0,half point kept: stays distinct from v762_vr05_mb (-1.5/0 vs -1/0 at half points)
 muzzle,v762_vr04_mb,-1.5,0,half point kept: stays distinct from v762_vr05_mb (-1.5/0 vs -1/0 at half points)

@@ -106,8 +106,30 @@ class Context:
                 "weapons": sorted(self.item_weapons.get(d["name"], ())),
                 "groups": sorted(self.item_groups.get(d["name"], ())),
             })
-            it["family"] = "weapon" if d["_class"] in WEAPON_CLASSES else family({"_class": d["_class"]}, a)
+            pr = profiles.row(d["name"])
+            if d["_class"] in WEAPON_CLASSES:
+                it["family"] = "weapon"
+            elif not a and pr:  # not in the tree: the family its profile row is filed under
+                it["family"] = pr["_file"][:-4]
+            else:
+                it["family"] = family({"_class": d["_class"]}, a)
             self.items[d["name"]] = it
+        self._class_groups()
+
+    def _class_groups(self):
+        """Parts the tree does not know compete with the other unknown parts of their sheet class."""
+        by_class = defaultdict(list)
+        for n, it in self.items.items():
+            if it["family"] != "weapon" and n not in self.tree.att:
+                by_class[it["sheet_class"]].append(n)
+        for cls, ns in by_class.items():
+            gid = f"class:{cls}"
+            self.groups[gid] = {"id": gid, "class": cls, "mount_type": None, "rail": False, "required": False,
+                                "default": None, "items": sorted(ns), "weapons": [], "parents": [],
+                                "only_choice": len(ns) == 1}
+            for n in ns:
+                self.item_groups[n].add(gid)
+                self.items[n]["groups"] = [gid]
 
     def group_items(self, gid):
         return [self.items[n] for n in self.groups[gid]["items"] if n in self.items]

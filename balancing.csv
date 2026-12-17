@@ -683,7 +683,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kf_416a5_extended_castlenut,KF416A5 Extended,0.5,0,0.5,0.03,,,,,,,,,,100
 ,,magtap_ubr_gen2_buffer,Magtap UBR GEN2,0,,0,0.14,,,,,,,,,,400
 ,,hart_a2_buffer,Hart A2,-2,0,-2,0.15,-1,-1,,,,,,,,300
-,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,24,0,-20,0.08,5,6,,0,,,,,,250
+,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,17,0,-20,0.08,5,6,,0,,,,,,250
 ,scr_stocks,,,,,,,,,,,,,,,,
 ,,strikon_scr_wooden_rifle_stock,STRIKON SCR Wooden Rifle,14,0,22,0.38,-12,-15,,,,,,,,1000
 ,,strikon_scr_high_impact_polymer_stock,STRIKON SCR High Impact Polymer,12,0,18,0.28,-13,-14,,,,,,,,1100
@@ -702,7 +702,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kf_416_e1_ambi_charging_handle,KF416 E1 Ambi,1,-0.02,0,0.04,,,,,,,,,,500
 ,ar15_endplate,,,,,,,,,,,,,,,,
 ,,hart_m4a1_receiver_endplate,Hart M4A1 Receiver Endplate,0,0,0,0.01,,,,,,,,,,0
-,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,23,0,-20,0.06,6,6,,0,,,,,,600
+,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,16,0,-20,0.06,6,6,,0,,,,,,600
 ,,equinox_ex15_endplate,Equinox EX // 15 AR-15 Receiver Endplate,0,0,0,0.01,,,,,,,,,,0
 ,,hart_607_car15_buffer_tube,Hart 607 CAR-15,16,0,10,0.13,-9,-15,,,,,,,,500
 ,,hart_607_car15_stock,Hart 607 CAR-15,0,,0,0.23,,,,,,,,,,500
@@ -981,7 +981,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kalis_scalar_ambi_folding_stock_hinge,KALIS Scalar Ambi Folding Stock Hinge,0,0,0,0.04,0,0,,,,,,,,800
 ,,kalis_scalar_gen2_late_folding_stock_mount,KALIS Scalar Gen II Late Folding Stock Mount,0,0,0,0.05,0,0,,,,,,,,0
 ,,kalis_scalar_gen2_late_folding_stock,KALIS Scalar Gen II Late Folding Stock,23,0,14,0.2,-6,-11,,,,,,,,1250
-,,kalis_scalar_pistol_pqdbl00_qd_sling_swivel,KALIS Scalar Pistol QD Sling Swivel,25,0,-20,0.06,7,7,,0,,,,,,500
+,,kalis_scalar_pistol_pqdbl00_qd_sling_swivel,KALIS Scalar Pistol QD Sling Swivel,18,0,-20,0.06,7,7,,0,,,,,,500
 ,vector_gen3_stock,,,,,,,,,,,,,,,,
 ,,kalis_scalar_gen3_picatinny_stock_rail,KALIS Scalar Gen III Picatinny,0,0,0,0.03,0,0,,,,,,,,100
 ,,kalis_scalar_gen3_folding_stock_hinge,KALIS Scalar Gen III Folding Stock,0,0,0,0.04,0,0,,,,,,,,500
@@ -1370,7 +1370,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,custom_g3_welded_30r_magazine,Custom KG-31 Welded 30R,-3,0.04,0,0.94,,,30,,,,,,,2000
 ,,hk_g3_10r_magazine,KG-31 Steel 10R,2,-0.05,0,0.33,,,10,,,,,,,500
 ,r870_agr,,,,,,,,,,,,,,,,
-,,agr_870_protection_cap,AGR 870,18,0,-13,0.02,8,8,,,,,,,,100
+,,agr_870_protection_cap,AGR 870,11,0,-13,0.02,8,8,,,,,,,,100
 ,,agr_870_buffer_tube,AGR-870,0,0,0,0.1,0,0,,,,,,,,500
 ,r870_barrel,,,,,,,,,,,,,,,,
 ,,r870_325mm_sawn_off,Sawn Off Smoothbore 325mm,6,0,0,0.37,4,4,,0.2,-0.1,-7,0.2,,,1200
@@ -1402,7 +1402,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,r870_shorty_bolt,,,,,,,,,,,,,,,,
 ,,r870_shorty_std_bolt,Roosevelt Shortened Tampa,0,0,0,0.1,,,,,,,,,,0
 ,r870_stock,,,,,,,,,,,,,,,,
-,,r870_earthquake_raptor_pistol_grip,Earthquake Raptor Rem870,19,0,-12,0.09,6,6,,,,,,,,1000
+,,r870_earthquake_raptor_pistol_grip,Earthquake Raptor Rem870,12,0,-12,0.09,6,6,,,,,,,,1000
 ,,r870_sps_polymer_stock,Roosevelt SPS Polymer,17,0,24,0.34,-9,-8,,,,,,,,750
 ,,r870_mesa_tactical_leo_stock_adapter,Canyon Tactical Roosevelt 870 LEO,-7,0,-6,0.2,-1,-2,,,,,,,,1000
 ,,agr_870_pistol_grip,P.R.O Tactical AGR-870,1,0,1,0.17,-3,-4,,,,,,,,1000
@@ -1763,7 +1763,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,mp133_153_wooden_stock,MP-133/153 Wooden,16,0,23,0.38,-12,-13,,,,,,,,0
 ,,mp133_153_plastic_stock,MP-133/153 Plastic,17,0,24,0.33,-9,-10,,,,,,,,600
 ,,sigma_tek_plank,Sigma-Tek,0,0,0,0.05,0,0,,,,,,,,600
-,,mp133_153_plastic_pistol_grip,MP-133/153 Plastic,19,0,-12,0.07,5,5,,,,,,,,1000
+,,mp133_153_plastic_pistol_grip,MP-133/153 Plastic,12,0,-12,0.07,5,5,,,,,,,,1000
 ,mp133_handguard,,,,,,,,,,,,,,,,
 ,,mp133_beechwood_handguard,MP-133 Beechwood,4,0,4,0.19,-4,-6,,,,,,,,0
 ,,mp133_plastic_handguard,MP-133 Plastic,3,0,3,0.15,-3,-3,,,,,,0.02,,800
@@ -2571,7 +2571,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,mosin_std_receiver,Infantry,0,0,0,0.26,,,,,,,,,,0
 ,mosin_scope,,,,,,,,,,,,,,,,
 ,mosin_stock,,,,,,,,,,,,,,,,
-,,mosin_sawn_off_stock,Mosin Sawn Off,8,0,-20,0.5,5,5,,,,,,,,1000
+,,mosin_sawn_off_stock,Mosin Sawn Off,1,0,-20,0.5,5,5,,,,,,,,1000
 ,,mosin_sawn_off_full_stock,Mosin Sawn Off Full,6,0,-15,0.6,2,0,,,,,,,,1000
 ,,mosin_promag_archangel_stock,ProClip Archangel Mosin PRS,-1,0,8.5,0.95,-4,-8,,,,,,,,2000
 ,,mosin_carbine_stock,Mosin Std. Carbine,5,0,1,0.8,0,-3,,,,,,,,500
@@ -2808,7 +2808,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,rsa_sg58_buttpad,RSA SG58 FAR X-Series,0,0,2,0.05,,,,,,,,,,0
 ,,rsa_sg58_wood_humpback_stock,SG58 Humpback Wood Fixed,7,0,10,0.39,-11,-11,,,,,,,,1200
 ,,sg58_wood_stock_buttpad,SG58 Wood,0,0,2,0.03,,,,,,,,,,0
-,,rsa_sg58_pistol_qd_sling_endplate,RSA SG58 Pistol QD Sling,20,0,-20,0.05,8,8,,0,,,,,,1000
+,,rsa_sg58_pistol_qd_sling_endplate,RSA SG58 Pistol QD Sling,13,0,-20,0.05,8,8,,0,,,,,,1000
 ,sa58_cheekrest,,,,,,,,,,,,,,,,
 ,,ntc_cr140a_fal_tubular_stock_cheekrest,NTC CR140A FAL Tubular Stock Cheekrest,0,0,2,0.05,-1,-1,,,,,,,,800
 ,sa58_barrel,,,,,,,,,,,,,,,,
@@ -3196,7 +3196,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hk_mp5_hk94_cartman_stock_base,MP5/HK94 Cartman,0,0,0,0.05,,,,,,,,,,750
 ,,hk_mp5_hk94_cartman_stock,MP5/HK94 Cartman,10,0,7,0.12,-8,-13,,,,,,,,0
 ,,hk_mp5_hk94_stock_endcap,MPi-54/KF-94,0,0,0,0.07,,,,,,,,,,1000
-,,hk_mp5_endcap_sling_swivel,MPi-54 Endcap,16,0,-20,0.01,10,10,,0,,,,,,250
+,,hk_mp5_endcap_sling_swivel,MPi-54 Endcap,9,0,-20,0.01,10,10,,0,,,,,,250
 ,mp5_upper_receiver,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_upper_receiver,MPi-54 Standard 9x19 Upper,0,0,0,0.4,,,,,,,,,,
 ,,hk_mp5sd_upper_receiver,MPi54SD 9x19 Upper,-3,0,-3,0.45,-2,,,,,,,,,2000

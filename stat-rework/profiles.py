@@ -30,8 +30,8 @@ h + s = 1.87 V. The profile splits V:
                              than the least handy stick it competes with); shotgun tube extensions cost
                              0.5 handling per old point against the standard cap (their old
                              reload share is not moved into handling); s = 0
-    stockless                handier than every stock on the weapons it reaches (+2 over the
-                             handiest), and clearly unsteady: stability from what is left of V,
+    stockless                5 handling below the handiest stock on the weapons it
+                             reaches, and clearly unsteady: stability from what is left of V,
                              kept between -12 and -4; set in finalize()
 
 A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock, a
@@ -113,7 +113,7 @@ DEFAULT = {
 }
 
 NEG_SUPPORT = 2.0  # round 8: least stability a stability-leaning part keeps when its value is negative
-STOCKLESS_MARGIN = 2.0
+STOCKLESS_MARGIN = -5.0
 STOCKLESS_STABILITY = (-12.0, -4.0)
 
 _rows = None
@@ -215,7 +215,7 @@ def apply(item, vals, ctx=None):
 
 
 def finalize(ctx, out):
-    """Stockless options: handier than the handiest stock on their weapons, clearly unsteady.
+    """Stockless options: less handy than the handiest stock on their weapons, clearly unsteady.
     Drums: no handier than the least handy stick they compete with (round 8)."""
     notes = {}
     from rules import magazine as M
@@ -243,9 +243,9 @@ def finalize(ctx, out):
         best = max((out[m]["handling"] for m, mw in stocks if mw & ws), default=0.0)
         v = out[n].get("_v")
         v = it["ergonomics"] if v is None else v
-        h = max(best, v) + STOCKLESS_MARGIN
+        h = best + STOCKLESS_MARGIN
         lo, hi = STOCKLESS_STABILITY
         s = min(max((v - W_H * h) / W_S, lo), hi)
         out[n]["handling"], out[n]["stability"] = h, s
-        notes[n] = f"stockless: handling {h:.1f} (handiest stock on its weapons {best:.1f} + {STOCKLESS_MARGIN:g}), stability {s:.1f}"
+        notes[n] = f"stockless: handling {h:.1f} (handiest stock on its weapons {best:.1f} {STOCKLESS_MARGIN:+g}), stability {s:.1f}"
     return notes

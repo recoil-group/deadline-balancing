@@ -398,7 +398,7 @@ outside the magazine families) or as cycling fire rate. The profile splits it:
 | `handguard_long` / `handguard_short` | 0.8 V / 1.1 V | 1.07 V / 0.77 V | only the clearly longest and shortest handguard of a set |
 | `cheek_riser` | 0.25 V | 1.62 V | cheek risers |
 | `buttpad` | 0 | 1.87 V | pads, butt plates, length-of-pull spacers |
-| `stockless` | handiest stock on its weapons + 2 | what is left of V, between −12 and −4 | the "no stock" options |
+| `stockless` | handiest stock on its weapons − 5 | what is left of V, between −12 and −4 | the "no stock" options |
 | `magazine` | the magazine rule's handling, never a bonus; 0 at the standard capacity; a drum no handier than the least handy stick (round 8) | 0 | magazines and capacity extensions; shotgun tubes 0.5 per old point |
 | `reload_only`, `zero` | 0 | 0 | magwells, releases, assists, bolt catches, enhanced charging handles; containers and cosmetics |
 
@@ -422,8 +422,8 @@ its old ergonomics only compensated its weight (the Mk20 upper), the role turns 
 stability.
 
 **Stockless** options are set in `values/handguard_stock.csv` (section 17). `profiles.finalize`
-still holds the earlier rule (handling 2 above the handiest stock, stability between −12 and −4)
-for a stockless part without fixed values; none is left.
+covers a stockless part without fixed values (handling 5 below the handiest stock, stability
+between −12 and −4); none is left.
 
 **Open questions recorded with their defaults** (SPLIT_PROPOSAL): large scopes keep the small
 stability cost; ammunition splits evenly (`rules/ammo.py`'s zero switch no longer applies, set
@@ -489,7 +489,7 @@ override, and rounding skips them. Their rules:
   h + s = 1.87 E. Panels and covers use half points with h + s = 2 E.
 - **Stocks**: handling kept, stability = 1.87 E − h. The R700's default BDL stock takes a
   precision split (17/47) so the stock rifle starts steady.
-- **Stockless**: handling 2 above the handiest real stock of the main gun, stability −20 (−12 on
+- **Stockless**: handling 5 below the handiest real stock of the main gun, stability −20 (−12 on
   shotguns), and the old +0.2 to +0.55 barrel deviation removed (`review/other_column_changes.csv`).
 
 **Stock builds** start at stability 45 or more. Where they did not after calibration, the weapon

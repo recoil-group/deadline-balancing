@@ -60,7 +60,7 @@ rail,zero,,,,,,generic,none,Placeholder 'additional attachment' with no stats,sp
 scout_scopes_ak_drop_on_rail,mount,,,,,,AK rear-sight-block drop-in Picatinny rail,low,Replaces the rear sight to give an optic rail; a mount,misfiled: optic mount
 si_ak_drop_on_rail,mount,,,,,,AK rear-sight-block drop-in Picatinny rail (Strike Industries style),medium,Replaces the rear sight to give an optic rail; a mount,misfiled: optic mount
 sig_sauer_p320_fcu,zero,,,,,,SIG Sauer P320 Fire Control Unit,high,Serialized chassis container; value sits on its child parts,"misfiled: receiver/frame container;special: only choice, hosts trigger, slide release, frame"
-sig_sauer_p320_x_mag_funnel,reload_only,,,,,,SIG Sauer P320 X-Series magwell,high,Pistol magwell funnel; its value is the faster mag insert,misfiled: magazine control (magwell)
+sig_sauer_p320_x_mag_funnel,reload_only,,,,0.5,,SIG Sauer P320 X-Series magwell,high,Pistol magwell funnel; its value is the faster mag insert,misfiled: magazine control (magwell)
 sno_vulkan_rpg_7_rear_grip,even,,,,,,RPG-7V rear pistol grip / trigger group grip,high,Launcher pistol grip; pistol grips are even,"misfiled: pistol grip;special: only choice, its +4 is effectively base value"
 sno_vulkan_rpg_7_rear_sight_zeroing_rail,handling,,,,,,RPG-7 rear sight (raised),high,"Iron sight; sight picture only, handling",misfiled: iron sight
 sno_vulkan_rpg_7_rear_sight_zeroing_rail_folded,handling,,,,,,RPG-7 rear sight (folded),high,Folded iron sight; handling,misfiled: iron sight;other: folded sight has same +1 as raised one and hosts no sight; consider 0 or a different value

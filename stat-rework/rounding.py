@@ -78,7 +78,21 @@ def apply(ctx, out):
         it = ctx.items[n]
         if it["family"] == "weapon" or v.get("handling") is None or v.get("stability") is None:
             continue
+        if _explicit_reload_part(n):
+            continue  # reload parts with explicit handling keep it at the sheet's half-point precision
         raw[n] = (v["handling"], v["stability"])
+    return _round(ctx, out, raw)
+
+
+def _explicit_reload_part(name):
+    """Reload-only parts given explicit handling in profiles/ (half their old ergonomics). They skip the
+    whole-number grid, which would round the half points away."""
+    import profiles
+    r = profiles.row(name) or {}
+    return (r.get("profile") or "").strip() == "reload_only" and (r.get("handling") or "").strip() != ""
+
+
+def _round(ctx, out, raw):
     half = {n: (round_half(h), round_half(s)) for n, (h, s) in raw.items()}
     rt = {n: round(out[n].get("reload_time") or 0.0, 3) for n in raw}
     cur = {n: candidates(h, s, 1.0)[0] for n, (h, s) in raw.items()}

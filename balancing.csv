@@ -469,8 +469,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,veles_rl_1_handstop,Veles RL-1,7,0,4,0.04,-1,-1,,,,,,,,400
 ,pmag_m3_bottom_plate,,,,,,,,,,,,,,,,
 ,,magtap_std_m3_bottom_plate,Magtap Standard M3,0,0,0,0.02,,,,,,,,,,0
-,,magtap_ranger_m3_bottom_plate,Magtap Ranger M3,0,-0.03,0,0.05,,,,,,,,,,200
-,,magtap_ranger_ak74/akm_bottom_plate,Magtap Ranger AK74/AKM,0,-0.03,0,0.05,,,,,,,,,,200
+,,magtap_ranger_m3_bottom_plate,Magtap Ranger M3,0.5,-0.03,0,0.05,,,,,,,,,,200
+,,magtap_ranger_ak74/akm_bottom_plate,Magtap Ranger AK74/AKM,0.5,-0.03,0,0.05,,,,,,,,,,200
 ,,magtap_pmag_ak74/akm_bottom_plate,Magtap PMAG AK74/AKM,0,0,0,0.02,,,,,,,,,,0
 ,,equinox_plus_5_pmag_mag_extension,Equinox PLUS // 5 PMAG Extension,0,0.04,0,0.08,,,5,,,,,,,400
 ,kazarov_ak74_bottomplate,,,,,,,,,,,,,,,,
@@ -689,17 +689,17 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,strikon_scr_high_impact_polymer_stock,STRIKON SCR High Impact Polymer,12,0,19,0.28,-13,-14,,,,,,,,1100
 ,,strikon_scr_rubber_buttpad,STRIKON SCR Rubber,0,0,4,0.04,,,,,,,,,,0
 ,ar15_charging_handle,,,,,,,,,,,,,,,,
-,,combat_arms_rack_charging_handle,Combat arms rack,0,-0.03,0,0.07,,,,,,,,,,600
-,,ecm_gunslinger_charging_handle,ECM Gunslinger,0,-0.015,0,0.02,,,,,,,,,,600
-,,diemaco_c7_ambi_charging_handle,Diemaco C7 Ambi,0,-0.02,0,0.04,,,,,,,,,,400
-,,hera_arms_straight_pull_charging_handle,Eris Arms Straight Pull,0,-0.04,0,0.11,,,,,,,,,,750
-,,ardian_weapons_raptor_ambi_ar15_charging_handle,Ardian Weapons Raptor Ambidextrous,0,-0.03,0,0.08,,,,,,,,,,750
-,,tc_enforcer_small_charging_handle,Lumber River Enforcer Small,0,-0.02,0,0.03,,,,,,,,,,300
-,,tc_enforcer_charging_handle,Lumber River Enforcer,0,-0.025,0,0.05,,,,,,,,,,300
-,,tactispec_victory_charging_handle,Tactispec Victory,0,-0.025,0,0.06,,,,,,,,,,500
+,,combat_arms_rack_charging_handle,Combat arms rack,2.5,-0.03,0,0.07,,,,,,,,,,600
+,,ecm_gunslinger_charging_handle,ECM Gunslinger,1.5,-0.015,0,0.02,,,,,,,,,,600
+,,diemaco_c7_ambi_charging_handle,Diemaco C7 Ambi,1.5,-0.02,0,0.04,,,,,,,,,,400
+,,hera_arms_straight_pull_charging_handle,Eris Arms Straight Pull,2.5,-0.04,0,0.11,,,,,,,,,,750
+,,ardian_weapons_raptor_ambi_ar15_charging_handle,Ardian Weapons Raptor Ambidextrous,2.5,-0.03,0,0.08,,,,,,,,,,750
+,,tc_enforcer_small_charging_handle,Lumber River Enforcer Small,1.5,-0.02,0,0.03,,,,,,,,,,300
+,,tc_enforcer_charging_handle,Lumber River Enforcer,2,-0.025,0,0.05,,,,,,,,,,300
+,,tactispec_victory_charging_handle,Tactispec Victory,2,-0.025,0,0.06,,,,,,,,,,500
 ,,hart_m4a1_charging_handle,Hart M4 Standard,0,0,0,0.03,,,,,,,,,,0
-,,novacek_love_ar15_charging_handle,Novacek Love AR-15,0,-0.025,0,0.05,,,,,,,,,,650
-,,kf_416_e1_ambi_charging_handle,KF416 E1 Ambi,0,-0.02,0,0.04,,,,,,,,,,500
+,,novacek_love_ar15_charging_handle,Novacek Love AR-15,2,-0.025,0,0.05,,,,,,,,,,650
+,,kf_416_e1_ambi_charging_handle,KF416 E1 Ambi,1.5,-0.02,0,0.04,,,,,,,,,,500
 ,ar15_endplate,,,,,,,,,,,,,,,,
 ,,hart_m4a1_receiver_endplate,Hart M4A1 Receiver Endplate,0,0,0,0.01,,,,,,,,,,0
 ,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,27,0,-12,0.06,9,9,,0.55,,,,,,600
@@ -767,8 +767,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,axtell_defense_mk18_upper_receiver,Axtell Defense MK18,6,0,-1,0.23,0,-1,,0.15,,-100,,,,2500
 ,m4a1_bolt_catch,,,,,,,,,,,,,,,,
 ,,m4a1_std_bolt_catch,Hart M4 Standard,0,0,0,0.01,,,,,,,,,,0
-,,ardian_weapons_ar15_extended_bolt_catch,Ardian Weapons AR-15 Extended,0,-0.02,0,0.03,,,,,,,,,,300
-,,magtap_ar15_bar_lever,Magtap AR-15 B.A.R. Lever,0,-0.02,0,0.05,,-1,,,,,,,,500
+,,ardian_weapons_ar15_extended_bolt_catch,Ardian Weapons AR-15 Extended,0.5,-0.02,0,0.03,,,,,,,,,,300
+,,magtap_ar15_bar_lever,Magtap AR-15 B.A.R. Lever,0.5,-0.02,0,0.05,,-1,,,,,,,,500
 ,m4a1_dust_cover,,,,,,,,,,,,,,,,
 ,,m4a1_std_dust_cover,Hart M4 Standard,0,0,0,0.04,,,,,,,,,,0
 ,m4a1_fire_selector,,,,,,,,,,,,,,,,
@@ -784,11 +784,11 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,axtell_defense_m4_carbine_lower_receiver,Axtell Defense M4 Carbine,3,0,3,0.33,,,,,,,,,,1000
 ,m4a1_mag_release,,,,,,,,,,,,,,,,
 ,,m4a1_std_mag_release,Hart M4A1,0,0,0,0.01,,,,,,,,,,0
-,,ardian_weapons_adac15_mag_release,Ardian Weapons ADAC15 Mag Release,0,-0.03,0,0.02,,,,,,,,,,200
+,,ardian_weapons_adac15_mag_release,Ardian Weapons ADAC15 Mag Release,0.5,-0.03,0,0.02,,,,,,,,,,200
 ,m4a1_mag_well,,,,,,,,,,,,,,,,
-,,tactispec_rhino_r23_tactical_magwell,Tactispec Rhino R-23 Tactical,0,-0.05,0,0.13,,,,,,,,,,750
-,,cosmotac_blastar_vkarmw_magwell,CosmoTac BlastAR VKARMW,0,-0.03,0,0.07,-1,-1,,,,,,,,500
-,,hpf_concepts_rcm_ar15_milspec_magwell,HPF Concepts RCM AR-15 Milspec,0,-0.03,0,0.05,,,,,,,,,,250
+,,tactispec_rhino_r23_tactical_magwell,Tactispec Rhino R-23 Tactical,1.5,-0.05,0,0.13,,,,,,,,,,750
+,,cosmotac_blastar_vkarmw_magwell,CosmoTac BlastAR VKARMW,0.5,-0.03,0,0.07,-1,-1,,,,,,,,500
+,,hpf_concepts_rcm_ar15_milspec_magwell,HPF Concepts RCM AR-15 Milspec,1,-0.03,0,0.05,,,,,,,,,,250
 ,m4a1_bolt,,,,,,,,,,,,,,,,
 ,,m4a1_556_bolt,Hart M4 Standard,0,0,0,0.1,0,0,,,,,,,,0
 ,,strikon_scr_rifle_bcg,STRIKON SCR Rifle BCG,3,0,3,0.07,2,5,,,,,,,,750
@@ -819,11 +819,11 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,windham_weaponry_mount,,,,,,,,,,,,,,,,
 ,,windsor_armory_sling_swivel,Windsor Armory Sling,1,0,1,0.03,,,,,,,,,,100
 ,ar_mag_assists,,,,,,,,,,,,,,,,
-,,magtap_223_mag_assist_misc2,Magtap 223,0,-0.03,0,0.03,,,,,,,,,,200
-,,magtap_223_mag_assist_misc1,Magtap 223,0,-0.03,0,0.03,,,,,,,,,,200
-,,magtap_223_mag_assist_misc3,Magtap 223,0,-0.03,0,0.03,,,,,,,,,,200
-,,magtap_223_mag_assist_pmag,Magtap 223,0,-0.03,0,0.03,,,,,,,,,,200
-,,magtap_223_mag_assist_straightstanag,Magtap 223,0,-0.03,0,0.03,,,,,,,,,,200
+,,magtap_223_mag_assist_misc2,Magtap 223,0.5,-0.03,0,0.03,,,,,,,,,,200
+,,magtap_223_mag_assist_misc1,Magtap 223,0.5,-0.03,0,0.03,,,,,,,,,,200
+,,magtap_223_mag_assist_misc3,Magtap 223,0.5,-0.03,0,0.03,,,,,,,,,,200
+,,magtap_223_mag_assist_pmag,Magtap 223,0.5,-0.03,0,0.03,,,,,,,,,,200
+,,magtap_223_mag_assist_straightstanag,Magtap 223,0.5,-0.03,0,0.03,,,,,,,,,,200
 ,ar_bolt,,,,,,,,,,,,,,,,
 ,,ar_bolt,M4 Bolt,,,,,,,,,,,,,,0
 ,ar15_plastic_handguard_bottom_mount,,,,,,,,,,,,,,,,
@@ -869,7 +869,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aft_front_sight,AFT Standard,1,0,0,0.01,,,,,,,,,,0
 ,fn_scar_bolt_release,,,,,,,,,,,,,,,,
 ,,aft_bolt_release,AFT MK-17 Standard,0,0,0,0.03,,,,,,,,,,
-,,pmm_scar_battery_control_bolt_release,Everetts Machining FANG Battery Control,0,-0.02,0,0.06,,,,,,,,,,500
+,,pmm_scar_battery_control_bolt_release,Everetts Machining FANG Battery Control,1,-0.02,0,0.06,,,,,,,,,,500
 ,fn_scar_trigger,,,,,,,,,,,,,,,,
 ,,aft_trigger,AF Tournai Standard,0,0,0,0.03,,,,,,,,,,0
 ,,vallais_super_fang_trigger,Vallais Super FANG,0,0,4,0.05,,,,-0.05,,,,,,750
@@ -879,8 +879,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,pmm_scar_heavy_duty_mlok_bottom_panel,Everetts Machining FANG Heavy Duty MLOK Bottom Panel,2,0,2,0.08,,,,,,,,,,300
 ,fn_scar_charging_handle,,,,,,,,,,,,,,,,
 ,,aft_charging_handle,AFT MK-16 Standard,0,0,0,0.02,,,,,,,,,,0
-,,apex_bolt_handle_for_scar,Apex Bolt Handle for FANG,0,-0.02,0,0.03,,,,,,,,,,500
-,,dynamic_development_group_ambi_scarging_handle,Dynamic Development Group Ambi FANGING Bolt Handle,0,-0.02,0,0.04,,,,,,,,,,500
+,,apex_bolt_handle_for_scar,Apex Bolt Handle for FANG,1,-0.02,0,0.03,,,,,,,,,,500
+,,dynamic_development_group_ambi_scarging_handle,Dynamic Development Group Ambi FANGING Bolt Handle,1,-0.02,0,0.04,,,,,,,,,,500
 ,fn_scar_fire_selector,,,,,,,,,,,,,,,,
 ,,aft_fire_selector,AFT MK-17 Standard,0,0,0,0.02,,,,,,,,,,0
 ,,dynamic_development_group_talon_ambi_scar_45_90_safety_selector,Dynamic Development Group Talon Ambi FANG 45/90,1,0,0,0.02,,,,,,,,,,300
@@ -921,7 +921,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aft_mk_16_upper_receiver,AFT MK-16 Standard,0,0,0,0.5,,,,,,,,,,0
 ,fn_scar_mag_release,,,,,,,,,,,,,,,,
 ,,aft_mag_release,AFT MK-17 Standard,0,0,0,0.03,,,,,,,,,,0
-,,pmm_scar_oversized_mag_release_button,Everetts Machining FANG Oversized Button,0,-0.03,0,0.05,,,,,,,,,,500
+,,pmm_scar_oversized_mag_release_button,Everetts Machining FANG Oversized Button,0.5,-0.03,0,0.05,,,,,,,,,,500
 ,fn_scar_side_rail_mount,,,,,,,,,,,,,,,,
 ,,aft_side_rail_1,AF Tournai,0,0,0,0.04,,,,,,,,,,0
 ,,aft_mk20_side_rail_2,AF Tournai Mk20,0,0,0,0.07,,,,,,,,,,500
@@ -971,9 +971,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,edinburg_engineering_scarburator_gen3,Edinburg Engineering FANGburator Gen3,0,0,0,0.04,0,-2,,,,,,,,400
 ,,aft_oem_gas_selector,AFT OEM,0,0,0,0.02,0,0,,,,,,,,0
 ,scar_magwell,,,,,,,,,,,,,,,,
-,,pmm_scar_17_magwell_type1,Everetts Machining FANG 17 Type 1,0,-0.03,0,0.06,0,-2,,,,,,,,750
-,,pmm_scar_17_magwell_type2,Everetts Machining FANG 17 Type 2,0,-0.03,0,0.08,-1,,,,,,,,,700
-,,pmm_scar_16_magwell,Everetts Machining FANG 16,0,-0.03,0,0.05,-1,,,,,,,,,700
+,,pmm_scar_17_magwell_type1,Everetts Machining FANG 17 Type 1,1,-0.03,0,0.06,0,-2,,,,,,,,750
+,,pmm_scar_17_magwell_type2,Everetts Machining FANG 17 Type 2,1.5,-0.03,0,0.08,-1,,,,,,,,,700
+,,pmm_scar_16_magwell,Everetts Machining FANG 16,1,-0.03,0,0.05,-1,,,,,,,,,700
 ,vector_folding_stock,,,,,,,,,,,,,,,,
 ,,kalis_scalar_gen1_fsbl00_hinged_folding_stock,KALIS Scalar Gen I FSBL00 Hinged Folding,21,0,12,0.26,-7,-9,,,,,,,,0
 ,,kalis_scalar_gen1_sabl00_hinged_buffer_tube_adapter,KALIS Scalar Gen I SABL00 Hinged Buffer Tube Adapter,0,0,0,0.08,0,0,,,,,,,,800
@@ -1291,7 +1291,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,dragoon_systems_l7awm_translucent_7.62x51_20r,Dragoon Systems L7AWM Translucent 7.62x51 20R,0,0,0,0.58,,,20,,,,,,,1250
 ,,dragoon_systems_l7awm_7.62x51_20r,Dragoon Systems L7AWM 7.62x51 20R,0,0,0,0.58,,,20,,,,,,,1250
 ,l7awm_mag_assist,,,,,,,,,,,,,,,,
-,,magtap_223_mag_assist_l7awm,Magtap 223,0,-0.03,0,0.03,,,,,,,,,,200
+,,magtap_223_mag_assist_l7awm,Magtap 223,0.5,-0.03,0,0.03,,,,,,,,,,200
 ,magazine_7.62x51_g3,,,,,,,,,,,,,,,,
 ,,hk_g3_std_20r_magazine,KG-31 Standard 20R,0,0,0,0.64,,,20,,,,,,,1000
 ,,custom_g3_welded_30r_magazine,Custom KG-31 Welded 30R,-2,0.04,0,0.94,,,30,,,,,,,2000
@@ -1467,8 +1467,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ak74_trigger_guard,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_trigger_guard,Kazarov AK-74,0,0,0,0.02,,,,,,,,,,0
 ,ak74_handle,,,,,,,,,,,,,,,,
-,,veles_rp1_ak_charging_handle,Veles RP-1,0,-0.02,0,0.03,,,,,,,,,,750
-,,tss_custom_ak_bolt_on_oversize_gen3_charging_handle,TSS Custom AK Bolt-On Oversize Gen3,0,-0.02,0,0.02,,,,,,,,,,600
+,,veles_rp1_ak_charging_handle,Veles RP-1,1,-0.02,0,0.03,,,,,,,,,,750
+,,tss_custom_ak_bolt_on_oversize_gen3_charging_handle,TSS Custom AK Bolt-On Oversize Gen3,1,-0.02,0,0.02,,,,,,,,,,600
 ,ak74n_barrel,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_415mm_5.45x39_barrel,Kazarov AK-74 415mm 5.45x39,-2,0,0,0.5,-7,-8,,0,0,43,,,,0
 ,ak_gas_block,,,,,,,,,,,,,,,,
@@ -1661,7 +1661,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,zenitco_rail_extension,,,,,,,,,,,,,,,,
 ,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0,0.05,0,-1,,,,,,,,600
 ,ak_magwell,,,,,,,,,,,,,,,,
-,,iron_claw_tactical_gen2_ak_magwell_system,Iron Claw Tactical Gen2 AK,0,-0.03,0,0.08,,,,,,,,,,1000
+,,iron_claw_tactical_gen2_ak_magwell_system,Iron Claw Tactical Gen2 AK,1,-0.03,0,0.08,,,,,,,,,,1000
 ,mp133_barrel,,,,,,,,,,,,,,,,
 ,,mp_133_510mm_rib_barrel,510mm Rib,2,0,0,0.66,0,0,,0.05,0,170,-0.05,,,1000
 ,,mp_133_540mm_barrel,540mm,0,0,0,0.69,-1,-1,,0,0.02,192,-0.1,,,1100
@@ -1833,10 +1833,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kosch_default_extractor,KOSCH Default Extractor,0,0,0,0.01,,,,,,,,,,0
 ,glock_17_slide_release,,,,,,,,,,,,,,,,
 ,,kosch_default_slide_catch,KOSCH Default Slide Catch,0,0,0,0.01,,,,,,,,,,0
-,,kosch_ambidextrous_slide_catch,KOSCH Ambidextrous Slide Catch,0,-0.02,0,0.03,,,,,,,,,,200
+,,kosch_ambidextrous_slide_catch,KOSCH Ambidextrous Slide Catch,0.5,-0.02,0,0.03,,,,,,,,,,200
 ,glock_17_mag_release,,,,,,,,,,,,,,,,
 ,,kosch_default_mag_catch,KOSCH Default Magazine Catch,0,0,0,0.01,,,,,,,,,,0
-,,kosch_ambidextrous_mag_catch,KOSCH Ambidextrous Magazine Catch,0,-0.03,0,0.02,,,,,,,,,,200
+,,kosch_ambidextrous_mag_catch,KOSCH Ambidextrous Magazine Catch,0.5,-0.03,0,0.02,,,,,,,,,,200
 ,glock_mag_13r_45acp_plate,,,,,,,,,,,,,,,,
 ,,pf940_13r_plate,Magazine,0,0,0,0.02,,,,,,,,,,0
 ,,9x19_kriss_magex2_vector,9x19 KALIS MagEx2 For PF940 (+23 Rounds),-2,0.08,0,0.3,,,23,,,,,,,1000
@@ -2195,9 +2195,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kf_416d_fire_selector,KF416D Ambi,0,0,0,0.01,,,,,,,,,,0
 ,,kf_416a5_ambi_fire_selector,KF416A5 Ambi,1,0,0,0.03,,,,,,,,,,200
 ,,kf_416d_bolt_catch,KF416D,0,0,0,0.01,,,,,,,,,,0
-,,kf_416a5_enhanced_ambi_bolt_catch,KF416A5 Enhanced Ambi,0,-0.02,0,0.02,,,,,,,,,,200
+,,kf_416a5_enhanced_ambi_bolt_catch,KF416A5 Enhanced Ambi,0.5,-0.02,0,0.02,,,,,,,,,,200
 ,,kf_416_mag_release,KF416,0,0,0,0.01,,,,,,,,,,0
-,,kf_416a5_ambi_mag_release,KF416A5 Ambi,0,-0.03,0,0.02,,,,,,,,,,200
+,,kf_416a5_ambi_mag_release,KF416A5 Ambi,0.5,-0.03,0,0.02,,,,,,,,,,200
 ,,kf_416_forward_assist,KF416,0,0,0,0.01,,,,,,,,,,0
 ,kf_416_trigger,,,,,,,,,,,,,,,,
 ,,kf_416_trigger,KF416,3,0,3,0.04,,,,,,,,,,0
@@ -2371,11 +2371,11 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,arid_concepts_aug_low_profile_case_deflector,Arid Concepts AUG Low Profile,1,0,1,0.02,,,,,,,,,,600
 ,,steyr_aug_case_deflector,Löwenherz AUG Factory,2,0,2,0.05,,,,,,,,,,500
 ,aug_magwell,,,,,,,,,,,,,,,,
-,,wfortungsten_3d_printed_aug_nato_magwell,WforTungsten's 3D Printed AUG NATO,0,0,0,0.03,,,,,,,,,,750
+,,wfortungsten_3d_printed_aug_nato_magwell,WforTungsten's 3D Printed AUG NATO,1,0,0,0.03,,,,,,,,,,750
 ,aug_a3_charging_handle,,,,,,,,,,,,,,,,
 ,,aug_a1_std_charging_handle,AUG A1 Std.,0,0,0,0.02,,,,,,,,,,0
 ,,aug_a3_std_charging_handle,AUG A3 Std.,0,0,0,0.02,,,,,,,,,,400
-,,cerberus_arms_aug_raptor_charging_handle,Cerberus Arms AUG Raptor,0,-0.03,0,0.06,,,,,,,,,,600
+,,cerberus_arms_aug_raptor_charging_handle,Cerberus Arms AUG Raptor,1,-0.03,0,0.06,,,,,,,,,,600
 ,,aquila_defensio_aug_charging_handle,Aquila Defensio AUG,1,0,0,0.03,,,,,,,,,,500
 ,,arid_concepts_charging_handle_mount,Arid Concepts AUG Adjustable Charging Handle,1,0,0,0.02,,,,,,,,,,500
 ,,arid_concepts_aug_90d_adjustable_charging_handle,Arid Concepts AUG 90 Degree Adjustable,0,0,0,0.02,,,,,,,,,,500
@@ -2387,10 +2387,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aquila_defensio_aug_forward_accessory_rail,Aquila Defensio AUG Forward Accessory Rail,-1,0,0,0.06,-1,0,,,,,,,,1200
 ,aug_a3_mag_release,,,,,,,,,,,,,,,,
 ,,aug_a3_std_mag_release,AUG A3 Std.,0,0,0,0.02,,,,,,,,,,0
-,,aquila_defensio_aug_enhanced_release_button,Aquila Defensio AUG Enhanced Button,0,-0.03,0,0.03,,,,,,,,,,400
-,,arid_concepts_aug_improved_mag_release,Arid Concepts AUG Improved,0,-0.03,0,0.03,,,,,,,,,,600
-,,arid_concepts_aug_mag_release_std_paddle,Arid Concepts Standard Paddle,0,0,0,0.01,,,,,,,,,,0
-,,arid_concepts_aug_mag_release_large_paddle,Arid Concepts Large Paddle,0,-0.02,0,0.02,,,,,,,,,,100
+,,aquila_defensio_aug_enhanced_release_button,Aquila Defensio AUG Enhanced Button,0.5,-0.03,0,0.03,,,,,,,,,,400
+,,arid_concepts_aug_improved_mag_release,Arid Concepts AUG Improved,0.5,-0.03,0,0.03,,,,,,,,,,600
+,,arid_concepts_aug_mag_release_std_paddle,Arid Concepts Standard Paddle,0.5,0,0,0.01,,,,,,,,,,0
+,,arid_concepts_aug_mag_release_large_paddle,Arid Concepts Large Paddle,0.5,-0.02,0,0.02,,,,,,,,,,100
 ,aug_a3_stock,,,,,,,,,,,,,,,,
 ,,lowenherz_aug_a3_para_9x19_stock,Löwenherz AUG Para 9x19,40,0,34,0.39,-15,-25,,0.35,,-1245,,,,2000
 ,,rbm_aug_carbon_fiber_stock,RBM AUG Carbon Fiber,21,0,21,0.39,-6,-6,,,,,,,,4000
@@ -2735,7 +2735,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,starsurp_ace_recoil_pad,,,,,,,,,,,,,,,,
 ,,starsurp_starsurp_apex_0.5_recoil_pad,StarSurp APEX M4 SOCOM Gen4,0,0,4,0.03,-1,-1,,,,,,,,0
 ,rsa_sa58_mag_plate,,,,,,,,,,,,,,,,
-,,rsa_sg58_enhanced_bumper_magazine_bottom_plate,RSA FAR SG58 Enhanced Bumper Magazine,0,-0.03,0,0.03,,,,,,,,,,500
+,,rsa_sg58_enhanced_bumper_magazine_bottom_plate,RSA FAR SG58 Enhanced Bumper Magazine,0.5,-0.03,0,0.03,,,,,,,,,,500
 ,,rsa_sg58_mag_bottom_plate,RSA FAR SG58 Magazine,0,0,0,0.01,,,,,,,,,,0
 ,fn_fal_halbek,,,,,,,,,,,,,,,,
 ,,rhodesian_halbek_muzzle_device,Rhodesian Reproduction Halbek,-3,0,0,0.07,10,-22,,0.05,0,0,,,0.06,1200
@@ -2981,7 +2981,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hunter_cheekrest_.5_sga,Hunter SGA .5,0,0,2,0.04,,,,,,,,,,0
 ,hunter700_magwell,,,,,,,,,,,,,,,,
 ,,magtap_hunter_ac_magwell,Magtap Hunter AC AICS Roosevelt 700 .308,0,0,0,0.08,,,,,,,,,,0
-,,corvus_mounts_m4_trigger_guard,Badger Ordnance M4 R700 Bottom Plate,0,-0.03,0,0.21,,,5,,,,,,,600
+,,corvus_mounts_m4_trigger_guard,Badger Ordnance M4 R700 Bottom Plate,3.5,-0.03,0,0.21,,,5,,,,,,,600
 ,hunter700_pad,,,,,,,,,,,,,,,,
 ,,hunterstock_lop_0.5_1,Hunter 700 Stock 0.5,0,0,1,0.04,0,0,,,,,,,,0
 ,,hunterstock_lop_0.5_2,Hunter 700 Stock 0.5,0,0,1,0.04,0,0,,,,,,,,0
@@ -3017,7 +3017,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,mcs_rev21_gen2_r700_buffer_tube_adapter,MCS REV21 Gen II,1,0,1,0.06,,,,,,,,,,600
 ,,mcs_rev21_gen2_r700_lower_receiver,MCS REV21 Gen II,3,0,3,0.18,-2,-3,,,,,,,,2000
 ,,mcs_rev21_gen2_r700_upper_receiver,MCS REV21 Gen II,3,0,3,0.21,-4,-5,,,,,,,,1000
-,,mcs_rev21_gen2_r700_mag_release,MCS REV21 Gen II,0,-0.03,0,0.02,,,,,,,,,,0
+,,mcs_rev21_gen2_r700_mag_release,MCS REV21 Gen II,0.5,-0.03,0,0.02,,,,,,,,,,0
 ,r700_bolt_face,,,,,,,,,,,,,,,,
 ,,roosevelt_model_700_.308_bolt_face,Roosevelt Model 700 .308,0,0,0,0.1,,,,,,,,,,0
 ,r700_bolt_plug,,,,,,,,,,,,,,,,
@@ -3093,7 +3093,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mp5_function,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_cocking_support,MPi-54 Cocking Support,0,0,0,0.05,,,,,,,,,,0
 ,,hk_mp5_std_charging_handle,MPi-54,0,0,0,0.02,,,,,,,,,,0
-,,kfp_knurled_extended_mpi54_charging_handle,KFP MPi-54,0,-0.02,0,0.03,,,,,,,,,,300
+,,kfp_knurled_extended_mpi54_charging_handle,KFP MPi-54,0.5,-0.02,0,0.03,,,,,,,,,,300
 ,,hk_mp5_std_9x19_bolt_assembly,MPi-54 Bolt,0,0,0,0.14,,,,,,,,,,0
 ,,hk_mp5_std_fire_selector,MPi-54 Fire Selector,0,0,0,0.02,,,,,,,,,,0
 ,,hk_mp5_std_mag_release,MPi-54 Std.,0,0,0,0.01,,,,,,,,,,0
@@ -3208,7 +3208,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,sig_sauer_p320_slide_release,Sic Stürmer P320,0,0,0,0.01,,,,,,,,,,0
 ,,sig_sauer_p320_takedown_lever,Sic Stürmer P320,0,0,0,0.01,,,,,,,,,,0
 ,,sig_sauer_p320_10mm_takedown_safety_lever,Sic Stürmer P320 10mm,0,0,0,0.02,,,,,,,,,,0
-,,sig_sauer_p320_x_mag_funnel,Sic Stürmer P320-X,0,-0.03,0,0.03,,,,,,,,,,750
+,,sig_sauer_p320_x_mag_funnel,Sic Stürmer P320-X,0.5,-0.03,0,0.03,,,,,,,,,,750
 ,p226_frame,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p226_std_frame,Sic Stürmer P226 Standard,3,0,3,0.26,0,0,,,,,,,,0
 ,,sic_sturmer_p226r_frame,Sic Stürmer P226R,2,0,2,0.28,-1,-1,,,,,,,,500
@@ -3239,7 +3239,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,goforce_sic_p_series_drive_ledge_takedown_lever,GoForce SIC P-Series Drive Ledge,0,0,0,0.03,-1,-1,,,,,,,,500
 ,p226_grip,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p226_std_two_piece_grip,Sic Stürmer P226 Standard Two-Piece,0,0,0,0.04,0,0,,,,,,,,0
-,,sic_sturmer_p226_std_two_piece_magwell_grip,Sic Stürmer P226 Standard Two-Piece Magwell,0,-0.03,0,0.06,0,1,,,,,,,,250
+,,sic_sturmer_p226_std_two_piece_magwell_grip,Sic Stürmer P226 Standard Two-Piece Magwell,0.5,-0.03,0,0.06,0,1,,,,,,,,250
 ,,rogue_p226_smooth_hardwood_grip,Rogue P226 Smooth Hardwood,0,0,0,0.07,0,-1,,,,,,,,750
 ,p226_trigger,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p_series_oem_trigger,Sic Stürmer P-Series OEM,0,0,0,0.02,0,0,,,,,,,,0
@@ -3256,7 +3256,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,ravaryn_arms_sic_p_series_skeletonized_hammer,Ravaryn Arms SIC P-Series Skeletonized,0,0,0,0.02,0,-1,,,,,,,,600
 ,p226_mag_release,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p_series_oem_mag_release,Sic Stürmer P-Series OEM,0,0,0,0.01,,,,,,,,,,0
-,,ravaryn_arms_sic_p_series_extended_mag_release,Ravaryn Arms SIC P-Series Extended ,0,-0.03,0,0.02,,,,,,,,,,650
+,,ravaryn_arms_sic_p_series_extended_mag_release,Ravaryn Arms SIC P-Series Extended ,0.5,-0.03,0,0.02,,,,,,,,,,650
 ,p226_magazine,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p226_9x19_15r_mag,Sic Stürmer P226 9x19 15R,0,0,0,0.23,,,15,,,,,,,0
 ,,sic_sturmer_p226_mag_bottom_plate,Sic Stürmer P226 Mag,0,0,0,0.02,,,,,,,,,,0

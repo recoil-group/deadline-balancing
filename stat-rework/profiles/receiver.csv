@@ -128,7 +128,7 @@ kf_416d_upper_receiver,even,,,,,,HK416D upper receiver,high,Set default upper; e
 kf_m27_iar_lower_receiver,even,,,,,,HK M27 IAR lower receiver,high,Same lower as a 416A5 in practice; even.,
 kf_m27_iar_upper_receiver,even,marksman,,,,,HK M27 IAR upper,medium,Automatic-rifle/DMR-role upper built for sustained steady fire; slower to handle; marksman,special: M27 heavy barrel is a separate child; role rests on the IAR/DMR role only
 kf_m38_sdmr_lower_receiver,even,,,,,,HK M38 SDMR lower receiver,high,"M38 differs by optic/barrel, not lower; no marksman role on the receiver.","other: barrel_deviation -0.05 on a lower has no physical basis; other: (round 8) barrel_deviation -0.05 on a lower receiver has no physical basis, the M38 difference is barrel and optic."
-kosch_ambidextrous_slide_catch,reload_only,,,,,,Glock ambidextrous slide stop (Gen5-style),high,Ambi slide release speeds reload; already carries a small reload value.,"misfiled: slide catch is a bolt catch, not a receiver"
+kosch_ambidextrous_slide_catch,reload_only,,,,0.5,,Glock ambidextrous slide stop (Gen5-style),high,Ambi slide release speeds reload; already carries a small reload value.,"misfiled: slide catch is a bolt catch, not a receiver"
 kosch_default_slide_backplate,zero,,,,,,Glock slide cover plate,high,"Cosmetic slide backplate, no effect.",
 kosch_default_slide_catch,reload_only,,,,,,Glock standard slide stop lever,high,Slide stop releases the slide on reload; value is its reload.,"misfiled: slide catch is a bolt catch, not a receiver"
 kosch_default_trigger_housing,zero,,,,,,Glock trigger housing,high,Only-choice internal part with no value.,

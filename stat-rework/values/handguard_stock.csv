@@ -520,7 +520,7 @@ ptr_hk_g3_milspec_ar15_buffer_tube_adapter,stock,-2,-2,,-2,-2.14,"Unchanged, alr
 r870_mesa_tactical_leo_stock_adapter,stock,-7,-6,,-7,-6.95,"1:1: handling kept, stability set so h+s = 1.87 E"
 r870_sps_polymer_stock,stock,17,24,,22,21.93,"1:1: handling kept, stability set so h+s = 1.87 E"
 rbm_aug_carbon_fiber_stock,stock,21,20,,22,21.93,"1:1: handling kept, stability set so h+s = 1.87 E"
-rogue_roosevelt_model_700_overmolded_bdl_full_bed_block_stock,stock,25,39,,34,34.22,"1:1: handling kept, stability set so h+s = 1.87 E"
+rogue_roosevelt_model_700_overmolded_bdl_full_bed_block_stock,stock,17,47,,34,34.22,"Bedded full stock and the R700's default: precision split (h = E/2) so the stock rifle starts steady"
 rogue_roosevelt_model_700_stock_pad,stock,0,0,,0,0,No value
 rogue_ump_buffer_tube_adapter,stock,-3,-3,,-3,-3.21,"Unchanged, already 1:1"
 rpl_20_cheek_pad_high,stock,1,6,,4,3.74,"1:1: handling kept, stability set so h+s = 1.87 E"

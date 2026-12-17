@@ -2160,6 +2160,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,ammo_50_action_express,,,,,,,,,,,,,,
 ,,test_50ae,,0,0.05,1,1,,0,,0,,,,0
 ,,50ae_underworld_300gr_fmj,.50 AE Underworld 300gr FMJ-FN,0,0.05,0,0,,0,0,0,,0,0,0
+,,50ae_custom_290gr_rip,.50 AE Custom 290gr RIP,1,0.03,-1,-1,,0.15,0,50,,0,0,2500
 ,,50ae_vulcan_skull_crusher_325gr_sfp,.50 AE Vulcan Skull Crusher 325gr SFP,-2,0.1,2,4,,-0.1,0,-100,,0,0,1500
 ,,50ae_federal_unison_300gr_sp,.50 AE Federal Unison 300gr SP,-1,0.05,2,5,,0.05,0,-25,,0,0,1000
 ,,50ae_hawthorne_300gr_jhp,.50 AE Hawthorne 300gr XTP JHP,1,0.05,-1,-1,,0.05,0,-75,,0,0,1500

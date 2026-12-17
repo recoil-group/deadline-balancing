@@ -14,116 +14,113 @@ the larger, the more a build has to give up one stat to reach another (flagged a
 
 | weapon | refs | ref h | ref reload | ref vs today | ref s | old ergo | stock h/reload/s | best h/reload/s | worst h/reload/s | archetype overlap | choice margin |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| AK12 | 4 | 60 | +8.0% | -1.5% | 48 | 54 | 65/0%/39 | 97/-10.0%/76 | 6/+16.0%/14 | 50% | 24.0 |
-| AK308 | 2 | 57 | -1.0% | 0% | 54 | 58 | 50/0%/39 | 77/-10.0%/74 | 6/+4.0%/14 | 58% | 2.0 |
-| AK_545 | 4 | 56 | -1.0% | 0% | 50 | 56 | 56/0%/55 | 102/-13.0%/98 | -20/+16.0%/5 | 49% | 29.0 |
-| AK_545_Carbine | 4 | 72 | 0% | 0% | 46 | 70 | 78/0%/46 | 110/-13.0%/80 | 18/+16.0%/19 | 57% | 23.0 |
-| AK_762 | 2 | 59 | -3.5% | 0% | 50 | 59 | 62/0%/39 | 108/-13.0%/86 | -19/+16.0%/-12 | 49% | 24.7 |
-| AK_9 | 1 | 75 | 0% | 0% | 50 | 75 | 75/0%/50 | 104/-10.0%/77 | 18/+12.0%/9 | 63% | 27.5 |
-| AUG_A3 | 10 | 70 | 0% | +2.2% | 54 | 68 | 68/0%/50 | 123/-19.0%/89 | 18/+16.0%/43 | 53% | 16.5 |
-| EDC_X9 | 1 | 90 | 0% | 0% | 50 | 90 | 90/0%/50 | 96/0%/56 | 70/+8.0%/45 | 50% | 2.0 |
-| G3 | 7 | 63 | 0% | 0% | 53 | 65 | 51/0%/46 | 113/-8.0%/114 | -6/+4.0%/7 | 41% | 15.0 |
-| KF416 | 4 | 67 | -4.5% | 0% | 50 | 65 | 72/-2.0%/52 | 92/-20.0%/78 | 2/+16.0%/23 | 42% | 29.0 |
-| KOSCH | 1 | 73 | 0% | 0% | 50 | 73 | 75/0%/52 | 84/-5.0%/65 | 34/+16.0%/41 | 60% | 8.2 |
-| M4A1 | 12 | 62 | -1.0% | 0% | 50 | 62 | 61/0%/48 | 126/-22.0%/115 | -12/+16.0%/-1 | 31% | 0.0 |
-| MK9 | 1 | 88 | -0.5% | 0% | 50 | 85 | 65/0%/36 | 130/-19.0%/94 | 14/+4.0%/-10 | 54% | 35.0 |
-| MP133 | 1 | 61 | 0% | 0% | 50 | 60 | 61/0%/50 | 82/0%/67 | 44/0%/21 | 71% | 1.0 |
-| MP5 | 2 | 50 | 0% | 0% | 50 | 50 | 59/0%/55 | 90/-2.0%/86 | 28/+12.0%/31 | 50% | 10.0 |
-| Makarov | 1 | 76 | 0% | +0.1% | 50 | 76 | 76/0%/50 | 82/0%/57 | 61/+16.0%/48 | 86% | 2.0 |
-| MosinNagant | 1 | 80 | 0% | -0.1% | 50 | 80 | 70/0%/57 | 104/0%/72 | 41/+8.0%/36 | 38% | 15.0 |
-| P226 | 1 | 74 | 0% | 0% | 50 | 74 | 71/0%/49 | 80/-6.0%/57 | 51/+4.0%/45 | 52% | 2.0 |
-| P320 | 1 | 77 | 0% | 0% | 50 | 77 | 77/0%/50 | 88/-3.0%/60 | 58/+8.0%/46 | 57% | 2.8 |
-| PSRL | 1 | 4 | 0% | 0% | 50 | 41 | 4/0%/50 | 18/0%/58 | -7/0%/39 | 80% | 3.0 |
-| QBZ95 | 1 | 71 | 0% | +2.2% | 54 | 70 | 66/0%/38 | 95/0%/71 | 53/0%/36 | 76% | 3.0 |
-| RPG7 | 1 | 10 | 0% | 0% | 50 | 51 | 10/0%/50 | 14/0%/54 | -4/0%/45 | 73% | 2.0 |
-| Remington700 | 5 | 70 | 0% | 0% | 53 | 70 | 67/0%/31 | 117/-3.0%/87 | 34/+8.0%/-5 | 65% | 1.0 |
-| Remington870 | 2 | 76 | 0% | -1.8% | 34 | 62 | 69/0%/51 | 106/0%/80 | 23/0%/15 | 57% | 4.0 |
-| SA58 | 7 | 49 | 0% | +0.1% | 53 | 50 | 34/0%/51 | 104/-11.0%/94 | -8/+16.0%/19 | 42% | 21.5 |
-| SCALAR | 7 | 50 | +8.0% | +1.5% | 56 | 50 | 60/0%/56 | 88/0%/123 | 17/+16.0%/28 | 58% | 18.0 |
-| SCAR47 | 1 | 70 | -7.0% | 0% | 50 | 68 | 75/0%/40 | 123/-12.0%/94 | 35/+4.0%/3 | 59% | 13.7 |
-| SCARH | 2 | 33 | -5.5% | +2.4% | 65 | 40 | 33/0%/44 | 98/-16.0%/105 | -16/+16.0%/8 | 56% | 24.7 |
-| SCARL | 1 | 68 | -10.0% | +0.1% | 50 | 64 | 71/0%/43 | 114/-23.0%/84 | 21/+16.0%/8 | 55% | 22.0 |
-| TT33 | 1 | 77 | 0% | 0% | 50 | 77 | 77/0%/50 | 90/0%/62 | 61/+8.0%/47 | 94% | 0.0 |
+| AK12 | 4 | 55 | +6.0% | -3.2% | 55 | 54 | 62/0%/45 | 96/-9.5%/79 | -1/+12.0%/21 | 43% | 24.0 |
+| AK308 | 2 | 51 | -0.8% | 0% | 58 | 58 | 44/0%/45 | 80/-9.5%/78 | -2/+4.0%/21 | 42% | 3.0 |
+| AK_545 | 4 | 56 | -0.8% | 0% | 50 | 56 | 57/0%/53 | 98/-11.0%/94 | -26/+12.0%/0 | 48% | 26.1 |
+| AK_545_Carbine | 4 | 72 | 0% | 0% | 46 | 70 | 79/0%/46 | 108/-11.0%/80 | 14/+12.0%/21 | 59% | 23.0 |
+| AK_762 | 2 | 56 | -2.8% | 0% | 56 | 59 | 59/0%/46 | 100/-11.0%/90 | -28/+12.0%/-8 | 48% | 19.2 |
+| AK_9 | 1 | 75 | 0% | 0% | 50 | 75 | 75/0%/50 | 104/-9.5%/77 | 15/+7.0%/12 | 60% | 26.1 |
+| AUG_A3 | 10 | 70 | 0% | +2.2% | 54 | 68 | 68/0%/50 | 122/-14.5%/90 | 13/+14.0%/41 | 53% | 19.5 |
+| EDC_X9 | 1 | 90 | 0% | 0% | 50 | 90 | 90/0%/50 | 96/0%/56 | 70/+2.0%/45 | 59% | 2.0 |
+| G3 | 7 | 61 | 0% | 0% | 55 | 65 | 49/0%/45 | 110/-8.0%/108 | -12/+4.0%/2 | 38% | 11.5 |
+| KF416 | 4 | 65 | -3.2% | 0% | 50 | 65 | 68/-2.0%/51 | 90/-16.0%/73 | -6/+13.0%/20 | 39% | 27.0 |
+| KOSCH | 1 | 73 | 0% | 0% | 50 | 73 | 75/0%/52 | 83/-1.5%/65 | 26/+11.0%/41 | 60% | 1.4 |
+| M4A1 | 12 | 60 | -1.5% | 0% | 53 | 62 | 63/-1.0%/45 | 124/-17.5%/107 | -22/+13.0%/-11 | 22% | 3.0 |
+| MK9 | 1 | 85 | -0.5% | 0% | 55 | 85 | 63/-1.0%/45 | 129/-16.0%/94 | 6/+2.0%/-14 | 38% | 33.0 |
+| MP133 | 1 | 61 | 0% | 0% | 50 | 60 | 61/0%/50 | 83/0%/67 | 41/0%/14 | 71% | 2.0 |
+| MP5 | 2 | 50 | -0.5% | 0% | 50 | 50 | 59/0%/56 | 89/-2.0%/86 | 24/+7.0%/19 | 50% | 8.0 |
+| Makarov | 1 | 76 | 0% | +0.1% | 50 | 76 | 76/0%/50 | 82/0%/57 | 61/+9.0%/48 | 86% | 2.0 |
+| MosinNagant | 1 | 80 | 0% | -0.1% | 50 | 80 | 70/0%/55 | 105/0%/70 | 40/+4.0%/27 | 38% | 20.0 |
+| P226 | 1 | 74 | 0% | 0% | 50 | 74 | 71/0%/49 | 79/-3.0%/57 | 50/+1.0%/45 | 68% | 2.0 |
+| P320 | 1 | 77 | 0% | 0% | 50 | 77 | 77/0%/50 | 88/-1.5%/60 | 57/+5.0%/46 | 59% | 4.1 |
+| PSRL | 1 | 4 | 0% | 0% | 50 | 41 | 4/0%/50 | 17/0%/59 | -9/0%/41 | 71% | 2.0 |
+| QBZ95 | 1 | 68 | 0% | +2.2% | 60 | 70 | 63/0%/45 | 90/0%/77 | 48/0%/42 | 76% | 3.0 |
+| RPG7 | 1 | 10 | 0% | 0% | 50 | 51 | 10/0%/50 | 14/0%/54 | -4/0%/45 | 67% | 2.0 |
+| Remington700 | 5 | 66 | 0% | 0% | 59 | 70 | 57/0%/47 | 111/-5.0%/92 | 29/+3.0%/-6 | 56% | 9.6 |
+| Remington870 | 2 | 72 | 0% | -1.8% | 31 | 62 | 69/0%/51 | 100/0%/79 | 16/0%/10 | 43% | 3.0 |
+| SA58 | 7 | 48 | -1.0% | 0% | 53 | 50 | 37/-1.0%/51 | 107/-9.5%/92 | -13/+9.0%/11 | 38% | 23.4 |
+| SCALAR | 7 | 50 | +5.0% | 0% | 50 | 50 | 62/-1.0%/52 | 88/-1.0%/114 | 14/+10.0%/15 | 58% | 16.5 |
+| SCAR47 | 1 | 67 | -4.5% | 0% | 52 | 68 | 74/-1.0%/46 | 118/-11.0%/95 | 30/+4.0%/2 | 58% | 17.9 |
+| SCARH | 2 | 31 | -5.8% | +0.5% | 63 | 40 | 32/-1.0%/46 | 93/-13.0%/101 | -20/+12.0%/3 | 54% | 19.2 |
+| SCARL | 1 | 65 | -6.0% | 0% | 50 | 64 | 70/-1.0%/45 | 110/-17.5%/83 | 14/+14.0%/3 | 56% | 20.0 |
+| TT33 | 1 | 77 | 0% | 0% | 50 | 77 | 77/0%/50 | 90/0%/62 | 60/+4.0%/47 | 82% | 0.0 |
 | Turret | 1 | 24 | 0% | 0% | 50 | 29 | 24/0%/50 | 28/0%/54 | 24/0%/50 | 100% | 0.0 |
-| UMP | 1 | 79 | 0% | -1.3% | 48 | 80 | 73/0%/41 | 102/0%/64 | 53/0%/36 | 68% | 2.0 |
+| UMP | 1 | 80 | 0% | 0% | 52 | 80 | 74/0%/45 | 102/0%/68 | 52/0%/40 | 64% | 1.5 |
 
 ## Checks
 
-Optimiser builds that break an item-level incompatibility rule: 116 of 288 (marked in the weapon tables; the clamped check below uses legal builds only, for its maxima too). Slot-level `incompatible_with_when_mounted` rules are not checked.
+Optimiser builds that break an item-level incompatibility rule: 113 of 288 (marked in the weapon tables; the clamped check below uses legal builds only, for its maxima too). Slot-level `incompatible_with_when_mounted` rules are not checked.
 
 ### Realistic builds (stock, references) outside the clamp (handling and stability 0-100, reload parts -40%..+60%): 0
 - none
 
-### Per-stat best past the clamp (handling or stability above 100, reload parts below -40%): 19
-- AK_545: max handling 102.0
-- AK_545_Carbine: max handling 110.0
-- AK_762: max handling 108.0
-- AK_9: max handling 104.0
-- AUG_A3: max handling 123.0
-- G3: max handling 113.0
-- G3: max stability 114.0
-- M4A1: max handling 125.5
-- M4A1: max stability 115.0
-- MK9: max handling 129.5
-- MosinNagant: max handling 104.0
-- Remington700: max handling 117.0
-- Remington870: max handling 106.0
-- SA58: max handling 103.5
-- SCALAR: max stability 123.0
-- SCAR47: max handling 123.0
-- SCARH: max stability 105.0
-- SCARL: max handling 114.5
-- UMP: max handling 102.0
+### Per-stat best past the clamp (handling or stability above 100, reload parts below -40%): 16
+- AK_545_Carbine: max handling 108.0
+- AK_9: max handling 103.5
+- AUG_A3: max handling 122.0
+- G3: max handling 110.5
+- G3: max stability 108.0
+- M4A1: max handling 124.0
+- M4A1: max stability 107.0
+- MK9: max handling 129.0
+- MosinNagant: max handling 105.0
+- Remington700: max handling 111.0
+- SA58: max handling 107.0
+- SCALAR: max stability 114.5
+- SCAR47: max handling 118.0
+- SCARH: max stability 101.0
+- SCARL: max handling 110.0
+- UMP: max handling 102.5
 
-### Per-stat worst past the clamp (handling or stability below 0, reload parts above +60%): 12
-- AK_545: min handling -20.0
-- AK_762: min handling -19.0
-- AK_762: min stability -12.0
-- G3: min handling -6.0
-- M4A1: min handling -12.0
-- M4A1: min stability -1.0
-- MK9: min stability -10.0
-- PSRL: min handling -7.0
+### Per-stat worst past the clamp (handling or stability below 0, reload parts above +60%): 15
+- AK12: min handling -1.0
+- AK308: min handling -2.0
+- AK_545: min handling -26.0
+- AK_762: min handling -28.0
+- AK_762: min stability -8.0
+- G3: min handling -12.5
+- KF416: min handling -6.0
+- M4A1: min handling -21.5
+- M4A1: min stability -11.0
+- MK9: min stability -14.0
+- PSRL: min handling -9.0
 - RPG7: min handling -4.0
-- Remington700: min stability -5.0
-- SA58: min handling -8.0
-- SCARH: min handling -16.0
+- Remington700: min stability -6.0
+- SA58: min handling -13.0
+- SCARH: min handling -19.5
 
-### A single build within 3 points of every per-stat best: 10
-- AK308: all_round within 3 points of every per-stat best (h 77.0 / reload -10.0% / s 74.0)
-- EDC_X9: all_round within 3 points of every per-stat best (h 96.0 / reload 0% / s 56.0)
-- MP133: all_round within 3 points of every per-stat best (h 82.0 / reload 0% / s 67.0)
+### A single build within 3 points of every per-stat best: 8
+- EDC_X9: handling, all_round within 3 points of every per-stat best (h 96.0 / reload 0% / s 56.0)
+- MP133: all_round within 3 points of every per-stat best (h 83.0 / reload 0% / s 67.0)
 - Makarov: handling, all_round within 3 points of every per-stat best (h 82.0 / reload 0% / s 57.0)
-- P226: handling within 3 points of every per-stat best (h 80.0 / reload -6.0% / s 57.0)
-- PSRL: handling, all_round within 3 points of every per-stat best (h 18.0 / reload 0% / s 58.0)
+- PSRL: handling, all_round within 3 points of every per-stat best (h 17.0 / reload 0% / s 59.0)
 - RPG7: reload, all_round within 3 points of every per-stat best (h 14.0 / reload 0% / s 54.0)
 - TT33: handling, stability, all_round within 3 points of every per-stat best (h 90.0 / reload 0% / s 62.0)
 - Turret: handling, reload, stability, recoil, all_round within 3 points of every per-stat best (h 28.0 / reload 0% / s 54.0)
-- UMP: handling within 3 points of every per-stat best (h 102.0 / reload 0% / s 64.0)
+- UMP: handling within 3 points of every per-stat best (h 102.5 / reload 0% / s 68.0)
 
 ### A single legal build within 10 points of every clamped per-stat best (handling and stability: min(max over legal builds, 100); reload: the fastest legal parts sum on that weapon): 14
-- AK308: `blend 0.333333/1/0.333333` is within 2.0 of every clamped per-stat maximum (h 77 / reload -10.0% / s 74)
-- EDC_X9: `all_round` is within 2.0 of every clamped per-stat maximum (h 96 / reload 0% / s 56)
-- MP133: `blend 0.333333/0.333333/1` is within 1.0 of every clamped per-stat maximum (h 82 / reload 0% / s 67)
-- MP5: `blend 0.333333/1/0.333333` is within 10.0 of every clamped per-stat maximum (h 90 / reload -2.0% / s 86)
+- AK308: `blend 0.333333/0.333333/1` is within 3.0 of every clamped per-stat maximum (h 80 / reload -9.5% / s 78)
+- EDC_X9: `handling` is within 2.0 of every clamped per-stat maximum (h 96 / reload 0% / s 56)
+- MP133: `blend 0.333333/0.333333/1` is within 2.0 of every clamped per-stat maximum (h 83 / reload 0% / s 67)
+- MP5: `all_round` is within 8.0 of every clamped per-stat maximum (h 89 / reload -2.0% / s 86)
 - Makarov: `handling` is within 2.0 of every clamped per-stat maximum (h 82 / reload 0% / s 57)
-- P226: `handling` is within 2.0 of every clamped per-stat maximum (h 80 / reload -6.0% / s 57)
-- P320: `handling` is within 2.8 of every clamped per-stat maximum (h 88 / reload 0% / s 60)
-- PSRL: `all_round` is within 3.0 of every clamped per-stat maximum (h 18 / reload 0% / s 64)
-- QBZ95: `blend 0.333333/1/0.333333` is within 3.0 of every clamped per-stat maximum (h 95 / reload 0% / s 71)
+- P226: `blend 1/0.333333/0.333333` is within 2.0 of every clamped per-stat maximum (h 79 / reload -3.0% / s 57)
+- P320: `handling` is within 4.1 of every clamped per-stat maximum (h 88 / reload 0% / s 60)
+- PSRL: `all_round` is within 2.0 of every clamped per-stat maximum (h 17 / reload 0% / s 64)
+- QBZ95: `blend 0.333333/0.333333/1` is within 3.0 of every clamped per-stat maximum (h 90 / reload 0% / s 77)
 - RPG7: `reload` is within 2.0 of every clamped per-stat maximum (h 14 / reload 0% / s 54)
-- Remington870: `all_round` is within 4.0 of every clamped per-stat maximum (h 90 / reload 0% / s 80)
+- Remington870: `all_round` is within 3.0 of every clamped per-stat maximum (h 90 / reload 0% / s 79)
 - TT33: `handling` is within 0.0 of every clamped per-stat maximum (h 90 / reload 0% / s 62)
 - Turret: `handling` is within 0.0 of every clamped per-stat maximum (h 28 / reload 0% / s 54)
-- UMP: `blend 0.333333/0.333333/1` is within 2.0 of every clamped per-stat maximum (h 100 / reload 0% / s 72)
+- UMP: `blend 0.333333/0.333333/1` is within 1.5 of every clamped per-stat maximum (h 100 / reload 0% / s 75)
 
 ### Inconclusive: near every legal maximum, but the legal maxima fall well short of the optimiser's (illegal) ones: 3
-- KOSCH: `stock` is within 8.2 of the legal maxima, but the optimiser found no legal build near the stability ceiling (legal h 75 / reload -3.0% / s 52 against h 84 / reload -5.0% / s 65 including illegal builds)
-- M4A1: `preset:ardian_weapons_pattern_1` is within 0.0 of the legal maxima, but the optimiser found no legal build near the handling, reload_time, stability ceiling (legal h 78 / reload -8.0% / s 62 against h 100 / reload -22.0% / s 100 including illegal builds)
-- Remington700: `all_round` is within 1.0 of the legal maxima, but the optimiser found no legal build near the stability ceiling (legal h 100 / reload -3.0% / s 60 against h 100 / reload -3.0% / s 87 including illegal builds)
+- KOSCH: `stock` is within 1.4 of the legal maxima, but the optimiser found no legal build near the stability ceiling (legal h 75 / reload -0.5% / s 52 against h 83 / reload -1.5% / s 65 including illegal builds)
+- M4A1: `preset:ardian_weapons_pattern_1` is within 3.0 of the legal maxima, but the optimiser found no legal build near the handling, reload_time, stability ceiling (legal h 79 / reload -5.5% / s 60 against h 100 / reload -17.5% / s 100 including illegal builds)
+- Remington700: `all_round` is within 9.6 of the legal maxima, but the optimiser found no legal build near the stability ceiling (legal h 100 / reload -5.0% / s 70 against h 100 / reload -5.0% / s 92 including illegal builds)
 
-### Handling, reload and stability builds nearly identical: 2
-- TT33: handling/reload/stability builds share 94% of parts
+### Handling, reload and stability builds nearly identical: 1
 - Turret: handling/reload/stability builds share 100% of parts
 
 ### Cycling on manually cycled weapons (fire_rate, round 6)
@@ -135,7 +132,7 @@ Optimiser builds that break an item-level incompatibility rule: 116 of 288 (mark
 | MosinNagant | 50 | 50.0 | 50 | 50.5 (illegal) | 50.0 (illegal) |
 | Remington700 | 50 | 50.0 | 50 | 50.0 | 50.0 |
 
-### Strict dominations inside competing sets: 203 items dominated by a not-more-expensive like-for-like alternative (old sheet, with ergonomics in all three: 188)
+### Strict dominations inside competing sets: 190 items dominated by a not-more-expensive like-for-like alternative (old sheet, with ergonomics in all three: 188)
 
 Compared on handling, reload, stability, capacity, velocity, damage, weight, recoil, deviation and loudness; items hosting different child slots are not compared.
 - `357mag_cliptech_125gr_fmj` dominates `357mag_bison_heavy_outdoorsman_180gr_hcfn` in class:ammo_357_mag (price 0 vs 3000)
@@ -276,9 +273,6 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `magtap_mlok_1.6_bottom` dominates `generic_7_slot_mlok_rail_bottom` in rail:mlok:handguard#31a097 (price 100 vs 300)
 - `magtap_mlok_1.6_bottom` dominates `generic_9_slot_mlok_rail_bottom` in rail:mlok:handguard#31a097 (price 100 vs 400)
 - `magtap_mlok_1.6_bottom` dominates `pac_mlok_3inch_5_slot_rail_section_bottom` in rail:mlok:handguard#31a097 (price 100 vs 500)
-- `magtap_type_1_1slot_mlok_cover` dominates `ecm_ecmr_3_slot_mlok_rail_panel` in rail:mlok:handguard#31a097 (price 100 vs 400)
-- `magtap_type_1_1slot_mlok_cover` dominates `equinox_ex_mlok_cover` in rail:mlok:handguard#31a097 (price 100 vs 200)
-- `magtap_type_1_1slot_mlok_cover` dominates `equinox_ex_mlok_cover_flipped` in rail:mlok:handguard#31a097 (price 100 vs 200)
 - `pac_mlok_3inch_5_slot_rail_section_bottom` dominates `ddg_qd_7slot_rail_bottom` in rail:mlok:handguard#31a097 (price 500 vs 500)
 - `pac_mlok_3inch_5_slot_rail_section_bottom` dominates `generic_11_slot_mlok_rail_bottom` in rail:mlok:handguard#31a097 (price 500 vs 500)
 - `pac_mlok_3inch_5_slot_rail_section_bottom` dominates `generic_13_slot_mlok_rail_bottom` in rail:mlok:handguard#31a097 (price 500 vs 600)
@@ -349,15 +343,12 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `ecm_gunslinger_mod3_picatinny_foregrip_flipped` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
 - `magtap_rcp_mag412_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
 - `mission_first_folding_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 400 vs 800)
+- `okb_crazy_romanian_picatinny_half_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 600 vs 800)
 - `pts_validus_shift_tactical_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 600 vs 800)
 - `rtm_pillau_tactical_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 300 vs 800)
 - `timber_creek_enforcer_foregrip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 700 vs 800)
 - `viking_tactical_uvg_grip` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 800 vs 800)
-- `axtell_defense_3inch_picatinny_rail_panel` dominates `pac_6rib_railpanel` in rail:picatinny:handguard#6da5fd (price 300 vs 400)
-- `axtell_defense_5inch_picatinny_rail_panel` dominates `pac_11rib_railpanel` in rail:picatinny:handguard#6da5fd (price 500 vs 600)
-- `pac_5rib_railpanel` dominates `pac_6rib_railpanel` in rail:picatinny:handguard#6da5fd (price 300 vs 400)
-- `pac_9rib_railpanel` dominates `pac_11rib_railpanel` in rail:picatinny:handguard#6da5fd (price 500 vs 600)
-- `xtm_2_piece` dominates `pac_6rib_railpanel` in rail:picatinny:handguard#6da5fd (price 200 vs 400)
+- `xtm_full_handstop` dominates `launchtron_psrl_plastic_foregrip` in rail:picatinny:foregrip#4316b9 (price 500 vs 800)
 - `axtell_defense_rock_lock_rail_mounted_fixed_front_sight` dominates `axtell_defense_rock_lock_a1.5_fixed_rear_sight` in rail:picatinny:iron_sight#1ea371 (price 700 vs 700)
 - `rk_short_foregrip_mount` dominates `rk_foregrip_mount` in rail:picatinny:optic#e9ccb9 (price 200 vs 200)
 - `insight_technology_an_peq_5_cvl` dominates `sightmark_lopro_mini_combo` in rail:picatinny:tactical#021e84 (price 600 vs 600)
@@ -379,9 +370,7 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `paramount_arms_slx_1x_microprism_acss_g2_scope` dominates `virticon_compact_arcs_3x24_ta50c_green` in slot:acog_compact_mount|pa_mount,ta_compact_mount#d18334 (price 1300 vs 1500)
 - `holostar_aero_front_cover_folded` dominates `holostar_aero_front_cover` in slot:aero_covers|aero_front#daedc8 (price 100 vs 100)
 - `holostar_aero_rear_cover_folded` dominates `holostar_aero_rear_cover` in slot:aero_covers|aero_rear#a2675e (price 100 vs 100)
-- `apex_bolt_handle_for_scar` dominates `dynamic_development_group_ambi_scarging_handle` in slot:aft_charging_handle|#b28f1e (price 500 vs 500)
 - `ak308_std_415mm_barrel` dominates `custom_ak308_7.62x51_415mm_threaded_barrel` in slot:ak308_barrel|#16e150 (price 0 vs 1000)
-- `tss_custom_ak_bolt_on_oversize_gen3_charging_handle` dominates `veles_rp1_ak_charging_handle` in slot:ak_bolt_charging_handle|#37a0f5 (price 600 vs 750)
 - `chelomo_pk_a_1x20_dovetail_scope` dominates `npz_po1x20_1p76_rakurs_a` in slot:ak_dovetail_mount|74n#d405e5 (price 1000 vs 1200)
 - `npz_1p78_1_dovetail_mount` dominates `npz_1p78_kashtan_s3_1_dovetail_mount` in slot:ak_dovetail_mount|74n#d405e5 (price 600 vs 700)
 - `priceli_narod_okp_7_dovetail` dominates `npz_po1x20_1p76_rakurs_a` in slot:ak_dovetail_mount|74n#d405e5 (price 1200 vs 1200)
@@ -447,10 +436,6 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `7.62x39_underworld_controlled_chase_123gr_hunting` dominates `7.62x39_tsniitekhmash_8m3_124gr_hp` in slot:ammo_762x39|#04cd60 (price 1500 vs 2000)
 - `9x18_kazarov_7n25_pbm_56gr_ap` dominates `9x18_tsniitekhmash_sp7_gzh_80gr` in slot:ammo_9x18|#be18e8 (price 2000 vs 2000)
 - `9x18_underworld_xtreme_penetrator_95gr_sm` dominates `9x18_hawthorne_xtp_95gr_jhpfb` in slot:ammo_9x18|#be18e8 (price 1000 vs 1500)
-- `combat_arms_rack_charging_handle` dominates `ardian_weapons_raptor_ambi_ar15_charging_handle` in slot:ar15_charging_handle|#e2458d (price 600 vs 750)
-- `tc_enforcer_charging_handle` dominates `tactispec_victory_charging_handle` in slot:ar15_charging_handle|#e2458d (price 300 vs 500)
-- `tc_enforcer_small_charging_handle` dominates `diemaco_c7_ambi_charging_handle` in slot:ar15_charging_handle|#e2458d (price 300 vs 400)
-- `tc_enforcer_small_charging_handle` dominates `kf_416_e1_ambi_charging_handle` in slot:ar15_charging_handle|#e2458d (price 300 vs 500)
 - `equinox_ex15_endplate` dominates `kf_416a5_sling_eyelet_endplate` in slot:ar15_endplate|#13d665 (price 0 vs 200)
 - `hart_m4a1_receiver_endplate` dominates `kf_416a5_sling_eyelet_endplate` in slot:ar15_endplate|#13d665 (price 0 vs 200)
 - `kf_416c_endplate` dominates `kf_416a5_sling_eyelet_endplate` in slot:ar15_endplate|#13d665 (price 100 vs 200)
@@ -469,14 +454,12 @@ Compared on handling, reload, stability, capacity, velocity, damage, weight, rec
 - `whitner_defense_edc_x9_snagfree_front_sight_green` dominates `hughnitions_company_extra_high_front_sight` in slot:edc_x9_front_sight|#da29f4 (price 0 vs 200)
 - `whitner_defense_edc_x9_snagfree_front_sight_red` dominates `hughnitions_company_extra_high_front_sight` in slot:edc_x9_front_sight|#da29f4 (price 0 vs 200)
 - `hart_retro_a1_4x21_scope` dominates `ultracross_electro_4x20_bdc_scope` in slot:hart_retro_scope|#08dbf2 (price 0 vs 1000)
-- `hk_mp5_std_curved_30r_9x19_magazine` dominates `hk_mp5_straight_30r_9x19_magazine` in slot:hk_mp5_9x19_magazine|#b201a6 (price 0 vs 500)
 - `addon_hk_upper_receiver_picatinny_rail` dominates `mfi_hk_universal_low_profile_scope_mount_flipped` in slot:hk_upper_receiver_mounts|g3#8a0af3 (price 0 vs 750)
 - `mfi_hk_universal_low_profile_scope_mount` dominates `bt_bt21021_armasuisse_nar_mp5_top_rail` in slot:hk_upper_receiver_mounts|mp5#a10701 (price 750 vs 1000)
 - `holotec_eolad_2_civilian_sighting_system` dominates `holotec_eolad_2vi_socom_sighting_system` in slot:holotec_hood_mount|#cb6934 (price 2500 vs 3250)
 - `kf_416a5_14.5i_barrel` dominates `kf_416d_14.5i_barrel` in slot:kf_416_barrel|#f9e2f7 (price 0 vs 0)
 - `standalone_front_sight_mount` dominates `custom_bayonet_mount+_front_sight_mount` in slot:kf_416_front_sight_mount|#7f5f4a (price 0 vs 500)
 - `optech_amp_1r_kosch_mount` dominates `optech_kosch_semi_auto_mount` in slot:kosch_adapter|kosch_no_rail#fc9e13 (price 750 vs 750)
-- `dante_freelance_kosch_40sv_10r_pistol_magex` dominates `dante_freelance_kosch_40sv_10r_carbine_magex` in slot:kosch_small_mag_plate|40sv#21edf9 (price 800 vs 800)
 - `5.45x39_6l26` dominates `kuvalda_rpk_5.45x39_6l18_45r_mag` in slot:magazine_5.45x39|#994229 (price 1600 vs 1600)
 - `rsa_sg58_far_metric_polymer_magazine_20r` dominates `nm_far_polymer_mag_20r` in slot:magazine_7.62x51_fn_fal|#c0437e (price 1000 vs 1500)
 - `7.62x39_akms_aluminium_30r_mag` dominates `7.62x39_kazarov_akm_6l10_30r_mag` in slot:magazine_762x39_akm|#9482f3 (price 750 vs 800)
@@ -573,60 +556,60 @@ Base reload factor (weapon row): -9.7%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 65.0 | 0% | -4.6% | 39.0 | 3.17 | 20/30 | 64.0 |
-| setup:rpk16 | 40.0 | +16.0% | -2.8% | 47.0 | 4.46 | 7/4 | 32.0 |
-| preset:kazarov_group_ak12_gen2 | 73.0 | 0% | -1.4% | 50.0 | 3.18 | 25/33 | 73.0 |
-| preset:kazarov_group_ak12k_gen2 | 81.0 | 0% | +1.5% | 50.0 | 2.96 | 30/37 | 81.0 |
-| preset:kazarov_group_rpk16 | 46.0 | +16.0% | -1.5% | 42.0 | 4.14 | 10/21 | 35.0 |
-| opt:handling (breaks 2 incompatibility rules) | 97.0 | -8.0% | -0.8% | 64.0 | 4.16 | 26/29 | 98.5 |
-| opt:reload (breaks 1 incompatibility rule) | 62.0 | -10.0% | -9.0% | 66.0 | 4.39 | 7/10 | 80.0 |
-| opt:stability (breaks 1 incompatibility rule) | 69.0 | +4.0% | +2.7% | 76.0 | 4.65 | 26/38 | 73.5 |
-| opt:recoil | 46.0 | -10.0% | -15.0% | 54.0 | 4.17 | 1/3 | 61.5 |
-| opt:all_round (breaks 1 incompatibility rule) | 95.0 | -10.0% | -2.5% | 70.0 | 3.86 | 26/32 | 108.0 |
-| opt:reload_time | 57.0 | -10.0% | -14.0% | 31.0 | 2.62 | 50/54 | 64.5 |
-| opt:handling_min | 6.0 | +16.0% | -16.2% | 24.0 | 4.76 | 22/22 | -4.0 |
-| opt:reload_time_min | 52.0 | +16.0% | -1.1% | 31.0 | 3.60 | 50/54 | 36.0 |
-| opt:stability_min | 39.0 | +4.0% | -13.2% | 14.0 | 3.07 | 46/48 | 31.0 |
+| stock | 62.0 | 0% | -4.6% | 45.0 | 3.17 | 20/30 | 64.0 |
+| setup:rpk16 | 34.0 | +12.0% | -6.1% | 54.0 | 4.46 | 7/4 | 32.0 |
+| preset:kazarov_group_ak12_gen2 | 70.0 | 0% | -1.4% | 56.0 | 3.18 | 25/33 | 73.0 |
+| preset:kazarov_group_ak12k_gen2 | 78.0 | 0% | +1.5% | 56.0 | 2.96 | 30/37 | 81.0 |
+| preset:kazarov_group_rpk16 | 40.0 | +12.0% | -4.9% | 48.0 | 4.14 | 10/21 | 35.0 |
+| opt:handling (breaks 1 incompatibility rule) | 95.5 | -9.0% | -1.4% | 70.0 | 3.72 | 27/31 | 107.0 |
+| opt:reload (breaks 1 incompatibility rule) | 63.5 | -9.5% | -8.3% | 68.0 | 4.37 | 7/11 | 80.5 |
+| opt:stability (breaks 1 incompatibility rule) | 64.0 | +4.0% | +2.6% | 79.0 | 4.62 | 26/38 | 73.0 |
+| opt:recoil | 41.5 | -9.5% | -14.4% | 61.0 | 4.18 | 1/3 | 62.0 |
+| opt:all_round (breaks 1 incompatibility rule) | 92.5 | -9.5% | -1.9% | 75.0 | 3.87 | 26/32 | 108.5 |
+| opt:reload_time | 54.5 | -9.5% | -13.4% | 37.0 | 2.63 | 50/54 | 65.0 |
+| opt:handling_min | -1.0 | +12.0% | -19.1% | 30.0 | 4.76 | 22/22 | -4.0 |
+| opt:reload_time_min | 47.0 | +12.0% | -4.5% | 37.0 | 3.60 | 50/54 | 36.0 |
+| opt:stability_min | 36.0 | +4.0% | -12.8% | 21.0 | 3.69 | 47/48 | 32.0 |
 
 ## AK308
 
-Base reload factor (weapon row): -2.2%.
+Base reload factor (weapon row): -2.5%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 50.0 | 0% | -3.0% | 39.0 | 3.90 | 59/80 | 48.0 |
-| setup:ak308 | 55.5 | -2.0% | -0.9% | 56.0 | 4.39 | 58/81 | 58.5 |
-| preset:kazarov_group_ak308_gen2 | 59.0 | 0% | +0.9% | 51.0 | 3.91 | 65/85 | 58.0 |
-| opt:handling | 77.0 | -2.0% | +6.3% | 66.0 | 5.06 | 62/79 | 77.2 |
-| opt:reload | 56.0 | -10.0% | -1.3% | 64.0 | 4.92 | 64/42 | 80.2 |
-| opt:stability | 70.0 | 0% | +7.9% | 74.0 | 5.02 | 68/92 | 75.8 |
-| opt:recoil | 42.0 | -10.0% | -7.2% | 50.0 | 4.38 | 58/38 | 63.5 |
-| opt:all_round | 74.0 | -10.0% | +4.3% | 72.0 | 4.57 | 59/78 | 96.2 |
-| opt:reload_time | 44.0 | -10.0% | -8.3% | 32.0 | 3.14 | 89/106 | 60.5 |
-| opt:handling_min | 6.0 | +4.0% | -17.8% | 20.0 | 4.81 | 63/70 | 2.0 |
-| opt:reload_time_min | 41.0 | +4.0% | -4.8% | 32.0 | 3.96 | 89/106 | 34.0 |
-| opt:stability_min | 27.0 | 0% | -12.8% | 14.0 | 3.62 | 84/98 | 23.0 |
+| stock | 44.0 | 0% | -3.3% | 45.0 | 3.90 | 59/80 | 48.0 |
+| setup:ak308 | 49.0 | -1.5% | -0.7% | 60.0 | 4.39 | 58/81 | 58.5 |
+| preset:kazarov_group_ak308_gen2 | 53.0 | 0% | +0.6% | 57.0 | 3.91 | 65/85 | 58.0 |
+| opt:handling | 79.5 | -9.0% | +5.5% | 72.5 | 4.42 | 63/81 | 97.2 |
+| opt:reload | 60.5 | -9.5% | -0.9% | 67.5 | 4.90 | 64/43 | 80.8 |
+| opt:stability | 63.5 | 0% | +7.4% | 78.5 | 5.00 | 68/92 | 75.5 |
+| opt:recoil | 40.5 | -9.5% | -6.8% | 58.0 | 4.39 | 58/38 | 64.0 |
+| opt:all_round | 74.5 | -9.5% | +4.7% | 77.5 | 4.58 | 59/78 | 96.8 |
+| opt:reload_time | 44.5 | -9.5% | -7.9% | 38.0 | 3.15 | 89/106 | 61.0 |
+| opt:handling_min | -2.0 | +4.0% | -18.1% | 27.0 | 4.81 | 63/70 | 2.0 |
+| opt:reload_time_min | 35.0 | +4.0% | -5.1% | 38.0 | 3.96 | 89/106 | 34.0 |
+| opt:stability_min | 22.0 | 0% | -12.6% | 21.0 | 4.24 | 85/98 | 24.0 |
 
 ## AK_545
 
-Base reload factor (weapon row): -10.0%.
+Base reload factor (weapon row): -10.2%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 56.0 | 0% | +1.2% | 55.0 | 2.94 | 23/17 | 56.0 |
-| setup:veles_ak74m_leader | 49.0 | -2.0% | -4.4% | 41.0 | 3.31 | 23/35 | 46.0 |
-| preset:ak105 | 64.0 | 0% | +4.8% | 58.0 | 2.79 | 28/23 | 66.0 |
-| preset:ak74m | 60.0 | 0% | +3.3% | 58.0 | 2.97 | 24/18 | 62.0 |
-| preset:veles_ak74m_leader | 52.0 | -2.0% | -3.3% | 42.0 | 3.16 | 22/33 | 49.0 |
-| opt:handling (breaks 6 incompatibility rules) | 102.0 | -11.0% | -2.3% | 45.0 | 5.85 | 23/21 | 80.0 |
-| opt:reload (breaks 4 incompatibility rules) | 58.5 | -13.0% | -5.3% | 85.5 | 6.17 | -7/-13 | 77.2 |
-| opt:stability (breaks 6 incompatibility rules) | 49.5 | +4.0% | +6.7% | 97.5 | 6.57 | 17/19 | 60.0 |
-| opt:recoil (breaks 12 incompatibility rules) | 38.5 | -13.0% | -12.9% | 66.5 | 6.08 | -15/-33 | 53.0 |
-| opt:all_round (breaks 4 incompatibility rules) | 78.0 | -13.0% | +1.8% | 94.0 | 5.58 | 12/8 | 100.8 |
-| opt:reload_time | 38.0 | -13.0% | -15.9% | 29.0 | 2.25 | 44/47 | 43.5 |
-| opt:handling_min (breaks 2 incompatibility rules) | -20.0 | +16.0% | -6.0% | 22.0 | 5.58 | 23/13 | -37.5 |
-| opt:reload_time_min | 32.0 | +16.0% | -0.6% | 29.0 | 3.15 | 44/47 | 13.0 |
-| opt:stability_min | 52.0 | +4.0% | -9.8% | 5.0 | 3.16 | 52/51 | 16.0 |
+| stock | 57.0 | 0% | +0.9% | 53.0 | 2.94 | 23/17 | 56.0 |
+| setup:veles_ak74m_leader | 47.5 | -1.5% | -4.1% | 43.0 | 3.31 | 23/35 | 46.0 |
+| preset:ak105 | 65.0 | 0% | +4.5% | 56.0 | 2.79 | 28/23 | 66.0 |
+| preset:ak74m | 61.0 | 0% | +3.1% | 56.0 | 2.97 | 24/18 | 62.0 |
+| preset:veles_ak74m_leader | 50.5 | -1.5% | -3.1% | 44.0 | 3.16 | 22/33 | 49.0 |
+| opt:handling (breaks 5 incompatibility rules) | 98.0 | -10.5% | +1.1% | 38.0 | 5.53 | 25/22 | 89.5 |
+| opt:reload (breaks 4 incompatibility rules) | 61.5 | -11.0% | -2.6% | 86.0 | 6.15 | -6/-10 | 79.8 |
+| opt:stability (breaks 6 incompatibility rules) | 45.5 | +4.0% | +6.1% | 94.5 | 6.49 | 17/19 | 59.0 |
+| opt:recoil (breaks 12 incompatibility rules) | 35.5 | -11.0% | -11.0% | 69.5 | 6.09 | -15/-33 | 53.5 |
+| opt:all_round (breaks 4 incompatibility rules) | 89.0 | -11.0% | +3.7% | 77.5 | 5.44 | 12/7 | 99.2 |
+| opt:reload_time | 38.0 | -11.0% | -14.0% | 29.0 | 2.26 | 44/47 | 44.0 |
+| opt:handling_min (breaks 2 incompatibility rules) | -26.0 | +12.0% | -9.5% | 25.0 | 5.58 | 23/13 | -37.5 |
+| opt:reload_time_min | 30.0 | +12.0% | -4.3% | 29.0 | 3.15 | 44/47 | 13.0 |
+| opt:stability_min | 46.0 | +4.0% | -10.0% | 0.0 | 4.02 | 50/57 | 16.0 |
 
 ## AK_545_Carbine
 
@@ -634,39 +617,39 @@ Base reload factor (weapon row): -15.2%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 78.0 | 0% | +2.1% | 46.0 | 2.48 | 36/32 | 76.0 |
-| setup:veles_aks74u | 66.0 | 0% | -1.8% | 46.0 | 3.02 | 32/42 | 64.5 |
-| preset:aks74ub | 77.0 | 0% | +1.8% | 49.0 | 2.86 | 29/24 | 75.0 |
-| preset:aks74un | 79.0 | 0% | +2.4% | 46.0 | 2.51 | 36/32 | 77.0 |
-| preset:veles_aks74u_upgrade | 60.0 | 0% | -3.3% | 37.0 | 2.47 | 39/46 | 60.0 |
-| opt:handling (breaks 3 incompatibility rules) | 110.0 | -11.0% | -1.9% | 69.0 | 4.12 | 20/11 | 112.0 |
-| opt:reload (breaks 1 incompatibility rule) | 80.0 | -13.0% | -4.1% | 80.0 | 4.22 | 8/2 | 100.5 |
-| opt:stability (breaks 2 incompatibility rules) | 75.0 | +4.0% | +7.8% | 80.0 | 4.53 | 26/17 | 80.5 |
-| opt:recoil (breaks 1 incompatibility rule) | 79.0 | -13.0% | -4.2% | 80.0 | 4.51 | 8/-2 | 99.5 |
-| opt:all_round (breaks 1 incompatibility rule) | 96.0 | -13.0% | -4.1% | 83.0 | 4.07 | 18/8 | 114.5 |
-| opt:reload_time | 56.0 | -13.0% | -14.3% | 30.0 | 1.93 | 57/61 | 65.5 |
-| opt:handling_min | 18.0 | +16.0% | -9.5% | 25.0 | 4.37 | 43/38 | 5.0 |
-| opt:reload_time_min | 50.0 | +16.0% | +2.3% | 30.0 | 2.83 | 57/61 | 35.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 45.0 | +4.0% | -7.6% | 19.0 | 2.70 | 62/61 | 37.0 |
+| stock | 79.0 | 0% | +2.1% | 46.0 | 2.48 | 36/32 | 76.0 |
+| setup:veles_aks74u | 65.0 | 0% | -1.8% | 47.0 | 3.02 | 32/42 | 64.5 |
+| preset:aks74ub | 78.0 | 0% | +1.8% | 49.0 | 2.86 | 29/24 | 75.0 |
+| preset:aks74un | 80.0 | 0% | +2.4% | 46.0 | 2.51 | 36/32 | 77.0 |
+| preset:veles_aks74u_upgrade | 59.0 | 0% | -3.3% | 38.0 | 2.47 | 39/46 | 60.0 |
+| opt:handling (breaks 2 incompatibility rules) | 108.0 | -10.5% | -1.3% | 71.0 | 3.82 | 20/11 | 119.5 |
+| opt:reload (breaks 1 incompatibility rule) | 78.0 | -11.0% | -1.9% | 80.0 | 4.23 | 8/2 | 101.0 |
+| opt:stability (breaks 2 incompatibility rules) | 70.0 | +4.0% | +7.4% | 80.0 | 4.47 | 26/17 | 79.5 |
+| opt:recoil (breaks 1 incompatibility rule) | 77.0 | -11.0% | -1.9% | 80.0 | 4.52 | 8/-2 | 100.0 |
+| opt:all_round (breaks 1 incompatibility rule) | 95.0 | -11.0% | -1.9% | 83.0 | 4.08 | 18/8 | 115.0 |
+| opt:reload_time | 57.0 | -11.0% | -12.2% | 29.0 | 1.94 | 57/61 | 66.0 |
+| opt:handling_min | 14.0 | +12.0% | -12.6% | 26.0 | 4.37 | 43/38 | 5.0 |
+| opt:reload_time_min | 49.0 | +12.0% | -1.2% | 29.0 | 2.83 | 57/61 | 35.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 43.0 | +4.0% | -7.6% | 21.0 | 2.70 | 62/61 | 37.0 |
 
 ## AK_762
 
-Base reload factor (weapon row): -8.7%.
+Base reload factor (weapon row): -9.4%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 62.0 | 0% | +2.3% | 39.0 | 3.25 | 29/34 | 55.0 |
-| setup:magtap_akmn | 62.5 | -3.0% | -0.5% | 45.0 | 3.39 | 32/48 | 56.0 |
-| setup:tabuk | 55.0 | -4.0% | +0.4% | 55.0 | 3.89 | 30/42 | 61.5 |
-| opt:handling (breaks 5 incompatibility rules) | 108.0 | -11.0% | -1.7% | 30.0 | 6.03 | 28/39 | 77.5 |
-| opt:reload (breaks 4 incompatibility rules) | 60.5 | -13.0% | -7.5% | 61.5 | 6.59 | 10/-21 | 66.2 |
-| opt:stability (breaks 6 incompatibility rules) | 52.5 | 0% | +5.2% | 85.5 | 7.08 | 20/31 | 63.0 |
-| opt:recoil (breaks 12 incompatibility rules) | 37.5 | -13.0% | -13.6% | 53.5 | 6.85 | 2/-41 | 47.0 |
-| opt:all_round (breaks 3 incompatibility rules) | 84.0 | -13.0% | +2.5% | 79.0 | 5.78 | 17/26 | 97.8 |
-| opt:reload_time | 45.0 | -13.0% | -15.0% | 14.0 | 2.53 | 47/61 | 42.5 |
-| opt:handling_min (breaks 2 incompatibility rules) | -19.0 | +16.0% | -4.7% | 9.0 | 6.60 | 25/21 | -38.5 |
-| opt:reload_time_min | 40.0 | +16.0% | +3.4% | 14.0 | 3.58 | 47/61 | 19.0 |
-| opt:stability_min | 59.0 | 0% | -10.5% | -12.0 | 3.15 | 57/66 | 20.0 |
+| stock | 59.0 | 0% | +1.5% | 46.0 | 3.25 | 29/34 | 55.0 |
+| setup:magtap_akmn | 59.0 | -1.5% | +0.3% | 52.0 | 3.39 | 32/48 | 56.0 |
+| setup:tabuk | 52.0 | -4.0% | -0.3% | 59.0 | 3.89 | 30/42 | 61.5 |
+| opt:handling (breaks 4 incompatibility rules) | 100.0 | -10.5% | +1.0% | 32.0 | 5.74 | 30/40 | 86.5 |
+| opt:reload (breaks 4 incompatibility rules) | 59.5 | -11.0% | -5.3% | 72.0 | 6.57 | 11/-18 | 68.8 |
+| opt:stability (breaks 6 incompatibility rules) | 45.5 | 0% | +4.0% | 90.5 | 7.00 | 20/31 | 62.0 |
+| opt:recoil (breaks 12 incompatibility rules) | 30.5 | -11.0% | -12.1% | 64.5 | 6.86 | 2/-41 | 47.5 |
+| opt:all_round (breaks 3 incompatibility rules) | 91.0 | -11.0% | +3.6% | 71.5 | 5.64 | 17/25 | 96.2 |
+| opt:reload_time | 41.0 | -11.0% | -13.6% | 23.0 | 2.54 | 47/61 | 43.0 |
+| opt:handling_min (breaks 2 incompatibility rules) | -28.0 | +12.0% | -8.7% | 20.0 | 6.60 | 25/21 | -38.5 |
+| opt:reload_time_min | 34.0 | +12.0% | -2.6% | 23.0 | 3.93 | 47/61 | 15.0 |
+| opt:stability_min | 50.0 | 0% | -11.2% | -8.0 | 4.01 | 55/72 | 20.0 |
 
 ## AK_9
 
@@ -675,42 +658,42 @@ Base reload factor (weapon row): -11.1%.
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
 | stock | 75.0 | 0% | 0% | 50.0 | 2.16 | 22/17 | 75.0 |
-| opt:handling (breaks 2 incompatibility rules) | 104.0 | -2.0% | +4.5% | 61.0 | 4.21 | 13/8 | 102.2 |
-| opt:reload (breaks 2 incompatibility rules) | 72.0 | -10.0% | -6.6% | 72.0 | 4.46 | -7/-10 | 89.2 |
-| opt:stability (breaks 2 incompatibility rules) | 74.0 | +12.0% | +13.1% | 77.0 | 5.15 | 3/-1 | 78.5 |
-| opt:recoil (breaks 3 incompatibility rules) | 66.0 | -10.0% | -8.1% | 67.0 | 4.26 | -9/-20 | 83.0 |
-| opt:all_round (breaks 2 incompatibility rules) | 89.0 | -10.0% | -4.0% | 75.0 | 4.31 | 6/1 | 104.2 |
-| opt:reload_time | 52.0 | -10.0% | -14.2% | 21.0 | 1.73 | 39/44 | 57.5 |
-| opt:handling_min | 18.0 | +12.0% | -7.3% | 16.0 | 3.93 | 24/13 | 10.5 |
-| opt:reload_time_min | 50.0 | +12.0% | +1.9% | 21.0 | 2.39 | 39/44 | 41.0 |
-| opt:stability_min | 42.0 | +12.0% | -1.1% | 9.0 | 2.71 | 42/39 | 31.0 |
+| opt:handling (breaks 2 incompatibility rules) | 103.5 | -9.0% | -2.9% | 64.5 | 4.02 | 13/8 | 111.2 |
+| opt:reload (breaks 2 incompatibility rules) | 75.5 | -9.5% | -5.4% | 73.5 | 4.44 | -6/-7 | 91.8 |
+| opt:stability (breaks 2 incompatibility rules) | 71.0 | +7.0% | +7.7% | 77.0 | 5.08 | 3/-1 | 77.5 |
+| opt:recoil (breaks 3 incompatibility rules) | 63.5 | -9.5% | -7.4% | 70.0 | 4.27 | -9/-20 | 83.5 |
+| opt:all_round (breaks 2 incompatibility rules) | 88.5 | -9.5% | -3.5% | 76.5 | 4.32 | 6/1 | 104.8 |
+| opt:reload_time | 51.5 | -9.5% | -13.6% | 23.0 | 1.74 | 39/44 | 58.0 |
+| opt:handling_min | 15.0 | +7.0% | -11.4% | 20.0 | 3.93 | 24/13 | 10.5 |
+| opt:reload_time_min | 49.0 | +7.0% | -2.7% | 23.0 | 2.39 | 39/44 | 41.0 |
+| opt:stability_min | 41.0 | +7.0% | -5.5% | 12.0 | 2.96 | 43/41 | 31.0 |
 
 ## AUG_A3
 
-Base reload factor (weapon row): -12.3%.
+Base reload factor (weapon row): -12.5%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 68.0 | 0% | +1.9% | 50.0 | 2.71 | 29/38 | 65.5 |
-| setup:aug_a3_cqc | 76.0 | -8.0% | -3.5% | 61.5 | 3.90 | 20/28 | 74.0 |
-| setup:aug_a3 | 75.0 | -3.0% | +2.1% | 56.5 | 3.29 | 32/37 | 75.0 |
-| setup:stg77a1_mod | 68.0 | 0% | +3.0% | 51.0 | 2.82 | 29/35 | 68.5 |
-| preset:aug_9mm_para_xs | 96.0 | +4.0% | +13.8% | 63.0 | 2.25 | 31/32 | 87.0 |
-| preset:aug_a1_9mm_para | 94.0 | 0% | +10.2% | 68.0 | 2.43 | 23/18 | 89.0 |
-| preset:aug_a3_cqc | 68.0 | 0% | +1.7% | 54.0 | 2.96 | 21/32 | 65.0 |
-| preset:aug_a3m1 | 66.0 | 0% | +2.3% | 49.0 | 2.64 | 29/37 | 66.5 |
-| preset:aug_a3sa | 67.0 | 0% | +1.6% | 48.0 | 2.62 | 27/40 | 64.5 |
-| preset:aug_commando_xs | 72.0 | 0% | +3.0% | 45.0 | 2.50 | 35/47 | 68.5 |
-| preset:lowenherz_aug_hbar | 53.0 | +4.0% | -0.4% | 55.0 | 3.41 | 19/27 | 48.0 |
-| opt:handling (breaks 2 incompatibility rules) | 123.0 | -6.0% | +7.2% | 82.0 | 3.68 | 33/22 | 118.8 |
-| opt:reload (breaks 1 incompatibility rule) | 71.0 | -19.0% | -12.0% | 69.5 | 4.43 | 18/11 | 84.8 |
-| opt:stability (breaks 3 incompatibility rules) | 104.0 | 0% | +14.0% | 89.0 | 4.14 | 20/11 | 102.8 |
-| opt:recoil (breaks 4 incompatibility rules) | 98.0 | -8.0% | +3.3% | 82.0 | 3.64 | 4/8 | 95.0 |
-| opt:all_round | 118.0 | -8.0% | +4.9% | 87.0 | 3.90 | 24/14 | 114.2 |
-| opt:reload_time | 68.5 | -19.0% | -14.2% | 47.0 | 2.22 | 48/53 | 77.0 |
-| opt:handling_min | 18.0 | +16.0% | -8.4% | 50.0 | 5.03 | 21/21 | -1.0 |
-| opt:reload_time_min | 60.0 | +16.0% | +6.2% | 47.0 | 3.24 | 48/53 | 36.0 |
-| opt:stability_min | 60.0 | +12.0% | +7.3% | 43.0 | 3.09 | 49/55 | 48.0 |
+| stock | 68.0 | 0% | +1.7% | 50.0 | 2.71 | 29/38 | 65.5 |
+| setup:aug_a3_cqc | 74.0 | -4.5% | -0.1% | 61.5 | 3.90 | 20/28 | 74.0 |
+| setup:aug_a3 | 73.5 | -2.5% | +2.4% | 55.5 | 3.29 | 32/37 | 75.0 |
+| setup:stg77a1_mod | 68.0 | 0% | +2.7% | 51.0 | 2.82 | 29/35 | 68.5 |
+| preset:aug_9mm_para_xs | 96.0 | +3.0% | +12.5% | 64.0 | 2.25 | 31/32 | 87.0 |
+| preset:aug_a1_9mm_para | 94.0 | 0% | +9.9% | 69.0 | 2.43 | 23/18 | 89.0 |
+| preset:aug_a3_cqc | 67.5 | 0% | +1.5% | 54.0 | 2.96 | 21/32 | 65.0 |
+| preset:aug_a3m1 | 66.0 | 0% | +2.0% | 49.0 | 2.64 | 29/37 | 66.5 |
+| preset:aug_a3sa | 67.0 | 0% | +1.3% | 48.0 | 2.62 | 27/40 | 64.5 |
+| preset:aug_commando_xs | 72.0 | 0% | +2.7% | 45.0 | 2.50 | 35/47 | 68.5 |
+| preset:lowenherz_aug_hbar | 53.0 | +5.0% | +0.3% | 54.0 | 3.41 | 19/27 | 48.0 |
+| opt:handling (breaks 2 incompatibility rules) | 122.0 | -0.5% | +13.2% | 84.0 | 3.64 | 33/22 | 116.8 |
+| opt:reload (breaks 1 incompatibility rule) | 71.0 | -14.5% | -7.3% | 69.5 | 4.40 | 18/11 | 84.8 |
+| opt:stability (breaks 3 incompatibility rules) | 103.5 | 0% | +13.8% | 90.0 | 4.10 | 20/11 | 102.5 |
+| opt:recoil (breaks 4 incompatibility rules) | 95.0 | -4.0% | +7.5% | 83.0 | 3.64 | 4/8 | 95.0 |
+| opt:all_round | 116.5 | -4.0% | +9.2% | 89.0 | 3.90 | 24/14 | 114.2 |
+| opt:reload_time | 69.5 | -14.5% | -9.0% | 47.0 | 2.25 | 48/53 | 79.0 |
+| opt:handling_min | 13.0 | +14.0% | -10.2% | 49.0 | 5.03 | 21/21 | -1.0 |
+| opt:reload_time_min | 56.0 | +14.0% | +4.1% | 47.0 | 3.24 | 48/53 | 36.0 |
+| opt:stability_min | 58.0 | +8.0% | +2.4% | 41.0 | 3.48 | 48/53 | 46.0 |
 
 ## EDC_X9
 
@@ -719,15 +702,15 @@ Base reload factor (weapon row): -20.6%.
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
 | stock | 90.0 | 0% | 0% | 50.0 | 0.78 | 25/45 | 90.0 |
-| opt:handling | 96.0 | +4.0% | +5.4% | 54.0 | 0.98 | 27/47 | 94.0 |
+| opt:handling | 96.0 | 0% | +1.9% | 54.0 | 0.93 | 27/47 | 96.0 |
 | opt:reload | 83.0 | 0% | -2.2% | 51.0 | 0.97 | 12/35 | 83.0 |
-| opt:stability | 86.0 | +8.0% | +6.3% | 56.0 | 1.27 | 20/38 | 85.0 |
+| opt:stability | 85.5 | +2.0% | +0.3% | 56.0 | 1.26 | 20/38 | 84.8 |
 | opt:recoil | 83.0 | 0% | -2.2% | 51.0 | 0.97 | 12/35 | 83.0 |
 | opt:all_round | 94.0 | 0% | +1.3% | 54.0 | 0.97 | 22/41 | 94.0 |
 | opt:reload_time | 87.0 | 0% | -0.9% | 49.0 | 0.83 | 27/48 | 87.0 |
-| opt:handling_min | 70.0 | +8.0% | +0.8% | 45.0 | 1.18 | 18/39 | 69.0 |
-| opt:reload_time_min | 86.0 | +8.0% | +6.0% | 49.0 | 0.91 | 27/48 | 84.0 |
-| opt:stability_min | 82.0 | +8.0% | +5.0% | 45.0 | 0.83 | 28/47 | 81.0 |
+| opt:handling_min | 70.0 | +2.0% | -4.8% | 45.0 | 1.18 | 18/39 | 69.0 |
+| opt:reload_time_min | 86.0 | +2.0% | +0.1% | 49.0 | 0.91 | 27/48 | 84.0 |
+| opt:stability_min | 82.0 | +2.0% | -0.9% | 45.0 | 0.83 | 28/47 | 81.0 |
 
 ## G3
 
@@ -735,44 +718,44 @@ Base reload factor (weapon row): -12.9%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 51.0 | 0% | -4.9% | 46.0 | 3.91 | 29/59 | 48.0 |
-| setup:kg51sd | 75.5 | 0% | +2.1% | 53.0 | 3.46 | 58/82 | 68.0 |
-| setup:kf_skg_31 | 39.0 | -4.0% | -2.0% | 90.0 | 4.69 | 56/81 | 68.0 |
-| setup:kf_kg31 | 43.5 | 0% | -6.6% | 52.0 | 4.18 | 32/50 | 43.0 |
-| preset:ctr_32 | 63.0 | 0% | 0% | 60.0 | 3.90 | 14/22 | 62.0 |
-| preset:ferro_ordnance_group_kg_51c | 75.0 | 0% | +1.0% | 46.0 | 3.10 | 52/79 | 65.0 |
-| preset:ferro_ordnance_group_kg_51sd | 77.0 | 0% | +2.8% | 53.0 | 3.25 | 58/82 | 70.0 |
-| preset:kf_kg_31a4 | 61.0 | 0% | -3.1% | 44.0 | 3.65 | 34/60 | 53.0 |
-| opt:handling | 113.0 | 0% | +6.4% | 34.0 | 3.33 | 74/101 | 80.5 |
-| opt:reload | 60.0 | -8.0% | -2.7% | 90.0 | 4.92 | 23/-11 | 78.5 |
-| opt:stability | 70.0 | 0% | +10.1% | 114.0 | 5.04 | 41/51 | 91.0 |
-| opt:recoil | 48.0 | -8.0% | -9.8% | 62.0 | 4.86 | 9/-18 | 56.5 |
-| opt:all_round | 80.0 | -8.0% | +4.2% | 110.0 | 4.98 | 29/35 | 104.5 |
-| opt:reload_time | 61.0 | -8.0% | -6.7% | 53.0 | 3.36 | 26/40 | 66.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | -6.0 | +4.0% | -18.5% | 28.0 | 5.21 | 30/57 | -10.0 |
-| opt:reload_time_min | 37.0 | +4.0% | -5.8% | 51.0 | 4.32 | 45/72 | 35.0 |
-| opt:stability_min | 56.0 | 0% | -13.2% | 7.0 | 3.70 | 59/87 | 24.0 |
+| stock | 49.0 | 0% | -4.9% | 45.0 | 3.91 | 29/59 | 48.0 |
+| setup:kg51sd | 73.0 | 0% | +2.1% | 55.0 | 3.46 | 58/82 | 68.0 |
+| setup:kf_skg_31 | 38.0 | -5.0% | -3.0% | 86.0 | 4.69 | 56/81 | 68.0 |
+| setup:kf_kg31 | 41.0 | 0% | -6.6% | 50.0 | 4.18 | 32/50 | 43.0 |
+| preset:ctr_32 | 61.0 | 0% | 0% | 59.0 | 3.90 | 14/22 | 62.0 |
+| preset:ferro_ordnance_group_kg_51c | 73.0 | 0% | +1.0% | 49.0 | 3.10 | 52/79 | 65.0 |
+| preset:ferro_ordnance_group_kg_51sd | 75.0 | 0% | +2.8% | 55.0 | 3.25 | 58/82 | 70.0 |
+| preset:kf_kg_31a4 | 59.0 | 0% | -3.1% | 44.0 | 3.65 | 34/60 | 53.0 |
+| opt:handling | 110.5 | -5.0% | +4.1% | 27.0 | 3.03 | 76/102 | 89.5 |
+| opt:reload | 63.5 | -8.0% | -2.1% | 87.0 | 4.89 | 24/-8 | 80.5 |
+| opt:stability | 69.0 | 0% | +10.1% | 108.0 | 5.03 | 41/51 | 91.0 |
+| opt:recoil | 42.0 | -8.0% | -9.8% | 65.5 | 4.86 | 9/-18 | 56.5 |
+| opt:all_round | 87.5 | -8.0% | +4.2% | 90.0 | 4.52 | 26/30 | 100.5 |
+| opt:reload_time | 60.0 | -8.0% | -6.7% | 53.0 | 3.36 | 26/40 | 66.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | -12.5 | +4.0% | -18.5% | 29.5 | 5.21 | 30/57 | -10.0 |
+| opt:reload_time_min | 32.0 | +4.0% | -5.8% | 54.0 | 4.32 | 45/72 | 35.0 |
+| opt:stability_min | 52.0 | 0% | -12.6% | 2.0 | 4.25 | 64/87 | 26.0 |
 
 ## KF416
 
-Base reload factor (weapon row): -3.9%.
+Base reload factor (weapon row): -4.8%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 71.5 | -2.0% | +4.0% | 52.0 | 3.15 | 34/34 | 68.0 |
-| setup:kf416a5 | 68.5 | -8.0% | -1.5% | 64.0 | 3.80 | 17/31 | 71.5 |
-| setup:barret_mb2 | 39.0 | +4.5% | -0.6% | 46.5 | 5.17 | 16/14 | 30.0 |
-| preset:kf_416a5 | 76.5 | -7.0% | +0.5% | 54.0 | 3.14 | 35/31 | 75.0 |
-| preset:kf_416c | 66.0 | -2.0% | +1.3% | 36.5 | 2.47 | 46/61 | 58.5 |
-| opt:handling (breaks 2 incompatibility rules) | 92.0 | -18.0% | -5.4% | 71.5 | 3.47 | 45/46 | 100.8 |
-| opt:reload (breaks 1 incompatibility rule) | 60.0 | -20.0% | -12.2% | 66.0 | 4.65 | 12/6 | 80.8 |
-| opt:stability (breaks 1 incompatibility rule) | 70.5 | +7.0% | +14.7% | 77.5 | 4.23 | 49/58 | 71.8 |
-| opt:recoil (breaks 1 incompatibility rule) | 45.0 | -20.0% | -15.6% | 58.0 | 4.37 | 4/3 | 66.0 |
-| opt:all_round (breaks 1 incompatibility rule) | 88.0 | -20.0% | -7.7% | 68.0 | 3.86 | 31/31 | 104.8 |
-| opt:reload_time | 49.0 | -20.0% | -17.0% | 35.0 | 2.33 | 54/58 | 60.0 |
-| opt:handling_min | 2.0 | +16.0% | +0.3% | 33.0 | 4.63 | 19/38 | -15.0 |
-| opt:reload_time_min | 39.0 | +16.0% | +6.3% | 35.0 | 3.32 | 54/58 | 18.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 40.0 | +7.0% | +1.3% | 23.0 | 3.21 | 46/67 | 28.5 |
+| stock | 68.0 | -2.0% | +3.0% | 51.0 | 3.15 | 34/34 | 68.0 |
+| setup:kf416a5 | 64.0 | -6.0% | -0.3% | 60.0 | 3.80 | 17/31 | 71.5 |
+| setup:barret_mb2 | 33.0 | +2.5% | -3.4% | 45.5 | 5.17 | 16/14 | 30.0 |
+| preset:kf_416a5 | 71.0 | -4.5% | +2.3% | 54.0 | 3.14 | 35/31 | 75.0 |
+| preset:kf_416c | 65.5 | -2.0% | +0.3% | 32.5 | 2.47 | 46/61 | 58.5 |
+| opt:handling (breaks 1 incompatibility rule) | 90.5 | -10.0% | +2.8% | 69.0 | 3.23 | 45/46 | 101.2 |
+| opt:reload (breaks 1 incompatibility rule) | 65.0 | -16.0% | -7.7% | 62.5 | 4.57 | 14/11 | 84.8 |
+| opt:stability (breaks 1 incompatibility rule) | 67.0 | +3.5% | +9.8% | 73.0 | 4.21 | 49/58 | 71.5 |
+| opt:recoil (breaks 1 incompatibility rule) | 40.0 | -16.0% | -12.2% | 54.0 | 4.37 | 4/3 | 66.0 |
+| opt:all_round (breaks 1 incompatibility rule) | 86.0 | -16.0% | -4.0% | 66.5 | 3.86 | 31/31 | 104.8 |
+| opt:reload_time | 45.0 | -16.0% | -13.6% | 33.0 | 2.33 | 54/58 | 60.0 |
+| opt:handling_min | -6.0 | +9.5% | -6.2% | 30.0 | 4.68 | 19/38 | -11.5 |
+| opt:reload_time_min | 34.0 | +13.0% | +3.0% | 33.0 | 3.32 | 54/58 | 19.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 37.0 | +3.5% | -2.6% | 20.0 | 3.60 | 52/66 | 29.5 |
 
 ## KOSCH
 
@@ -782,44 +765,44 @@ Base reload factor (weapon row): -16.1%.
 |---|---|---|---|---|---|---|---|
 | stock | 75.0 | 0% | +0.7% | 52.0 | 0.81 | 23/32 | 75.0 |
 | setup:__final | 73.0 | 0% | 0% | 50.0 | 0.84 | 25/39 | 73.0 |
-| opt:handling (breaks 2 incompatibility rules) | 84.0 | -5.0% | -1.6% | 58.0 | 1.17 | 25/34 | 83.5 |
-| opt:reload (breaks 1 incompatibility rule) | 50.0 | -5.0% | -10.9% | 55.0 | 1.44 | -4/0 | 54.5 |
-| opt:stability (breaks 1 incompatibility rule) | 61.5 | -3.0% | -5.3% | 65.0 | 1.69 | 11/12 | 66.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 50.0 | -5.0% | -10.9% | 55.0 | 1.44 | -4/0 | 54.5 |
-| opt:all_round (breaks 3 incompatibility rules) | 82.0 | -5.0% | -2.3% | 58.0 | 1.16 | 18/27 | 81.5 |
-| opt:reload_time (breaks 2 incompatibility rules) | 72.0 | -5.0% | -5.2% | 50.0 | 0.91 | 24/34 | 72.5 |
-| opt:handling_min (breaks 1 incompatibility rule) | 34.0 | +16.0% | -3.1% | 48.0 | 2.02 | 6/14 | 24.0 |
-| opt:reload_time_min | 69.0 | +16.0% | +12.9% | 50.0 | 1.50 | 24/34 | 65.0 |
-| opt:stability_min | 62.5 | -3.0% | -6.4% | 41.0 | 0.96 | 38/65 | 62.5 |
+| opt:handling (breaks 1 incompatibility rule) | 83.0 | -0.5% | +2.7% | 58.0 | 1.15 | 25/34 | 82.5 |
+| opt:reload (breaks 1 incompatibility rule) | 44.0 | -1.5% | -7.6% | 55.0 | 1.44 | -4/0 | 54.5 |
+| opt:stability (breaks 1 incompatibility rule) | 55.0 | -0.5% | -3.0% | 65.0 | 1.67 | 11/12 | 65.5 |
+| opt:recoil (breaks 1 incompatibility rule) | 44.0 | -1.5% | -7.6% | 55.0 | 1.44 | -4/0 | 54.5 |
+| opt:all_round (breaks 3 incompatibility rules) | 81.0 | -1.5% | +1.3% | 58.0 | 1.16 | 18/27 | 81.5 |
+| opt:reload_time (breaks 2 incompatibility rules) | 71.0 | -1.5% | -1.7% | 50.0 | 0.91 | 24/34 | 72.5 |
+| opt:handling_min (breaks 1 incompatibility rule) | 26.0 | +10.5% | -7.5% | 48.0 | 2.03 | 6/14 | 24.5 |
+| opt:reload_time_min | 64.0 | +11.0% | +3.6% | 50.0 | 1.35 | 24/34 | 53.0 |
+| opt:stability_min | 62.0 | -0.5% | -4.0% | 41.0 | 0.96 | 38/65 | 62.5 |
 
 ## M4A1
 
-Base reload factor (weapon row): -11.2%.
+Base reload factor (weapon row): -11.7%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 61.0 | 0% | +1.6% | 48.0 | 2.76 | 28/50 | 61.0 |
-| setup:m16a4 | 43.5 | 0% | -3.5% | 49.5 | 3.92 | 13/27 | 46.8 |
-| setup:m4a1_sopmod_block_ii | 49.5 | 0% | -2.3% | 46.0 | 3.77 | 15/23 | 50.0 |
-| setup:mk18_mod_1 | 61.5 | 0% | +1.7% | 52.0 | 3.62 | 18/31 | 61.2 |
-| setup:m4a1_urgi | 53.0 | 0% | -0.7% | 46.5 | 3.31 | 24/35 | 54.5 |
-| setup:equinox_ex15 | 77.5 | -2.0% | +5.6% | 58.0 | 2.59 | 27/45 | 78.5 |
-| preset:ardian_weapons_pattern_1 | 77.5 | -8.0% | 0% | 62.0 | 2.97 | 21/41 | 81.0 |
-| preset:c7a2 | 47.5 | -2.0% | -4.8% | 48.0 | 3.43 | 22/28 | 48.5 |
-| preset:equinox_ex_15 | 72.5 | -2.0% | +5.0% | 61.0 | 2.48 | 22/48 | 76.5 |
-| preset:hart_607 | 74.0 | -4.0% | +2.0% | 46.0 | 2.22 | 33/44 | 74.0 |
-| preset:m4a1_urg_i | 51.0 | 0% | -1.6% | 45.5 | 3.17 | 19/39 | 52.0 |
-| preset:m4a1_usgi | 61.5 | 0% | +2.0% | 51.5 | 3.14 | 25/44 | 62.2 |
-| preset:novacek_n4_gen3 | 67.0 | -5.5% | 0% | 55.0 | 2.69 | 23/46 | 73.0 |
-| opt:handling (breaks 3 incompatibility rules) | 125.5 | -20.0% | -7.6% | 62.0 | 4.09 | 58/61 | 110.5 |
-| opt:reload (breaks 4 incompatibility rules) | 51.0 | -22.0% | -15.9% | 80.0 | 6.73 | -12/-18 | 78.5 |
-| opt:stability (breaks 2 incompatibility rules) | 51.5 | +4.0% | +7.3% | 115.0 | 6.60 | 31/41 | 65.5 |
-| opt:recoil (breaks 3 incompatibility rules) | 48.0 | -20.0% | -14.9% | 79.0 | 6.67 | -18/-19 | 74.5 |
-| opt:all_round (breaks 3 incompatibility rules) | 113.0 | -22.0% | -10.0% | 87.0 | 4.58 | 29/33 | 130.0 |
-| opt:reload_time (breaks 1 incompatibility rule) | 44.0 | -22.0% | -21.6% | 36.0 | 2.41 | 46/54 | 58.0 |
-| opt:handling_min (breaks 2 incompatibility rules) | -12.0 | +16.0% | -7.3% | 30.0 | 5.77 | 11/28 | -29.0 |
-| opt:reload_time_min (breaks 2 incompatibility rules) | 40.0 | +16.0% | +2.2% | 45.0 | 3.06 | 42/81 | 23.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 53.0 | +7.0% | -8.2% | -1.0 | 2.77 | 60/83 | 16.5 |
+| stock | 63.0 | -1.0% | 0% | 45.0 | 2.76 | 28/50 | 61.0 |
+| setup:m16a4 | 40.5 | -1.0% | -5.0% | 53.0 | 3.92 | 13/27 | 46.8 |
+| setup:m4a1_sopmod_block_ii | 46.5 | -1.0% | -3.8% | 48.0 | 3.77 | 15/23 | 50.0 |
+| setup:mk18_mod_1 | 60.0 | -1.0% | +0.1% | 54.0 | 3.62 | 18/31 | 61.2 |
+| setup:m4a1_urgi | 51.5 | -1.0% | -2.3% | 47.0 | 3.31 | 24/35 | 54.5 |
+| setup:equinox_ex15 | 79.0 | -4.0% | +2.9% | 57.0 | 2.59 | 27/45 | 78.5 |
+| preset:ardian_weapons_pattern_1 | 76.0 | -5.5% | +2.1% | 60.0 | 2.97 | 21/41 | 81.0 |
+| preset:c7a2 | 47.0 | -2.0% | -5.3% | 46.0 | 3.43 | 22/28 | 48.5 |
+| preset:equinox_ex_15 | 74.0 | -4.0% | +2.2% | 59.0 | 2.48 | 22/48 | 76.5 |
+| preset:hart_607 | 78.0 | -5.0% | +0.3% | 44.0 | 2.22 | 33/44 | 74.0 |
+| preset:m4a1_urg_i | 49.5 | -1.0% | -3.1% | 46.0 | 3.17 | 19/39 | 52.0 |
+| preset:m4a1_usgi | 59.5 | -1.0% | +0.4% | 55.0 | 3.14 | 25/44 | 62.2 |
+| preset:novacek_n4_gen3 | 67.0 | -5.0% | 0% | 53.0 | 2.69 | 23/46 | 73.0 |
+| opt:handling (breaks 2 incompatibility rules) | 124.0 | -10.5% | +2.7% | 51.0 | 3.78 | 59/61 | 112.0 |
+| opt:reload (breaks 3 incompatibility rules) | 47.0 | -17.5% | -11.9% | 72.0 | 6.22 | -11/-16 | 77.5 |
+| opt:stability (breaks 1 incompatibility rule) | 42.0 | +2.0% | +3.4% | 107.0 | 6.59 | 26/40 | 62.0 |
+| opt:recoil (breaks 3 incompatibility rules) | 42.0 | -16.0% | -11.1% | 79.0 | 6.67 | -18/-19 | 74.5 |
+| opt:all_round (breaks 3 incompatibility rules) | 112.0 | -16.0% | -3.6% | 86.0 | 4.47 | 27/30 | 128.0 |
+| opt:reload_time (breaks 1 incompatibility rule) | 41.0 | -17.5% | -17.8% | 31.0 | 2.30 | 44/53 | 57.0 |
+| opt:handling_min (breaks 2 incompatibility rules) | -21.5 | +9.5% | -13.0% | 28.5 | 5.99 | 11/28 | -27.0 |
+| opt:reload_time_min (breaks 2 incompatibility rules) | 39.0 | +13.0% | -0.6% | 41.0 | 3.06 | 42/81 | 24.0 |
+| opt:stability_min (breaks 2 incompatibility rules) | 43.0 | +3.5% | -12.8% | -11.0 | 2.67 | 60/83 | 13.5 |
 
 ## MK9
 
@@ -827,17 +810,17 @@ Base reload factor (weapon row): -11.8%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 65.0 | 0% | -5.4% | 36.0 | 2.38 | 32/43 | 68.0 |
-| setup:ar9 | 87.5 | -0.5% | 0% | 50.0 | 2.83 | 28/46 | 85.0 |
-| opt:handling (breaks 2 incompatibility rules) | 129.5 | -10.0% | -4.7% | 46.0 | 3.71 | 55/58 | 112.0 |
-| opt:reload (breaks 3 incompatibility rules) | 60.5 | -19.0% | -17.8% | 59.0 | 5.66 | -12/-15 | 87.5 |
-| opt:stability (breaks 4 incompatibility rules) | 77.0 | -5.0% | +0.5% | 94.0 | 4.94 | 29/33 | 100.5 |
-| opt:recoil (breaks 3 incompatibility rules) | 53.0 | -17.0% | -17.3% | 53.0 | 5.49 | -15/-16 | 82.5 |
-| opt:all_round (breaks 2 incompatibility rules) | 115.5 | -19.0% | -14.3% | 70.0 | 4.12 | 24/26 | 135.5 |
-| opt:reload_time | 52.5 | -19.0% | -23.1% | 22.0 | 1.83 | 47/50 | 69.0 |
-| opt:handling_min (breaks 2 incompatibility rules) | 14.0 | +4.0% | -22.2% | 10.0 | 3.81 | 13/25 | 12.0 |
-| opt:reload_time_min | 47.0 | +4.0% | -9.7% | 22.0 | 1.98 | 47/50 | 46.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 63.0 | -5.0% | -19.4% | -10.0 | 1.65 | 58/76 | 40.5 |
+| stock | 63.0 | -1.0% | -6.4% | 45.0 | 2.38 | 32/43 | 68.0 |
+| setup:ar9 | 85.0 | -0.5% | 0% | 55.0 | 2.83 | 28/46 | 85.0 |
+| opt:handling (breaks 2 incompatibility rules) | 129.0 | -10.5% | -5.3% | 43.0 | 3.33 | 56/58 | 120.5 |
+| opt:reload (breaks 2 incompatibility rules) | 57.0 | -16.0% | -15.1% | 59.0 | 5.15 | -11/-13 | 86.5 |
+| opt:stability (breaks 4 incompatibility rules) | 68.0 | -4.5% | -0.1% | 94.0 | 4.94 | 24/32 | 96.5 |
+| opt:recoil (breaks 3 incompatibility rules) | 48.0 | -16.0% | -16.3% | 61.0 | 5.49 | -15/-16 | 82.5 |
+| opt:all_round (breaks 2 incompatibility rules) | 116.0 | -15.0% | -10.0% | 77.0 | 4.12 | 24/26 | 135.5 |
+| opt:reload_time | 52.0 | -16.0% | -20.0% | 26.0 | 1.86 | 45/49 | 70.0 |
+| opt:handling_min (breaks 2 incompatibility rules) | 6.5 | -1.5% | -25.6% | 16.5 | 4.03 | 13/25 | 14.0 |
+| opt:reload_time_min | 48.0 | +2.0% | -11.1% | 26.0 | 1.98 | 47/50 | 47.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 59.0 | -4.5% | -19.0% | -14.0 | 1.65 | 58/76 | 40.5 |
 
 ## MP133
 
@@ -846,34 +829,34 @@ Base reload factor (weapon row): -12.4%.
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
 | stock | 61.0 | 0% | 0% | 50.0 | 2.66 | 44/51 | 60.5 |
-| opt:handling | 82.0 | 0% | +4.1% | 38.0 | 2.37 | 49/62 | 72.0 |
+| opt:handling | 83.0 | 0% | +4.1% | 31.0 | 2.37 | 49/62 | 72.0 |
 | opt:reload | 70.0 | 0% | +2.8% | 66.0 | 3.16 | 23/35 | 68.5 |
-| opt:stability | 75.0 | 0% | +4.2% | 67.0 | 2.98 | 32/44 | 72.5 |
+| opt:stability | 72.0 | 0% | +4.1% | 67.0 | 2.96 | 32/44 | 72.0 |
 | opt:recoil | 67.0 | 0% | +1.8% | 66.0 | 3.22 | 22/34 | 65.5 |
 | opt:all_round | 80.0 | 0% | +6.5% | 66.0 | 2.68 | 32/44 | 79.0 |
-| opt:reload_time | 68.0 | 0% | +1.6% | 57.0 | 2.76 | 47/54 | 65.0 |
-| opt:handling_min | 44.0 | 0% | -6.1% | 49.0 | 3.08 | 38/47 | 43.0 |
-| opt:reload_time_min | 68.0 | 0% | +1.6% | 57.0 | 2.76 | 47/54 | 65.0 |
-| opt:stability_min | 62.0 | 0% | -2.8% | 21.0 | 2.42 | 62/72 | 52.5 |
+| opt:reload_time | 66.0 | 0% | +1.6% | 57.0 | 2.76 | 47/54 | 65.0 |
+| opt:handling_min | 41.0 | 0% | -6.1% | 49.0 | 3.08 | 38/47 | 43.0 |
+| opt:reload_time_min | 66.0 | 0% | +1.6% | 57.0 | 2.76 | 47/54 | 65.0 |
+| opt:stability_min | 61.0 | 0% | -2.8% | 14.0 | 2.42 | 62/72 | 52.5 |
 
 ## MP5
 
-Base reload factor (weapon row): -9.1%.
+Base reload factor (weapon row): -8.6%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 59.0 | 0% | +3.3% | 55.0 | 2.28 | 22/26 | 59.0 |
-| setup:kf_mpi54 | 48.0 | 0% | 0% | 52.0 | 2.71 | 25/31 | 50.0 |
-| preset:kf_mpi_54sd6 | 52.0 | 0% | 0% | 48.0 | 2.41 | 23/27 | 50.0 |
-| opt:handling | 89.5 | -2.0% | +10.5% | 60.0 | 2.99 | 47/49 | 85.0 |
-| opt:reload | 53.5 | -2.0% | +0.8% | 69.0 | 3.35 | 5/8 | 58.0 |
-| opt:stability | 70.0 | 0% | +10.9% | 86.0 | 3.26 | 25/32 | 80.0 |
-| opt:recoil | 52.5 | -2.0% | -0.6% | 60.0 | 3.18 | 3/5 | 54.0 |
-| opt:all_round | 78.5 | -2.0% | +9.7% | 81.0 | 3.33 | 21/25 | 83.0 |
-| opt:reload_time | 57.5 | -2.0% | +0.1% | 49.0 | 2.35 | 25/28 | 56.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | 28.0 | +12.0% | +1.8% | 46.0 | 3.39 | 23/22 | 25.0 |
-| opt:reload_time_min | 56.0 | +12.0% | +11.6% | 49.0 | 2.80 | 25/28 | 49.0 |
-| opt:stability_min | 64.0 | 0% | +1.8% | 31.0 | 2.07 | 50/55 | 55.0 |
+| stock | 59.0 | 0% | +3.8% | 56.0 | 2.28 | 22/26 | 59.0 |
+| setup:kf_mpi54 | 48.0 | -1.0% | -0.5% | 52.0 | 2.71 | 25/31 | 50.0 |
+| preset:kf_mpi_54sd6 | 52.0 | 0% | +0.5% | 49.0 | 2.41 | 23/27 | 50.0 |
+| opt:handling | 89.0 | 0% | +13.0% | 47.0 | 2.98 | 47/49 | 84.0 |
+| opt:reload | 70.0 | -2.0% | +6.1% | 73.0 | 3.25 | 13/11 | 71.0 |
+| opt:stability | 71.0 | 0% | +11.5% | 86.0 | 3.25 | 25/32 | 80.0 |
+| opt:recoil | 48.0 | -2.0% | +0.3% | 62.0 | 3.20 | 3/5 | 55.0 |
+| opt:all_round | 81.0 | -2.0% | +10.4% | 78.0 | 3.27 | 20/22 | 83.0 |
+| opt:reload_time | 57.0 | -2.0% | +1.0% | 51.0 | 2.37 | 25/28 | 57.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | 24.0 | +7.0% | -2.6% | 48.0 | 3.36 | 21/24 | 24.0 |
+| opt:reload_time_min | 56.0 | +7.0% | +7.2% | 51.0 | 2.80 | 25/28 | 49.0 |
+| opt:stability_min | 64.0 | 0% | +2.7% | 19.0 | 2.43 | 50/52 | 56.0 |
 
 ## Makarov
 
@@ -884,12 +867,12 @@ Base reload factor (weapon row): -16.9%.
 | stock | 76.0 | 0% | +0.1% | 50.0 | 0.72 | 25/25 | 76.0 |
 | opt:handling | 82.0 | 0% | +2.0% | 55.0 | 0.79 | 28/26 | 82.0 |
 | opt:reload | 71.0 | 0% | -1.6% | 54.0 | 1.00 | 13/15 | 71.0 |
-| opt:stability | 75.0 | 0% | +0.1% | 57.0 | 1.08 | 21/17 | 76.0 |
+| opt:stability | 74.5 | 0% | 0% | 57.0 | 1.07 | 21/17 | 75.8 |
 | opt:recoil | 69.0 | 0% | -2.3% | 52.0 | 1.07 | 12/13 | 69.0 |
 | opt:all_round | 80.0 | 0% | +1.4% | 55.0 | 0.83 | 21/20 | 80.0 |
 | opt:reload_time | 75.0 | 0% | -0.3% | 49.0 | 0.73 | 27/27 | 75.0 |
-| opt:handling_min | 61.0 | +16.0% | +6.8% | 48.0 | 1.81 | 51/80 | 52.0 |
-| opt:reload_time_min | 72.0 | +16.0% | +11.0% | 49.0 | 1.51 | 31/26 | 63.0 |
+| opt:handling_min | 61.0 | +9.0% | +0.4% | 48.0 | 1.81 | 51/80 | 52.0 |
+| opt:reload_time_min | 72.0 | +9.0% | +4.3% | 49.0 | 1.51 | 31/26 | 63.0 |
 | opt:stability_min | 74.0 | 0% | -0.6% | 48.0 | 0.75 | 57/90 | 74.0 |
 
 ## MosinNagant
@@ -898,17 +881,17 @@ Base reload factor (weapon row): -21.3%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 70.0 | 0% | -3.6% | 57.0 | 3.36 | 77/75 | 73.0 |
+| stock | 70.0 | 0% | -3.6% | 55.0 | 3.36 | 77/75 | 73.0 |
 | setup:mosin_nagant | 80.0 | 0% | -0.1% | 50.0 | 2.79 | 81/87 | 80.0 |
-| opt:handling (breaks 1 incompatibility rule) | 104.0 | 0% | +3.0% | 42.0 | 1.74 | 87/102 | 86.0 |
-| opt:reload (breaks 1 incompatibility rule) | 69.0 | 0% | -3.9% | 70.0 | 3.36 | 71/41 | 72.5 |
-| opt:stability | 65.0 | +8.0% | -0.9% | 72.0 | 4.09 | 71/69 | 64.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 69.0 | 0% | -3.9% | 70.0 | 3.36 | 71/41 | 72.5 |
-| opt:all_round (breaks 2 incompatibility rules) | 96.0 | 0% | +8.4% | 72.0 | 2.80 | 77/88 | 96.5 |
-| opt:reload_time (breaks 1 incompatibility rule) | 69.0 | 0% | -14.9% | 38.0 | 2.86 | 84/87 | 51.0 |
-| opt:handling_min | 41.0 | +8.0% | -13.9% | 58.0 | 4.20 | 72/74 | 40.5 |
-| opt:reload_time_min (breaks 1 incompatibility rule) | 67.0 | +8.0% | -10.3% | 38.0 | 3.00 | 84/87 | 47.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 59.0 | +8.0% | -14.4% | 36.0 | 3.33 | 86/92 | 39.5 |
+| opt:handling | 105.0 | 0% | +4.6% | 33.0 | 1.79 | 87/102 | 89.0 |
+| opt:reload (breaks 2 incompatibility rules) | 69.0 | 0% | -2.4% | 66.5 | 3.41 | 71/41 | 75.5 |
+| opt:stability | 62.0 | +4.0% | -5.1% | 69.5 | 4.05 | 71/69 | 63.0 |
+| opt:recoil (breaks 2 incompatibility rules) | 69.0 | 0% | -2.4% | 66.5 | 3.41 | 71/41 | 75.5 |
+| opt:all_round (breaks 2 incompatibility rules) | 101.0 | 0% | +10.2% | 66.0 | 2.80 | 80/91 | 103.5 |
+| opt:reload_time | 70.0 | 0% | -13.4% | 29.0 | 2.91 | 84/87 | 54.0 |
+| opt:handling_min | 40.0 | +4.0% | -17.1% | 55.5 | 4.20 | 72/74 | 40.5 |
+| opt:reload_time_min (breaks 1 incompatibility rule) | 67.0 | +4.0% | -13.6% | 29.0 | 3.00 | 84/87 | 47.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 59.0 | +4.0% | -17.6% | 27.0 | 3.33 | 86/92 | 39.5 |
 
 ## P226
 
@@ -918,14 +901,14 @@ Base reload factor (weapon row): -16.4%.
 |---|---|---|---|---|---|---|---|
 | stock | 71.0 | 0% | -1.0% | 49.0 | 0.99 | 19/24 | 71.0 |
 | preset:P229 | 74.0 | 0% | 0% | 50.0 | 0.95 | 26/29 | 74.0 |
-| opt:handling | 80.0 | -6.0% | -3.8% | 55.0 | 1.09 | 26/30 | 81.0 |
-| opt:reload (breaks 1 incompatibility rule) | 61.0 | -6.0% | -9.8% | 48.0 | 1.48 | -10/-2 | 62.0 |
-| opt:stability | 70.0 | 0% | -1.0% | 57.0 | 1.37 | 18/18 | 71.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 59.5 | -3.0% | -7.6% | 47.0 | 1.50 | -10/-5 | 60.0 |
-| opt:all_round (breaks 1 incompatibility rule) | 75.0 | -6.0% | -5.4% | 54.0 | 1.30 | 12/15 | 76.0 |
-| opt:reload_time | 68.0 | -6.0% | -7.6% | 47.0 | 1.12 | 20/27 | 69.0 |
-| opt:handling_min | 51.0 | 0% | -7.7% | 45.0 | 1.31 | 7/13 | 51.0 |
-| opt:reload_time_min | 67.0 | +4.0% | +0.9% | 47.0 | 1.13 | 20/26 | 65.0 |
+| opt:handling | 79.0 | 0% | +1.7% | 55.0 | 1.06 | 26/29 | 79.0 |
+| opt:reload (breaks 1 incompatibility rule) | 60.0 | -3.0% | -6.9% | 48.0 | 1.48 | -10/-2 | 62.0 |
+| opt:stability | 69.5 | 0% | -1.1% | 57.0 | 1.36 | 18/18 | 70.8 |
+| opt:recoil (breaks 1 incompatibility rule) | 59.0 | -1.5% | -6.1% | 47.0 | 1.50 | -10/-5 | 60.0 |
+| opt:all_round (breaks 1 incompatibility rule) | 74.0 | -3.0% | -2.4% | 54.0 | 1.30 | 12/15 | 76.0 |
+| opt:reload_time | 67.0 | -3.0% | -4.6% | 47.0 | 1.12 | 20/27 | 69.0 |
+| opt:handling_min | 50.0 | +1.0% | -7.5% | 45.0 | 1.35 | 7/13 | 49.0 |
+| opt:reload_time_min | 66.0 | +1.0% | -2.1% | 47.0 | 1.13 | 20/26 | 65.0 |
 | opt:stability_min | 65.0 | 0% | -3.0% | 45.0 | 1.03 | 20/24 | 65.0 |
 
 ## P320
@@ -935,14 +918,14 @@ Base reload factor (weapon row): -17.2%.
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
 | stock | 77.0 | 0% | 0% | 50.0 | 0.94 | 23/32 | 77.0 |
-| opt:handling | 88.5 | +1.0% | +4.0% | 58.0 | 1.07 | 27/38 | 86.0 |
-| opt:reload (breaks 1 incompatibility rule) | 74.5 | -3.0% | -3.9% | 54.0 | 1.04 | 10/24 | 74.0 |
-| opt:stability | 75.5 | +8.0% | +5.3% | 60.5 | 1.51 | 19/28 | 69.5 |
-| opt:recoil (breaks 1 incompatibility rule) | 67.5 | -3.0% | -6.2% | 50.0 | 1.11 | 7/21 | 67.0 |
-| opt:all_round (breaks 1 incompatibility rule) | 85.5 | -3.0% | -0.4% | 57.0 | 1.04 | 20/30 | 85.0 |
-| opt:reload_time (breaks 1 incompatibility rule) | 74.5 | -3.0% | -3.9% | 49.0 | 1.01 | 22/34 | 74.0 |
-| opt:handling_min | 58.0 | +8.0% | -1.3% | 46.0 | 1.36 | 14/24 | 51.0 |
-| opt:reload_time_min | 72.0 | +8.0% | +3.7% | 49.0 | 1.16 | 22/34 | 65.0 |
+| opt:handling | 87.5 | +1.5% | +4.2% | 58.0 | 1.04 | 27/38 | 85.0 |
+| opt:reload (breaks 1 incompatibility rule) | 74.0 | -1.5% | -2.5% | 54.0 | 1.04 | 10/24 | 74.0 |
+| opt:stability | 74.0 | +5.0% | +2.3% | 60.5 | 1.50 | 19/28 | 69.2 |
+| opt:recoil (breaks 1 incompatibility rule) | 67.0 | -1.5% | -4.7% | 50.0 | 1.11 | 7/21 | 67.0 |
+| opt:all_round (breaks 1 incompatibility rule) | 85.0 | -1.5% | +1.1% | 57.0 | 1.04 | 20/30 | 85.0 |
+| opt:reload_time (breaks 1 incompatibility rule) | 74.0 | -1.5% | -2.5% | 49.0 | 1.01 | 22/34 | 74.0 |
+| opt:handling_min | 57.0 | +5.0% | -4.0% | 46.0 | 1.36 | 14/24 | 51.0 |
+| opt:reload_time_min | 71.0 | +5.0% | +0.9% | 49.0 | 1.16 | 22/34 | 65.0 |
 | opt:stability_min | 71.0 | 0% | -2.3% | 46.0 | 0.91 | 24/32 | 70.0 |
 
 ## PSRL
@@ -952,15 +935,15 @@ Base reload factor (weapon row): -7.6%.
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
 | stock | 4.0 | 0% | 0% | 50.0 | 5.38 | 70/90 | 41.0 |
-| opt:handling | 18.0 | 0% | +2.2% | 59.0 | 5.58 | 72/94 | 53.0 |
-| opt:reload | 5.0 | 0% | +0.2% | 57.0 | 5.98 | 66/84 | 42.0 |
-| opt:stability | 6.0 | 0% | +0.5% | 58.0 | 6.10 | 67/87 | 44.0 |
-| opt:recoil | 3.0 | 0% | -0.2% | 55.0 | 5.96 | 64/84 | 40.0 |
-| opt:all_round | 17.0 | 0% | +2.2% | 61.0 | 5.60 | 71/93 | 53.0 |
-| opt:reload_time | 0.0 | 0% | -1.5% | 39.0 | 4.86 | 73/92 | 33.0 |
-| opt:handling_min | -7.0 | 0% | -2.1% | 45.0 | 5.55 | 68/82 | 30.0 |
-| opt:reload_time_min | 0.0 | 0% | -1.5% | 39.0 | 4.86 | 73/92 | 33.0 |
-| opt:stability_min | 0.0 | 0% | -1.5% | 39.0 | 4.86 | 73/92 | 33.0 |
+| opt:handling | 17.0 | 0% | +2.2% | 60.0 | 5.58 | 72/94 | 53.0 |
+| opt:reload | 3.0 | 0% | +0.2% | 58.0 | 5.98 | 66/84 | 42.0 |
+| opt:stability | 2.0 | 0% | +0.3% | 59.0 | 6.04 | 67/87 | 43.0 |
+| opt:recoil | 1.0 | 0% | -0.2% | 56.0 | 5.96 | 64/84 | 40.0 |
+| opt:all_round | 16.0 | 0% | +2.2% | 62.0 | 5.60 | 71/93 | 53.0 |
+| opt:reload_time | -1.0 | 0% | -1.5% | 41.0 | 4.86 | 73/92 | 33.0 |
+| opt:handling_min | -9.0 | 0% | -2.1% | 46.0 | 5.55 | 68/82 | 30.0 |
+| opt:reload_time_min | -1.0 | 0% | -1.5% | 41.0 | 4.86 | 73/92 | 33.0 |
+| opt:stability_min | -1.0 | 0% | -1.5% | 41.0 | 4.86 | 73/92 | 33.0 |
 
 ## QBZ95
 
@@ -968,17 +951,17 @@ Base reload factor (weapon row): -13.4%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 66.0 | 0% | -0.9% | 38.0 | 2.64 | 54/52 | 61.0 |
-| setup:qbz_95 | 71.0 | 0% | +2.2% | 54.0 | 3.51 | 33/37 | 70.0 |
-| opt:handling | 95.0 | 0% | +8.8% | 64.0 | 3.68 | 38/40 | 89.0 |
-| opt:reload | 82.0 | 0% | +5.0% | 64.0 | 3.87 | 34/28 | 78.0 |
-| opt:stability | 85.0 | 0% | +7.4% | 71.0 | 3.60 | 43/48 | 85.0 |
-| opt:recoil | 77.0 | 0% | +3.6% | 62.0 | 3.91 | 28/31 | 74.0 |
-| opt:all_round | 94.0 | 0% | +8.8% | 66.0 | 3.67 | 34/44 | 89.0 |
-| opt:reload_time | 65.0 | 0% | -1.3% | 38.0 | 2.63 | 54/52 | 60.0 |
-| opt:handling_min | 53.0 | 0% | -5.4% | 36.0 | 3.18 | 45/44 | 48.0 |
-| opt:reload_time_min | 65.0 | 0% | -1.3% | 38.0 | 2.63 | 54/52 | 60.0 |
-| opt:stability_min | 63.0 | 0% | -2.0% | 36.0 | 2.75 | 56/53 | 58.0 |
+| stock | 63.0 | 0% | -0.9% | 45.0 | 2.64 | 54/52 | 61.0 |
+| setup:qbz_95 | 68.0 | 0% | +2.2% | 60.0 | 3.51 | 33/37 | 70.0 |
+| opt:handling | 90.0 | 0% | +8.8% | 71.0 | 3.68 | 38/40 | 89.0 |
+| opt:reload | 81.0 | 0% | +5.7% | 71.0 | 3.84 | 35/31 | 80.0 |
+| opt:stability | 78.0 | 0% | +7.0% | 77.0 | 3.55 | 43/48 | 84.0 |
+| opt:recoil | 72.0 | 0% | +3.6% | 69.0 | 3.91 | 28/31 | 74.0 |
+| opt:all_round | 89.0 | 0% | +8.8% | 73.0 | 3.67 | 34/44 | 89.0 |
+| opt:reload_time | 62.0 | 0% | -1.3% | 45.0 | 2.63 | 54/52 | 60.0 |
+| opt:handling_min | 48.0 | 0% | -6.1% | 43.0 | 3.30 | 45/44 | 46.0 |
+| opt:reload_time_min | 62.0 | 0% | -1.3% | 45.0 | 2.63 | 54/52 | 60.0 |
+| opt:stability_min | 60.5 | 0% | -1.8% | 42.5 | 2.86 | 55/56 | 58.5 |
 
 ## RPG7
 
@@ -989,7 +972,7 @@ Base reload factor (weapon row): -9.3%.
 | stock | 10.0 | 0% | 0% | 50.0 | 5.80 | 76/86 | 51.0 |
 | opt:handling | 14.0 | 0% | +0.7% | 49.0 | 5.91 | 76/85 | 55.0 |
 | opt:reload | 12.0 | 0% | +0.2% | 54.0 | 6.01 | 76/85 | 52.5 |
-| opt:stability | 8.0 | 0% | -0.4% | 54.0 | 5.88 | 76/85 | 49.0 |
+| opt:stability | 7.0 | 0% | -0.5% | 54.0 | 5.86 | 76/85 | 48.5 |
 | opt:recoil | 10.0 | 0% | 0% | 50.0 | 5.95 | 76/84 | 51.0 |
 | opt:all_round | 12.0 | 0% | +0.2% | 54.0 | 6.01 | 76/85 | 52.5 |
 | opt:reload_time | 3.0 | 0% | -1.3% | 46.0 | 5.39 | 78/88 | 44.0 |
@@ -999,25 +982,25 @@ Base reload factor (weapon row): -9.3%.
 
 ## Remington700
 
-Base reload factor (weapon row): -17.1%.
+Base reload factor (weapon row): -14.2%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 67.0 | 0% | -7.5% | 31.0 | 2.79 | 78/85 | 64.0 |
-| setup:m700_mcs_lss_xl | 60.0 | +8.0% | -1.0% | 56.0 | 3.61 | 68/77 | 62.5 |
-| preset:magtap_hunter_700 | 61.0 | 0% | -4.3% | 52.0 | 2.87 | 75/84 | 70.0 |
-| preset:mcs_lss_xl_gen2 | 75.0 | 0% | +0.6% | 53.0 | 2.92 | 76/84 | 79.0 |
-| preset:mcs_rev21_gen2 | 69.5 | +5.0% | 0% | 49.0 | 3.27 | 65/72 | 69.0 |
-| preset:pi_at_aics_2 | 82.0 | 0% | +4.1% | 58.0 | 3.26 | 72/82 | 85.5 |
-| opt:handling | 117.0 | 0% | +2.2% | 20.0 | 3.42 | 71/77 | 82.0 |
-| opt:reload (breaks 1 incompatibility rule) | 78.5 | -3.0% | +0.6% | 64.0 | 4.55 | 44/5 | 84.8 |
-| opt:stability (breaks 1 incompatibility rule) | 86.5 | -3.0% | +8.6% | 87.0 | 4.21 | 57/62 | 102.8 |
-| opt:recoil (breaks 1 incompatibility rule) | 75.5 | -3.0% | -2.0% | 59.0 | 4.79 | 39/4 | 79.8 |
-| opt:all_round | 108.5 | -3.0% | +8.6% | 59.0 | 3.91 | 41/47 | 103.8 |
-| opt:reload_time | 54.5 | -3.0% | -18.1% | 15.0 | 2.63 | 71/72 | 49.0 |
-| opt:handling_min | 34.5 | +5.0% | -23.2% | 14.0 | 3.43 | 42/52 | 28.0 |
-| opt:reload_time_min | 78.0 | +8.0% | +9.2% | 60.0 | 3.31 | 75/84 | 80.0 |
-| opt:stability_min | 82.5 | -3.0% | -17.6% | -5.0 | 2.50 | 73/85 | 50.0 |
+| stock | 57.0 | 0% | -4.2% | 47.0 | 2.79 | 78/85 | 64.0 |
+| setup:m700_mcs_lss_xl | 56.5 | +3.0% | -2.2% | 61.0 | 3.61 | 68/77 | 62.5 |
+| preset:magtap_hunter_700 | 59.0 | 0% | -0.9% | 56.0 | 2.87 | 75/84 | 70.0 |
+| preset:mcs_lss_xl_gen2 | 73.0 | 0% | +4.1% | 59.0 | 2.92 | 76/84 | 79.0 |
+| preset:mcs_rev21_gen2 | 66.0 | +1.5% | 0% | 55.0 | 3.27 | 65/72 | 69.0 |
+| preset:pi_at_aics_2 | 80.0 | 0% | +7.7% | 63.0 | 3.26 | 72/82 | 85.5 |
+| opt:handling (breaks 1 incompatibility rule) | 111.0 | 0% | +5.9% | 21.5 | 3.53 | 73/77 | 82.2 |
+| opt:reload | 89.0 | -1.5% | +7.4% | 66.5 | 4.40 | 46/9 | 87.8 |
+| opt:stability (breaks 1 incompatibility rule) | 83.5 | -1.5% | +14.1% | 91.5 | 4.19 | 57/62 | 102.5 |
+| opt:recoil (breaks 1 incompatibility rule) | 73.0 | -1.5% | +3.0% | 68.5 | 4.79 | 39/4 | 79.8 |
+| opt:all_round | 106.0 | -1.5% | +14.1% | 70.5 | 3.91 | 41/47 | 103.8 |
+| opt:reload_time | 58.0 | -5.0% | -1.1% | 62.0 | 2.89 | 78/86 | 79.0 |
+| opt:handling_min | 29.0 | +1.5% | -24.3% | 20.0 | 3.87 | 42/52 | 26.0 |
+| opt:reload_time_min | 75.0 | +3.0% | +7.8% | 64.0 | 3.31 | 75/84 | 80.0 |
+| opt:stability_min | 75.0 | -1.5% | -14.5% | -6.0 | 2.94 | 73/85 | 48.0 |
 
 ## Remington870
 
@@ -1027,119 +1010,119 @@ Base reload factor (weapon row): -14.5%.
 |---|---|---|---|---|---|---|---|
 | stock | 69.0 | 0% | -1.3% | 51.0 | 2.65 | 76/77 | 63.5 |
 | preset:magtap_moe_m870 | 68.0 | 0% | 0% | 50.0 | 2.68 | 81/79 | 67.5 |
-| preset:roosevelt_tampa_shorty | 83.0 | 0% | -3.6% | 19.0 | 1.76 | 102/101 | 57.0 |
-| opt:handling (breaks 1 incompatibility rule) | 106.0 | 0% | +4.8% | 44.0 | 2.76 | 81/82 | 81.5 |
-| opt:reload | 77.0 | 0% | +1.7% | 74.0 | 3.76 | 57/57 | 72.5 |
-| opt:stability (breaks 2 incompatibility rules) | 78.0 | 0% | +2.4% | 80.0 | 3.95 | 62/63 | 74.5 |
-| opt:recoil | 80.0 | 0% | +1.7% | 68.0 | 3.93 | 55/53 | 72.5 |
+| preset:roosevelt_tampa_shorty | 77.0 | 0% | -3.6% | 12.0 | 1.76 | 102/101 | 57.0 |
+| opt:handling (breaks 1 incompatibility rule) | 100.0 | 0% | +4.8% | 36.0 | 2.76 | 81/82 | 81.5 |
+| opt:reload | 83.0 | 0% | +2.8% | 71.0 | 3.76 | 57/56 | 75.5 |
+| opt:stability (breaks 2 incompatibility rules) | 75.0 | 0% | +2.1% | 79.0 | 3.89 | 62/63 | 73.5 |
+| opt:recoil | 80.0 | 0% | +1.7% | 69.0 | 3.93 | 55/53 | 72.5 |
 | opt:all_round | 90.0 | 0% | +5.7% | 76.0 | 3.53 | 64/64 | 84.0 |
-| opt:reload_time (breaks 1 incompatibility rule) | 80.0 | 0% | +0.9% | 54.0 | 2.08 | 90/91 | 70.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | 23.0 | 0% | -18.3% | 22.0 | 3.43 | 84/76 | 14.0 |
-| opt:reload_time_min (breaks 1 incompatibility rule) | 80.0 | 0% | +0.9% | 54.0 | 2.08 | 90/91 | 70.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 54.0 | 0% | -10.4% | 15.0 | 1.94 | 93/91 | 37.0 |
+| opt:reload_time (breaks 1 incompatibility rule) | 79.0 | 0% | +0.9% | 55.0 | 2.08 | 90/91 | 70.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | 15.5 | 0% | -18.8% | 21.5 | 3.59 | 84/76 | 12.5 |
+| opt:reload_time_min (breaks 1 incompatibility rule) | 79.0 | 0% | +0.9% | 55.0 | 2.08 | 90/91 | 70.0 |
+| opt:stability_min | 63.5 | 0% | -4.8% | 9.5 | 2.56 | 97/94 | 53.5 |
 
 ## SA58
 
-Base reload factor (weapon row): -2.0%.
+Base reload factor (weapon row): -2.6%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 34.0 | 0% | -4.4% | 51.0 | 3.93 | 35/50 | 35.0 |
-| setup:sg58_para | 49.0 | -3.0% | +0.1% | 59.0 | 4.76 | 42/54 | 50.5 |
-| setup:sg58_osw | 57.5 | +4.0% | +5.7% | 53.0 | 4.60 | 46/66 | 47.5 |
-| preset:far_50_00 | 33.0 | 0% | -4.4% | 53.0 | 4.21 | 29/48 | 35.0 |
-| preset:far_50_63_para | 42.0 | 0% | -2.5% | 49.0 | 3.81 | 36/51 | 39.0 |
-| preset:sg58_osw | 59.0 | 0% | +5.4% | 50.0 | 3.51 | 52/65 | 55.0 |
-| preset:sg58_pistol | 83.0 | 0% | +7.3% | 28.0 | 2.74 | 77/93 | 59.0 |
-| preset:sg58_spr | 40.0 | -4.0% | -1.2% | 61.0 | 3.72 | 36/58 | 50.0 |
-| opt:handling (breaks 1 incompatibility rule) | 103.5 | -7.0% | +10.4% | 43.0 | 3.64 | 74/92 | 82.2 |
-| opt:reload (breaks 2 incompatibility rules) | 37.5 | -11.0% | -8.6% | 65.0 | 4.67 | 32/12 | 49.5 |
-| opt:stability | 61.5 | -7.0% | +10.7% | 94.0 | 4.19 | 62/86 | 83.0 |
-| opt:recoil | 27.5 | -11.0% | -12.3% | 57.0 | 4.53 | 28/9 | 41.0 |
-| opt:all_round (breaks 3 incompatibility rules) | 82.5 | -11.0% | +11.8% | 80.0 | 3.77 | 59/53 | 96.2 |
-| opt:reload_time (breaks 1 incompatibility rule) | 35.5 | -11.0% | -9.7% | 46.0 | 2.91 | 62/74 | 47.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | -8.0 | +16.0% | -9.1% | 35.0 | 5.20 | 35/50 | -19.0 |
-| opt:reload_time_min (breaks 1 incompatibility rule) | 32.0 | +16.0% | +2.9% | 46.0 | 4.22 | 62/74 | 21.0 |
-| opt:stability_min (breaks 1 incompatibility rule) | 50.5 | -7.0% | -12.5% | 19.0 | 2.74 | 75/98 | 32.0 |
+| stock | 37.0 | -1.0% | -6.0% | 51.0 | 3.93 | 35/50 | 35.0 |
+| setup:sg58_para | 48.5 | -2.5% | 0% | 61.5 | 4.76 | 42/54 | 50.5 |
+| setup:sg58_osw | 57.5 | +3.0% | +4.1% | 58.0 | 4.60 | 46/66 | 47.5 |
+| preset:far_50_00 | 37.0 | -1.0% | -6.0% | 52.0 | 4.21 | 29/48 | 35.0 |
+| preset:far_50_63_para | 45.0 | -1.0% | -4.1% | 49.0 | 3.81 | 36/51 | 39.0 |
+| preset:sg58_osw | 60.0 | -1.0% | +3.7% | 53.0 | 3.51 | 52/65 | 55.0 |
+| preset:sg58_pistol | 82.0 | -1.0% | +5.6% | 23.0 | 2.74 | 77/93 | 59.0 |
+| preset:sg58_spr | 43.0 | -6.0% | -3.9% | 61.0 | 3.72 | 36/58 | 50.0 |
+| opt:handling (breaks 1 incompatibility rule) | 107.0 | -9.5% | +9.4% | 38.5 | 3.46 | 76/93 | 88.2 |
+| opt:reload (breaks 1 incompatibility rule) | 52.0 | -9.5% | -3.8% | 72.0 | 4.70 | 36/16 | 58.2 |
+| opt:stability (breaks 1 incompatibility rule) | 68.0 | -7.5% | +10.1% | 92.5 | 4.14 | 63/87 | 84.5 |
+| opt:recoil | 35.0 | -9.5% | -11.4% | 56.0 | 4.53 | 28/9 | 41.0 |
+| opt:all_round (breaks 3 incompatibility rules) | 89.0 | -9.5% | +12.9% | 82.0 | 3.77 | 59/53 | 96.2 |
+| opt:reload_time (breaks 1 incompatibility rule) | 39.0 | -9.5% | -8.8% | 48.0 | 2.91 | 62/74 | 47.0 |
+| opt:handling_min | -13.0 | +9.0% | -15.1% | 34.0 | 5.18 | 36/56 | -22.0 |
+| opt:reload_time_min (breaks 1 incompatibility rule) | 31.0 | +9.0% | -3.9% | 48.0 | 4.22 | 62/74 | 21.0 |
+| opt:stability_min (breaks 1 incompatibility rule) | 47.0 | -7.5% | -14.4% | 11.0 | 3.04 | 75/98 | 30.0 |
 
 ## SCALAR
+
+Base reload factor (weapon row): -9.0%.
+
+| build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
+|---|---|---|---|---|---|---|---|
+| stock | 62.0 | -1.0% | -0.9% | 52.0 | 2.40 | 53/51 | 66.5 |
+| preset:kalis_scalar_crb_gen1 | 51.5 | +5.0% | +0.3% | 55.0 | 3.08 | 44/40 | 50.0 |
+| preset:kalis_scalar_crb_gen2 | 52.0 | +5.0% | +0.3% | 58.0 | 3.08 | 30/26 | 50.0 |
+| preset:kalis_scalar_crb_gen3 | 37.5 | +4.0% | -3.2% | 52.5 | 2.91 | 50/54 | 41.0 |
+| preset:kalis_scalar_sbr_enhanced_gen2 | 37.5 | +4.0% | -3.8% | 40.0 | 2.67 | 63/60 | 39.0 |
+| preset:kalis_scalar_sbr_gen3 | 48.0 | +5.0% | 0% | 47.5 | 2.45 | 57/62 | 49.0 |
+| preset:kalis_scalar_sdp_gen2 | 67.5 | +1.0% | -2.4% | 21.0 | 2.10 | 56/59 | 54.0 |
+| preset:kalis_scalar_sdp_gen3 | 50.5 | +5.0% | +0.3% | 50.5 | 2.32 | 47/52 | 50.0 |
+| opt:handling (breaks 1 incompatibility rule) | 87.5 | -1.0% | +0.9% | 39.5 | 3.33 | 55/50 | 73.2 |
+| opt:reload (breaks 2 incompatibility rules) | 47.5 | -1.0% | -2.5% | 72.5 | 4.22 | 17/6 | 60.8 |
+| opt:stability (breaks 1 incompatibility rule) | 70.5 | -1.0% | +7.2% | 114.5 | 3.53 | 33/34 | 96.5 |
+| opt:recoil | 45.0 | -1.0% | -3.4% | 70.0 | 3.79 | 11/5 | 57.5 |
+| opt:all_round (breaks 2 incompatibility rules) | 75.5 | -1.0% | +2.5% | 77.5 | 3.82 | 30/22 | 79.2 |
+| opt:reload_time | 57.0 | -1.0% | -2.3% | 51.0 | 2.24 | 52/50 | 61.5 |
+| opt:handling_min (breaks 1 incompatibility rule) | 13.5 | +10.0% | -6.3% | 40.0 | 4.11 | 30/31 | 12.0 |
+| opt:reload_time_min | 46.0 | +10.0% | +1.5% | 54.0 | 2.97 | 38/37 | 38.0 |
+| opt:stability_min | 56.5 | -1.0% | -7.6% | 15.0 | 2.88 | 72/73 | 42.0 |
+
+## SCAR47
 
 Base reload factor (weapon row): -10.5%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 60.0 | 0% | -1.6% | 56.0 | 2.40 | 53/51 | 66.5 |
-| preset:kalis_scalar_crb_gen1 | 51.0 | +12.0% | +5.3% | 59.0 | 3.08 | 44/40 | 50.0 |
-| preset:kalis_scalar_crb_gen2 | 52.0 | +8.0% | +1.5% | 62.0 | 3.08 | 30/26 | 50.0 |
-| preset:kalis_scalar_crb_gen3 | 36.5 | +8.0% | -1.1% | 57.5 | 2.91 | 50/54 | 41.0 |
-| preset:kalis_scalar_sbr_enhanced_gen2 | 37.0 | +8.0% | -1.7% | 45.0 | 2.67 | 63/60 | 39.0 |
-| preset:kalis_scalar_sbr_gen3 | 47.5 | +12.0% | +5.0% | 52.5 | 2.45 | 57/62 | 49.0 |
-| preset:kalis_scalar_sdp_gen2 | 67.0 | +4.0% | -1.1% | 34.0 | 2.10 | 56/59 | 54.0 |
-| preset:kalis_scalar_sdp_gen3 | 50.5 | +8.0% | +1.5% | 55.5 | 2.32 | 47/52 | 50.0 |
-| opt:handling (breaks 1 incompatibility rule) | 88.0 | 0% | -0.3% | 52.0 | 3.35 | 53/49 | 71.2 |
-| opt:reload (breaks 2 incompatibility rules) | 47.0 | 0% | -3.1% | 76.0 | 4.22 | 17/6 | 60.8 |
-| opt:stability (breaks 1 incompatibility rule) | 69.0 | 0% | +6.5% | 123.0 | 3.54 | 33/34 | 96.8 |
-| opt:recoil | 44.0 | 0% | -4.0% | 74.0 | 3.79 | 11/5 | 57.5 |
-| opt:all_round (breaks 1 incompatibility rule) | 73.0 | 0% | +6.8% | 121.0 | 3.53 | 34/33 | 97.8 |
-| opt:reload_time | 55.0 | 0% | -2.9% | 55.0 | 2.24 | 52/50 | 61.5 |
-| opt:handling_min (breaks 1 incompatibility rule) | 17.0 | +8.0% | -6.9% | 43.0 | 3.67 | 53/52 | 21.0 |
-| opt:reload_time_min | 49.0 | +16.0% | +9.0% | 58.0 | 3.12 | 38/37 | 50.0 |
-| opt:stability_min | 58.0 | 0% | -8.2% | 28.0 | 2.24 | 74/77 | 42.0 |
+| stock | 73.5 | -1.0% | +1.9% | 46.0 | 3.39 | 47/54 | 62.5 |
+| setup:mk76 | 67.0 | -4.5% | 0% | 52.0 | 4.02 | 39/48 | 67.5 |
+| opt:handling (breaks 4 incompatibility rules) | 118.0 | -11.0% | +3.6% | 45.0 | 5.53 | 55/59 | 100.5 |
+| opt:reload (breaks 3 incompatibility rules) | 82.5 | -11.0% | -0.7% | 71.5 | 5.85 | 30/-2 | 86.8 |
+| opt:stability (breaks 4 incompatibility rules) | 82.0 | 0% | +12.8% | 95.0 | 6.20 | 50/59 | 90.0 |
+| opt:recoil (breaks 1 incompatibility rule) | 71.5 | -11.0% | -3.5% | 68.0 | 5.49 | 26/-8 | 78.0 |
+| opt:all_round (breaks 3 incompatibility rules) | 111.5 | -11.0% | +3.6% | 77.5 | 5.33 | 30/41 | 110.8 |
+| opt:reload_time | 62.0 | -11.0% | -9.4% | 32.0 | 2.81 | 55/63 | 59.5 |
+| opt:handling_min | 30.5 | +4.0% | -9.0% | 33.0 | 4.70 | 32/31 | 19.5 |
+| opt:reload_time_min | 57.0 | +4.0% | -1.1% | 32.0 | 3.15 | 55/63 | 40.5 |
+| opt:stability_min | 76.5 | 0% | -5.0% | 2.0 | 3.94 | 59/68 | 40.5 |
 
-## SCAR47
+## SCARH
+
+Base reload factor (weapon row): +0.6%.
+
+| build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
+|---|---|---|---|---|---|---|---|
+| stock | 31.5 | -1.0% | +1.0% | 46.0 | 3.51 | 51/52 | 28.5 |
+| setup:aft_mk17 | 36.0 | -5.5% | 0% | 53.0 | 4.21 | 49/54 | 38.0 |
+| preset:aft_mk20_ssr | 26.0 | -6.0% | +1.0% | 73.0 | 4.22 | 67/71 | 42.0 |
+| opt:handling (breaks 4 incompatibility rules) | 93.0 | -4.0% | +15.7% | 48.0 | 5.72 | 75/74 | 74.5 |
+| opt:reload (breaks 3 incompatibility rules) | 37.0 | -13.0% | -3.3% | 73.5 | 6.05 | 42/5 | 51.2 |
+| opt:stability (breaks 4 incompatibility rules) | 35.0 | +10.0% | +18.2% | 101.0 | 7.48 | 65/69 | 42.0 |
+| opt:recoil (breaks 1 incompatibility rule) | 23.0 | -13.0% | -7.4% | 67.0 | 5.67 | 38/-2 | 39.5 |
+| opt:all_round (breaks 7 incompatibility rules) | 82.5 | -13.0% | +11.7% | 82.0 | 5.61 | 53/59 | 94.0 |
+| opt:reload_time | 33.5 | -13.0% | -6.9% | 34.0 | 2.74 | 79/80 | 41.0 |
+| opt:handling_min | -19.5 | +8.5% | -1.8% | 34.0 | 5.69 | 43/39 | -27.5 |
+| opt:reload_time_min | 27.0 | +12.0% | +6.1% | 34.0 | 3.72 | 79/82 | 10.5 |
+| opt:stability_min | 42.5 | +8.5% | +1.1% | 3.0 | 4.79 | 81/85 | 6.5 |
+
+## SCARL
 
 Base reload factor (weapon row): -8.1%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 75.0 | 0% | +5.7% | 40.0 | 3.39 | 47/54 | 62.5 |
-| setup:mk76 | 70.5 | -7.0% | 0% | 50.0 | 4.02 | 39/48 | 67.5 |
-| opt:handling (breaks 5 incompatibility rules) | 123.0 | -10.0% | +4.7% | 49.0 | 5.82 | 53/58 | 91.5 |
-| opt:reload (breaks 3 incompatibility rules) | 84.0 | -12.0% | +0.2% | 63.0 | 5.87 | 28/-2 | 84.8 |
-| opt:stability (breaks 4 incompatibility rules) | 87.0 | 0% | +16.2% | 94.0 | 6.25 | 50/59 | 91.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 75.0 | -12.0% | -2.3% | 61.0 | 5.47 | 26/-8 | 77.0 |
-| opt:all_round (breaks 5 incompatibility rules) | 106.0 | -12.0% | +5.1% | 94.0 | 5.84 | 37/49 | 115.5 |
-| opt:reload_time | 64.0 | -12.0% | -8.0% | 26.0 | 2.81 | 55/63 | 59.5 |
-| opt:handling_min | 35.0 | +4.0% | -6.5% | 26.0 | 4.70 | 32/31 | 19.5 |
-| opt:reload_time_min | 60.0 | +4.0% | +1.5% | 26.0 | 3.15 | 55/63 | 40.5 |
-| opt:stability_min | 82.0 | 0% | -2.4% | 3.0 | 3.00 | 63/70 | 40.5 |
-
-## SCARH
-
-Base reload factor (weapon row): +2.2%.
-
-| build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
-|---|---|---|---|---|---|---|---|
-| stock | 33.0 | 0% | +3.6% | 44.0 | 3.51 | 51/52 | 28.5 |
-| setup:aft_mk17 | 38.5 | -7.0% | 0% | 53.0 | 4.21 | 49/54 | 38.0 |
-| preset:aft_mk20_ssr | 27.0 | -4.0% | +4.8% | 77.0 | 4.22 | 67/71 | 42.0 |
-| opt:handling (breaks 4 incompatibility rules) | 98.5 | -7.0% | +13.5% | 56.0 | 5.77 | 73/73 | 73.5 |
-| opt:reload (breaks 3 incompatibility rules) | 40.5 | -16.0% | -5.8% | 69.0 | 6.07 | 40/5 | 49.2 |
-| opt:stability (breaks 4 incompatibility rules) | 41.0 | +16.0% | +27.1% | 105.0 | 7.53 | 65/69 | 43.0 |
-| opt:recoil (breaks 1 incompatibility rule) | 28.5 | -16.0% | -9.5% | 64.0 | 5.65 | 38/-2 | 38.5 |
-| opt:all_round (breaks 7 incompatibility rules) | 78.5 | -16.0% | +10.2% | 99.0 | 5.81 | 57/63 | 96.0 |
-| opt:reload_time | 37.5 | -16.0% | -10.2% | 32.0 | 2.88 | 79/80 | 36.5 |
-| opt:handling_min | -16.0 | +16.0% | +6.7% | 31.0 | 5.64 | 43/39 | -30.5 |
-| opt:reload_time_min | 34.0 | +16.0% | +13.1% | 32.0 | 3.77 | 79/82 | 13.5 |
-| opt:stability_min | 49.5 | +11.0% | +5.0% | 8.0 | 3.85 | 85/87 | 6.5 |
-
-## SCARL
-
-Base reload factor (weapon row): -4.0%.
-
-| build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
-|---|---|---|---|---|---|---|---|
-| stock | 71.0 | 0% | +10.0% | 43.0 | 2.79 | 38/40 | 61.5 |
-| setup:aft_mk16 | 68.0 | -10.0% | +0.1% | 50.0 | 3.57 | 39/43 | 64.5 |
-| opt:handling (breaks 4 incompatibility rules) | 114.5 | -22.0% | -5.2% | 39.0 | 4.72 | 53/49 | 91.5 |
-| opt:reload (breaks 3 incompatibility rules) | 73.0 | -23.0% | -9.5% | 61.0 | 5.26 | 15/10 | 81.0 |
-| opt:stability (breaks 3 incompatibility rules) | 74.5 | +7.0% | +22.6% | 84.0 | 5.87 | 52/54 | 73.5 |
-| opt:recoil (breaks 1 incompatibility rule) | 63.0 | -23.0% | -11.9% | 59.0 | 4.89 | 10/6 | 73.0 |
-| opt:all_round (breaks 3 incompatibility rules) | 99.0 | -23.0% | -3.9% | 84.0 | 4.69 | 40/38 | 113.5 |
-| opt:reload_time | 62.0 | -23.0% | -14.1% | 28.0 | 2.13 | 58/61 | 65.5 |
-| opt:handling_min | 21.0 | +16.0% | +0.2% | 31.0 | 5.03 | 32/30 | -6.5 |
-| opt:reload_time_min | 51.0 | +16.0% | +8.9% | 28.0 | 3.04 | 59/61 | 19.5 |
-| opt:stability_min | 78.5 | +7.0% | +6.6% | 8.0 | 3.09 | 66/68 | 34.5 |
+| stock | 70.5 | -1.0% | +4.3% | 45.0 | 2.79 | 38/40 | 61.5 |
+| setup:aft_mk16 | 65.0 | -6.0% | 0% | 50.0 | 3.57 | 39/43 | 64.5 |
+| opt:handling (breaks 3 incompatibility rules) | 110.0 | -16.0% | -0.6% | 33.0 | 4.52 | 55/50 | 97.0 |
+| opt:reload (breaks 3 incompatibility rules) | 71.0 | -17.5% | -6.6% | 64.0 | 5.24 | 17/10 | 83.0 |
+| opt:stability (breaks 3 incompatibility rules) | 69.5 | +4.5% | +14.3% | 83.0 | 5.82 | 52/54 | 72.5 |
+| opt:recoil (breaks 1 incompatibility rule) | 59.0 | -17.5% | -9.3% | 62.0 | 4.91 | 10/6 | 74.0 |
+| opt:all_round (breaks 3 incompatibility rules) | 105.0 | -17.5% | -1.4% | 69.0 | 4.50 | 36/34 | 112.0 |
+| opt:reload_time | 59.5 | -17.5% | -11.9% | 30.0 | 2.13 | 58/61 | 65.5 |
+| opt:handling_min | 14.5 | +10.5% | -8.6% | 34.0 | 5.08 | 32/30 | -3.5 |
+| opt:reload_time_min | 46.0 | +14.0% | +2.5% | 30.0 | 3.04 | 59/61 | 19.5 |
+| opt:stability_min | 72.5 | +4.5% | -0.3% | 3.0 | 4.03 | 62/66 | 34.5 |
 
 ## TT33
 
@@ -1150,12 +1133,12 @@ Base reload factor (weapon row): -17.2%.
 | stock | 77.0 | 0% | 0% | 50.0 | 0.91 | 35/36 | 77.0 |
 | opt:handling | 90.0 | 0% | +4.2% | 62.0 | 1.19 | 35/36 | 89.5 |
 | opt:reload (breaks 1 incompatibility rule) | 81.0 | 0% | +1.2% | 62.0 | 1.44 | 23/18 | 80.5 |
-| opt:stability | 89.0 | 0% | +4.0% | 62.0 | 1.17 | 35/36 | 89.0 |
+| opt:stability | 88.5 | 0% | +3.9% | 62.0 | 1.16 | 35/36 | 88.8 |
 | opt:recoil (breaks 1 incompatibility rule) | 74.0 | 0% | -1.1% | 55.0 | 1.35 | 22/15 | 73.5 |
 | opt:all_round (breaks 1 incompatibility rule) | 89.0 | 0% | +3.8% | 62.0 | 1.28 | 30/22 | 88.5 |
 | opt:reload_time | 77.0 | 0% | 0% | 50.0 | 0.75 | 35/36 | 77.0 |
-| opt:handling_min (breaks 1 incompatibility rule) | 61.0 | +8.0% | +0.5% | 47.0 | 1.21 | 25/21 | 56.0 |
-| opt:reload_time_min | 75.0 | +8.0% | +5.5% | 50.0 | 0.93 | 35/36 | 70.0 |
+| opt:handling_min (breaks 1 incompatibility rule) | 60.0 | +4.0% | -3.2% | 47.0 | 1.21 | 25/21 | 56.0 |
+| opt:reload_time_min | 74.0 | +4.0% | +1.6% | 50.0 | 0.93 | 35/36 | 70.0 |
 | opt:stability_min | 74.0 | 0% | -1.0% | 47.0 | 0.83 | 37/40 | 74.0 |
 
 ## Turret
@@ -1177,19 +1160,19 @@ Base reload factor (weapon row): +0.5%.
 
 ## UMP
 
-Base reload factor (weapon row): -19.0%.
+Base reload factor (weapon row): -17.9%.
 
 | build | handling | reload (parts) | reload vs today | stability | weight | recoil h/v | old ergo |
 |---|---|---|---|---|---|---|---|
-| stock | 73.0 | 0% | -3.3% | 41.0 | 2.32 | 68/77 | 73.5 |
-| preset:kf_umk_9 | 79.0 | 0% | -1.3% | 48.0 | 2.21 | 44/55 | 79.5 |
-| opt:handling | 102.0 | 0% | +5.3% | 67.0 | 2.65 | 41/53 | 101.5 |
-| opt:reload | 76.0 | 0% | -1.7% | 61.0 | 2.92 | 23/35 | 78.5 |
-| opt:stability | 84.0 | 0% | +0.9% | 64.0 | 2.95 | 38/47 | 86.5 |
-| opt:recoil | 76.0 | 0% | -1.7% | 61.0 | 2.93 | 23/35 | 78.5 |
-| opt:all_round | 98.0 | 0% | +4.8% | 69.0 | 2.73 | 34/47 | 98.5 |
-| opt:reload_time | 77.0 | 0% | -1.8% | 48.0 | 2.02 | 47/57 | 78.0 |
-| opt:handling_min | 53.0 | 0% | -9.1% | 39.0 | 2.56 | 58/60 | 55.5 |
-| opt:reload_time_min | 77.0 | 0% | -1.8% | 48.0 | 2.02 | 47/57 | 78.0 |
-| opt:stability_min | 66.0 | 0% | -5.4% | 36.0 | 1.91 | 71/77 | 67.0 |
+| stock | 73.5 | 0% | -2.0% | 45.0 | 2.32 | 68/77 | 73.5 |
+| preset:kf_umk_9 | 79.5 | 0% | 0% | 52.0 | 2.21 | 44/55 | 79.5 |
+| opt:handling | 102.5 | 0% | +6.7% | 71.0 | 2.65 | 41/53 | 101.5 |
+| opt:reload | 75.5 | 0% | -0.3% | 65.0 | 2.92 | 23/35 | 78.5 |
+| opt:stability | 82.0 | 0% | +2.1% | 68.0 | 2.92 | 38/47 | 85.8 |
+| opt:recoil | 75.5 | 0% | -0.3% | 65.0 | 2.93 | 23/35 | 78.5 |
+| opt:all_round | 98.5 | 0% | +6.2% | 73.0 | 2.73 | 34/47 | 98.5 |
+| opt:reload_time | 78.0 | 0% | -0.5% | 52.0 | 2.02 | 47/57 | 78.0 |
+| opt:handling_min | 52.5 | 0% | -7.9% | 43.0 | 2.56 | 58/60 | 55.5 |
+| opt:reload_time_min | 78.0 | 0% | -0.5% | 52.0 | 2.02 | 47/57 | 78.0 |
+| opt:stability_min | 67.0 | 0% | -4.1% | 40.0 | 1.91 | 71/77 | 67.0 |
 

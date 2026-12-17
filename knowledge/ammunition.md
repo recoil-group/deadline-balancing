@@ -58,13 +58,15 @@ Arm/leg multipliers are set by projectile type, relative to a 0.30 / 0.50 baseli
 Outliers in the current sheet. Check these before copying them:
 
 - **RIP loads** (9×19, .40 S&W, .45 ACP, .50 AE) sit above the super-JHP tier at 0.45 / 0.65. The 9×19 RIP got it first in `changes/9mm-ammo-super.xlsx` to offset its weak torso damage (cap 42), near-zero penetration (0–0.15) and heavy `velocity_drop` (0.75); every RIP was moved to match in Dec 2026, and this is now the rule for all RIP loads, along with +0.15 deviation (see below). The superchange `strength` score ignores limb multipliers, so this buff doesn't show up there.
-- The magnum families (.357, .44, .50 AE) still have temporary stats from the Dec 2026 starter move: every load in a family shares the same damage curve. Their limbs follow the ladder, but none has a super JHP yet. They need a full superchange.
+- The .44 Magnum and .50 AE families got their first full pass on 2026-12-17 (`changes/44mag-ammo-super.xlsx`, `changes/50ae-ammo-super.xlsx`). Super JHPs: `44mag_roosevelt_240gr_center_lock_hp` and `50ae_underworld_300gr_bonded_jhp`. `44mag_phoenix_pest_control_9shot_shotshell` is a pellet load (10x `44mag_9shot_piece`) and is not in the superchange sheet.
 
 ### Caliber positioning
 
 Write down where a caliber family sits relative to its neighbors before tuning individual loads. Current intent:
 
 - **7.62×25**: damage noticeably above 9×19 but below .40 S&W, .45 ACP and 10mm, with 9×19-like dropoff.
+- **.44 Magnum** (breakpoints with 100 HP; 1.3HK = torso + arm): median 1.3HK about 80 studs at a 1.0 gun multiplier. No bullet load may 1HK the torso at 1.0 (keep torso `c` under 100); at 1.1 the best 1HK is about 45 studs and the best 1.3HK about 200 studs. The shotshell is exempt: 7 of its 10 pellets 1HK within 20 studs.
+- **.50 AE**: at 1.0, median 1.3HK about 150 studs and median 1HK about 50 studs; at 1.1, peak 1HK about 100 studs.
 
 Add an entry here whenever a family's relative position is decided, so later superchanges don't drift.
 

@@ -34,6 +34,7 @@ ferro_ordnance_mc51sd_125mm_7.62x51_barrel,barrel,,,,,,FR Ordnance MC51SD integr
 fireline_bayonet_thread_adapter_for_ak12,handling,,,,,,AK-12 bayonet lug / thread adapter,low,AK-12 muzzle adapter with bayonet lug; muzzle hardware is handling only.,misfiled: muzzle device (thread adapter) filed under barrel
 gt_24_1/2,handling,,,,,,Griffin Armament M24x1.5 to 1/2x28 thread adapter,medium,AK-74 thread adapter; front-end muzzle hardware costs handling only.,misfiled: muzzle device (thread adapter) filed under barrel
 hahn_precision_works_pm_9x18_110mm_threaded_barrel,barrel,,,,,,aftermarket Makarov PM threaded barrel,medium,Extended threaded PM barrel; length and muzzle host cost handling.,
+hart_633_doe_178mm_9x19_barrel,barrel,,,,,,,medium,Short 9x19 AR barrel like the Mk9 barrels (PR 73); length rule,
 hart_m4a1_5.56x45_190mm_govt_p_barrel,barrel,,,,,,Colt 7.5in pistol-length barrel,medium,Short AR pistol barrel; length rule pays handling.,
 hart_m4a1_5.56x45_267mm_govt_c_barrel,barrel,,,,,,Colt 10.5in carbine barrel (Mk18-length),medium,CQB-length barrel; length already pays handling.,
 hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,,,,,,Colt 12.5in carbine barrel,medium,Short carbine barrel; barrel profile.,
@@ -110,6 +111,7 @@ kf_416d_10.4i_barrel,barrel,,,,,,HK416D 10.4in barrel,high,"Short 416 CQB barrel
 kf_416d_14.5i_barrel,barrel,,,,,,HK416D 14.5in barrel,high,"Older D-model 14.5in barrel; same as default, zero value.",
 kf_416d_16.5i_barrel,barrel,,,,,,HK416D 16.5in barrel,high,Rifle-length 416 barrel; length costs handling.,
 kf_416d_20i_barrel,barrel,,,,,,HK416D 20in barrel,high,"Long 416 barrel; length cost only, standard profile.",
+kf_spi54l_9x19_421mm_barrel,barrel,,,,,,,medium,Long carbine MPi-54 barrel (PR 73); length rule,
 kosch_10mm_114mm_barrel,barrel,,,,,,Glock 10mm conversion barrel (e.g. Lone Wolf),medium,Caliber conversion barrel at stock length; no ergonomic effect.,special: caliber conversion; value carried by recoil/velocity and the 10mm magazine child
 kosch_9x19_114mm_barrel,barrel,,,,,,Glock 17 factory barrel,high,"Stock Glock 17 barrel; default, zero value.",
 krb_9x19_406mm_kosch_match_grade_polygonal_threaded_barrel,barrel,,,,,,"16in Glock carbine-conversion barrel (polygonal, threaded)",low,16in barrel for a Glock carbine conversion; length costs handling.,special: only sensible inside a carbine chassis/stock; check it is not usable bare on a pistol frame
@@ -140,6 +142,7 @@ mp_133_sawn_off_340mm_barrel,barrel,,,,,,MP-133 sawn-off barrel,medium,Short saw
 odin_works_tiduro_modular_compensator,handling,,,,,,Odin Works Tiduro modular muzzle brake module,high,"Add-on brake module; muzzle device, handling.",special: only choice in its slot
 omega_ump45_200mm_trilug_barrel,barrel,,,,,,UMP45 tri-lug barrel (aftermarket),medium,Tri-lug barrel for suppressor mounts; barrel profile.,
 pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,,,,,,Knight's Armament KS-1 (L403A1) 13.7in barrel,high,"General-issue carbine barrel, heavy dimpled for durability, not precision; barrel profile, no role.","special: round-6 'heavy profile +1.5' stability bonus came from the old method; heavy profile here is for sustained fire, not a marksman part"
+pcm_mpi54n_9x19_225mm_barrel,barrel,,,,,,,medium,Standard-length MPi-54 barrel like the 225mm standard (PR 73); length rule,
 primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,,,,,,unidentified 11.5in AR barrel (Daniel Defense-style),low,11.5in carbine barrel; barrel profile.,
 ptr_32_7.62x39_406mm_5-8x24_barrel,barrel,,,,,,PTR 32 16in barrel 5/8x24 thread,high,Standard PTR 32 barrel with alt thread; barrel default.,
 ptr_32_7.62x39_406mm_m14x1lh_barrel,barrel,,,,,,PTR 32 16in barrel M14x1LH,high,Standard PTR 32 barrel; length baseline.,

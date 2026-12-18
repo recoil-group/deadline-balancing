@@ -101,6 +101,7 @@ haga_defense_usc_extended_handguard,even,,,,,,unidentified extended handguard fo
 handguard_flip_up_sight,handling,,,,,,generic HK416 handguard-mounted flip-up front sight,medium,Iron sight; sight picture only,misfiled: iron sight
 handguard_flip_up_sight_folded,handling,,,,,,generic HK416 handguard flip-up front sight (folded),medium,Folded iron sight; handling only,"misfiled: iron sight; special: folded state has the same E as deployed, arguably should be 0"
 hart_607_car15_triangle_7inch_handguard,even,,,,,,Colt Model 607 CAR-15 triangle handguard,high,Carbine-length (7in) triangle handguard; not clearly shortest in set,
+hart_633_doe_handguard,even,,,,,,,medium,Short carbine handguard like the 607 triangle (PR 73); value in values/handguard_stock.csv,
 hart_a2_std_rifle_plastic_handguard,even,,,,,,Colt M16A2 rifle-length handguard,high,Issue rifle-length plastic handguard; long but not clearly longest; even,
 hart_m4_std_carbine_plastic_handguard,even,,,,,,Colt M4 carbine plastic handguard,high,"Standard issue carbine handguard; carbine-length group, even","special: 7in carbine-length group, next tier above the clearly shortest (Quix 4in, XM177 slims in another chunk); kept even"
 hart_xm177_handguard_bottom_part,even,,,,,,Colt XM177 carbine handguard (lower half),high,Standard short carbine handguard and the only choice; even split,special: only-choice part in a set of 1 so no length lean

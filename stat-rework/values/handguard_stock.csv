@@ -101,6 +101,7 @@ haga_defense_usc_extended_handguard,handguard,3,3,,3,3.21,Only choice in its slo
 handguard_flip_up_sight,handguard,1,0,,1,1,"Unchanged: mount, handling only"
 handguard_flip_up_sight_folded,handguard,1,0,,1,1,"Unchanged: mount, handling only"
 hart_607_car15_triangle_7inch_handguard,handguard,16,14,,16,16.04,Shorter/better than standard: 4/5 of the gap to handling
+hart_633_doe_handguard,handguard,15,13,,15,14.97,Shorter/better than standard like the 607 triangle: 4/5 of the gap to handling
 hart_a2_std_rifle_plastic_handguard,handguard,10,12,,12,11.76,Longer/worse than standard: 4/5 of the gap off handling
 hart_m4_std_carbine_plastic_handguard,handguard,13,13,,14,13.9,Standard handguard of its gun: even split
 hart_xm177_handguard_bottom_part,handguard,20,12,,17,17.11,"Shorter/better than standard: 4/5 of the gap to handling; slim, less to hold"

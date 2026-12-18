@@ -45,6 +45,8 @@ fnb_precision_far_crosshair_front_sight,handling,,,,,,FAL aftermarket crosshair 
 fnb_precision_far_duplex_front_sight,handling,,,,,,FAL aftermarket duplex front sight post,low,"FAL front post variant; sight picture only, handling",
 glock17_gen4_sf_rear_sight,handling,,,,,,Glock 17 Gen4 factory rear sight,high,Factory pistol rear sight; handling,
 harmony_fast_micro_mount,mount,,,,,,Unity Tactical FAST Micro mount,high,raised Aimpoint T-series mount; mount profile,"misfiled: optic mount, not iron sight"
+hart_633_doe_ironsight,handling,,,,,,,medium,Folding sight like the other folding irons (PR 73); handling,
+hart_633_doe_ironsight_folded,handling,,,,,,,medium,Folded sight like the other folding irons (PR 73); handling,
 hart_ca2r,handling,,,,,,Colt-style A2 rail-mount rear sight,low,fixed rail rear sight housing; hosts aperture; handling,
 hart_front_ironsight_post,handling,,,,,,Colt M4 front sight post,high,front post; handling,
 hart_m4a1_carry_handle,handling,,,,,,Colt M4 detachable carry handle,high,carry handle rear sight; handling,other: old E +3 for a tall heavy carry handle exceeds any flip-up BUIS (0-1); likely should be lower or negative

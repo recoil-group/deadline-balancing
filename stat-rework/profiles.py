@@ -12,7 +12,7 @@ a split keeps h + s = 2 V (rebalance 2). The profile splits V:
 
     even                     h = s = V
     handling, optic_compact,
-    mount, barrel            h = V, s = 0                      (today's ADS effect; their family pass is to come)
+    mount, barrel            h = V, s = 0                      (today's ADS effect)
     optic_scope              h = V, s = 0.2 V
     stock_precision,
     grip_vertical, grip_pod  h = 0.53 V, s = 1.47 V
@@ -41,9 +41,9 @@ steadies: it keeps stability max(2, -V) and handling takes the rest, so h + s = 
 handling-leaning profile splits evenly. optic_scope stability is 0.2 min(V, 0): a scope accessory
 with a positive value does not cancel the magnification tax.
 
-Handling-only parts still keep h = V, today's ADS effect, so their stat term is half their old
-ergonomics. Under the strength formula they too total 2 V, split by what the part is; that is their
-family pass, still to come.
+Handling-only parts keep h = V, today's ADS effect, so their stat term is half their old
+ergonomics. Most now take values/ (sights, optics, mounts, controls); barrels, muzzle devices and
+bayonets wait for the owner's decision on their split.
 
 Roles are a point-for-point swing on top of the profile, the same size for every part of a class:
 marksman  h - H, s + H;  compact  h + H, s - H;  H = 3 on major parts (stocks, barrels,

@@ -148,9 +148,9 @@ reload_time:          1 + base = (1 + identity offset) / median over reference b
   each reference build comes from its old ergonomics on the place's own reload range (stored in
   `data/tree.json`), so the median reference build reloads exactly as long as today (to the 0.1%
   rounding of the base). There are no reload anchors in points any more.
-- Identity offsets (`weapon_identity.csv`) are small and deliberate, each with a note. They also
-  lift stock builds to stability 45 or more where the parts do not (section 17). `offset_rt` is a fraction of reload time (bullpups +0.022, which is the −6 reload
-  points of before).
+- Identity offsets (`weapon_identity.csv`) are small and deliberate, each with a note. The
+  stock-build stability floor (section 17) sits apart in `floor_h` / `floor_s`. `offset_rt` is a
+  fraction of reload time (bullpups +0.022, which is the −6 reload points of before).
 - Range conversion (contract v4): ADS (0.8 → 0.25) uses one range on every weapon. Where a
   weapon's place range differed, its handling anchor is converted so the typical build keeps
   today's ADS time exactly (`weapons.convert`). This is not an identity offset. It moves the
@@ -408,8 +408,9 @@ the leans of the earlier 1.87 V splits scaled to 2 V:
 - A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock or a
   bulky vertical grip is slow to bring up, not unsteady), but the part still steadies: stability
   max(2, −V), handling the rest of 2 V. On a handling-leaning profile it splits evenly.
-- Stocks, handguards and the stockless options take `values/handguard_stock.csv` (section 17); for
-  them the profile only labels the part.
+- Stocks, handguards, the stockless options, reload parts, and sights, optics, mounts, rails,
+  lasers, lights and controls take `values/` (section 17); for them the profile only labels the
+  part. Barrels, muzzle devices and bayonets still take their profile (h = V).
 - Stocks lean by type; a stock gets a role on top only where its type cannot express it (a
   precision stock worth E 1, a stock with a negative value).
 
@@ -481,14 +482,23 @@ any of those columns. The generator sets them after every rule and override, and
 them; a value off the sheet's grid (0.5, reload 0.001) stops the generator rather than being
 rounded. Their rules:
 
-- **Reload parts** (`values/reload.csv`): magazines get reload by capacity tier and handling for
-  length and shape; releases, assists, plates, magwells and charging handles mostly reload, with a
-  little handling for bulky or obstructing parts; shotgun tubes keep handling = old E. Total
-  h + s + % reload saved stays near the old ergonomics against the slot's default.
+- A blank old E stays blank in the sheet: a 0 in `values/` for such a part is written as blank.
+- **Reload parts** (`values/reload.csv`): h + s + % reload saved = 2 E against the slot's default
+  (`old_E_relative`). Magazines take reload by capacity tier against a 30-round gun (10R −12%,
+  20R −6%, 40R +6%, drums and quad stacks +8 to +18%) and handling for length and shape, sticks
+  within ±12, drums and caskets −10 to −25. Charging handles are mostly reload with 1 to 4
+  handling; magwells 2 to 3 handling and −1 to −3%; releases, assists, plates and funnels −2%,
+  catches −1.5%, no handling. Shotgun tubes take all of 2 E as handling. No larger magazine beats a
+  smaller one on both stats.
+- **Sights, optics and controls** (`values/front_sights.csv`): h + s = 2 E in whole points. Irons,
+  dots, holos, 1× prisms and controls 3/4 handling, 1/4 stability; magnified scopes with their
+  cups and covers even; mounts, risers, rail sections, lasers and lights even. Seventeen round-8
+  values replace E (`profiles/`), and the Ivan and Resolute bolts take 3/1 after their fire rate.
 - **Handguards** (`values/handguard_stock.csv`, written by `values_handguard_stock.py`): the gun's
   standard handguard splits evenly; for the others 4/5 of the difference from it goes to handling,
   1/5 to stability, keeping h + s = 2 E, then the quad-rail, slim and role swings. Panels and covers
-  use half points with h + s = 2 E. Mounts and rails on a handling-only profile keep h = E for now.
+  use half points with h + s = 2 E. Mounts and rails filed as handguards take
+  `values/front_sights.csv`, and the script drops any part another `values/` file holds.
 - **Stocks**: the lean of the earlier "handling kept, stability = 1.87 E − h" values, scaled to
   h + s = 2 E. The R700's default BDL stock keeps its precision split (h = E/2: 17/51) so the stock
   rifle starts steady.
@@ -497,10 +507,11 @@ rounded. Their rules:
   (`review/other_column_changes.csv`). The FRS-15 endplate sits one under the EWS (old E 2 against
   3); the AGR cap is the Raptor's value less the AGR grip it needs.
 
-**Stock builds** start at stability 45 or more. Where they did not after calibration, the weapon
-row's stability offset in `weapon_identity.csv` rises by 2 to 6, and its handling offset falls by
-about half of that (all of it on battle rifles, none on SMGs). Reference builds rise by the same
-amount.
+**Stock builds** start at stability 45 or more. `generate.py --floor` zeroes the floor,
+calibrates, and gives each firearm whose stock build sits below 45 the missing stability in
+`floor_s`, taking `floor_share` of it from handling in `floor_h` (1 on battle rifles, 0.5 on other
+rifles and shotguns, 0 on SMGs and pistols), with a one-line `floor_note`. Reference builds rise by
+the same amount. TMP and PARAGON keep fixed rows.
 
 ## 18. One strength formula (rebalance 2)
 
@@ -524,12 +535,17 @@ per family, every part more than 0.5 away with the special case it falls under.
 - **Stockless options**: section 17. Their stat term sits well below E on purpose.
 - **Cycling parts** (`cycling.py`): pump forends and Mosin bolts carry part of their value as
   `fire_rate`, priced at 1.5 E per % on pumps and 3 E per % on bolts rather than the formula's 0.1.
-- **E dropped to 0 on purpose**: 71 standard controls and containers (mounts and rail sections at
-  E ±0.5, dust covers, trunnions, retainers, slide covers, default controls) hold 0 in all three
-  stats although their old E is not 0.
+- **E dropped to 0 on purpose**: 34 standard controls and containers (dust covers, trunnions,
+  retainers, slide covers, default controls) and 5 standard magazines hold 0 in all three stats
+  although their old E is not 0.
+- **Reload exceptions** in `values/reload.csv`: the two magazine anomalies (Custom Hart 50R
+  extension, PF940 31R), the stick handling cap (Saiga .308 3R and 5R), the floors (MAG5100, Custom
+  Hart 50R stick), the KOSCH FST drum kept below the 31R stick, and the two polymer FAL 20R kept
+  equal.
 - **Known anomalies**: a profile's `value` replaces E where the old number was wrong (round 8),
   for example the Archangel stock (4 for 1) and some bayonets, sights and spacers.
 - **Weapon rows** are calibrated (section 8), not priced.
-- **Not yet in line**: handling-only profiles (barrels, muzzles, sights, optics, lasers, mounts,
-  bayonets) still hold h = E, and reload parts still follow `values/reload.csv`; their family
-  passes are to come.
+- **Pending: barrel and muzzle split.** Barrels, muzzle devices, bayonets and the four suppressor
+  shields keep h = E until the owner decides their split.
+- **Handling-only parts outside `values/`** (the AUG folded grip, the HBR bipod base, the AUG HBAR
+  bipod) keep h = E.

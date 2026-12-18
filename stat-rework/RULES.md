@@ -403,14 +403,14 @@ the leans of the earlier 1.87 V splits scaled to 2 V:
 | `magazine` | the magazine rule's handling, never a bonus; 0 at the standard capacity; a drum no handier than the least handy stick (round 8) | 0 | magazines and capacity extensions; shotgun tubes 0.5 per old point |
 | `reload_only`, `zero` | 0 | 0 | magwells, releases, assists, bolt catches, enhanced charging handles; containers and cosmetics |
 
-- Every split keeps **h + s = 2 V** (section 18), except the handling-only ones: they still keep
-  **h = V**, today's ADS effect, until their family pass splits 2 V by what each part is.
+- Every split keeps **h + s = 2 V** (section 18). No part takes a handling-only profile's h = V any
+  more: every part with one has a row in `values/`.
 - A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock or a
   bulky vertical grip is slow to bring up, not unsteady), but the part still steadies: stability
   max(2, −V), handling the rest of 2 V. On a handling-leaning profile it splits evenly.
 - Stocks, handguards, the stockless options, reload parts, and sights, optics, mounts, rails,
-  lasers, lights and controls take `values/` (section 17); for them the profile only labels the
-  part. Barrels, muzzle devices and bayonets still take their profile (h = V).
+  lasers, lights, controls, barrels, muzzle devices and bayonets take `values/` (section 17); for
+  them the profile only labels the part.
 - Stocks lean by type; a stock gets a role on top only where its type cannot express it (a
   precision stock worth E 1, a stock with a negative value).
 
@@ -488,12 +488,15 @@ rounded. Their rules:
   20R −6%, 40R +6%, drums and quad stacks +8 to +18%) and handling for length and shape, sticks
   within ±12, drums and caskets −10 to −25. Charging handles are mostly reload with 1 to 4
   handling; magwells 2 to 3 handling and −1 to −3%; releases, assists, plates and funnels −2%,
-  catches −1.5%, no handling. Shotgun tubes take all of 2 E as handling. No larger magazine beats a
-  smaller one on both stats.
-- **Sights, optics and controls** (`values/front_sights.csv`): h + s = 2 E in whole points. Irons,
-  dots, holos, 1× prisms and controls 3/4 handling, 1/4 stability; magnified scopes with their
-  cups and covers even; mounts, risers, rail sections, lasers and lights even. Seventeen round-8
-  values replace E (`profiles/`), and the Ivan and Resolute bolts take 3/1 after their fire rate.
+  catches −1.5%, no handling. Shotgun tubes split 2 E like barrels, 3/4 handling and 1/4
+  stability, with no reload (LSX 8-round −18/−6). No larger magazine beats a smaller one on both
+  stats.
+- **Front-end parts** (`values/front_sights.csv`): h + s = 2 E in whole points. Barrels, muzzle
+  devices, bayonets and suppressor shields 3/4 handling, 1/4 stability, and marksman barrels then
+  move 4 points from handling to stability; irons, dots, holos, 1× prisms and controls 3/4, 1/4;
+  magnified scopes with their cups and covers even; mounts, risers, rail sections, lasers and
+  lights even. Seventeen round-8 values replace E (`profiles/`), the Ivan and Resolute bolts take
+  3/1 after their fire rate, and the AUG folded grip takes 12/2, less steady than the deployed grip.
 - **Handguards** (`values/handguard_stock.csv`, written by `values_handguard_stock.py`): the gun's
   standard handguard splits evenly; for the others 4/5 of the difference from it goes to handling,
   1/5 to stability, keeping h + s = 2 E, then the quad-rail, slim and role swings. Panels and covers
@@ -535,9 +538,10 @@ per family, every part more than 0.5 away with the special case it falls under.
 - **Stockless options**: section 17. Their stat term sits well below E on purpose.
 - **Cycling parts** (`cycling.py`): pump forends and Mosin bolts carry part of their value as
   `fire_rate`, priced at 1.5 E per % on pumps and 3 E per % on bolts rather than the formula's 0.1.
-- **E dropped to 0 on purpose**: 34 standard controls and containers (dust covers, trunnions,
-  retainers, slide covers, default controls) and 5 standard magazines hold 0 in all three stats
-  although their old E is not 0.
+- **E dropped to 0 on purpose**: 32 standard controls, containers and sub-parts (dust covers,
+  trunnions, retainers, slide covers, default controls, barrel nuts, and bayonet grips and slings
+  whose +1 is in the blade) and 5 standard magazines hold 0 in all three stats although their old
+  E is not 0.
 - **Reload exceptions** in `values/reload.csv`: the two magazine anomalies (Custom Hart 50R
   extension, PF940 31R), the stick handling cap (Saiga .308 3R and 5R), the floors (MAG5100, Custom
   Hart 50R stick), the KOSCH FST drum kept below the 31R stick, and the two polymer FAL 20R kept
@@ -545,7 +549,3 @@ per family, every part more than 0.5 away with the special case it falls under.
 - **Known anomalies**: a profile's `value` replaces E where the old number was wrong (round 8),
   for example the Archangel stock (4 for 1) and some bayonets, sights and spacers.
 - **Weapon rows** are calibrated (section 8), not priced.
-- **Pending: barrel and muzzle split.** Barrels, muzzle devices, bayonets and the four suppressor
-  shields keep h = E until the owner decides their split.
-- **Handling-only parts outside `values/`** (the AUG folded grip, the HBR bipod base, the AUG HBAR
-  bipod) keep h = E.

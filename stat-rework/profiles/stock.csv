@@ -117,6 +117,7 @@ kf_416c_stock_body,even,,,,,,HK416C collapsible stock housing,medium,Stock body 
 kf_416c_type_1_buttstock,stock_compact,,,,,,HK416C collapsible stock,high,Very short compact-carbine stock made for the 416C: handling over stability,
 kf_416c_type_2_buttstock,stock_compact,,,,,,HK416C collapsible stock (variant),medium,"Same short 416C compact stock, heavier variant",
 kf_416d_endplate,zero,,,,,,HK416D receiver end plate,high,Receiver end plate host; no effect.,
+kfp_mpi54_ar_buffer_adapter,even,,,,,,,medium,AR buffer tube adapter like the G3 one: small penalty for length (PR 75),
 leopard_atg_model_15_fixed_a2_ar15_stock,stock_fixed,,,,,,UTG Model 4/15 fixed A2 stock,high,A2-style fixed rifle stock.,special: sits in the castlenut slot with an integral tube
 lmt_pad,buttpad,,,,,,LMT stock butt pad,high,Butt pad; shoulder contact only,
 lmt_sopmod,stock_adjustable,,,,,,LMT SOPMOD stock,high,Collapsible carbine stock with battery tubes and cheek weld,

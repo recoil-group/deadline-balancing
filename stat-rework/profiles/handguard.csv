@@ -37,7 +37,6 @@ bd_mp9_right_lateral_accessory_rail,zero,,,,,,B&T MP9 side rail,medium,Rail sect
 bd_mp9n_bottom_accessory_rail,handling,,,,,,B&T MP9-N bottom rail,medium,Bolt-on rail whose small penalty is bulk under the gun; handling only (as hk_ump_bottom_handguard_rail),
 bt_bt21343_3x_nar_mp5sd_handguard,even,,,,,,B&T MP5SD handguard with 3 rails,high,"Railed MP5SD handguard, same length; even",
 bt_bt401003_tl99_3x_nar_mp5_handguard,even,,,,,,B&T TL-99 MP5 handguard with 3 rails,high,Standard-length railed MP5 handguard; even,
-caf_wasr_10_63_wooden_bottom_handguard_alt,even,,,,,,Century Arms WASR-10/63 (Cugir) wood lower handguard,high,Standard-length wood lower; even,
 caf_wasr_10_63_wooden_upper_piece,zero,,,,,,Century Arms WASR-10/63 wood upper handguard,high,"Factory upper, no own value",
 calsport_lvoa_c_16.25inch_handguard,handguard_long,,,,,,War Sport LVOA-C 16.25in,high,Muzzle-length shrouded rail; among the clearly longest of the set,
 calsport_lvoa_s_13.5inch_handguard,even,,,,,,War Sport LVOA-S 13.5in,high,Shrouded long rail; long but below the 16-18in group; even,
@@ -59,8 +58,11 @@ cgr_punisher,even,,,,,,unidentified decorative picatinny rail panel,none,"Decora
 cgr_punisher_flipped,even,,,,,,unidentified decorative picatinny rail panel,none,"Decorative picatinny rail panel; same function as plain panels, even.",
 chillset_scar_rail_extension,even,,,,,,unidentified SCAR Picatinny rail extension,low,Picatinny rail extension of unknown length; family default even,
 cugir_pm_md63_wooden_bottom_handguard,even,,,,,,Romanian PM md.63 wooden lower handguard,high,Plain issue-style wooden AK lower; even,
+cugir_pm_md63_wooden_bottom_handguard_alt,even,,,,,,Romanian PM md.63 wooden lower handguard,high,Plain issue-style wooden AK lower; even,
 cugir_pm_md63_wooden_sharkfin_bottom_handguard,even,,,,,,Romanian PM md.63 wooden lower with integral vertical fin,high,"Standard-length lower with molded finger fin; comfort, not a role",
+cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,even,,,,,,Romanian PM md.63 wooden lower with integral vertical fin,high,"Standard-length lower with molded finger fin; comfort, not a role",
 cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,even,,,,,,"Romanian PM md.63 sharkfin lower, M-LOK modified",medium,Same as sharkfin lower plus M-LOK; even,
+cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,even,,,,,,"Romanian PM md.63 sharkfin lower, M-LOK modified",medium,Same as sharkfin lower plus M-LOK; even,
 ddg_qd_3slot_rail_bottom,even,,,,,,Daniel Defense M-LOK QD rail section,medium,"Bare M-LOK picatinny section; small comfort penalty affects whole hold, no stat lean.","special: hosts picatinny child; its -0.5 is grip comfort, not front bulk, so even rather than handling"
 ddg_qd_3slot_rail_side,even,,,,,,Daniel Defense M-LOK QD rail section,medium,"Bare M-LOK picatinny section; small comfort penalty affects whole hold, no stat lean.","special: hosts picatinny child; its -0.5 is grip comfort, not front bulk, so even rather than handling"
 ddg_qd_3slot_rail_top,even,,,,,,Daniel Defense M-LOK QD rail section,medium,"Bare M-LOK picatinny section; small comfort penalty affects whole hold, no stat lean.","special: hosts picatinny child; its -0.5 is grip comfort, not front bulk, so even rather than handling"
@@ -341,6 +343,5 @@ veles_b_31_gen1_rail_mount,zero,,,,,,Zenitco B-31S upper handguard rail,high,"Ra
 veles_b_32_klassika_rail_mount,handling,,,,,,unidentified (Zenitco-style extra-long top rail),low,"Extra-long top rail over the barrel; negative is front bulk, a handling cost","special: do not use handguard_long here, negative V would invert it into a stability penalty"
 veles_npn_2_half_rail_cover,even,,,,,,Zenitco-style AK rail cover,low,"Rail cover for AK handguard rails; grip texture only, no lean.",
 veles_npn_2_rail_cover,even,,,,,,Zenitco-style AK rail cover,low,"Rail cover for AK handguard rails; grip texture only, no lean.",
-was_woodworks_lower_ak_handguard_with_handstop_alt,even,,,,,,"unidentified (wood AK lower with handstop, M-LOK)",low,Standard-length wood lower with integral handstop; even,
 xtm_2_piece,even,,,,,,Magpul XTM Enhanced Rail Panels,high,"Picatinny rail panel; grip texture and heat protection, even by family default.",
 xtm_4_piece,even,,,,,,Magpul XTM Enhanced Rail Panels,high,"Picatinny rail panel; grip texture and heat protection, even by family default.",

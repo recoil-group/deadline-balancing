@@ -37,7 +37,6 @@ bd_mp9_right_lateral_accessory_rail,handguard,0,0,,0,0,No value
 bd_mp9n_bottom_accessory_rail,handguard,-1,-1,,-1,-1.07,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 bt_bt21343_3x_nar_mp5sd_handguard,handguard,4,9,,7,6.95,Longer/worse than standard: 4/5 of the gap off handling
 bt_bt401003_tl99_3x_nar_mp5_handguard,handguard,7,8,,8,8.02,Longer/worse than standard: 4/5 of the gap off handling
-caf_wasr_10_63_wooden_bottom_handguard_alt,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
 caf_wasr_10_63_wooden_upper_piece,handguard,0,0,,0,0,No value
 calsport_lvoa_c_16.25inch_handguard,handguard,3,10,,7,6.95,Longer/worse than standard: 4/5 of the gap off handling
 calsport_lvoa_s_13.5inch_handguard,handguard,6,11,,9,9.09,Longer/worse than standard: 4/5 of the gap off handling
@@ -59,8 +58,11 @@ cgr_punisher,handguard,0.5,0.5,,0.5,0.53,"Rail panel/cover/section: half points,
 cgr_punisher_flipped,handguard,0.5,0.5,,0.5,0.53,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 chillset_scar_rail_extension,handguard,0,2,,1,1.07,Longer/worse than standard: 4/5 of the gap off handling
 cugir_pm_md63_wooden_bottom_handguard,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
+cugir_pm_md63_wooden_bottom_handguard_alt,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
 cugir_pm_md63_wooden_sharkfin_bottom_handguard,handguard,17,15,,17,17.11,Shorter/better than standard: 4/5 of the gap to handling
+cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,handguard,17,15,,17,17.11,Shorter/better than standard: 4/5 of the gap to handling
 cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,handguard,17,15,,17,17.11,Shorter/better than standard: 4/5 of the gap to handling
+cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,handguard,17,15,,17,17.11,Shorter/better than standard: 4/5 of the gap to handling
 ddg_qd_3slot_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.53,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_3slot_rail_side,handguard,-0.5,-0.5,,-0.5,-0.53,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_3slot_rail_top,handguard,-0.5,-0.5,,-0.5,-0.53,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
@@ -172,6 +174,7 @@ kf_416_long_qd_hkey_handguard,handguard,4,7,,6,5.88,Longer/worse than standard: 
 kf_416_short_hkey_handguard,handguard,9,8,,9,9.09,Shorter/better than standard: 4/5 of the gap to handling
 kf_416_standard_length_quad_rail_handguard,handguard,7,10,,9,9.09,"Shorter/better than standard: 4/5 of the gap to handling; quad rail, more to hold"
 kf_416c_handguard,handguard,15,6,,11,11.23,Shorter/better than standard: 4/5 of the gap to handling; compact role
+kfp_mpi54_ar_buffer_adapter,stock,-2,-2,,-2,-2.14,"Like the G3 AR buffer tube adapter: already 1:1 within 0.5"
 khyber_customs_swiss_cheese_grater,handguard,-1,-1,,-1,-1.07,Small part: even split in half points
 lac_akvilon15,handguard,6,7,,7,6.95,Longer/worse than standard: 4/5 of the gap off handling
 launchtron_psrl_front_bottom_rail,handguard,0,0,,0,0,No value
@@ -341,7 +344,6 @@ veles_b_31_gen1_rail_mount,handguard,0,0,,0,0,No value
 veles_b_32_klassika_rail_mount,handguard,-3,0,,-3,-3,"Unchanged: mount, handling only"
 veles_npn_2_half_rail_cover,handguard,0.5,0.5,,0.5,0.53,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 veles_npn_2_rail_cover,handguard,1,1,,1,1.07,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-was_woodworks_lower_ak_handguard_with_handstop_alt,handguard,16,14,,16,16.04,Shorter/better than standard: 4/5 of the gap to handling
 xtm_2_piece,handguard,1,1,,1,1.07,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 xtm_4_piece,handguard,1.5,2,,1.75,1.87,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 agr_870_protection_cap,"optic (misfiled, stock cap)",11,-13,,14,-1.07,No stock: with AGR grip (1/1) chain is 12/-12 like the Raptor

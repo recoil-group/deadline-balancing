@@ -68,7 +68,6 @@ mcs_rev21_gen2_r700_mag_release,reload_only,,,,0.5,,Remington 700 chassis extend
 mp133_+2r_mag_ex,magazine,,,,,,Baikal MP-133 +2 magazine tube extension,high,"Tube capacity extension; front bulk costs handling, shells load the same",other: magazine_capacity is blank for tube extensions; confirm the +2 is applied elsewhere
 mp133_+4r_mag_ex,magazine,,,,,,Baikal MP-133 +4 magazine tube extension,high,"Tube capacity extension; front bulk costs handling, shells load the same",other: magazine_capacity is blank for tube extensions; confirm the +4 is applied elsewhere
 mp133_shell_feeder,zero,,,,,,MP-133 factory shell feeder (internal),medium,"Internal action part; only choice, no effect",
-pf940_13r_plate,zero,,,,,,Polymer80 PF940 floorplate,medium,Standard floorplate; no effect,special: no set and no weapons; appears unreachable
 pmm_scar_16_magwell,reload_only,,,,1,,Parker Mountain Machine SCAR 16 magwell,high,Flared magwell; value is reload,"special: only-choice on SCARL, so its -3% reload is effectively SCARL base"
 pmm_scar_17_magwell_type1,reload_only,,,,1,,Parker Mountain Machine SCAR 17 magwell (FN mag),high,Flared magwell; value is reload,
 pmm_scar_17_magwell_type2,reload_only,,,,1.25,,Parker Mountain Machine SCAR 17 magwell (SR-25 mag),medium,Flared magwell; value is reload,

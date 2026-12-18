@@ -276,7 +276,7 @@ def write_outputs(ctx, out, log):
                 r[c] = fmt(v[c], c) if c in NEW_STATS else v[c]
         rows.append(r)
     with open(OUTPUT, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.writer(f, lineterminator="\n")
+        w = csv.writer(f, lineterminator="\r\n")
         meta = list(ctx.meta) + [""] * (len(NEW_COLUMNS) - len(ctx.meta))
         w.writerow(meta[: len(NEW_COLUMNS)])
         w.writerow(NEW_COLUMNS)

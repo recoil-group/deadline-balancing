@@ -327,8 +327,8 @@ vallais_mfh_mk16_mlok_urgi_9.3inch,handguard,9,12,,11,11.23,Longer/worse than st
 vallais_mfh_mk4_federal_mlok_10inch,handguard,7,12,,10,10.16,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_10l_sport_lower_handguard,handguard,8,13,,11,11.23,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_10l_sport_lower_handguard_alt,handguard,8,13,,11,11.23,Longer/worse than standard: 4/5 of the gap off handling
-veles_b_10m_gen1_lower_handguard,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
-veles_b_10m_gen1_lower_handguard_alt,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
+veles_b_10m_lower_handguard,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
+veles_b_10m_lower_handguard_alt,handguard,11,13,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_11_lower_handguard,handguard,10,14,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_11u_lower_handguard,handguard,10,14,,13,12.83,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_19_rail_mount,handguard,0,0,,0,0,No value
@@ -336,7 +336,7 @@ veles_b_19n_rail_mount,handguard,0,0,,0,0,No value
 veles_b_30_gen1_lower_handguard,handguard,4,11,,8,8.02,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_31_leader_rail_mount,handguard,1,1,,1,1.07,Small part: even split in half points
 veles_b_31lv_sport_rail_mount,handguard,1,1,,1,1.07,Small part: even split in half points
-veles_b_31s_gen1_rail_mount,handguard,0,0,,0,0,No value
+veles_b_31_gen1_rail_mount,handguard,0,0,,0,0,No value
 veles_b_32_klassika_rail_mount,handguard,-3,0,,-3,-3,"Unchanged: mount, handling only"
 veles_npn_2_half_rail_cover,handguard,0.5,0.5,,0.5,0.53,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 veles_npn_2_rail_cover,handguard,1,1,,1,1.07,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"

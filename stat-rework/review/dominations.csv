@@ -154,8 +154,8 @@ foregrip,rail:picatinny:foregrip#4316b9,xtm_full_handstop,launchtron_psrl_plasti
 handguard,class:mp9_accessory_rail,bd_mp9_left_lateral_accessory_rail,bd_mp9n_bottom_accessory_rail,stat difference,True,handling+stability,0.0,300.0
 handguard,class:mp9_accessory_rail,bd_mp9_right_lateral_accessory_rail,bd_mp9n_bottom_accessory_rail,stat difference,True,handling+stability,0.0,300.0
 handguard,"slot:scalar_handguard|scalar_gen1_handguard,scalar_gen2_handguard#cf0a71",kalis_scalar_mk3_handguard,kalis_scalar_mk5_handguard,stat difference,True,handling+stability+horizontal_recoil,1000.0,2000.0
-handguard,slot:ak_handguard|#060bfd,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,magtap_ak_zhukov_u_lower_handguard,stat difference,True,handling+stability+horizontal_recoil+vertical_recoil,1500.0,1500.0
-handguard,slot:ak_handguard_alt|#c79703,was_woodworks_lower_ak_handguard_with_handstop_alt,magtap_ak_zhukov_u_lower_handguard_alt,stat difference,True,horizontal_recoil+vertical_recoil,1000.0,1500.0
+handguard,slot:ak_handguard|#0c5b83,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,magtap_ak_zhukov_u_lower_handguard,stat difference,True,handling+stability+horizontal_recoil+vertical_recoil,1500.0,1500.0
+handguard,slot:ak_handguard_alt|#e092b0,was_woodworks_lower_ak_handguard_with_handstop_alt,magtap_ak_zhukov_u_lower_handguard_alt,stat difference,True,horizontal_recoil+vertical_recoil,1000.0,1500.0
 handguard,slot:mosin_mount|#05cef7,resolute_ind_mount,resolute_ind_mi24c_mount,stat difference,True,handling,600.0,800.0
 internals,slot:ar15_trigger|#c98cdd,kf_416_trigger,hart_m4a1_std_trigger,stat difference,True,handling+stability,0.0,0.0
 internals,slot:sic_p_series_takedown_lever|#2e79de,sic_sturmer_sic_p_series_oem_takedown_lever,lasevex_sic_p_series_takedown_lever,stat difference,True,handling,0.0,200.0

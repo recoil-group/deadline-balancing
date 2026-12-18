@@ -3,6 +3,7 @@
     python stat-rework/generate.py --write         # write ../balancing.csv and review sheets
     python stat-rework/generate.py --preview stock # print one family's result, write nothing
     python stat-rework/generate.py --calibrate     # recompute weapon base values (see weapons.py)
+    python stat-rework/generate.py --floor         # re-derive the stock-build stability floor, then calibrate
 
 Inputs (all in stat-rework/):
     data/source_balancing.csv   the old sheet (main at 622a0b9), never edited
@@ -405,8 +406,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", nargs="*", help="families to print; writes nothing")
     ap.add_argument("--calibrate", action="store_true", help="recompute weapon_bases.csv from anchors")
+    ap.add_argument("--floor", action="store_true", help="re-derive the stock-build stability floor, then calibrate")
     ap.add_argument("--write", action="store_true", help="write ../balancing.csv and review/")
     a = ap.parse_args()
+    if a.floor:
+        import weapons
+        weapons.floor()
+        return
     if a.calibrate:
         import weapons
         weapons.calibrate()

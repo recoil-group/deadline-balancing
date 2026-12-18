@@ -16,7 +16,8 @@ Scheme (see RULES.md, "Weapon base values"):
                Today's playback is the place's reload range at the same median old ergonomics,
                so a typical build reloads exactly as long as today (identity offsets aside).
     offset     weapon identity, from weapon_identity.csv (one note per weapon); offset_rt is a
-               fraction of reload time.
+               fraction of reload time. floor_h / floor_s are added on top: the stock-build
+               stability floor, derived by floor() (RULES.md section 17).
     parts      the median over reference builds of what the re-statted parts add.
 
 `python generate.py --calibrate` rewrites weapon_bases.csv from weapon_identity.csv and the current
@@ -110,9 +111,10 @@ def calibrate():
         if place and [float(x) for x in place] != [float(x) for x in UNIVERSAL["ads"]]:
             anchor["handling"] = convert(old_typ, place, UNIVERSAL["ads"])
             notes.append(f"handling anchor {anchor['handling']:.1f} (place ads range {place[2]}-{place[3]} over {place[0]}-{place[1]} converted to the universal range)")
-        for s, k in (("handling", "offset_h"), ("stability", "offset_s")):
+        for s, k, fk in (("handling", "offset_h", "floor_h"), ("stability", "offset_s", "floor_s")):
             a = float(r["anchor_" + s]) if r.get("anchor_" + s, "") != "" else anchor[s]
-            row[s] = rounding.round_int(a + float(r.get(k) or 0) - parts[s])  # round 8: whole points
+            off = float(r.get(k) or 0) + float(r.get(fk) or 0)
+            row[s] = rounding.round_int(a + off - parts[s])  # round 8: whole points
         # reload: per reference build, today's playback times the new parts' time factor; the base
         # factor makes the median of these exactly today's duration (identity offset aside)
         reload_range = ranges.get("reload") or DEFAULT_RELOAD
@@ -127,7 +129,7 @@ def calibrate():
         notes.append(f"today's reload playback {playback:.3f}x at the typical old ergo (place range {reload_range[2]}-{reload_range[3]} over "
                      f"{reload_range[0]}-{reload_range[1]}), median part reload_time {parts['reload_time']:+.3f}")
         row["anchor"] = "; ".join(notes)
-        row["note"] = r.get("note", "")
+        row["note"] = "; ".join(x for x in (r.get("note", ""), r.get("floor_note", "")) if x)
         rows.append(row)
     with open(BASES, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["name", *STATS, "anchor", "note"])
@@ -136,3 +138,51 @@ def calibrate():
     print(f"wrote {BASES}")
     for row in rows:
         print(f"  {row['name']:16s} h{row['handling']!s:>6} rt{row['reload_time']!s:>7} s{row['stability']!s:>6}  {row['anchor']}")
+
+
+STOCK_FLOOR = 45.0
+
+
+def floor():
+    """Re-derive the stock-build stability floor: with every floor at 0, calibrate, then give each
+    weapon with a floor_share whose stock build sits below STOCK_FLOOR the missing stability, and take
+    floor_share of it from handling (1 battle rifles, 0.5 other rifles and shotguns, 0 SMGs and
+    pistols). Rewrites weapon_identity.csv and weapon_bases.csv."""
+    import math
+    from generate import generate, stats_table
+
+    with open(IDENTITY, encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    cols = list(rows[0].keys())
+
+    def write():
+        with open(IDENTITY, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+
+    for r in rows:
+        if r.get("floor_share", "") != "":
+            r["floor_h"], r["floor_s"], r["floor_note"] = "0", "0", ""
+    write()
+    calibrate()
+    ctx, out, _ = generate()
+    st = stats_table(ctx, out)
+    t = ctx.tree
+    for r in rows:
+        w = r["name"]
+        if r.get("floor_share", "") == "" or w not in t.weapons:
+            continue
+        stock = t.sum_stats(w, [n for _, n in t.stock_build(w)], st, ["stability"])["stability"]
+        need = math.ceil(STOCK_FLOOR - stock - 1e-9)
+        if need <= 0:
+            continue
+        share = float(r["floor_share"])
+        h = -rounding.round_int(share * need) + 0.0
+        r["floor_h"], r["floor_s"] = f"{h:g}", f"{need:g}"
+        took = {0: "none", 1: "all"}.get(share, "half")
+        r["floor_note"] = (f"stock build stability {stock:g} to floor 45: +{need} stability, {took} taken from handling"
+                           + (f" ({h:+g})" if h else ""))
+    write()
+    calibrate()
+

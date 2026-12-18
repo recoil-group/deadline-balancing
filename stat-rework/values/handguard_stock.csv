@@ -3,7 +3,6 @@ name,family,handling,stability,barrel_deviation,old_E,stat_term,why
 5.45_design_aggressor_ak_lower_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 5.45_design_aggressor_ak_upper_handguard,handguard,0,0,,0,0,No value
 6p20_polymer_sb9_upper_piece,handguard,0,0,,0,0,No value
-acp95_side_rail,handguard,-0.5,0,,-0.5,-0.25,"Mount/top rail: handling only, unchanged rule"
 ad_m4a1_fsp_raf_2_12.25_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
 ad_m4a1_raf_2_12.25_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
 ad_m4a1_raf_3_10.5_handguard,handguard,8,12,,10,10,Longer/worse than standard: 4/5 of the gap off handling
@@ -12,7 +11,6 @@ ad_m4a1_raf_3_13_fsp_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4
 ad_m4a1_raf_3_9.5_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
 ad_mk18_fsp_raf_2_9.55_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 ad_mk18_raf_2_9.55_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
-addon_hk_upper_receiver_picatinny_rail,handguard,-0.5,0,,-0.5,-0.25,"Mount/top rail: handling only, unchanged rule"
 aft_bottom_rail_mount,handguard,3,2,,2.5,2.5,Small part: even split in half points
 aft_mk20_bottom_rail_mount,handguard,5,3,,4,4,Only choice in its slot: even split at 1:1
 aft_mk20_side_rail_1,handguard,0,0,,0,0,No value
@@ -21,8 +19,6 @@ aft_side_rail_1,handguard,0,0,,0,0,No value
 aft_side_rail_2,handguard,0,0,,0,0,No value
 ak12_std_lower_handguard,handguard,8,8,,8,8,Standard handguard of its gun: even split
 ak12_std_upper_handguard,handguard,0,0,,0,0,No value
-aquila_defensio_aug_a3_mlok_top_rail,handguard,2,0,,2,1,"Unchanged: mount, handling only"
-aquila_defension_m1_aug_receiver_rail,handguard,-1,0,,-1,-0.5,"Unchanged: mount, handling only"
 ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,handguard,11,13,,12,12,Longer/worse than standard: 4/5 of the gap off handling
 aug_a3_std_side_rail_mount,handguard,0,0,,0,0,No value
 aug_a3sf_left_rail,handguard,0,0,,0,0,No value
@@ -34,7 +30,6 @@ axtell_defense_5inch_picatinny_rail_panel,handguard,1.5,1.5,,1.5,1.5,"Rail panel
 axtell_defense_7inch_picatinny_rail_panel,handguard,2,2,,2,2,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 bd_mp9_left_lateral_accessory_rail,handguard,0,0,,0,0,No value
 bd_mp9_right_lateral_accessory_rail,handguard,0,0,,0,0,No value
-bd_mp9n_bottom_accessory_rail,handguard,-1,-1,,-1,-1,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 bt_bt21343_3x_nar_mp5sd_handguard,handguard,5,9,,7,7,Longer/worse than standard: 4/5 of the gap off handling
 bt_bt401003_tl99_3x_nar_mp5_handguard,handguard,7,9,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 caf_wasr_10_63_wooden_upper_piece,handguard,0,0,,0,0,No value
@@ -79,7 +74,6 @@ ecm_ecmr_7_slot_mlok_rail_panel,handguard,1.5,1.5,,1.5,1.5,"Rail panel/cover/sec
 equinox_ex15_10.5inch_handguard,handguard,14,14,,14,14,Same worth as the standard: even split
 equinox_ex_mlok_cover,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 equinox_ex_mlok_cover_flipped,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-fit_m4_forward_picatinny_rail,handguard,-5,0,,-5,-2.5,"Unchanged: mount, handling only"
 freedom_arms_builder_series_gen1_10inch_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
 freedom_arms_builder_series_gen1_12inch_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
 freedom_arms_builder_series_gen1_15inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
@@ -100,8 +94,6 @@ generic_9_slot_mlok_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover
 generic_9_slot_mlok_rail_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 generic_9_slot_mlok_rail_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 haga_defense_usc_extended_handguard,handguard,3,3,,3,3,Only choice in its slot: even split at 1:1
-handguard_flip_up_sight,handguard,1,0,,1,0.5,"Unchanged: mount, handling only"
-handguard_flip_up_sight_folded,handguard,1,0,,1,0.5,"Unchanged: mount, handling only"
 hart_607_car15_triangle_7inch_handguard,handguard,17,15,,16,16,Shorter/better than standard: 4/5 of the gap to handling
 hart_633_doe_handguard,handguard,16,14,,15,15,Shorter/better than standard like the 607 triangle: 4/5 of the gap to handling
 hart_a2_std_rifle_plastic_handguard,handguard,11,13,,12,12,Longer/worse than standard: 4/5 of the gap off handling
@@ -115,11 +107,8 @@ hk_mp5_slim_checkered_handguard,handguard,17,9,,13,13,"Shorter/better than stand
 hk_mp5_wide_tropical_handguard,handguard,9,9,,9,9,Standard handguard of its gun: even split
 hk_mp5sd_polymer_handguard,handguard,11,11,,11,11,Standard handguard of its gun: even split
 hk_psg1_msg90_handguard,handguard,5,11,,8,8,Precision forend (PSG1/MSG90): leans stability
-hk_ump_bottom_handguard_rail,handguard,-0.5,0,,-0.5,-0.25,"Mount/top rail: handling only, unchanged rule"
 hk_ump_left_handguard_rail,handguard,0,0,,0,0,No value
 hk_ump_right_handguard_rail,handguard,0,0,,0,0,No value
-ihs_aug_a3_sa_cqc_left_rail,handguard,-1,0,,-1,-0.5,"Unchanged: mount, handling only"
-ihs_aug_a3_sa_cqc_right_rail,handguard,-0.5,0,,-0.5,-0.25,"Mount/top rail: handling only, unchanged rule"
 kalis_scalar_7_slot_left_side_rail,handguard,0,0,,0,0,No value
 kalis_scalar_7_slot_misc_rail,handguard,0,0,,0,0,No value
 kalis_scalar_9_slot_left_side_rail,handguard,0,0,,0,0,No value
@@ -183,8 +172,6 @@ launchtron_psrl_front_top_rail,handguard,0,0,,0,0,No value
 launchtron_psrl_rear_bottom_rail,handguard,0,0,,0,0,No value
 launchtron_psrl_rear_side_rail,handguard,0,0,,0,0,No value
 launchtron_psrl_rear_top_rail,handguard,0,0,,0,0,No value
-li_jiahao_acp95_top_rail_for_qbz,handguard,8,0,,8,4,"Unchanged: mount, handling only"
-lm2,handguard,-0.5,0,,-0.5,-0.25,"Mount/top rail: handling only, unchanged rule"
 madbull_pws_srx_5inch_rail_handguard,handguard,0,2,,1,1,Longer/worse than standard: 4/5 of the gap off handling
 magtap_ak_moe_lower_handguard,handguard,15,15,,15,15,Same worth as the standard: even split
 magtap_ak_moe_lower_handguard_alt,handguard,15,15,,15,15,Same worth as the standard: even split
@@ -210,7 +197,6 @@ magtap_xtm_enhanced_panel_1,handguard,0.5,0.5,,0.5,0.5,"Rail panel/cover/section
 magtap_xtm_enhanced_panel_2,handguard,0,0,,0,0,No value
 magtap_xtm_enhanced_short_handstop_1,handguard,1,0,,0.5,0.5,"Grip on a handguard: unchanged, within 0.5 of 1:1"
 magtap_xtm_enhanced_short_handstop_2,handguard,0,0,,0,0,No value
-mcs_r700_long_rail,handguard,-2,0,,-2,-1,"Unchanged: mount, handling only"
 mcs_rev21_gen2_15inch_r700_mlok_handguard,handguard,4,10,,7,7,"Chassis forend, marksman: kept, already 1:1 within 0.5"
 mk10_rl_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
 mlok_spot,handguard,0,0,,0,0,No value
@@ -221,10 +207,8 @@ monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,handguard,0,10,,5,
 northeast_industries_416_mlok_13.5inch_handguard,handguard,6,8,,7,7,Longer/worse than standard: 4/5 of the gap off handling
 northeast_industries_416_mlok_9inch_handguard,handguard,11,9,,10,10,Shorter/better than standard: 4/5 of the gap to handling
 northeast_industries_ak74_extended_gen1_handguard,handguard,2,12,,7,7,Longer/worse than standard: 4/5 of the gap off handling
-northeast_industries_ak74_gen1_30mm_topcover,handguard,-3,0,,-3,-1.5,"Unchanged: mount, handling only"
 northeast_industries_ak74_gen1_handguard,handguard,7,13,,10,10,Longer/worse than standard: 4/5 of the gap off handling
 northeast_industries_ak74_gen1_railed_topcover,handguard,0,0,,0,0,No value
-northeast_industries_ak74_gen1_t1_mount_topcover,handguard,-3,0,,-3,-1.5,"Unchanged: mount, handling only"
 northeast_industries_alpha_ak_series_10inch_mlok_lower_handguard,handguard,5,13,,9,9,Longer/worse than standard: 4/5 of the gap off handling
 northeast_industries_alpha_ak_series_10inch_mlok_upper_handguard,handguard,0,0,,0,0,No value
 northeast_industries_alpha_ak_series_6inch_mlok_lower_handguard,handguard,10,14,,12,12,Longer/worse than standard: 4/5 of the gap off handling
@@ -267,11 +251,8 @@ ptr_mp5_hg_bottom_rail,handguard,0,0,,0,0,No value
 ptr_mp5_hg_left_rail,handguard,0,0,,0,0,No value
 ptr_mp5_hg_right_rail,handguard,0,0,,0,0,No value
 ptr_mp5_trirail_handguard,handguard,4,10,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-qingyuan_defense_qbz95_long_bow_mlok_carry_handle,handguard,11,0,,11,5.5,"Unchanged: mount, handling only"
-qingyuan_defense_qbz95_long_bow_picatinny_carry_handle,handguard,10,0,,10,5,"Unchanged: mount, handling only"
 quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,handguard,17,11,,14,14,Same worth as the standard: even split; compact role
 railscales_rsb_vg,handguard,2,6,,4,4,"Grip on a handguard: unchanged, within 0.5 of 1:1"
-resolute_ind_mi24c_mount,handguard,-4,0,,-4,-2,"Unchanged: mount, handling only"
 rsa_sg58_belgian_style_full_length_handguard,handguard,8,8,,8,8,Standard handguard of its gun: even split
 rsa_sg58_belgian_style_mid_length_handguard,handguard,11,9,,10,10,Shorter/better than standard: 4/5 of the gap to handling
 rsa_sg58_metric_long_quadrail_handguard,handguard,4,10,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
@@ -296,12 +277,6 @@ sc_irregulars_omm_6_slot_board_front,handguard,0,0,,0,0,No value
 sc_irregulars_omm_6_slot_board_rear,handguard,0,0,,0,0,No value
 sc_irregulars_omm_8_slot_board_front,handguard,0,0,,0,0,No value
 sc_irregulars_omm_8_slot_board_rear,handguard,0,0,,0,0,No value
-spinner_extended_multislot_rail_base,handguard,-0.5,0,,-0.5,-0.25,"Mount/top rail: handling only, unchanged rule"
-steyr_aug_a3_m1_extended_factory_rail,handguard,-2,0,,-2,-1,"Unchanged: mount, handling only"
-steyr_aug_a3_m1_high_sight_mount,handguard,-1,0,,-1,-0.5,"Unchanged: mount, handling only"
-steyr_aug_a3_sa_top_rail,handguard,1,0,,1,0.5,"Unchanged: mount, handling only"
-steyr_aug_a3_sa_xs_top_rail,handguard,5,0,,5,2.5,"Unchanged: mount, handling only"
-steyr_aug_z_subcompact_swat_keymod_top_rail,handguard,1,0,,1,0.5,"Unchanged: mount, handling only"
 stngr_hwk_15i,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 stngr_lvnc_10i,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
 target_sports_extended_g3_mmh94_mlok_handguard,handguard,3,5,,4,4,Longer/worse than standard: 4/5 of the gap off handling
@@ -342,7 +317,6 @@ veles_b_30_gen1_lower_handguard,handguard,4,12,,8,8,Longer/worse than standard: 
 veles_b_31_leader_rail_mount,handguard,1,1,,1,1,Small part: even split in half points
 veles_b_31lv_sport_rail_mount,handguard,1,1,,1,1,Small part: even split in half points
 veles_b_31_gen1_rail_mount,handguard,0,0,,0,0,No value
-veles_b_32_klassika_rail_mount,handguard,-3,0,,-3,-1.5,"Unchanged: mount, handling only"
 veles_npn_2_half_rail_cover,handguard,0.5,0.5,,0.5,0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 veles_npn_2_rail_cover,handguard,1,1,,1,1,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 xtm_2_piece,handguard,1,1,,1,1,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"

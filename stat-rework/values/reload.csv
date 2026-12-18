@@ -1,287 +1,287 @@
 name,handling,reload_time,stability,old_E_relative,new_total,why
-iwrm_vulcan_paragon_mk19_slide_release,0,0,0,0,0,own E blank
-iwrm_vulcan_paragon_mk1_slide_release,0,0,0,0,0,own E blank
-iwrm_vulcan_paragon_oem_mag_release,0,0,0,0,0,own E blank
-tss_custom_ak_bolt_on_oversize_gen3_charging_handle,0.5,-0.01,0,1.5,1.5,"oversize knob, compact"
-veles_rp1_ak_charging_handle,0.5,-0.015,0,2,2,large handle
+iwrm_vulcan_paragon_mk19_slide_release,0,0,0,,0,own E blank
+iwrm_vulcan_paragon_mk1_slide_release,0,0,0,,0,own E blank
+iwrm_vulcan_paragon_oem_mag_release,0,0,0,,0,own E blank
+tss_custom_ak_bolt_on_oversize_gen3_charging_handle,1,-0.02,0,1.5,3,"oversize knob, compact"
+veles_rp1_ak_charging_handle,1,-0.03,0,2,4,large handle
 kazarov_ak74_mag_release,0,0,0,0,0,own E 0
-iron_claw_tactical_gen2_ak_magwell_system,0.5,-0.015,0,2,2,"flared well, something to index on"
+iron_claw_tactical_gen2_ak_magwell_system,2,-0.02,0,2,4,"flared well, something to index on"
 kazarov_akm_mag_release,0,0,0,0,0,own E 0
 kazarov_akm_steel_magazine_bottom_plate,0,0,0,0,0,own E 0
 veg_amd65_hungarian_20r_magazine_bottom_plate,0,0,0,0,0,slot default
-ardian_weapons_raptor_ambi_ar15_charging_handle,2,-0.03,0,5,5,"oversized ambi latch, easy from either side"
-combat_arms_rack_charging_handle,1,-0.035,0,4.5,4.5,"oversized latch, in the way"
-diemaco_c7_ambi_charging_handle,1,-0.02,0,3,3,modest ambi latch
-ecm_gunslinger_charging_handle,1,-0.015,0,2.5,2.5,"small latch, slightly extended"
-hart_m4a1_charging_handle,1,-0.01,0,2,2,plain milspec latch; own E 2
-hera_arms_straight_pull_charging_handle,1,-0.04,0,5,5,"side charger: fastest, sticks out"
-kf_416_e1_ambi_charging_handle,1,-0.02,0,3,3,modest ambi latch
-novacek_love_ar15_charging_handle,2,-0.02,0,4,4,"extended latch, low profile; default keeps own value"
-tactispec_victory_charging_handle,1,-0.03,0,4,4,"large latch, a bit in the way"
-tc_enforcer_charging_handle,1,-0.025,0,3.5,3.5,extended latch
-tc_enforcer_small_charging_handle,2,-0.01,0,3,3,"small extended latch, stays out of the way"
-magtap_223_mag_assist_misc1,0,-0.015,0,1,1.5,pull loop
-magtap_223_mag_assist_misc2,0,-0.015,0,1,1.5,pull loop
-magtap_223_mag_assist_misc3,0,-0.015,0,1,1.5,pull loop
-magtap_223_mag_assist_pmag,0,-0.015,0,1,1.5,pull loop
-magtap_223_mag_assist_straightstanag,0,-0.015,0,1,1.5,pull loop
+ardian_weapons_raptor_ambi_ar15_charging_handle,4,-0.06,0,5,10,"oversized ambi latch, easy from either side"
+combat_arms_rack_charging_handle,2,-0.07,0,4.5,9,"oversized latch, in the way"
+diemaco_c7_ambi_charging_handle,2,-0.04,0,3,6,modest ambi latch
+ecm_gunslinger_charging_handle,2,-0.03,0,2.5,5,"small latch, slightly extended"
+hart_m4a1_charging_handle,2,-0.02,0,2,4,plain milspec latch; own E 2
+hera_arms_straight_pull_charging_handle,3,-0.07,0,5,10,"side charger: fast, sticks out"
+kf_416_e1_ambi_charging_handle,2,-0.04,0,3,6,modest ambi latch
+novacek_love_ar15_charging_handle,4,-0.04,0,4,8,"extended latch, low profile"
+tactispec_victory_charging_handle,2,-0.06,0,4,8,"large latch, a bit in the way"
+tc_enforcer_charging_handle,2,-0.05,0,3.5,7,extended latch
+tc_enforcer_small_charging_handle,4,-0.02,0,3,6,"small extended latch, stays out of the way"
+magtap_223_mag_assist_misc1,0,-0.02,0,1,2,pull loop
+magtap_223_mag_assist_misc2,0,-0.02,0,1,2,pull loop
+magtap_223_mag_assist_misc3,0,-0.02,0,1,2,pull loop
+magtap_223_mag_assist_pmag,0,-0.02,0,1,2,pull loop
+magtap_223_mag_assist_straightstanag,0,-0.02,0,1,2,pull loop
 precision_intercontinental_at_aics_gen2_mag_release,0,0,0,0,0,own E 0
-aquila_defensio_aug_charging_handle,0,-0.01,0,1,1,own E 1
+aquila_defensio_aug_charging_handle,0,-0.02,0,1,2,own E 1
 arid_concepts_aug_45d_adjustable_charging_handle,0,0,0,0,0,own E 0
 arid_concepts_aug_90d_adjustable_charging_handle,0,0,0,0,0,own E 0
-arid_concepts_charging_handle_mount,1,-0.005,0,1.5,1.5,"angled handle, less snag"
+arid_concepts_charging_handle_mount,2,-0.01,0,1.5,3,"angled handle, less snag"
 aug_a1_std_charging_handle,0,0,0,0,0,own E 0
 aug_a3_std_charging_handle,0,0,0,0,0,own E 0
-cerberus_arms_aug_raptor_charging_handle,0.5,-0.015,0,2,2,oversized handle
-aquila_defensio_aug_enhanced_release_button,0,-0.015,0,1,1.5,enhanced release
-arid_concepts_aug_improved_mag_release,0,-0.015,0,1,1.5,improved release
-arid_concepts_aug_mag_release_large_paddle,0,-0.01,0,1,1,"stacks on the improved release, so below other E1 releases"
-arid_concepts_aug_mag_release_std_paddle,0,-0.005,0,0.5,0.5,own E 0.5
+cerberus_arms_aug_raptor_charging_handle,1,-0.03,0,2,4,oversized handle
+aquila_defensio_aug_enhanced_release_button,0,-0.02,0,1,2,enhanced release
+arid_concepts_aug_improved_mag_release,0,-0.02,0,1,2,improved release
+arid_concepts_aug_mag_release_large_paddle,0,-0.015,0,1,1.5,"stacks on the improved release, so below other E1 releases"
+arid_concepts_aug_mag_release_std_paddle,0,-0.01,0,0.5,1,own E 0.5
 aug_a3_std_mag_release,0,0,0,0,0,own E 0
-wfortungsten_3d_printed_aug_nato_magwell,1,-0.01,0,2,2,"adapter well, bullpup so little reload gain"
+wfortungsten_3d_printed_aug_nato_magwell,3,-0.01,0,2,4,"adapter well, bullpup so little reload gain"
 whitner_defense_edc_x9_mag_bottomplate,0,0,0,0,0,own E 0
 aft_bolt_release,0,0,0,0,0,own E 0
-pmm_scar_battery_control_bolt_release,0,-0.02,0,2,2,"large paddle, reachable from the trigger hand"
-aft_charging_handle,0,-0.01,0,1,1,own E 1
-apex_bolt_handle_for_scar,0.5,-0.01,0,1.5,1.5,extended bolt handle
-dynamic_development_group_ambi_scarging_handle,0.5,-0.015,0,2,2,ambi handle
+pmm_scar_battery_control_bolt_release,0,-0.035,0,2,3.5,"large paddle, reachable from the trigger hand"
+aft_charging_handle,0,-0.02,0,1,2,own E 1
+apex_bolt_handle_for_scar,1,-0.02,0,1.5,3,extended bolt handle
+dynamic_development_group_ambi_scarging_handle,1,-0.03,0,2,4,ambi handle
 aft_mag_release,0,0,0,0,0,own E 0
-pmm_scar_oversized_mag_release_button,0,-0.015,0,1,1.5,oversized release
+pmm_scar_oversized_mag_release_button,0,-0.02,0,1,2,oversized release
 glock20_std_magazine_release,0,0,0,0,0,own E 0
-kosch_ambidextrous_mag_catch,0,-0.005,0,0.5,0.5,default upgrade; own E 0.5
+kosch_ambidextrous_mag_catch,0,-0.01,0,0.5,1,default upgrade; own E 0.5
 kosch_default_mag_catch,0,0,0,0,0,own E 0
-kosch_ambidextrous_slide_catch,0,-0.01,0,1,1,default upgrade; own E 1
-9x19_kriss_magex2_vector,-3,0.05,0,-8,-8,extension makes a 40R stick
-custom_hart_smg_9x19_50r_extension,-10,0.1,0,-45,-20,old -45 anomaly; ~82R stick priced like 80-100R parts
-custom_hart_smg_mag_coupler,-2,0,0,-2,-2,bulk of a coupled second mag
-dante_freelance_hart_smg_10r_mag_extension,-3,0.03,0,-6,-6,"42R total, long stick"
+kosch_ambidextrous_slide_catch,0,-0.015,0,1,1.5,slide catch: empty reloads only
+9x19_kriss_magex2_vector,-8,0.08,0,-8,-16,extension makes a 40R stick
+custom_hart_smg_9x19_50r_extension,-18,0.18,0,-45,-36,old -45 anomaly; ~82R stick priced like the 95R drum
+custom_hart_smg_mag_coupler,-4,0,0,-2,-4,bulk of a coupled second mag
+dante_freelance_hart_smg_10r_mag_extension,-7,0.05,0,-6,-12,"42R total, long stick"
 hk_g3_us_made_10r_bottom_plate,0,0,0,0,0,slot default
 hk_g3_button_mag_release,0,0,0,0,0,own E 0
 hk_g3_charging_handle,0,0,0,0,0,own E 0
 hk_g3_paddle_mag_release,0,0,0,0,0,own E 0
 hk_mag_plate,0,0,0,0,0,own E 0
-corvus_mounts_m4_trigger_guard,2,-0.05,0,7,7,bottom metal: flared well and big release
+corvus_mounts_m4_trigger_guard,7,-0.07,0,7,14,bottom metal: flared well and big release
 magtap_hunter_ac_magwell,0,0,0,0,0,own E 0
-fireline_5_rnd_545_223_ak_mag_extension,-1,0.01,0,-2,-2,"+5R: longer base, longer seat"
+fireline_5_rnd_545_223_ak_mag_extension,-2,0.02,0,-2,-4,"+5R: longer base, longer seat"
 kazarov_ak74_mag_bottomplate,0,0,0,0,0,own E 0
 kf_416_forward_assist,0,0,0,0,0,own E 0
 kf_416_mag_release,0,0,0,0,0,own E 0
-kf_416a5_ambi_mag_release,0,-0.015,0,1,1.5,ambi release
-kf_416a5_enhanced_ambi_bolt_catch,0,-0.01,0,1,1,empty reloads only
+kf_416a5_ambi_mag_release,0,-0.02,0,1,2,ambi release
+kf_416a5_enhanced_ambi_bolt_catch,0,-0.015,0,1,1.5,empty reloads only
 kf_416d_bolt_catch,0,0,0,0,0,own E 0
 dragoon_systems_l5awm_gen2_bottom_plate,0,0,0,0,0,own E 0
-dragoon_systems_l7awm_bottom_plate,0,-0.01,0,1,1,own E 1
-magtap_223_mag_assist_l7awm,0,-0.015,0,1,1.5,pull loop
+dragoon_systems_l7awm_bottom_plate,0,-0.02,0,1,2,own E 1
+magtap_223_mag_assist_l7awm,0,-0.02,0,1,2,pull loop
 m4a1_std_mag_release_scar,0,0,0,0,0,own E 0
-ardian_weapons_ar15_extended_bolt_catch,0,-0.01,0,1,1,empty reloads only
+ardian_weapons_ar15_extended_bolt_catch,0,-0.015,0,1,1.5,empty reloads only
 m4a1_std_bolt_catch,0,0,0,0,0,own E 0
-magtap_ar15_bar_lever,0,-0.01,0,1,1,empty reloads only
-ardian_weapons_adac15_mag_release,0,-0.015,0,1,1.5,only choice; keeps own value
+magtap_ar15_bar_lever,0,-0.015,0,1,1.5,empty reloads only
+ardian_weapons_adac15_mag_release,0,-0.02,0,1,2,only choice; keeps own value
 m4a1_std_mag_release,0,0,0,0,0,own E 0
-cosmotac_blastar_vkarmw_magwell,1,-0.005,0,1,1.5,magwell grip to hold; keeps its recoil bonus
-hpf_concepts_rcm_ar15_milspec_magwell,0.5,-0.015,0,2,2,"flared well, something to index on"
-tactispec_rhino_r23_tactical_magwell,1,-0.02,0,3,3,"big flared well, also a support-hand hold"
+cosmotac_blastar_vkarmw_magwell,1,-0.01,0,1,2,magwell grip to hold; keeps its recoil bonus
+hpf_concepts_rcm_ar15_milspec_magwell,2,-0.02,0,2,4,"flared well, something to index on"
+tactispec_rhino_r23_tactical_magwell,3,-0.03,0,3,6,"big flared well, also a support-hand hold"
 glock20_10mm_15r,0,0,0,0,0,slot default
 kosch_10mm_15r_magazine,0,0,0,0,0,slot default
-dragoon_systems_lsx_2rnd_extension,-2,0,0,-2,-2,tube weight forward
-dragoon_systems_lsx_3rnd_extension,-3,0,0,-3,-3,tube weight forward
-dragoon_systems_lsx_4rnd_extension,-4,0,0,-4,-4,tube weight forward
-dragoon_systems_lsx_5rnd_extension,-6,0,0,-6,-6,tube weight forward
-dragoon_systems_lsx_6rnd_extension,-8,0,0,-8,-8,tube weight forward
-dragoon_systems_lsx_7rnd_extension,-10,0,0,-10,-10,tube weight forward
-dragoon_systems_lsx_8rnd_extension,-12,0,0,-12,-12,full-length tube
-r870_2rnd_extension,-2,0,0,-2,-2,tube weight forward
-r870_4rnd_extension,-4,0,0,-4,-4,tube weight forward
+dragoon_systems_lsx_2rnd_extension,-4,0,0,-2,-4,tube weight forward
+dragoon_systems_lsx_3rnd_extension,-6,0,0,-3,-6,tube weight forward
+dragoon_systems_lsx_4rnd_extension,-8,0,0,-4,-8,tube weight forward
+dragoon_systems_lsx_5rnd_extension,-12,0,0,-6,-12,tube weight forward
+dragoon_systems_lsx_6rnd_extension,-16,0,0,-8,-16,tube weight forward
+dragoon_systems_lsx_7rnd_extension,-20,0,0,-10,-20,tube weight forward
+dragoon_systems_lsx_8rnd_extension,-24,0,0,-12,-24,full-length tube
+r870_2rnd_extension,-4,0,0,-2,-4,tube weight forward
+r870_4rnd_extension,-8,0,0,-4,-8,tube weight forward
 r870_std_4r_mag_cap,0,0,0,0,0,slot default
 kosch_40sv_10r_magazine,0,0,0,0,0,slot default
-kosch_40sv_15r_magazine,-0.5,0.02,0,-2.5,-2.5,slightly longer pistol mag
+kosch_40sv_15r_magazine,-2,0.03,0,-2.5,-5,slightly longer pistol mag
 kosch_45acp_10r_magazine,0,0,0,0,0,slot default
-kosch_45acp_13r_magazine,-0.5,0.01,0,-1.5,-1.5,slightly longer pistol mag
+kosch_45acp_13r_magazine,-1,0.02,0,-1.5,-3,slightly longer pistol mag
 hk_ump45_45acp_25r_mag,0,0,0,0,0,slot default
-5.45x39_6l26,-3,0.04,0,-7,-7,45R RPK stick
-5.45x39_6l31,-4,0.08,0,-12,-12,"60R quad-stack: wide, double-width feed"
+5.45x39_6l26,-8,0.06,0,-7,-14,45R RPK stick
+5.45x39_6l31,-12,0.12,0,-12,-24,"60R quad-stack: wide, double-width feed"
 5.45x39_kazarov_ak12_magazine_30r,0,0,0,0,0,slot default
 5.45x39_magtap_pmag_ak74_30r,0,0,0,-0.5,0,"standard part, same as default"
 5.45x39_romanian30r,0,0,0,1,0,"standard part, same as default"
-5.45x39_rpk16_mag,-6,0.12,0,-18,-18,"95R drum: bulky, catches on gear"
-5.45x39_saiga10r,1,-0.08,0,9,9,10R tier
+5.45x39_rpk16_mag,-18,0.18,0,-18,-36,"95R drum: bulky, catches on gear"
+5.45x39_saiga10r,6,-0.12,0,9,18,10R tier
 banan_magazine,0,0,0,0,0,"standard part, same as default"
 kazarov_ak74_5.45x39_6l20_30r_mag,0,0,0,0,0,"standard part, same as default"
 kazarov_ak74m_5.45x39_6l23_30r_mag,0,0,0,0,0,"standard part, same as default"
-kuvalda_rpk_5.45x39_6l18_45r_mag,-3,0.04,0,-6.5,-7,"same size as 6L26, kept equal"
-magazine_5.8x42mm_qbz95,0,0,0,0,0,slot default
+kuvalda_rpk_5.45x39_6l18_45r_mag,-8,0.06,0,-6.5,-14,"same size as 6L26, kept equal"
+magazine_5.8x42mm_qbz95,0,0,0,,0,slot default
 5.56x45_adapt2_mod3_30r,0,0,0,1,0,"standard part, same as default"
 5.56x45_aft_30r,0,0,0,0,0,"standard part, same as default"
-5.56x45_centrefire_mag5100_100r_mag,-10,0.14,0,-26,-24,longest casket; capped near worst handling part
-5.56x45_centrefire_mag560_60r_mag,-6,0.1,0,-18,-16,"quad-stack casket: long, wide, hard to index"
-5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-1,0,0,-2.5,-1,old E below other 30Rs; slightly wider body
-5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-1,0,0,-2.5,-1,same as opaque L5AWM
+5.56x45_centrefire_mag5100_100r_mag,-25,0.24,0,-26,-49,"longest casket; handling at the drum floor, reload under stack guide"
+5.56x45_centrefire_mag560_60r_mag,-20,0.16,0,-18,-36,"quad-stack casket: long, wide, hard to index"
+5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-4,0,0,-2.5,-4,slightly wider body than other 30Rs
+5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-4,0,0,-2.5,-4,same as opaque L5AWM
 5.56x45_hart_ar15_stanag_30r,0,0,0,-1,0,"standard part, same as default"
 5.56x45_hk_polymer_transparent_30r,0,0,0,0,0,"standard part, same as default"
 5.56x45_kf_416_gen_3_magazine,0,0,0,0,0,"standard part, same as default"
-5.56x45_magtap_pmag_60r,-3,0.08,0,-11,-11,"D60 drum: wide, catches on gear"
+5.56x45_magtap_pmag_60r,-10,0.12,0,-11,-22,"D60 drum: wide, catches on gear and the support arm"
 5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,0,0,0,-0.5,0,"standard part, same as default"
-5.56x45_magtap_pmag_m3_10r,2,-0.08,0,10,10,"10R: quick to seat, nothing below the grip"
-5.56x45_magtap_pmag_m3_20r,1,-0.04,0,5,5,"20R tier, short body"
+5.56x45_magtap_pmag_m3_10r,8,-0.12,0,10,20,"10R: quick to seat, nothing below the grip"
+5.56x45_magtap_pmag_m3_20r,3,-0.06,0,5,9,"20R tier, short body; equal to SS 20R"
 5.56x45_magtap_pmag_m3_30r,0,0,0,0,0,slot default
-5.56x45_magtap_pmag_m3_40r,-3,0.04,0,-7,-7,"40R: long below the grip, hits the ground prone"
+5.56x45_magtap_pmag_m3_40r,-8,0.06,0,-7,-14,"40R: long below the grip, hits the ground prone"
 5.56x45_magtap_pmag_m3_windowed_30r,0,0,0,0,0,"standard part, same as default"
-5.56x45_steyr_aug_austrian_10r,1,-0.08,0,9.5,9,bullpup: mag weight sits at the shoulder
+5.56x45_steyr_aug_austrian_10r,6,-0.12,0,9.5,18,"bullpup: mag sits at the shoulder, smaller handling gain"
 5.56x45_steyr_aug_austrian_30r,0,0,0,0,0,slot default
-5.56x45_steyr_aug_austrian_42r,-2,0.05,0,-7.5,-7,"bullpup long mag, awkward to index behind the grip"
-5.56x45_whtnls_stanag_25r,0,-0.02,0,2,2,between the 20R and 30R tiers
-5.56x45_whtnls_stanag_ss_20r,1,-0.04,0,4,5,"same size as PMAG 20R, kept equal"
-5.56x45_x15m_drum_50r,-1,0.07,0,-6,-8,small drum; latch-in drum tier
-cartesia_productions_x_far_drum_mag_50r,-4,0.1,0,-14,-14,.308 50R drum
-enfield_l1a1_slr_pattern_mag_30r,-2,0.04,0,-6,-6,"same size as metric 30R, kept equal"
-nm_far_polymer_mag_20r,-1,0,0,-1,-1,"polymer FAL mags: thicker, wider body"
-rsa_sg58_far_metric_magazine_10r,2,-0.05,0,7,7,10R on a 20R gun
+5.56x45_steyr_aug_austrian_42r,-7,0.08,0,-7.5,-15,"bullpup long mag, awkward to index behind the grip"
+5.56x45_whtnls_stanag_25r,1,-0.03,0,2,4,between the 20R and 30R tiers
+5.56x45_whtnls_stanag_ss_20r,3,-0.06,0,4,9,"same size as PMAG 20R, kept equal"
+5.56x45_x15m_drum_50r,-4,0.08,0,-6,-12,small latch-in drum: some bulk at the support hand
+cartesia_productions_x_far_drum_mag_50r,-14,0.14,0,-14,-28,".308 50R drum: heavy, wide"
+enfield_l1a1_slr_pattern_mag_30r,-7,0.06,0,-6,-13,"same size as metric 30R, kept equal"
+nm_far_polymer_mag_20r,-4,0,0,-1,-4,polymer FAL mags: thicker body; equal to RSA polymer 20R
+rsa_sg58_far_metric_magazine_10r,6,-0.08,0,7,14,10R on a 20R gun
 rsa_sg58_far_metric_magazine_20r,0,0,0,0,0,slot default
-rsa_sg58_far_metric_magazine_30r,-2,0.04,0,-7,-6,30R .308 stick
-rsa_sg58_far_metric_magazine_5r,4,-0.07,0,11,11,short .308 box
-rsa_sg58_far_metric_polymer_magazine_10r,1,-0.05,0,5,6,"polymer FAL mags: thicker, wider body"
-rsa_sg58_far_metric_polymer_magazine_20r,-1,0,0,-3,-1,"polymer FAL mags: thicker, wider body"
-custom_g3_welded_30r_magazine,-3,0.04,0,-7,-7,"welded 30R: long, heavy steel"
-hk_g3_10r_magazine,2,-0.05,0,7,7,10R on a 20R gun
+rsa_sg58_far_metric_magazine_30r,-7,0.06,0,-7,-13,30R .308 stick; equal to L1A1 30R
+rsa_sg58_far_metric_magazine_5r,10,-0.12,0,11,22,short .308 box; 5R tier reload
+rsa_sg58_far_metric_polymer_magazine_10r,2,-0.08,0,5,10,"polymer FAL mags: thicker, wider body"
+rsa_sg58_far_metric_polymer_magazine_20r,-4,0,0,-3,-4,polymer FAL mags: thicker body; equal to NM 20R
+custom_g3_welded_30r_magazine,-8,0.06,0,-7,-14,"welded 30R: long, heavy steel"
+hk_g3_10r_magazine,6,-0.08,0,7,14,10R on a 20R gun
 hk_g3_std_20r_magazine,0,0,0,0,0,slot default
-aft_mk_17_7.62x51_10r,1,-0.05,0,6,6,10R on a 20R gun
+aft_mk_17_7.62x51_10r,4,-0.08,0,6,12,10R on a 20R gun; equal to CDI 10R
 aft_mk_17_7.62x51_20r,0,0,0,0,0,slot default
-carpe_diem_industries_scar_7.62x51_polymer_10r,1,-0.05,0,5.5,6,"same size as AFT 10R, kept equal"
-carpe_diem_industries_scar_7.62x51_polymer_15r,0,-0.02,0,1,2,15R on a 20R gun
-carpe_diem_industries_scar_7.62x51_polymer_20r,-1,0,0,-2,-1,polymer body wider than steel AFT
-carpe_diem_industries_scar_7.62x51_polymer_30r,-3,0.04,0,-8,-7,30R .308 stick
-promag_scar17_7.62x51_50r_drum,-4,0.12,0,-16,-16,ProMag drum: fiddly to seat
-cartesia_productions_x25_7.62x51_drum_50r,-4,0.1,0,-14,-14,.308 50R drum
+carpe_diem_industries_scar_7.62x51_polymer_10r,4,-0.08,0,5.5,12,"same size as AFT 10R, kept equal"
+carpe_diem_industries_scar_7.62x51_polymer_15r,0,-0.02,0,1,2,"15R on a 20R gun, polymer body"
+carpe_diem_industries_scar_7.62x51_polymer_20r,-4,0,0,-2,-4,polymer body wider than steel AFT
+carpe_diem_industries_scar_7.62x51_polymer_30r,-10,0.06,0,-8,-16,"30R .308 polymer stick, thick body"
+promag_scar17_7.62x51_50r_drum,-14,0.18,0,-16,-32,ProMag drum: fiddly to seat
+cartesia_productions_x25_7.62x51_drum_50r,-14,0.14,0,-14,-28,".308 50R drum: heavy, wide"
 dragoon_systems_l7awm_7.62x51_20r,0,0,0,0,0,slot default
-dragoon_systems_l7awm_7.62x51_25r,-2,0.02,0,-4,-4,slightly longer than 20R
+dragoon_systems_l7awm_7.62x51_25r,-5,0.03,0,-4,-8,slightly longer than 20R
 dragoon_systems_l7awm_translucent_7.62x51_20r,0,0,0,0,0,"standard part, same as default"
-dragoon_systems_l7awm_translucent_7.62x51_25r,-2,0.02,0,-4,-4,same as opaque 25R
-magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,-4,0.11,0,-15,-15,".308 50R drum, old E one lower than X25"
-magtap_pmag_ac_10r,-2,0.03,0,-5,-5,10R box hangs below the stock line
+dragoon_systems_l7awm_translucent_7.62x51_25r,-5,0.03,0,-4,-8,same as opaque 25R
+magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,-15,0.15,0,-15,-30,".308 50R drum, old E one lower than X25"
+magtap_pmag_ac_10r,-5,0.05,0,-5,-10,10R box hangs below the stock line
 magtap_pmag_ac_5r,0,0,0,0,0,slot default
-scrubs_outdoors_roosevelt_700_.308_10r_mag,-2,0.03,0,-5,-5,10R box hangs below the stock line
+scrubs_outdoors_roosevelt_700_.308_10r_mag,-5,0.05,0,-5,-10,10R box hangs below the stock line
 scrubs_outdoors_roosevelt_700_.308_5r_mag,0,0,0,0,0,slot default
 7.62x54_mosin_5r,0,0,0,0,0,slot default
-7.62x54_promag_10r,-3,0.04,0,-7,-7,10R box hangs well below
-7.62x54_promag_5r,-1,0.02,0,-3,-3,detachable box protrudes; old E below fixed box
-tt33_extended_16r_mag,-3,0.04,0,-7,-7,pistol stick doubles length below the grip
+7.62x54_promag_10r,-8,0.06,0,-7,-14,10R box hangs well below
+7.62x54_promag_5r,-3,0.03,0,-3,-6,detachable box protrudes; old E below fixed box
+tt33_extended_16r_mag,-8,0.06,0,-7,-14,pistol stick doubles length below the grip
 tt33_std_8rnd,0,0,0,0,0,slot default
 7.62x39_akms_aluminium_30r_mag,0,0,0,-1,0,"standard part, same as default"
-7.62x39_ati_schmeisser_ak47_windowed_60r_mag,-2,0.08,0,-9,-10,60R quad-stack
+7.62x39_ati_schmeisser_ak47_windowed_60r_mag,-8,0.1,0,-9,-18,"60R quad-stack: wide, double-width feed"
 7.62x39_kazarov_akm_6l10_30r_mag,0,0,0,0,0,"standard part, same as default"
 7.62x39_kazarov_akm_ribbed_1955_30r_mag,0,0,0,0,0,slot default
 7.62x39_magtap_pmag_akm_30r,0,0,0,-1,0,"standard part, same as default"
 7.62x39_promag_ak47_polymer_mag_30r,0,0,0,-0.5,0,"standard part, same as default"
-7.62x39_promag_ak47_polymer_mag_40r,-3,0.04,0,-7,-7,40R long stick
-7.62x39_rkm_korean_ak_10r_mag,1,-0.08,0,8,9,10R tier
-7.62x39_rwb_ak47_100r_drum_mag,-5,0.12,0,-16,-17,heaviest magazine; big drum
-7.62x39_rwb_ak47_75r_drum_mag,-2,0.1,0,-12,-12,75R drum
-7.62x39_veg_amd65_hungarian_20r_mag,0,-0.04,0,3.5,4,20R tier
+7.62x39_promag_ak47_polymer_mag_40r,-8,0.06,0,-7,-14,40R long stick
+7.62x39_rkm_korean_ak_10r_mag,4,-0.12,0,8,16,10R tier
+7.62x39_rwb_ak47_100r_drum_mag,-16,0.16,0,-16,-32,heaviest magazine; big drum
+7.62x39_rwb_ak47_75r_drum_mag,-11,0.13,0,-12,-24,"75R drum: wide, catches on the support arm"
+7.62x39_veg_amd65_hungarian_20r_mag,1,-0.06,0,3.5,7,20R tier
 7.62x51_kazarov_group_ak308_20r_mag,0,0,0,0,0,slot default
-promag_saiga308_sai_a5_polymer_mag_24r,-1,0.015,0,-2.5,-2.5,slightly longer than 20R
-sgm_tactical_saiga308_10r_mag,2,-0.05,0,6.5,7,10R on a 20R gun
-sgm_tactical_saiga308_15r_mag,0,-0.02,0,2.5,2,15R on a 20R gun
+promag_saiga308_sai_a5_polymer_mag_24r,-2,0.03,0,-2.5,-5,slightly longer than 20R
+sgm_tactical_saiga308_10r_mag,5,-0.08,0,6.5,13,10R on a 20R gun
+sgm_tactical_saiga308_15r_mag,2,-0.03,0,2.5,5,15R on a 20R gun
 sgm_tactical_saiga308_20r_mag,0,0,0,-0.5,0,"standard part, same as default"
-sgm_tactical_saiga308_25r_mag,-1,0.02,0,-3,-3,"25R, a bit longer"
-sgm_tactical_saiga308_3r_mag,7,-0.08,0,19,15,old 19 generous: three rounds cannot carry a fight
-sgm_tactical_saiga308_5r_mag,5,-0.08,0,13,13,"short .308 box, a step below the 3R"
+sgm_tactical_saiga308_25r_mag,-3,0.03,0,-3,-6,"25R, a bit longer"
+sgm_tactical_saiga308_3r_mag,12,-0.13,0,19,25,"old 19 generous; stick handling cap +12, one step past the 5R"
+sgm_tactical_saiga308_5r_mag,11,-0.12,0,13,23,stick handling cap; stays a step below the 3R
 springfield_armory_m14_7.62x51_modified_20r_mag,0,0,0,0.5,0,"standard part, same as default"
-springfield_armory_m14_7.62x51_modified_30r_mag,-2,0.04,0,-6,-6,30R .308 stick
-custom_pm_ppsh_9x18_84r_drum_mag,-3,0.09,0,-12,-12,drum on a small pistol
+springfield_armory_m14_7.62x51_modified_30r_mag,-6,0.06,0,-6,-12,30R .308 stick
+custom_pm_ppsh_9x18_84r_drum_mag,-12,0.12,0,-12,-24,drum on a small pistol: handling hit
 izhevsk_pm_9x18_8r_magazine,0,0,0,0,0,slot default
-9x19_glock_stick_31r,-1,0.03,0,-3,-4,31R stick inside a carbine well
-9x19_glock_stick_31r_vector,-1,0.025,0,16,-3.5,old +16 anomaly; set like the 31R stick
-9x19_sgmt_50r_drum,-1,0.07,0,-7,-8,9mm 50R drum
+9x19_glock_stick_31r,-2,0.04,0,-3,-6,31R stick inside a carbine well
+9x19_glock_stick_31r_vector,-2,0.04,0,16,-6,old +16 anomaly; set like the 31R stick
+9x19_sgmt_50r_drum,-5,0.09,0,-7,-14,9mm 50R drum
 pf940_gen5_9x19_17r_magazine,0,0,0,0,0,slot default
-custom_hart_smg_9x19_50r_mag,-7,0.07,0,-15,-14,"very long 50R stick, hits everything"
-evermag_hart_ar9_10r_mag,2,-0.08,0,10,10,10R tier
-evermag_hart_ar9_20r_mag,2,-0.04,0,6,6,much shorter than the 32R stick
+custom_hart_smg_9x19_50r_mag,-12,0.15,0,-15,-27,very long 50R stick; handling at the stick floor
+evermag_hart_ar9_10r_mag,8,-0.12,0,10,20,10R tier
+evermag_hart_ar9_20r_mag,6,-0.06,0,6,12,much shorter than the 32R stick
 hart_32rd,0,0,0,0,0,slot default
-roch_custom_steyr_aug_9x19_40r_mag,-3,0.05,0,-8,-8,long 40R stick
+roch_custom_steyr_aug_9x19_40r_mag,-8,0.08,0,-8,-16,long 40R stick
 steyr_aug_para_mp88_9x19_25r_mag,0,0,0,0,0,slot default
-steyr_mpi_69_81_9x19_32r_mag,-1,0.03,0,-4,-4,slightly longer curved steel stick
+steyr_mpi_69_81_9x19_32r_mag,-4,0.04,0,-4,-8,slightly longer curved steel stick
 whitner_defense_edc_x9_10r_magazine,0,0,0,0,0,slot default
-whitner_defense_edc_x9_15r_magazine,-0.5,0.015,0,-2,-2,slightly longer pistol mag
-whitner_defense_edc_x9_18r_magazine,-1,0.02,0,-3,-3,longer pistol mag
-fst_kosch_9x19_50r_drum_magazine,-2,0.07,0,-6,-9,drum on a pistol frame; old E low for a drum
+whitner_defense_edc_x9_15r_magazine,-1,0.03,0,-2,-4,slightly longer pistol mag
+whitner_defense_edc_x9_18r_magazine,-3,0.03,0,-3,-6,longer pistol mag
+fst_kosch_9x19_50r_drum_magazine,-7,0.09,0,-6,-16,drum on a pistol frame is worse than the 31R stick
 kosch_9x19_17r_magazine,0,0,0,0,0,slot default
-kosch_9x19_31r_stick_magazine,-3,0.05,0,-8,-8,pistol stick far below the grip
-cartesia_productions_mp5_50r_9x19_drum,-1,0.07,0,-6,-8,9mm 50R drum; old E low for a drum
+kosch_9x19_31r_stick_magazine,-8,0.08,0,-8,-16,pistol stick far below the grip
+cartesia_productions_mp5_50r_9x19_drum,-4,0.08,0,-6,-12,9mm 50R drum; old E low for a drum
 hk_mp5_std_curved_30r_9x19_magazine,0,0,0,0,0,slot default
-hk_mp5_straight_30r_9x19_magazine,0,-0.01,0,1,1,straight body indexes square into the well
-bd_mp9_9x19_15r_mag,3,-0.03,0,6,6,"mag in grip: length matters for handling, reload stays easy"
-bd_mp9_9x19_20r_mag,2,-0.02,0,4,4,mag in grip: length matters for handling
-bd_mp9_9x19_25r_mag,1,-0.01,0,2,2,mag in grip: length matters for handling
+hk_mp5_straight_30r_9x19_magazine,0,-0.02,0,1,2,straight body indexes square into the well
+bd_mp9_9x19_15r_mag,7,-0.05,0,6,12,"mag in grip: length matters for handling, reload stays easy"
+bd_mp9_9x19_20r_mag,5,-0.03,0,4,8,mag in grip: length matters for handling
+bd_mp9_9x19_25r_mag,2,-0.02,0,2,4,mag in grip: length matters for handling
 bd_mp9_9x19_30r_mag,0,0,0,0,0,slot default
-kalashnikov_usa_kp9_9x19_50r_drum_mag,-1,0.07,0,-6,-8,9mm 50R drum; old E low for a drum
+kalashnikov_usa_kp9_9x19_50r_drum_mag,-4,0.08,0,-6,-12,9mm 50R drum; old E low for a drum
 kazarov_pp-19-01_vityaz_9x19_30r_mag,0,0,0,0,0,slot default
-kazarov_saiga_9_9x19_pinned_10r_mag,1,-0.08,0,9,9,10R tier
+kazarov_saiga_9_9x19_pinned_10r_mag,6,-0.12,0,9,18,10R tier
 hk_ump9_9x19_30r_mag,0,0,0,0,0,slot default
 nbs_ar15_9x19_hart_mag_adapter,0,0,0,0,0,slot default
-kalis_kosch_10mm_18r_magex2,-3,0.05,0,-8,-8,extension makes a long pistol stick
-dante_freelance_kosch_40sv_10r_carbine_magex,-1,0.02,0,-3,-3,+10R extension
-dante_freelance_kosch_40sv_10r_pistol_magex,-1,0.025,0,-3.5,-3.5,"+10R extension, old E half lower"
-kalis_kosch_45acp_17r_magex2,-3,0.05,0,-8,-8,extension makes a long pistol stick
-kalis_kosch_9x19_23r_magex2,-4,0.06,0,-10,-10,"40R total, longest pistol stick"
+kalis_kosch_10mm_18r_magex2,-8,0.08,0,-8,-16,extension makes a long pistol stick
+dante_freelance_kosch_40sv_10r_carbine_magex,-3,0.03,0,-3,-6,+10R extension
+dante_freelance_kosch_40sv_10r_pistol_magex,-3,0.04,0,-3.5,-7,"+10R extension, old E half lower"
+kalis_kosch_45acp_17r_magex2,-8,0.08,0,-8,-16,extension makes a long pistol stick
+kalis_kosch_9x19_23r_magex2,-11,0.09,0,-10,-20,"40R total, longest pistol stick"
 kosch_default_large_mag_plate,0,0,0,0,0,own E 0
 kosch_default_small_mag_plate,0,0,0,0,0,own E 0
-custom_paragon_357_44mag_2r_mag_extension,-1,0.015,0,-2.5,-2.5,+2R extension
-custom_paragon_50ae_1r_extension,-1,0.02,0,-3,-3,heavy .50AE extension
+custom_paragon_357_44mag_2r_mag_extension,-2,0.03,0,-2.5,-5,+2R extension
+custom_paragon_50ae_1r_extension,-3,0.03,0,-3,-6,heavy .50AE extension
 iwrm_vulcan_paragon_mag_bottom_plate,0,0,0,0,0,own E 0
-proclip_paragon_mag_bottom_plate,0,-0.005,0,0.5,0.5,"deagle-stats raised E -1 to 0.5: a half point of reload, like the other plates"
+proclip_paragon_mag_bottom_plate,0,-0.01,0,0.5,1,"own E 0.5: small reload gain, like the other plates"
 iwrm_vulcan_paragon_357mag_9r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_44mag_8r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_50ae_7r_mag,0,0,0,0,0,"standard part, same as default"
-mp133_+2r_mag_ex,-3,0,0,-3,-3,tube weight forward
-mp133_+4r_mag_ex,-5,0,0,-5,-5,tube weight forward
+mp133_+2r_mag_ex,-6,0,0,-3,-6,tube weight forward
+mp133_+4r_mag_ex,-10,0,0,-5,-10,tube weight forward
 mp153_4r_mag_cap,0,0,0,0,0,slot default
 mp133_shell_feeder,0,0,0,0,0,slot default
 hk_mp5_std_charging_handle,0,0,0,0,0,own E 0
-kfp_knurled_extended_mpi54_charging_handle,0,-0.01,0,1,1,easier HK slap
+kfp_knurled_extended_mpi54_charging_handle,0,-0.02,0,1,2,easier HK slap
 hk_mp5_std_mag_plate,0,0,0,0,0,own E 0
-bd_mp9n_oem_bolt_release,0,-0.005,0,0.5,0.5,old E +0.5
+bd_mp9n_oem_bolt_release,0,-0.01,0,0.5,1,old E +0.5
 lowenherz_tmp_mp9_oem_bolt_release,0,0,0,0,0,own E 0
 lowenherz_tmp_mp9_oem_charging_handle,0,0,0,0,0,own E 0
-bd_mp9n_oem_mag_release,0,-0.005,0,0.5,0.5,old E +0.5
+bd_mp9n_oem_mag_release,0,-0.01,0,0.5,1,old E +0.5
 lowenherz_tmp_mp9_oem_mag_release,0,0,0,0,0,own E 0
 bd_mp9_oem_mag_bottom_plate,0,0,0,0,0,own E 0
-sic_sturmer_p226_std_two_piece_magwell_grip,0,-0.015,0,1,1.5,pistol funnel: no support-hand hold
-ravaryn_arms_sic_p_series_extended_mag_release,0,-0.015,0,1,1.5,extended release
+sic_sturmer_p226_std_two_piece_magwell_grip,0,-0.02,0,1,2,pistol funnel: no support-hand hold
+ravaryn_arms_sic_p_series_extended_mag_release,0,-0.02,0,1,2,extended release
 sic_sturmer_p_series_oem_mag_release,0,0,0,0,0,own E 0
-nexa_tactical_p226_4r_mag_extension,-1,0.01,0,-2,-2,+4R pistol extension
+nexa_tactical_p226_4r_mag_extension,-2,0.02,0,-2,-4,+4R pistol extension
 sic_sturmer_p226_mag_bottom_plate,0,0,0,0,0,slot default
-fireline_+2r_ext_pm_mag_plate,-1,0.01,0,-2,-2,+2R pistol extension
+fireline_+2r_ext_pm_mag_plate,-2,0.02,0,-2,-4,+2R pistol extension
 izhevsk_pm_mag_bottomplate,0,0,0,0,0,own E 0
-equinox_plus_5_pmag_mag_extension,-1,0.01,0,-2,-2,"+5R: longer base, longer seat"
+equinox_plus_5_pmag_mag_extension,-2,0.02,0,-2,-4,"+5R: longer base, longer seat"
 magtap_pmag_ak74/akm_bottom_plate,0,0,0,0,0,own E 0
-magtap_ranger_ak74/akm_bottom_plate,0,-0.015,0,1,1.5,pull tab: faster draw from pouch
-magtap_ranger_m3_bottom_plate,0,-0.015,0,1,1.5,pull tab: faster draw from pouch
+magtap_ranger_ak74/akm_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch
+magtap_ranger_m3_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch
 magtap_std_m3_bottom_plate,0,0,0,0,0,own E 0
 kazarov_pp-19-01_mag_bottom_plate,0,0,0,0,0,own E 0
 kazarov_pp-19-01_vityaz_mag_release,0,0,0,0,0,own E 0
 kazarov_pp-19-01_vityaz_magwell,0,0,0,0,0,own E 0
 scrubs_outdoors_roosevelt_700_.308_magwell,0,0,0,0,0,own E 0
-mcs_rev21_gen2_r700_mag_release,0,-0.015,0,0,1.5,only choice; keeps own value
+mcs_rev21_gen2_r700_mag_release,0,-0.02,0,1,2,only choice; keeps own value
 r870_shell_carrier,0,0,0,0,0,slot default
-rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.015,0,1,1.5,bumper plate: easier to grab and seat
+rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat
 rsa_sg58_mag_bottom_plate,0,0,0,0,0,own E 0
-sg58_std_charging_handle,0,-0.01,0,1,1,only choice; own E 1
-sanxian_qbz95_mag_release,0,0,0,0,0,own E 0
+sg58_std_charging_handle,0,-0.02,0,1,2,only choice; own E 1
+sanxian_qbz95_mag_release,0,0,0,,0,own E 0
 scar47_mag_release,0,0,0,0,0,own E 0
-pmm_scar_16_magwell,0.5,-0.015,0,2,2,"flared well, something to index on"
-pmm_scar_17_magwell_type1,0.5,-0.015,0,2,2,"flared well, something to index on"
-pmm_scar_17_magwell_type2,1,-0.015,0,2.5,2.5,"larger flare, more to hold"
+pmm_scar_16_magwell,2,-0.02,0,2,4,"flared well, something to index on"
+pmm_scar_17_magwell_type1,2,-0.02,0,2,4,"flared well, something to index on"
+pmm_scar_17_magwell_type2,3,-0.02,0,2.5,5,"larger flare, more to hold"
 sig_sauer_p320_9x19_17r_mag,0,0,0,0,0,slot default
-sig_sauer_p320_9x19_21r_mag,-0.5,0.015,0,-2,-2,slightly longer pistol mag
-sig_sauer_p320_9x19_30r_mag,-3,0.05,0,-8,-8,pistol stick far below the grip
+sig_sauer_p320_9x19_21r_mag,-1,0.03,0,-2,-4,slightly longer pistol mag
+sig_sauer_p320_9x19_30r_mag,-8,0.08,0,-8,-16,pistol stick far below the grip
 sig_sauer_p320_mag_bottom_plate,0,0,0,0,0,slot default
 sig_sauer_p320_mag_long_sleeve,1.5,0,1.5,1.5,3,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged"
 sig_sauer_p320_mag_short_sleeve,1,0,1,1,2,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged"
-sig_sauer_p320_x_mag_funnel,0,-0.015,0,1,1.5,pistol funnel: no support-hand hold
+sig_sauer_p320_x_mag_funnel,0,-0.02,0,1,2,pistol funnel: no support-hand hold
 adapt2_mod3_mag_bottom_plate,0,0,0,0,0,own E 0
 stanag_30r_plate,0,0,0,0,0,slot default
 steyr_aug_austrian_mag_bottom_plate,0,0,0,0,0,own E 0
-allpistolsprings_tt33_+1r_mag_extension,0,0.01,0,-1,-1,"+1R, only a little longer"
+allpistolsprings_tt33_+1r_mag_extension,-1,0.01,0,-1,-2,"+1R, only a little longer"
 tt33_std_mag_btmplt,0,0,0,0,0,own E 0
 tt33_mag_release,0,0,0,0,0,own E 0
 hk_ump_bolt_catch,0,0,0,0,0,own E 0
@@ -290,6 +290,20 @@ hk_ump_paddle_mag_release,0,0,0,0,0,own E 0
 kalis_scalar_gen3_bolt_catch,0,0,0,0,0,own E 0
 kalis_scalar_std_bolt_catch,0,0,0,0,0,own E 0
 kalis_scalar_std_bolt_catch_block,0,0,0,0,0,own E 0
-kalis_scalar_std_charging_handle,0,-0.01,0,1,1,only choice; own E 1
+kalis_scalar_std_charging_handle,0,-0.02,0,1,2,only choice; own E 1
 kalis_scalar_std_charging_handle_support,0,0,0,0,0,own E 0
 kalis_scalar_std_grip_bottom_plate,0,0,0,0,0,own E 0
+sic_sturmer_p226_9x19_15r_mag,0,0,0,0,0,slot default
+tt33_slide_catch,0,0,0,0,0,own E 0
+kosch_default_slide_catch,0,0,0,0,0,own E 0
+glock20_std_slide_release,0,0,0,0,0,own E 0
+sig_sauer_p320_mag_release,0,0,0,0,0,own E 0
+sig_sauer_p320_slide_release,0,0,0,0,0,own E 0
+hk_mp5_std_mag_release,0,0,0,0,0,own E 0
+kalis_scalar_std_mag_release,0,0,0,0,0,own E 0
+kalis_scalar_gen3_mag_release,0,0,0,0,0,own E 0
+kalis_scalar_gen3_mag_release_cover,0,0,0,0,0,own E 0
+stanag_bottom_plate,0,0,0,0,0,own E 0
+aft_mk_16_std_magplate,0,0,0,0,0,slot default
+sic_sturmer_p_series_oem_slide_release,0,0,0,,0,own E blank
+izhevsk_pm_mag_release_spring,0,0,0,,0,own E blank

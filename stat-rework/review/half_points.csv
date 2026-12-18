@@ -1,7 +1,5 @@
 family,name,handling,stability,reason
 barrel,r870_325mm_sawn_off_vent_ribs,6.5,0,half point kept: stays distinct from r870_325mm_sawn_off (6.5/0 vs 6/0 at half points)
-handguard,acp95_side_rail,-0.5,0,
-handguard,addon_hk_upper_receiver_picatinny_rail,-0.5,0,
 handguard,axtell_defense_5inch_picatinny_rail_panel,1.5,1.5,
 handguard,cerberus_arms_aug_cantiliver_forend_handguard,2.5,1.5,
 handguard,cgr_abomination,0.5,0.5,
@@ -46,12 +44,9 @@ handguard,generic_9_slot_mlok_rail_bottom,-0.5,-0.5,
 handguard,generic_9_slot_mlok_rail_side,-0.5,-0.5,
 handguard,generic_9_slot_mlok_rail_top,-0.5,-0.5,
 handguard,hilt_defense_scar47_mlok_handguard,1.5,2.5,
-handguard,hk_ump_bottom_handguard_rail,-0.5,0,
-handguard,ihs_aug_a3_sa_cqc_right_rail,-0.5,0,
 handguard,kalis_scalar_gen3_10inch_mlok_handguard,1.5,2.5,
 handguard,kalis_scalar_mk1_handguard,1.5,2.5,
 handguard,kalis_scalar_mk5_handguard,1.5,2.5,
-handguard,lm2,-0.5,0,
 handguard,magtap_mlok_1.6_bottom,-0.5,-0.5,
 handguard,magtap_mlok_1.6_side,-0.5,-0.5,
 handguard,magtap_mlok_1.6_top,-0.5,-0.5,
@@ -73,42 +68,17 @@ handguard,pac_mlok_3inch_5_slot_rail_section_side,-0.5,-0.5,
 handguard,pac_mlok_3inch_5_slot_rail_section_top,-0.5,-0.5,
 handguard,pmm_scar_mlok_xl_rail_extension_mre_xl,1.5,2.5,
 handguard,rsa_sg58_metric_mlok_mid_length_top_handguard,2.5,1.5,
-handguard,spinner_extended_multislot_rail_base,-0.5,0,
 handguard,target_sports_universal_11.3inch_hg_mlok,2.5,1.5,
 handguard,target_sports_universal_11.3inch_hg_picatinny,2.5,1.5,
 handguard,veles_npn_2_half_rail_cover,0.5,0.5,
 handguard,xtm_4_piece,1.5,2,
-internals,apex_bolt_handle_for_scar,0.5,0,
-internals,cerberus_arms_aug_raptor_charging_handle,0.5,0,
-internals,dynamic_development_group_ambi_scarging_handle,0.5,0,
 internals,lockwood_trigger,2.5,2.5,half point kept: stays distinct from hart_m4a1_std_trigger (2.5/2.5 vs 2/2 at half points)
 internals,talvern_enhanced_ar15_trigger_guard,2.5,2.5,half point kept: stays distinct from hart_m4a1_trigger_guard (2.5/2.5 vs 2/2 at half points)
 internals,tsa_custom_trigger,3.5,3.5,half point kept: stays distinct from ardian_weapons_ar15_flat_vertex_fb_trigger (3.5/3.5 vs 3/3 at half points)
-internals,tss_custom_ak_bolt_on_oversize_gen3_charging_handle,0.5,0,
-internals,veles_rp1_ak_charging_handle,0.5,0,
-mag_control,hpf_concepts_rcm_ar15_milspec_magwell,0.5,0,
-mag_control,iron_claw_tactical_gen2_ak_magwell_system,0.5,0,
-mag_control,pmm_scar_16_magwell,0.5,0,
-mag_control,pmm_scar_17_magwell_type1,0.5,0,
 mag_control,sig_sauer_p320_mag_long_sleeve,1.5,1.5,
-magazine,kosch_40sv_15r_magazine,-0.5,0,
-magazine,kosch_45acp_13r_magazine,-0.5,0,
-magazine,sig_sauer_p320_9x19_21r_mag,-0.5,0,
-magazine,whitner_defense_edc_x9_15r_magazine,-0.5,0,
 muzzle,st_dtkai_mb,-1.5,0,half point kept: stays distinct from v762_vr05_mb (-1.5/0 vs -1/0 at half points)
 muzzle,v762_vr04_mb,-1.5,0,half point kept: stays distinct from v762_vr05_mb (-1.5/0 vs -1/0 at half points)
 muzzle,v762_vr10m_mb,-0.5,0,half point kept: stays distinct from kazarov_ak105_6p44_020_compensator (-0.5/0 vs 0/0 at half points)
 muzzle,vs_05,-0.5,0,half point kept: stays distinct from kazarov_ak105_6p44_020_compensator (-0.5/0 vs 0/0 at half points)
-optic,cosmotac_mpr45_offset_mount,-0.5,0,half point kept: stays distinct from gbrs_group_lerna_picatinny_holotec_mount (-0.5/0 vs 0/0 at half points)
-optic,holotec_xps2_green_holo_sight,-1.5,0,half point kept: stays distinct from sic_sturmer_scipio5x_gen2_sight (-1.5/0 vs -1/0 at half points)
-optic,holotec_xps2_holo_sight,-1.5,0,half point kept: stays distinct from sic_sturmer_scipio5x_gen2_sight (-1.5/0 vs -1/0 at half points)
-optic,holotec_xps2z_zombie_stopper_holo_sight,-1.5,0,half point kept: stays distinct from sic_sturmer_scipio5x_gen2_sight (-1.5/0 vs -1/0 at half points)
-optic,priceli_narod_okp_7_picatinny,-1.5,0,half point kept: stays distinct from sic_sturmer_scipio5x_gen2_sight (-1.5/0 vs -1/0 at half points)
-optic,veles_chelomo_pk06_kobra_sight,-2.5,0,half point kept: stays distinct from holostar_hx510c_gr_reflex (-2.5/0 vs -2/0 at half points)
-optic,virticon_rmr_ac32066_offset,-0.5,0,half point kept: stays distinct from gbrs_group_lerna_picatinny_holotec_mount (-0.5/0 vs 0/0 at half points)
-optic,vortex_optics_razor_amg_uh1_gen1_sight,-1.5,0,half point kept: stays distinct from sic_sturmer_scipio5x_gen2_sight (-1.5/0 vs -1/0 at half points)
 stock,kf_416a5_extended_castlenut,0.5,0.5,
 stock,sigma_tek_plank,-0.5,-0.5,
-tactical,l3harrison_atpial_an_peq_15,-0.5,0,half point kept: stays distinct from be_meyers_mawl_c1+ (-0.5/0 vs 0/0 at half points)
-tactical,l3harrison_mipim_an_peq_16b,-0.5,0,half point kept: stays distinct from be_meyers_mawl_c1+ (-0.5/0 vs 0/0 at half points)
-tactical,veles_perst_3_classic_gen4_green,-0.5,0,half point kept: stays distinct from be_meyers_mawl_c1+ (-0.5/0 vs 0/0 at half points)

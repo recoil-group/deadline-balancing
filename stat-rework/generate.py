@@ -253,9 +253,13 @@ def generate(ctx=None, families=None):
             rule = (rule + "; " if rule else "") + f"override ({o['_source']})"
         f = fixed.get(n)
         if f:
+            blank = raw.get("ergonomics", "") == ""
             for k in NEW_STATS:
                 if k in f:
-                    vals[k] = float(f[k])
+                    x = float(f[k])
+                    if blank and x:
+                        print(f"warning: values/{f['_source']}: {n} has blank E but {k} {f[k]}", file=sys.stderr)
+                    vals[k] = None if blank and not x else x
             if "barrel_deviation" in f:
                 vals["barrel_deviation"] = f["barrel_deviation"]
             note = f["why"]

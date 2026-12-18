@@ -20,10 +20,12 @@ Special cases:
   shotguns), recomputed from the stocks here. The FRS-15 endplate stays one under the EWS (old E 2
   against 3), and the AGR cap is the Raptor's value less the AGR grip it needs.
 
+A part that another file in values/ holds is dropped from this one, so each part has one source.
 Afterwards it checks that no competing set changes order on handling or stability.
 """
 
 import csv
+import glob
 import math
 import os
 import sys
@@ -34,6 +36,8 @@ sys.path.insert(0, HERE)
 
 import generate  # noqa: E402
 import profiles  # noqa: E402
+import rounding  # noqa: E402
+import rules  # noqa: E402
 
 PATH = os.path.join(HERE, "values", "handguard_stock.csv")
 COLUMNS = ["name", "family", "handling", "stability", "barrel_deviation", "old_E", "stat_term", "why"]
@@ -150,6 +154,15 @@ def main(dry):
     ctx = generate.Context()
     with open(PATH, encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
+    elsewhere = set()
+    for path in glob.glob(os.path.join(HERE, "values", "*.csv")):
+        if os.path.abspath(path) != os.path.abspath(PATH):
+            with open(path, encoding="utf-8-sig", newline="") as f:
+                elsewhere.update(r["name"].strip() for r in csv.DictReader(f))
+    for r in rows:
+        if r["name"] in elsewhere:
+            print(f"dropped, held by another values file: {r['name']}")
+    rows = [r for r in rows if r["name"] not in elsewhere]
     ref = handguard_refs(ctx, {r["name"]: r["why"] for r in rows})
     old = {r["name"]: (num(r["handling"]), num(r["stability"])) for r in rows}
     new = dict(old)
@@ -177,8 +190,8 @@ def main(dry):
         else:
             new[n] = rescale(h, s, v, e)
 
-    _, out, _ = generate.generate(ctx)
-    grip = (out[AGR_GRIP]["handling"], out[AGR_GRIP]["stability"])
+    g_ = rules.restat(ctx.items[AGR_GRIP], ctx)
+    grip = (rounding.round_half(g_["handling"]), rounding.round_half(g_["stability"]))
     dev = {r["name"] for r in rows if r["barrel_deviation"]}
     for n, (chain, shotgun) in STOCKLESS.items():
         best = sum(new[m][0] for m in chain)

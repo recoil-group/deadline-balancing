@@ -25,6 +25,20 @@ from generate import generate, load_values  # noqa: E402
 
 TOLERANCE = 0.5
 HANDLING_ONLY = {"handling", "optic_compact", "mount", "barrel", "optic_scope"}
+RELOAD_EXCEPTIONS = {  # values/reload.csv parts set off the rule on purpose
+    "custom_hart_smg_9x19_50r_extension": "magazine anomaly: old E -45, priced like the 95R drum",
+    "9x19_glock_stick_31r_vector": "magazine anomaly: old E +16, set like the Glock 31R",
+    "sgm_tactical_saiga308_3r_mag": "magazine cap: stick handling at most +12",
+    "sgm_tactical_saiga308_5r_mag": "magazine cap: stick handling at most +12, a step below the 3R",
+    "5.56x45_centrefire_mag5100_100r_mag": "magazine floor: drum handling at least -25",
+    "custom_hart_smg_9x19_50r_mag": "magazine floor: stick handling at least -12",
+    "fst_kosch_9x19_50r_drum_magazine": "magazine order: a pistol drum is worse than the 31R stick",
+    "nm_far_polymer_mag_20r": "magazine twins: the two polymer FAL 20R are equal",
+    "rsa_sg58_far_metric_polymer_magazine_20r": "magazine twins: the two polymer FAL 20R are equal",
+}
+PENDING_FAMILIES = {"barrel", "muzzle", "bayonet"}
+SUPPRESSOR_SHIELDS = {"taclite_rac_gen2_6inch_suppressor_shield", "taclite_rac_gen2_7inch_suppressor_shield",
+                      "taclite_rac_gen3_6inch_suppressor_shield", "taclite_rac_gen3_7inch_suppressor_shield"}
 
 
 def _f(x):
@@ -45,27 +59,31 @@ def relative_bases():
     return out
 
 
-def reason(it, v, fixed, p):
+def reason(it, v, fixed, p, e):
     n = it["name"]
     f = fixed.get(n)
     why = (f or {}).get("why", "")
+    if not f and (it["family"] in PENDING_FAMILIES or p == "barrel" or n in SUPPRESSOR_SHIELDS):
+        return "pending: barrel and muzzle split"
     if p == "stockless" or why.startswith(("No stock", "Obrez")):
         return "stockless: handiest real stock - 5, stability -20 (-12 on shotguns)"
     if n in cycling.PARTS:
         fr, action, _ = cycling.PARTS[n]
         return f"cycling: {fr * 100:+g}% fire_rate priced at {cycling.PRICE[action]:g} E per %"
     vals = [v.get(k) or 0.0 for k in ("handling", "reload_time", "stability")]
-    if not any(vals) and it["ergonomics"]:
+    if not any(vals) and e:
         return "E dropped to 0 on purpose (standard control or container)"
     r = profiles.row(n) or {}
     if _f(r.get("value")) is not None:
         return f"known anomaly: profile value {r['value']} instead of E"
     if p in HANDLING_ONLY and (not f or not v.get("stability")):
-        return f"family pass to come: handling-only profile {p}"
+        return f"handling-only profile {p}, kept at h = E"
+    if n in RELOAD_EXCEPTIONS:
+        return RELOAD_EXCEPTIONS[n]
     if f:
         return ""
     if p in ("magazine", "reload_only"):
-        return f"family pass to come: reload part, profile {p}"
+        return f"reload part outside values/, profile {p}"
     return ""
 
 
@@ -86,7 +104,7 @@ def main(fams):
         term = strength.stat_term(v.get("handling"), v.get("reload_time"), v.get("stability"))
         if abs(term - e) > TOLERANCE + 1e-9:
             p = profiles.profile_of(it)
-            by_fam[fam].append((n, e, term, v, base is not None, reason(it, v, fixed, p)))
+            by_fam[fam].append((n, e, term, v, base is not None, reason(it, v, fixed, p, e)))
 
     total_off = total_bare = 0
     for fam in sorted(checked):

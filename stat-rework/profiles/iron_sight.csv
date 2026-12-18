@@ -62,6 +62,8 @@ holotec_exps2_hood,zero,,,,,,EOTech EXPS2 hood,high,cosmetic optic hood; no effe
 holotec_exps3_hood,zero,,,,,,EOTech EXPS3 hood,high,cosmetic optic hood; no effect,"misfiled: optic accessory, not iron sight; special: only choice"
 hughnitions_company_extra_high_front_sight,handling,,,1,,,suppressor-height pistol front sight (maker unidentified),low,suppressor-height front sight; handling Round 8: round 5 cut it to +1 like its matching rear and every other front sight; the round-7 row lost that.,special: old +2 looks like a leftover vs +1 elsewhere; existing override note applies
 hughnitions_company_extra_high_rear_sight,handling,,,,,,aftermarket Glock suppressor-height rear sight,low,Extra-high rear sight for co-witness over can/optic; handling,
+iwrm_vulcan_paragon_oem_front_sight,handling,,,,,,,medium,Pistol iron sight like the other irons; handling (deagle-stats),
+iwrm_vulcan_paragon_oem_rear_sight,handling,,,,,,,medium,Pistol iron sight like the other irons; handling (deagle-stats),
 izhevsk_pm_std_rear_sight,handling,,,,,,Izhmekh Makarov PM factory rear sight,high,Factory pistol rear notch; handling,
 kazarov_ak74_6p1_sb2_rear_sight,handling,,,,,,AK-74 6P1 Sb.2 rear sight leaf,high,rear sight leaf; handling,
 kazarov_ak74_front_sight_block,handling,,,,,,AK-74 front sight block,high,front sight block holding post and muzzle; sight family handling,
@@ -182,3 +184,7 @@ vism_pro_rs,handling,,,0,,,NcSTAR VISM Pro flip-up rear,medium,Flip-up rear BUIS
 whitner_defense_1911_tab_rear_battlesight,handling,,,,,,Wilson Combat Tactical Adjustable Battlesight,high,pistol rear sight; handling,special: only choice
 whitner_defense_edc_x9_snagfree_front_sight_green,handling,,,,,,Wilson Combat EDC X9 fiber front sight,high,pistol front sight; handling,
 whitner_defense_edc_x9_snagfree_front_sight_red,handling,,,,,,Wilson Combat EDC X9 fiber front sight,high,pistol front sight; handling,
+zs_sights_paragon_r3x_green_front_sight,handling,,,,,,,medium,Pistol iron sight like the other irons; handling (deagle-stats),
+zs_sights_paragon_r3x_green_rear_sight,handling,,,,,,,medium,Pistol iron sight like the other irons; handling (deagle-stats),
+zs_sights_paragon_r3x_orange_front_sight,handling,,,,,,,medium,Pistol iron sight like the other irons; handling (deagle-stats),
+zs_sights_paragon_r3x_orange_rear_sight,handling,,,,,,,medium,Pistol iron sight like the other irons; handling (deagle-stats),

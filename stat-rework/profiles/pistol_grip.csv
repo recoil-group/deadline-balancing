@@ -17,6 +17,9 @@ hera_arms_cqr_gen2_pistol_grip,even,,,,,,Hera Arms CQR Gen 2 (grip part of the C
 hk_g3_plastic_pistol_grip,even,,,,,,HK G3 polymer pistol grip,high,Standard G3/MP5 grip.,
 hk_psg1_grip_palm_rest,even,marksman,,,,,HK PSG1 grip palm shelf,high,Palm shelf of the PSG1 grip; sits only on that grip. Round 8: with the rest on even the marksman PSG1 grip came out handier than the plain G3 grip; marksman like the palm shelf.,special: only-choice child of hk_psg1_wooden_grip; parent carries the role
 hk_psg1_wooden_grip,even,marksman,,,,,HK PSG1 precision pistol grip,high,"Sniper grip with adjustable palm shelf for the PSG1; steady but slow, poor on an MP5.","special: hosts the palm rest child; role only on this grip, not the rest"
+iwrm_vulcan_paragon_mk19_pistol_grip,even,,,,,,,medium,Paragon grip like the other pistol grips; blank stats on deagle-stats,
+iwrm_vulcan_paragon_mk7_pistol_grip,even,,,,,,,medium,Paragon grip like the other pistol grips; blank stats on deagle-stats,
+iwrm_vulcan_rogue_paragon_rubber_pistol_grip,even,,,,,,,medium,Paragon grip like the other pistol grips; blank stats on deagle-stats,
 izhevsk_pm_bakelite_grip,even,,,,,,Izhmash PM bakelite grip panels,high,"Factory Makarov grip; default, E 0.",
 kalis_scalar_gen3_ar15_pistol_grip,even,,,,,,KRISS Vector Gen 3 beavertail pistol grip,high,Beavertail grip with swappable cores; not a CQB form despite round-6 typing.,special: hosts grip core child (scalar_grip_bottom_plate)
 kalis_scalar_gen3_grip_core,even,,,,,,KRISS Vector G3 Grip Core,high,Extended grip insert; tiny value.,

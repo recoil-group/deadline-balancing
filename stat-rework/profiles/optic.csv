@@ -77,6 +77,7 @@ cosmotac_mpr45_offset_mount,mount,,,,,,NcSTAR MPR45 45-degree offset mount,mediu
 cosmotac_vism_micro_green_dot_red_laser_vdgrlb,optic_compact,,,,,,NcSTAR VISM micro green dot with red laser,medium,"Micro green dot with built-in laser; compact optic, cost is sight acquisition","other: round-6 rule used bulky-sight 1.5x; it is a micro dot, compact profile"
 custom_bayonet_mount+_front_sight_mount,mount,,,,,,HK416 combined bayonet/front sight base,medium,Combined front sight and bayonet base; mount,
 dynamic_development_group_scar_fs_replacement_rail,mount,,,,,,SCAR front sight replacement rail,low,Replaces SCAR folding front sight with a rail section; mount,
+eaw_paragon_drd_mount,mount,,,,,,,medium,Red-dot mount; E 0 (deagle-stats),
 elcan_alt_view,zero,,,,,,generic,high,Not a real attachment (alternate view helper); no effect,
 elcan_c79a2,optic_scope,,,,,,ELCAN C79A2 3.4x,high,Large fixed 3.4x military scope; magnified,
 elcan_specter_os4x_sfov4,optic_scope,,,,,,ELCAN SpecterOS 4x SFOV4,high,Fixed 4x combat scope; magnified,

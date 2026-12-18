@@ -12,7 +12,7 @@ aug_a3_std_mag_release,reload_only,,,,,,Steyr AUG A3 standard mag release,high,"
 bd_mp9_oem_mag_bottom_plate,zero,,,,,,B&T MP9 magazine floorplate,high,"Magazine floorplate, cosmetic; no effect",
 bd_mp9n_oem_mag_release,reload_only,,,,0.5,,B&T MP9-N mag release,medium,Mag release; reload part with half its old ergonomics as handling (E0.5 keeps 0.5),
 cosmotac_blastar_vkarmw_magwell,reload_only,,,,0.5,,VISM Blast AR magwell funnel,medium,Clamp-on AR magwell funnel; reload only,"other: (round 8) Recoil -1/-1 on a plain clamp-on funnel, while the Rhino R-23 (a real magwell grip) has none, FANG magwells also carry -1 to -2 recoil. Check intent."
-custom_paragon_357_44mag_2r_extension,magazine,,,,,,Desert Eagle .357/.44 +2 base pad,medium,Capacity extension (8+2 on the .44); magazine rule,
+custom_paragon_357_44mag_2r_mag_extension,magazine,,,,,,Desert Eagle .357/.44 +2 base pad,medium,Capacity extension (8+2 on the .44); magazine rule,
 custom_paragon_50ae_1r_extension,magazine,,,,,,Desert Eagle .50 AE +1 base pad,medium,Capacity extension (7+1); magazine rule,
 dante_freelance_hart_smg_10r_mag_extension,magazine,,,,,,Taylor Freelance Colt 9mm +10 base pad,high,Capacity extension on the Colt 32R; magazine rule,special: no set and no weapons; appears unreachable
 dante_freelance_kosch_40sv_10r_carbine_magex,magazine,,,,,,unidentified (.40 Glock-pattern +10 basepad extension),low,Capacity extension for the .40 mag; magazine rule,
@@ -32,6 +32,7 @@ hk_ump_paddle_mag_release,reload_only,,,,,,HK UMP paddle mag release,high,"Stand
 hpf_concepts_rcm_ar15_milspec_magwell,reload_only,,,,1,,HRF Concepts Rifle Combat Magwell (RCM),high,Clamp-on flared polymer magwell funnel; reload only,
 iron_claw_tactical_gen2_ak_magwell_system,reload_only,,,,1,,"unidentified (AK flared magwell funnel, Gen2)",low,Flared AK magwell funnel speeds mag insertion; reload only,
 iwrm_vulcan_paragon_mag_bottom_plate,zero,,,,,,Desert Eagle magazine floorplate,high,Default floorplate with blank stats; no effect,
+iwrm_vulcan_paragon_oem_mag_release,reload_only,,,,,,,medium,Magazine release; reload part (deagle-stats),
 izhevsk_pm_mag_bottomplate,zero,,,,,,Makarov PM factory floorplate,high,Standard floorplate; no effect,
 izhevsk_pm_mag_release_spring,reload_only,,,,,,Makarov PM magazine release spring,high,Standard heel release; reload part with no value,"special: only-choice standard part, no values set"
 kalis_kosch_10mm_18r_magex2,magazine,,,,,,KRISS MagEx2 10mm +18 (Glock 20),high,Capacity extension sleeve turning a pistol mag into a long stick; magazine rule,

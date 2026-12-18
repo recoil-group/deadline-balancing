@@ -72,6 +72,16 @@ hk_ump_012_navy_lower_receiver,even,,,,,,HK UMP lower with Navy 0-1-2 trigger gr
 hk_ump_012d_navy_lower_receiver,even,,,,,,HK UMP lower with Navy 0-1-2-D trigger group (safe/semi/burst/auto),high,Full four-position lower; even.,
 hk_ump_01_navy_lower_receiver,even,,,,,,HK UMP lower with Navy 0-1 trigger group (safe/semi),high,Semi-only lower; old E is compensation for losing auto; even.,special: old +4 E compensates for no full auto rather than ergonomics
 hk_ump_01d_navy_lower_receiver,even,,,,,,HK UMP lower with Navy 0-1-D trigger group (safe/semi/auto),high,Default auto lower; baseline.,
+iwrm_vulcan_paragon_l5_frame,zero,,,,,,,medium,Paragon frame; blank stats on deagle-stats,
+iwrm_vulcan_paragon_l5_slide,even,,,,,,,medium,Paragon slide like the TT-33 slides; blank stats on deagle-stats,
+iwrm_vulcan_paragon_l6_frame,zero,,,,,,,medium,Paragon frame; blank stats on deagle-stats,
+iwrm_vulcan_paragon_mk19_frame,zero,,,,,,,medium,Paragon frame; blank stats on deagle-stats,
+iwrm_vulcan_paragon_mk19_slide,even,,,,,,,medium,Paragon slide like the TT-33 slides; blank stats on deagle-stats,
+iwrm_vulcan_paragon_mk19_slide_release,reload_only,,,,,,,medium,Slide release like the TT-33 slide catch; reload part (deagle-stats),
+iwrm_vulcan_paragon_mk1_frame,zero,,,,,,,medium,Paragon frame; blank stats on deagle-stats,
+iwrm_vulcan_paragon_mk1_slide,even,,,,,,,medium,Paragon slide like the TT-33 slides; blank stats on deagle-stats,
+iwrm_vulcan_paragon_mk1_slide_release,reload_only,,,,,,,medium,Slide release like the TT-33 slide catch; reload part (deagle-stats),
+iwrm_vulcan_paragon_mk7_slide,even,,,,,,,medium,Paragon slide like the TT-33 slides; blank stats on deagle-stats,
 izhevsk_pm_9x18_std_frame,even,,,,,,Makarov PM frame,high,Only-choice frame with no value; even (zero in effect),special: only-choice
 izhevsk_pm_9x18_std_slide,even,,,,,,Makarov PM slide,high,Only-choice slide with no value; even (zero in effect),special: only-choice
 izhevsk_pm_std_slide_stop,reload_only,,,,,,Makarov PM slide stop,high,Slide stop is the pistol bolt catch; any value belongs to reload,special: only-choice with no value

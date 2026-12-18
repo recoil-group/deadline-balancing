@@ -1,4 +1,7 @@
 name,handling,reload_time,stability,old_E_relative,new_total,why
+iwrm_vulcan_paragon_mk19_slide_release,0,0,0,0,0,own E blank
+iwrm_vulcan_paragon_mk1_slide_release,0,0,0,0,0,own E blank
+iwrm_vulcan_paragon_oem_mag_release,0,0,0,0,0,own E blank
 tss_custom_ak_bolt_on_oversize_gen3_charging_handle,0.5,-0.01,0,1.5,1.5,"oversize knob, compact"
 veles_rp1_ak_charging_handle,0.5,-0.015,0,2,2,large handle
 kazarov_ak74_mag_release,0,0,0,0,0,own E 0
@@ -222,10 +225,10 @@ kalis_kosch_45acp_17r_magex2,-3,0.05,0,-8,-8,extension makes a long pistol stick
 kalis_kosch_9x19_23r_magex2,-4,0.06,0,-10,-10,"40R total, longest pistol stick"
 kosch_default_large_mag_plate,0,0,0,0,0,own E 0
 kosch_default_small_mag_plate,0,0,0,0,0,own E 0
-custom_paragon_357_44mag_2r_extension,-1,0.015,0,-2.5,-2.5,+2R extension
+custom_paragon_357_44mag_2r_mag_extension,-1,0.015,0,-2.5,-2.5,+2R extension
 custom_paragon_50ae_1r_extension,-1,0.02,0,-3,-3,heavy .50AE extension
 iwrm_vulcan_paragon_mag_bottom_plate,0,0,0,0,0,own E 0
-proclip_paragon_mag_bottom_plate,0,0.01,0,-1,-1,"flush plate, less to grab"
+proclip_paragon_mag_bottom_plate,0,-0.005,0,0.5,0.5,"deagle-stats raised E -1 to 0.5: a half point of reload, like the other plates"
 iwrm_vulcan_paragon_357mag_9r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_44mag_8r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_50ae_7r_mag,0,0,0,0,0,"standard part, same as default"

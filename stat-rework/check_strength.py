@@ -24,7 +24,6 @@ import strength  # noqa: E402
 from generate import generate, load_values  # noqa: E402
 
 TOLERANCE = 0.5
-HANDLING_ONLY = {"handling", "optic_compact", "mount", "barrel", "optic_scope"}
 RELOAD_EXCEPTIONS = {  # values/reload.csv parts set off the rule on purpose
     "custom_hart_smg_9x19_50r_extension": "magazine anomaly: old E -45, priced like the 95R drum",
     "9x19_glock_stick_31r_vector": "magazine anomaly: old E +16, set like the Glock 31R",
@@ -71,8 +70,6 @@ def reason(it, v, fixed, p, e):
     r = profiles.row(n) or {}
     if _f(r.get("value")) is not None:
         return f"known anomaly: profile value {r['value']} instead of E"
-    if p in HANDLING_ONLY and (not f or not v.get("stability")):
-        return f"handling-only profile {p}, kept at h = E"
     if n in RELOAD_EXCEPTIONS:
         return RELOAD_EXCEPTIONS[n]
     if f:

@@ -11,7 +11,8 @@ describe the earlier split (family rules with weight-in-set leans, then a ×2 le
 kept as history; where they say how handling and stability are split, section 15 now decides.
 
 **Since rebalance 2, handling and stability count the same**, and reload parts, handguards, stocks
-and the stockless options take final values from `values/` (section 17).
+and the stockless options take final values from `values/` (section 17). **One strength formula**
+(section 18, `strength.py`) is the measure of every part: h + s + % reload saved = 2 × old E.
 
 ## 1. What the three stats own
 
@@ -59,10 +60,9 @@ reload ≈ 30%, stability priced at ≈ 35%), normalised so that `h = r = E, s =
 - A family's default split vector has EV ≈ 1, so the first pass neither inflates nor deflates.
 - Typical builds therefore keep their old total value, and weapon-to-weapon balance survives.
 
-Rebalance 2 compares parts without the EV weights: handling and stability count the same and 1% of
-reload time counts as one point. A part with both stats should have (h + s) / 1.87 close to its old
-ergonomics; a handling-only or reload part should have h + s + % reload saved close to it. EV is
-still what `rounding.py` and the review sheets' `ev` column use.
+Rebalance 2 replaces EV with the strength formula of section 18: handling, stability and 1% of
+reload saved each count half an old ergonomics point. The family rules above still split in EV, but
+profiles, values and rounding no longer use it.
 
 ## 3. Weight: no double charge to remove
 
@@ -87,7 +87,7 @@ So the weight credit is **0 in every family** (`rules.credit_for`, kept as a kno
 `DEFAULT_VECTORS`), weight values are unchanged, and the strength formula keeps its weight term:
 
 ```text
-strength = EV(handling, reload_time, stability) − 20·weight − 0.8·h_recoil − 0.6·v_recoil − …
+strength = 0.5·handling + 0.5·stability + 0.5·(% reload saved) − 20·weight − 0.8·h_recoil − …
 ```
 
 ## 4. Trade-offs inside competing sets (history; round 7 replaces the lean, section 15)
@@ -157,7 +157,7 @@ reload_time:          1 + base = (1 + identity offset) / median over reference b
   launchers' handling anchors (RPG-7 9.6, PSRL 4.2) and the turret's (23.7).
 - `python generate.py --calibrate` recomputes `weapon_bases.csv` from the current part rules.
 
-## 9. Ammunition (round 7: an even split, h = s = 0.935 E; section 15)
+## 9. Ammunition (round 7: an even split, h = s = E since rebalance 2; section 15)
 
 Ammunition rows carried small ergonomics values (−4 to +3, more on shotgun specials) that track soft
 versus harsh shooting: tracers and subsonics positive with less recoil, hot, +P and AP loads
@@ -384,31 +384,30 @@ optional `value` (V, when the old ergonomics is a known anomaly), optional expli
 say "(lead)" in `why`. The review sheets carry these columns, and `review/research_flags.csv`
 collects what the review found outside handling and stability.
 
-**Value.** V is the part's old ergonomics, less what it already carries as reload (reload hardware
-outside the magazine families) or as cycling fire rate. The profile splits it:
+**Value.** V is the part's old ergonomics, less what it already carries as reload (0.5 per % saved;
+reload hardware outside the magazine families) or as cycling fire rate. The profile splits it, with
+the leans of the earlier 1.87 V splits scaled to 2 V:
 
 | Profile | Handling | Stability | Used for |
 |---|---|---|---|
-| `even` | 0.935 V | 0.935 V | the default: pistol grips, handguards, rail panels, receivers, triggers, gas blocks, pump forends, ammunition, adjustable stocks |
+| `even` | V | V | the default: pistol grips, handguards, rail panels, receivers, triggers, gas blocks, pump forends, ammunition, adjustable stocks |
 | `handling`, `optic_compact`, `mount`, `barrel` | V | 0 | sights, mounts, compact optics (3× and under), controls, barrel length, muzzle devices, lasers, lights, bayonets |
 | `optic_scope` | V | 0.2 min(V, 0) | magnified optics above 3× and LPVOs: a small stability tax on magnification, never a bonus (round 8) |
-| `stock_precision`, `grip_vertical`, `grip_pod` | 0.5 V | 1.37 V | precision stocks, vertical foregrips, bipod grips |
-| `stock_fixed` | 0.75 V | 1.12 V | fixed rifle stocks |
-| `stock_compact`, `grip_angled` | 1.15 V | 0.72 V | minimal, PDW, wire stocks and braces; angled grips and handstops |
-| `handguard_long` / `handguard_short` | 0.8 V / 1.1 V | 1.07 V / 0.77 V | only the clearly longest and shortest handguard of a set |
-| `cheek_riser` | 0.25 V | 1.62 V | cheek risers |
-| `buttpad` | 0 | 1.87 V | pads, butt plates, length-of-pull spacers |
-| `stockless` | handiest stock on its weapons − 5 | what is left of V, between −12 and −4 | the "no stock" options |
+| `stock_precision`, `grip_vertical`, `grip_pod` | 0.53 V | 1.47 V | precision stocks, vertical foregrips, bipod grips |
+| `stock_fixed` | 0.8 V | 1.2 V | fixed rifle stocks |
+| `stock_compact`, `grip_angled` | 1.23 V | 0.77 V | minimal, PDW, wire stocks and braces; angled grips and handstops |
+| `handguard_long` / `handguard_short` | 0.86 V / 1.18 V | 1.14 V / 0.82 V | only the clearly longest and shortest handguard of a set |
+| `cheek_riser` | 0.27 V | 1.73 V | cheek risers |
+| `buttpad` | 0 | 2 V | pads, butt plates, length-of-pull spacers |
+| `stockless` | handiest stock on its weapons − 5 | −20, −12 on shotguns | the "no stock" options |
 | `magazine` | the magazine rule's handling, never a bonus; 0 at the standard capacity; a drum no handier than the least handy stick (round 8) | 0 | magazines and capacity extensions; shotgun tubes 0.5 per old point |
 | `reload_only`, `zero` | 0 | 0 | magwells, releases, assists, bolt catches, enhanced charging handles; containers and cosmetics |
 
-- Every split keeps **h + s = 1.87 V** (rebalance 2), except the handling-only ones: they keep
-  **h = V**, today's ADS effect, since the reload and draw that their old ergonomics also bought
-  were never physical for a sight, a muzzle device or a barrel. Builds aim as today.
+- Every split keeps **h + s = 2 V** (section 18), except the handling-only ones: they still keep
+  **h = V**, today's ADS effect, until their family pass splits 2 V by what each part is.
 - A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock or a
   bulky vertical grip is slow to bring up, not unsteady), but the part still steadies: stability
-  max(2, −V), handling the rest, h + s = V as for a handling part. On a handling-leaning profile it
-  splits evenly.
+  max(2, −V), handling the rest of 2 V. On a handling-leaning profile it splits evenly.
 - Stocks, handguards and the stockless options take `values/handguard_stock.csv` (section 17); for
   them the profile only labels the part.
 - Stocks lean by type; a stock gets a role on top only where its type cannot express it (a
@@ -434,8 +433,8 @@ ammunition rows to `zero` instead); handguards are even with the mild long/short
 
 **Whole numbers** (`rounding.py`, the last step of the generator). Every part's handling and
 stability, except the fixed values of section 17, are rounded to whole points: of the whole pairs around the part's two values, the one
-with the lowest cost wins, where cost is how far the part's value moves (EV) plus 0.5 EV per point
-the furthest-moved stat travels. The value stays close without pushing one stat far from its own
+with the lowest cost wins, where cost is how far h + s moves plus one point per point the
+furthest-moved stat travels (rebalance 2; before, EV and 0.5 EV). The value stays close without pushing one stat far from its own
 number, and nothing is always rounded up or down. An even part gets the same integer for both.
 
 A half point stays only where whole numbers would misstate a competing set. Among like-for-like
@@ -446,7 +445,7 @@ family and profile):
 - no new difference: parts equal on a stat stay equal on it;
 - no new tie: parts that differed at half points do not become identical in all three stats.
 
-A part in conflict first tries its other whole pair if that keeps its value within 0.55 EV; else it
+A part in conflict first tries its other whole pair if that keeps h + s within 1; else it
 keeps the nearest half-point pair that resolves the conflict. `review/half_points.csv` lists every
 remaining half value and the part it is kept apart from; the rule column says the same.
 
@@ -477,22 +476,60 @@ Judgment calls were left as they are and are listed in the balancing report.
 ## 17. Final values and stock builds (rebalance 2)
 
 `values/*.csv` hold final handling, stability, reload_time and, for stockless parts,
-barrel_deviation, one row per part with its reason. The generator sets them after every rule and
-override, and rounding skips them. Their rules:
+barrel_deviation, one row per part with its reason. Any file there counts; a file needs `name` and
+any of those columns. The generator sets them after every rule and override, and rounding skips
+them; a value off the sheet's grid (0.5, reload 0.001) stops the generator rather than being
+rounded. Their rules:
 
 - **Reload parts** (`values/reload.csv`): magazines get reload by capacity tier and handling for
   length and shape; releases, assists, plates, magwells and charging handles mostly reload, with a
   little handling for bulky or obstructing parts; shotgun tubes keep handling = old E. Total
   h + s + % reload saved stays near the old ergonomics against the slot's default.
-- **Handguards** (`values/handguard_stock.csv`): the gun's standard handguard splits evenly; for
-  the others 4/5 of the difference from it goes to handling, 1/5 to stability, keeping
-  h + s = 1.87 E. Panels and covers use half points with h + s = 2 E.
-- **Stocks**: handling kept, stability = 1.87 E − h. The R700's default BDL stock takes a
-  precision split (17/47) so the stock rifle starts steady.
-- **Stockless**: handling 5 below the handiest real stock of the main gun, stability −20 (−12 on
-  shotguns), and the old +0.2 to +0.55 barrel deviation removed (`review/other_column_changes.csv`).
+- **Handguards** (`values/handguard_stock.csv`, written by `values_handguard_stock.py`): the gun's
+  standard handguard splits evenly; for the others 4/5 of the difference from it goes to handling,
+  1/5 to stability, keeping h + s = 2 E, then the quad-rail, slim and role swings. Panels and covers
+  use half points with h + s = 2 E. Mounts and rails on a handling-only profile keep h = E for now.
+- **Stocks**: the lean of the earlier "handling kept, stability = 1.87 E − h" values, scaled to
+  h + s = 2 E. The R700's default BDL stock keeps its precision split (h = E/2: 17/51) so the stock
+  rifle starts steady.
+- **Stockless**: handling 5 below the handiest real stock (or stock chain) of the main gun,
+  stability −20 (−12 on shotguns), and the old +0.2 to +0.55 barrel deviation removed
+  (`review/other_column_changes.csv`). The FRS-15 endplate sits one under the EWS (old E 2 against
+  3); the AGR cap is the Raptor's value less the AGR grip it needs.
 
 **Stock builds** start at stability 45 or more. Where they did not after calibration, the weapon
 row's stability offset in `weapon_identity.csv` rises by 2 to 6, and its handling offset falls by
 about half of that (all of it on battle rifles, none on SMGs). Reference builds rise by the same
 amount.
+
+## 18. One strength formula (rebalance 2)
+
+Agreed with the owner on 18 December 2026, in old ergonomics units (`strength.py`):
+
+```text
+strength = 0.5·h + 0.5·s + 0.5·(% reload saved)
+           − 20·weight − 0.8·h_recoil − 0.6·v_recoil − 10·barrel_deviation
+           + 10·bullet_damage + 0.005·bullet_velocity + 10·fire_rate − 5·muzzle_loudness
+```
+
+The first three terms are the **stat term**. A part is in line when its stat term equals its old
+ergonomics E from `data/source_balancing.csv` (the pre-split sheet; never the current values):
+h + s + % reload saved = 2 E, negative E included, blank E left blank. Magazines are measured
+against the slot's default magazine and controls against a plain part (`old_E_relative` in
+`values/`). The review sheets show `stat_term` next to `old_ergo`, and `check_strength.py` lists,
+per family, every part more than 0.5 away with the special case it falls under.
+
+**Stated special cases** (the formula "can be deviated from in special cases"):
+
+- **Stockless options**: section 17. Their stat term sits well below E on purpose.
+- **Cycling parts** (`cycling.py`): pump forends and Mosin bolts carry part of their value as
+  `fire_rate`, priced at 1.5 E per % on pumps and 3 E per % on bolts rather than the formula's 0.1.
+- **E dropped to 0 on purpose**: 71 standard controls and containers (mounts and rail sections at
+  E ±0.5, dust covers, trunnions, retainers, slide covers, default controls) hold 0 in all three
+  stats although their old E is not 0.
+- **Known anomalies**: a profile's `value` replaces E where the old number was wrong (round 8),
+  for example the Archangel stock (4 for 1) and some bayonets, sights and spacers.
+- **Weapon rows** are calibrated (section 8), not priced.
+- **Not yet in line**: handling-only profiles (barrels, muzzles, sights, optics, lasers, mounts,
+  bayonets) still hold h = E, and reload parts still follow `values/reload.csv`; their family
+  passes are to come.

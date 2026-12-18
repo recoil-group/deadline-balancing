@@ -13,9 +13,9 @@ category agents, validated only by build simulation. Nothing here has been playt
 | File | What it is |
 |---|---|
 | `../balancing.csv` | The full sheet in the new column layout. Every non-split column is byte-identical to the old sheet unless listed in `review/other_column_changes.csv`. |
-| `review/<family>.csv` | One sheet per family. Each item's old ergonomics next to its new three stats, grouped by competing set, with its EV, the team's strength score before and after, the rule that produced it, and its profile, role, real-world counterpart, confidence and one line of why. Start here. |
+| `review/<family>.csv` | One sheet per family. Each item's old ergonomics next to its new three stats, grouped by competing set, with its stat term (`strength.py`), the strength score before and after, the rule that produced it, and its profile, role, real-world counterpart, confidence and one line of why. Start here. |
 | `profiles/<family>.csv` | Round 7's source of truth for handling and stability: each part's profile, role and research (RULES.md section 15). Edit a row here to change how a part splits. |
-| `values/*.csv` | Final values for reload parts, handguards, stocks and stockless options (rebalance 2, RULES.md section 17). They override the profiles and every rule; edit a row here to change one of these parts. |
+| `values/*.csv` | Final values for reload parts, handguards, stocks and stockless options (rebalance 2, RULES.md section 17); any file there is read. They override the profiles and every rule; edit a row here to change one of these parts. |
 | `review/research_flags.csv` | What the round-7 review found outside handling and stability: other-column values that look wrong, reload and cycling questions, misfiled parts. For the team; nothing in it was applied unless the notes say so. |
 | `review/sense_check.csv` | Every round-8 sense-check finding: what the reviewer found, what was proposed and what happened (applied, applied in the lead's version, left as a judgment call, or flagged for the team). |
 | `review/half_points.csv` | Every half point left after the round-8 whole-number rounding, with the part it is kept apart from (RULES.md section 16). |
@@ -33,10 +33,10 @@ category agents, validated only by build simulation. Nothing here has been playt
 
 ### Reading a value
 
-- **Total.** Handling and stability count the same, and 1% less reload time counts as one point:
-  (h + s) / 1.87 for a part with both stats, or h + s + % reload saved for a handling-only or
-  reload part, should sit near the old ergonomics. The review sheets' **EV** column
-  (`0.60·h + 0.40·r + 0.47·s`, `r` in old reload points) is the earlier measure, still used by rounding.
+- **Total.** One formula (`strength.py`, RULES.md section 18): handling, stability and 1% of
+  reload saved each count half an old ergonomics point, so h + s + % reload saved = 2 × old E. The
+  review sheets' **stat_term** column is that half-sum, next to `old_ergo`; `check_strength.py`
+  lists every part more than 0.5 away and the special case it falls under.
 - **reload_time** is a fraction of the weapon's base reload time; lower is better. `-0.03` is 3%
   less time, which the review sheets also show as `reload_pct`. Part values are the earlier reload
   points converted (`RULES.md` section 2), so the default magazine of every set is 0. Reload parts
@@ -45,7 +45,7 @@ category agents, validated only by build simulation. Nothing here has been playt
   magazine controls and reload hardware by kind; every other part holds 0, and the reload share it
   had was moved into its handling and stability.
 - **Handling and stability** come from `values/` for reload parts, handguards, stocks and stockless
-  options, and otherwise from the part's profile (round 7), with h + s = 1.87 per old point: even by default, a family
+  options, and otherwise from the part's profile (round 7), with h + s = 2 per old point: even by default, a family
   lean only where every member shares a reason (stocks by type, foregrips by shape, optics and
   other front-end parts handling only), and marksman or compact roles on the parts built for one
   kind of gun. Nothing leans by weight.
@@ -71,6 +71,8 @@ python3 stat-rework/simulate.py --weapon M4A1    # builds for one weapon, printe
 python3 stat-rework/generate.py --calibrate      # recompute weapon_bases.csv (then --write again)
 python3 stat-rework/spread.py                    # handling spread vs ergonomics spread per family
 python3 stat-rework/check_sheet.py               # rows and other columns against the source sheet
+python3 stat-rework/check_strength.py            # parts whose stat term is off their old ergonomics
+python3 stat-rework/values_handguard_stock.py    # rewrite values/handguard_stock.csv at 2 E (after stocks move)
 ```
 
 Pipeline:
@@ -90,7 +92,7 @@ Pipeline:
    handling and stability (the magazine rule still supplies a magazine's handling).
 5. `lean.py` (the ×2 lean pass of earlier rounds) is switched off. `overrides/lead.csv` is empty;
    the round-6 overrides only compensated the weight leans and were removed.
-6. `rounding.py` rounds every part's handling and stability to whole numbers, keeping a half point
+6. `rounding.py` rounds every part's handling and stability to whole numbers (keeping h + s), keeping a half point
    only where it keeps an order or a distinction inside a set (round 8). Parts in `values/*.csv`
    take those values instead and are not rounded.
 7. `weapon_identity.csv` holds each weapon's anchor, identity offsets and the reference builds left

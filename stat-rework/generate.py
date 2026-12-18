@@ -10,7 +10,8 @@ Inputs (all in stat-rework/):
     rules/__init__.py           pricing and default family splits
     rules/<family>.py           per-family rules
     overrides/<family>.csv      hand-tuned values, one note per row
-    values/*.csv                final values for named parts; nothing after them changes them
+    values/*.csv                final values for named parts, from any file there; nothing after
+                                them changes them
     weapon_bases.csv            base handling / reload_time / stability for weapon rows
 """
 
@@ -25,11 +26,11 @@ from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-import cycling  # noqa: E402
 import profiles  # noqa: E402
 import reload_scope  # noqa: E402
 import rounding  # noqa: E402
 import rules  # noqa: E402
+import strength  # noqa: E402
 from analysis import WEAPON_CLASSES, slot_groups  # noqa: E402
 from families import family  # noqa: E402
 from tree import NEW_COLUMNS, NEW_STATS, REPO, Tree, num, read_sheet  # noqa: E402
@@ -78,8 +79,14 @@ def load_overrides():
     return out
 
 
+VALUE_COLUMNS = ("handling", "reload_time", "stability", "barrel_deviation")
+VALUE_GRID = {"handling": 0.5, "stability": 0.5, "reload_time": 0.001}
+
+
 def load_values():
-    """values/*.csv: name -> {column: value, "why", "_source"} for parts whose values are set by hand."""
+    """values/*.csv: name -> {column: value, "why", "_source"} for parts whose values are set by hand.
+    Any file there counts; a file needs `name` and any of VALUE_COLUMNS, other columns are ignored.
+    A value off the sheet's grid is an error, since writing it would change it."""
     out = {}
     for path in sorted(glob.glob(os.path.join(HERE, "values", "*.csv"))):
         src = os.path.basename(path)
@@ -90,8 +97,12 @@ def load_values():
                     continue
                 if n in out:
                     raise SystemExit(f"{n} has fixed values twice ({out[n]['_source']} and {src})")
-                vals = {k: r[k].strip() for k in ("handling", "reload_time", "stability", "barrel_deviation")
-                        if (r.get(k) or "").strip() != ""}
+                vals = {k: r[k].strip() for k in VALUE_COLUMNS if (r.get(k) or "").strip() != ""}
+                for k, step in VALUE_GRID.items():
+                    if k in vals:
+                        x = num(vals[k])
+                        if x is None or abs(x / step - round(x / step)) > 1e-6:
+                            raise SystemExit(f"values/{src}: {n} {k} {vals[k]!r} is not a multiple of {step:g}")
                 out[n] = dict(vals, why=(r.get("why") or "").strip(), _source=src)
     return out
 
@@ -173,7 +184,10 @@ def generate(ctx=None, families=None):
 
     ctx = ctx or Context()
     overrides = load_overrides()
-    fixed = {n: v for n, v in load_values().items() if n in ctx.items}
+    fixed = load_values()
+    for n in sorted(set(fixed) - set(ctx.items)):
+        print(f"warning: values/{fixed[n]['_source']}: {n} is not in the sheet", file=sys.stderr)
+    fixed = {n: v for n, v in fixed.items() if n in ctx.items}
     bases = load_weapon_bases()
     out = {}
     rules_of = {}
@@ -309,13 +323,6 @@ def write_half_points(ctx, out):
         w.writerows(sorted(rows, key=lambda r: (r["family"], r["name"])))
 
 
-def strength(ergo_or_ev, it):
-    """The team's change-sheet strength score (RULES_MINED.md section 0), core terms."""
-    return (ergo_or_ev - 20 * it["weight"] - 0.8 * it["horizontal_recoil"] - 0.6 * it["vertical_recoil"]
-            - 10 * it["barrel_deviation"] + 10 * it["bullet_damage"] + 0.005 * it["bullet_velocity"]
-            + 10 * it["fire_rate"] - 5 * it["muzzle_loudness"])
-
-
 def review_rows(ctx, out, fam):
     """Rows for one family, grouped by competing set (an item appears once, under its first set)."""
     items = [it for it in ctx.items.values() if it["family"] == fam]
@@ -333,11 +340,12 @@ def review_rows(ctx, out, fam):
             rows.append({
                 "set": g, "set_size": len(gi.get("items", [])), "only_choice": gi.get("only_choice", ""),
                 "required": gi.get("required", ""), "name": it["name"], "pretty_name": it["pretty"],
-                "category": it["category"], "old_ergo": fmt(it["ergonomics"]), "handling": fmt(h),
+                "category": it["category"], "old_ergo": fmt(it["ergonomics"]),
+                "stat_term": round(strength.stat_term(h, r, s), 2), "handling": fmt(h),
                 "reload_time": fmt(r, "reload_time"), "reload_pct": f"{r * 100:+.1f}%" if r else "0%",
-                "stability": fmt(s), "ev": round(rules.ev(h, r, s) + cycling.ev(it["name"]), 1),
-                "old_strength": round(strength(it["ergonomics"], it), 1),
-                "new_strength": round(strength(rules.ev(h, r, s) + cycling.ev(it["name"]), it), 1),
+                "stability": fmt(s),
+                "old_strength": round(it["ergonomics"] + strength.other_terms(it["raw"]), 1),
+                "new_strength": round(strength.strength(h, r, s, v), 1),
                 "weight": it["raw"].get("weight", ""), "h_recoil": v["horizontal_recoil"], "v_recoil": v["vertical_recoil"],
                 "price": v["price"], "n_weapons": len(it["weapons"]),
                 "profile": profiles.profile_of(it), "role": (pr.get("role") or "") + (" (strong)" if pr.get("role_strength") == "strong" else ""),
@@ -409,7 +417,7 @@ def main():
                 if r["set"] != cur:
                     cur = r["set"]
                     print(f"\n== {cur}  (size {r['set_size']}, required {r['required']}, only {r['only_choice']})")
-                print(f"  {r['name'][:58]:58s} E{r['old_ergo']:>5s} -> h{r['handling']:>5s} rt{r['reload_pct']:>6s} s{r['stability']:>5s} ev{r['ev']:6.1f} w{r['weight']:>5s} rec {r['h_recoil'] or 0}/{r['v_recoil'] or 0}  {r['note'][:60]}")
+                print(f"  {r['name'][:58]:58s} E{r['old_ergo']:>5s} -> h{r['handling']:>5s} rt{r['reload_pct']:>6s} s{r['stability']:>5s} term{r['stat_term']:6.1f} w{r['weight']:>5s} rec {r['h_recoil'] or 0}/{r['v_recoil'] or 0}  {r['note'][:60]}")
         return
     if not a.write:
         print("nothing written; pass --write to write ../balancing.csv and review/, or --preview FAMILY")

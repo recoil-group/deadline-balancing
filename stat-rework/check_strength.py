@@ -1,0 +1,94 @@
+"""List the parts whose stat term (strength.py) is more than 0.5 away from their old ergonomics.
+
+    python stat-rework/check_strength.py              # every family
+    python stat-rework/check_strength.py stock barrel # some families
+
+The comparison is against old E from data/source_balancing.csv, or a values/ row's `old_E_relative`
+where it has one (magazines against the slot's default, controls against a plain part). Weapon rows
+and blank E are left out. `reason` names the stated special case a part falls under (RULES.md
+section 18); a part without one is off the rule.
+"""
+
+import os
+import sys
+from collections import defaultdict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+import cycling  # noqa: E402
+import profiles  # noqa: E402
+import strength  # noqa: E402
+from generate import generate, load_values  # noqa: E402
+
+TOLERANCE = 0.5
+HANDLING_ONLY = {"handling", "optic_compact", "mount", "barrel", "optic_scope"}
+
+
+def _f(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def reason(it, v, fixed, p):
+    n = it["name"]
+    f = fixed.get(n)
+    why = (f or {}).get("why", "")
+    if p == "stockless" or why.startswith(("No stock", "Obrez")):
+        return "stockless: handiest real stock - 5, stability -20 (-12 on shotguns)"
+    if n in cycling.PARTS:
+        fr, action, _ = cycling.PARTS[n]
+        return f"cycling: {fr * 100:+g}% fire_rate priced at {cycling.PRICE[action]:g} E per %"
+    vals = [v.get(k) or 0.0 for k in ("handling", "reload_time", "stability")]
+    if not any(vals) and it["ergonomics"]:
+        return "E dropped to 0 on purpose (standard control or container)"
+    r = profiles.row(n) or {}
+    if _f(r.get("value")) is not None:
+        return f"known anomaly: profile value {r['value']} instead of E"
+    if f:
+        return ""
+    if p in HANDLING_ONLY:
+        return f"family pass to come: handling-only profile {p}"
+    if p in ("magazine", "reload_only"):
+        return f"family pass to come: reload part, profile {p}"
+    return ""
+
+
+def main(fams):
+    ctx, out, _ = generate()
+    fixed = load_values()
+    by_fam = defaultdict(list)
+    checked = defaultdict(int)
+    for n, v in out.items():
+        it = ctx.items[n]
+        fam = it["family"]
+        if fam == "weapon" or (fams and fam not in fams) or it["raw"].get("ergonomics", "") == "":
+            continue
+        checked[fam] += 1
+        base = _f((fixed.get(n) or {}).get("old_E_relative"))
+        e = it["ergonomics"] if base is None else base
+        term = strength.stat_term(v.get("handling"), v.get("reload_time"), v.get("stability"))
+        if abs(term - e) > TOLERANCE + 1e-9:
+            p = profiles.profile_of(it)
+            by_fam[fam].append((n, e, term, v, base is not None, reason(it, v, fixed, p)))
+
+    total_off = total_bare = 0
+    for fam in sorted(checked):
+        rows = sorted(by_fam.get(fam, []), key=lambda x: (bool(x[5]), -abs(x[2] - x[1]), x[0]))
+        bare = sum(1 for x in rows if not x[5])
+        total_off += len(rows)
+        total_bare += bare
+        print(f"== {fam}: {len(rows)} of {checked[fam]} off by more than {TOLERANCE:g}, {bare} without a stated reason")
+        for n, e, term, v, rel, why in rows:
+            h, rt, s = (v.get(k) or 0.0 for k in ("handling", "reload_time", "stability"))
+            f = fixed.get(n)
+            note = why or "OFF RULE" + (f" (values/{f['_source']}: {f['why']})" if f else "")
+            print(f"  {n[:56]:56s} E{e:+6.2f}{'r' if rel else ' '} term{term:+7.2f}  h{h:+6.1f} s{s:+6.1f}"
+                  f" rl{strength.pct_saved(rt):+5.1f}%  {note[:100]}")
+    print(f"\n{total_off} parts off, {total_bare} without a stated reason ('r': against old_E_relative)")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

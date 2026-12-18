@@ -248,23 +248,23 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kf_416_2mm_flip_up_sight_aperture_folded,Folded,1,0,0,0.01,,,,,,,,,,0
 ,,centrefire_r300u_b_flashlight,Centrefire R300U-B,0,0,0,0.07,,,,,,,,,,2000
 ,stock,,,,,,,,,,,,,,,,
-,,validus_la_stock,Validus LA,16,0,16,0.2,-12,-6,,,,,,,,900
-,,kf_416_slim_line_stock,KF416 Slim Line,15,0,15,0.26,-5,-19,,,,,,,,1000
-,,kf_416_e1_stock,KF416 E1,16,0,16,0.3,-7,-16,,,,,,,,1200
-,,si_viper_mod1_stock,Smite Industries Viper MOD1,21,0,13,0.14,-6,-7,,,,,,,,500
-,,magtap_moa_carbine_stock,Magtap MOA Carbine,16,0,16,0.19,-9,-8,,,,,,,,800
-,,ar_tr2_stock,AR TR2,15,0,15,0.22,-7,-12,,,,,,,,800
-,,vyctor_emod_stock,VLtor Emod,13,0,13,0.26,-10,-11,,,,,,,,700
-,,magtap_prs_gen3_stock,Magtap PRS Gen3,9,0,25,0.33,-4,-16,,-0.05,,,,,,1500
-,,hera_arms_ccs_stock,Eris Arms CSS,14,0,14,0.21,-9,-12,,,,,,,,600
-,,ak12_gen1_std_stock,Kazarov Group AK-12 Gen 1,15,0,15,0.22,-12,-7,,,,,,,,750
-,,hart_m4ss_stock,Hart M4SS,15,0,15,0.2,-9,-7,,,,,,,,0
-,,lmt_sopmod,LMT Sopmod,17,0,17,0.24,-5,-13,,,,,,,,700
-,,whtnls_xm177_car,Whitnalls XM177 CAR,18,0,12,0.14,-6,-11,,,,,,,,500
-,,thordsen_frs15_cover_stock,Thordsen FRS-15 Cover,4,0,5,0.1,0,0,,,,,,,,600
-,,magtap_rts_carbine_stock,Magtap RTS Carbine,16,0,16,0.23,-9,-9,,,,,,,,900
-,,magtap_moa_sl_k_carbine_stock,Magtap MOA SL-K Carbine,21,0,13,0.17,-7,-8,,,,,,,,800
-,,axtell_defense_collapsible_milspec_buttstock,Axtell Defense Collapsible Milspec,15,0,15,0.18,-8,-10,,,,,,,,900
+,,validus_la_stock,Validus LA,17,0,17,0.2,-12,-6,,,,,,,,900
+,,kf_416_slim_line_stock,KF416 Slim Line,16,0,16,0.26,-5,-19,,,,,,,,1000
+,,kf_416_e1_stock,KF416 E1,17,0,17,0.3,-7,-16,,,,,,,,1200
+,,si_viper_mod1_stock,Smite Industries Viper MOD1,22,0,14,0.14,-6,-7,,,,,,,,500
+,,magtap_moa_carbine_stock,Magtap MOA Carbine,17,0,17,0.19,-9,-8,,,,,,,,800
+,,ar_tr2_stock,AR TR2,16,0,16,0.22,-7,-12,,,,,,,,800
+,,vyctor_emod_stock,VLtor Emod,14,0,14,0.26,-10,-11,,,,,,,,700
+,,magtap_prs_gen3_stock,Magtap PRS Gen3,10,0,26,0.33,-4,-16,,-0.05,,,,,,1500
+,,hera_arms_ccs_stock,Eris Arms CSS,15,0,15,0.21,-9,-12,,,,,,,,600
+,,ak12_gen1_std_stock,Kazarov Group AK-12 Gen 1,16,0,16,0.22,-12,-7,,,,,,,,750
+,,hart_m4ss_stock,Hart M4SS,16,0,16,0.2,-9,-7,,,,,,,,0
+,,lmt_sopmod,LMT Sopmod,18,0,18,0.24,-5,-13,,,,,,,,700
+,,whtnls_xm177_car,Whitnalls XM177 CAR,19,0,13,0.14,-6,-11,,,,,,,,500
+,,thordsen_frs15_cover_stock,Thordsen FRS-15 Cover,4,0,6,0.1,0,0,,,,,,,,600
+,,magtap_rts_carbine_stock,Magtap RTS Carbine,17,0,17,0.23,-9,-9,,,,,,,,900
+,,magtap_moa_sl_k_carbine_stock,Magtap MOA SL-K Carbine,22,0,14,0.17,-7,-8,,,,,,,,800
+,,axtell_defense_collapsible_milspec_buttstock,Axtell Defense Collapsible Milspec,16,0,16,0.18,-8,-10,,,,,,,,900
 ,,axtell_defense_concave_buttpad,Axtell Defense Concave,0,0,2,0.02,-1,-1,,,,,,,,0
 ,ak_rear_trunnions,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_rear_trunnion,Kazarov AK-74,0,0,0,0.03,,,,,,,,,,0
@@ -274,18 +274,18 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kazarov_akm_spring,Kazarov AKM,0,0,0,0.03,,,,,,,,,,0
 ,,kazarov_aks74_spring,Kazarov AKS-74,0,0,0,0.03,,,,,,,,,,0
 ,ak_fixed_stock,,,,,,,,,,,,,,,,
-,,pro_tactical_uas_akn_p,P.R.O Tactical UAS AKN P,15,0,15,0.33,-7,-14,,,,,,,,700
-,,kazarov_ak74_polymer_6p20_sb7,Kazarov AK-74 Polymer 6P20 Sb.7,11,0,17,0.22,-8,-11,,,,,,,,600
-,,kazarov_ak74_wooden_6p20_sb5,Kazarov AK-74 Wooden 6P20 Sb.5,11,0,17,0.29,-9,-12,,,,,,,,0
-,,kazarov_akm_wooden_6p1_sb5,Kazarov AKM Wooden 6P1 Sb.5,11,0,17,0.29,-9,-12,,,,,,,,0
+,,pro_tactical_uas_akn_p,P.R.O Tactical UAS AKN P,16,0,16,0.33,-7,-14,,,,,,,,700
+,,kazarov_ak74_polymer_6p20_sb7,Kazarov AK-74 Polymer 6P20 Sb.7,12,0,18,0.22,-8,-11,,,,,,,,600
+,,kazarov_ak74_wooden_6p20_sb5,Kazarov AK-74 Wooden 6P20 Sb.5,12,0,18,0.29,-9,-12,,,,,,,,0
+,,kazarov_akm_wooden_6p1_sb5,Kazarov AKM Wooden 6P1 Sb.5,12,0,18,0.29,-9,-12,,,,,,,,0
 ,,veles_akm_ak74_pt_lock,Veles AKM/AK74 PT Lock,0,0,0,0.04,,,,,,,,,,700
 ,,me_adapter,ME Adapter,0,0,0,0.13,0,0,,,,,,,,400
 ,,tas_akts_akm_ak74_buffer_tube,TAS AKTS AKM/AK74 Buffer Tube,0,0,0,0.13,0,0,,,,,,,,750
-,,tas_cbs_ar15_stock,TAS CBS AR-15,17,0,17,0.23,-9,-8,,,,,,,,700
-,,ellipse_30_fixed_ak_triangle_stock,Ellipse 30 Fixed AK Triangle,15,0,9,0.21,-10,-10,,,,,,,,750
-,,custom_3d_printed_fixed_acr_stock_adapter,Custom 3D Printed Fixed ACR,4,0,3,0.16,1,2,,,,,,,,1000
+,,tas_cbs_ar15_stock,TAS CBS AR-15,18,0,18,0.23,-9,-8,,,,,,,,700
+,,ellipse_30_fixed_ak_triangle_stock,Ellipse 30 Fixed AK Triangle,16,0,10,0.21,-10,-10,,,,,,,,750
+,,custom_3d_printed_fixed_acr_stock_adapter,Custom 3D Printed Fixed ACR,5,0,3,0.16,1,2,,,,,,,,1000
 ,,weapon_dynamics_ak_to_m4_gen2_stock_adapter,Weapon Dynamics AK to M4 Gen2,0,0,0,0.1,0,0,,,,,,,,1200
-,,al_qadissiya_tabuk_sniper_wooden_stock,Al-Qadissiya Tabuk Sniper Wooden,10,0,29,0.32,-6,-6,,,,,,,,600
+,,al_qadissiya_tabuk_sniper_wooden_stock,Al-Qadissiya Tabuk Sniper Wooden,11,0,31,0.32,-6,-6,,,,,,,,600
 ,ak_stock_pad,,,,,,,,,,,,,,,,
 ,,al_qadissiya_tabuk_sniper_buttpad,Al-Qadissiya Tabuk Sniper,0,,0,0.05,,,,,,,,,,0
 ,,al_qadissiya_tabuk_sniper_cloth,Stock,0,,0,0,,,,,,,,,,0
@@ -294,14 +294,14 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,atg_ak_rb_k7btp01_combat_rubber_stock_buttpad_ak74,ATG AK RB-K7BTP01 Combat Rubber Stock,0,0,2,0.09,-1,-1,,,,,,,,600
 ,,atg_ak_rb_k7btp01_combat_rubber_stock_buttpad_pp19,ATG AK RB-K7BTP01 Combat Rubber Stock,0,0,2,0.09,-1,-1,,,,,,,,600
 ,ak_zhukov,,,,,,,,,,,,,,,,
-,,magtap_zhukov_s_main_body,Magtap ZHUKOV-S Main Body,15,0,15,0.12,-11,-11,,,,,,,,700
+,,magtap_zhukov_s_main_body,Magtap ZHUKOV-S Main Body,16,0,16,0.12,-11,-11,,,,,,,,700
 ,,magtap_zhukov_s_extendable_part,Magtap ZHUKOV-S Extendable Part,0,0,0,0.11,,,,,,,,,,0
 ,,magtap_zhukov_s_press_part,Magtap ZHUKOV-S Press Part,0,0,0,0.05,,,,,,,,,,0
 ,ak_moe_stock,,,,,,,,,,,,,,,,
-,,magtap_moa_a_frame_fixed_ak_stock,Magtap MOA A-Frame Fixed AK,13,0,19,0.24,-8,-7,,,,,,,,1200
+,,magtap_moa_a_frame_fixed_ak_stock,Magtap MOA A-Frame Fixed AK,14,0,20,0.24,-8,-7,,,,,,,,1200
 ,,magtap_moa_a_frame_stock_buttpad,Magtap MOA A-Frame Stock,0,0,2,0.05,-1,-1,,,,,,,,0
 ,ak_hera_stock,,,,,,,,,,,,,,,,
-,,hera_arms_cqr_gen1_ak_stock,Eris Arms CQR Gen1 AK,8,0,11,0.42,-15,-20,,,,,,,,2000
+,,hera_arms_cqr_gen1_ak_stock,Eris Arms CQR Gen1 AK,8,0,12,0.42,-15,-20,,,,,,,,2000
 ,,hera_arms_cqr_ak_buttpad,Eris Arms CQR Gen1 AK,0,0,2,0.03,-1,-1,,,,,,,,0
 ,,hera_arms_cqr_ak_15mm_spacer,Eris Arms CQR Gen1 AK 15mm,0,0,1,0.03,,,,,,,,,,250
 ,,hera_arms_cqr_ak_30mm_spacer,Eris Arms CQR Gen1 AK 30mm,0,0,2,0.06,,,,,,,,,,500
@@ -496,7 +496,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,30mm_cqr,CQR 30mm,0,0,4,0.1,-1,,,,,,,,,500
 ,,45mm_cqr,CQR 45mm,0,0,5,0.15,-2,-1,,,,,,,,750
 ,cqr_gen2_stock,,,,,,,,,,,,,,,,
-,,hera_arms_cqr_gen2_stock,Eris Arms CQR Gen2,8,0,13,0.33,-8,-12,,,,,,,,1500
+,,hera_arms_cqr_gen2_stock,Eris Arms CQR Gen2,8,0,14,0.33,-8,-12,,,,,,,,1500
 ,,hera_arms_cqr_gen2_buttpad,Eris Arms CQR Gen2 Extendable,0,,0,0.05,,,,,,,,,,0
 ,leupold_deltapoint_footprint,,,,,,,,,,,,,,,,
 ,,strauss_deltapoint_reflex_sight,Strauss DeltaPoint Reflex,-2,0,0,0.04,,,,,,,,,,800
@@ -587,66 +587,66 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hart_front_ironsight_post,Hart Standard,0,0,0,0.005,,,,,,,,,,0
 ,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,0,0,0,0.005,,,,,,,,,,200
 ,m4a1_handguard,,,,,,,,,,,,,,,,
-,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",12,0,12,0.25,-8,-7,,,,,,,,750
-,,freedom_arms_builder_series_gen1_12inch_handguard,"Freedom Arms Builder Series Gen 1 12""",9,0,12,0.28,-10,-9,,,,,,,,800
-,,freedom_arms_builder_series_gen1_15inch_handguard,"Freedom Arms Builder Series Gen 1 15""",6,0,11,0.33,-12,-11,,,,,,,,900
-,,freedom_arms_builder_series_gen1_7inch_handguard,"Freedom Arms Builder Series Gen 1 7""",15,0,13,0.2,-6,-5,,,,,,,,700
-,,usgi_m16a1_triangle_handguard,USGI M16A1 Triangle,12,0,12,0.27,-10,-15,,0.03,,,,,,600
-,,pac_urx_4_mlok_10.75inch_handguard,"PAC URX 4 MLOK 10.75""",9,0,12,0.28,-9,-11,,,,,,,,1150
-,,ad_m4a1_fsp_raf_2_12.25_handguard,AD M4A1 FSP RAF 2 12.25,1,0,10,0.33,-13,-15,,,,,,,,1100
-,,ad_m4a1_raf_2_12.25_handguard,AD M4A1 RAF 2 12.25,1,0,10,0.35,-13,-16,,,,,,,,1100
-,,ad_m4a1_raf_3_9.5_handguard,AD M4A1 RAF 3 9.5,9,0,12,0.29,-10,-10,,,,,,,,1200
-,,ad_m4a1_raf_3_10.5_handguard,AD M4A1 RAF 3 10.5,7,0,12,0.32,-11,-11,,,,,,,,1250
-,,ad_m4a1_raf_3_12.5_handguard,AD M4A1 RAF 3 12.5,6,0,11,0.35,-12,-13,,,,,,,,1300
-,,ad_m4a1_raf_3_13_fsp_handguard,AD M4A1 RAF 3 13 FSP,6,0,11,0.34,-12,-12,,,,,,,,1300
-,,ad_mk18_fsp_raf_2_9.55_handguard,AD MK18 FSP RAF 2 9.55,4,0,11,0.28,-11,-13,,,,,,,,1000
-,,ad_mk18_raf_2_9.55_handguard,AD Mk18 RAF 2 9.55,4,0,11,0.3,-11,-14,,,,,,,,1000
-,,pac_ras_m4a1_handguard,PAC RAS,5,0,14,0.23,-7,-13,,0.03,,,,,,700
-,,vallais_mfh_mk16_mlok_urgi_13.5inch,"Vallais MFH MK16 M-LOK URG-I 13.5""",4,0,11,0.33,-13,-12,,,,,,,,1100
-,,vallais_mfh_mk16_mlok_urgi_15inch,"Vallais MFH MK16 M-LOK URG-I 15""",3,0,10,0.36,-15,-12,,,,,,,,1200
-,,vallais_mfh_mk16_mlok_urgi_9.3inch,"Vallais MFH MK16 M-LOK URG-I 9.3""",9,0,12,0.26,-11,-8,,,,,,,,1000
-,,vallais_mfh_mk16_mlok_urgi_10.5inch,"Vallais MFH MK16 M-LOK URG-I 10.5""",7,0,12,0.29,-12,-9,,,,,,,,1050
-,,vallais_mfh_mk4_federal_mlok_10inch,"Vallais MFH MK4 Federal M-LOK 10""",7,0,12,0.31,-12,-10,,,,,,,,1100
+,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",12,0,14,0.25,-8,-7,,,,,,,,750
+,,freedom_arms_builder_series_gen1_12inch_handguard,"Freedom Arms Builder Series Gen 1 12""",9,0,13,0.28,-10,-9,,,,,,,,800
+,,freedom_arms_builder_series_gen1_15inch_handguard,"Freedom Arms Builder Series Gen 1 15""",6,0,12,0.33,-12,-11,,,,,,,,900
+,,freedom_arms_builder_series_gen1_7inch_handguard,"Freedom Arms Builder Series Gen 1 7""",16,0,14,0.2,-6,-5,,,,,,,,700
+,,usgi_m16a1_triangle_handguard,USGI M16A1 Triangle,12,0,14,0.27,-10,-15,,0.03,,,,,,600
+,,pac_urx_4_mlok_10.75inch_handguard,"PAC URX 4 MLOK 10.75""",9,0,13,0.28,-9,-11,,,,,,,,1150
+,,ad_m4a1_fsp_raf_2_12.25_handguard,AD M4A1 FSP RAF 2 12.25,1,0,11,0.33,-13,-15,,,,,,,,1100
+,,ad_m4a1_raf_2_12.25_handguard,AD M4A1 RAF 2 12.25,1,0,11,0.35,-13,-16,,,,,,,,1100
+,,ad_m4a1_raf_3_9.5_handguard,AD M4A1 RAF 3 9.5,9,0,13,0.29,-10,-10,,,,,,,,1200
+,,ad_m4a1_raf_3_10.5_handguard,AD M4A1 RAF 3 10.5,8,0,12,0.32,-11,-11,,,,,,,,1250
+,,ad_m4a1_raf_3_12.5_handguard,AD M4A1 RAF 3 12.5,6,0,12,0.35,-12,-13,,,,,,,,1300
+,,ad_m4a1_raf_3_13_fsp_handguard,AD M4A1 RAF 3 13 FSP,6,0,12,0.34,-12,-12,,,,,,,,1300
+,,ad_mk18_fsp_raf_2_9.55_handguard,AD MK18 FSP RAF 2 9.55,4,0,12,0.28,-11,-13,,,,,,,,1000
+,,ad_mk18_raf_2_9.55_handguard,AD Mk18 RAF 2 9.55,4,0,12,0.3,-11,-14,,,,,,,,1000
+,,pac_ras_m4a1_handguard,PAC RAS,6,0,14,0.23,-7,-13,,0.03,,,,,,700
+,,vallais_mfh_mk16_mlok_urgi_13.5inch,"Vallais MFH MK16 M-LOK URG-I 13.5""",4,0,12,0.33,-13,-12,,,,,,,,1100
+,,vallais_mfh_mk16_mlok_urgi_15inch,"Vallais MFH MK16 M-LOK URG-I 15""",3,0,11,0.36,-15,-12,,,,,,,,1200
+,,vallais_mfh_mk16_mlok_urgi_9.3inch,"Vallais MFH MK16 M-LOK URG-I 9.3""",9,0,13,0.26,-11,-8,,,,,,,,1000
+,,vallais_mfh_mk16_mlok_urgi_10.5inch,"Vallais MFH MK16 M-LOK URG-I 10.5""",8,0,12,0.29,-12,-9,,,,,,,,1050
+,,vallais_mfh_mk4_federal_mlok_10inch,"Vallais MFH MK4 Federal M-LOK 10""",8,0,12,0.31,-12,-10,,,,,,,,1100
 ,,pac_m5_ras_lower_handguard,"PAC M5 RAS 11.5"" Lower",0,,0,,,,,,,,,,,0
-,,pac_m5_ras_upper_handguard,"PAC M5 RAS 11.5"" Upper",2,0,13,0.34,-13,-13,,0.03,,,,,,1200
-,,pac_mre_free_float_ras_rifle_12inch_handguard,"PAC MRE RAS Free Float 12""",1,0,12,0.27,-11,-14,,,,,,,,1400
+,,pac_m5_ras_upper_handguard,"PAC M5 RAS 11.5"" Upper",2,0,14,0.34,-13,-13,,0.03,,,,,,1200
+,,pac_mre_free_float_ras_rifle_12inch_handguard,"PAC MRE RAS Free Float 12""",1,0,13,0.27,-11,-14,,,,,,,,1400
 ,,pac_mre_standard_front_filler_tube,PAC MRE Standard Front Filler Tube,1,0,1,0.06,,,,,,,,,,0
 ,,pac_mre_railed_front_filler_tube,PAC MRE Railed Front Filler Tube,1,0,1,0.1,,-1,,,,,,,,500
-,,pac_free_float_ras_rifle_12inch_handguard,"PAC Free Float RAS Rifle 12""",1,0,12,0.33,-12,-15,,,,,,,,900
-,,pac_free_float_ras_medium_long_10.375inch_handguard,"PAC Free Float RAS Medium Long 10.375""",4,0,13,0.28,-9,-14,,,,,,,,1200
-,,pac_free_float_ras_carbine_7inch_handguard,"PAC Free Float RAS Carbine 7""",7,0,14,0.21,-6,-12,,,,,,,,750
-,,calsport_lvoa_s_13.5inch_handguard,"Cal Sport LVOA-S 13.5""",6,0,11,0.32,-9,-14,,,,,,,,900
-,,calsport_lvoa_c_16.25inch_handguard,"Cal Sport LVOA-C 16.25""",3,0,10,0.36,-11,-16,,,,,,,,950
-,,monstrum_tactical_a_series_free_float_10inch_mlok_handguard,"Monstrum Tactical A Series Free Float 10"" MLOK",7,0,12,0.27,-8,-12,,,,,,,,700
-,,monstrum_tactical_a_series_free_float_12inch_mlok_handguard,"Monstrum Tactical A Series Free Float 12"" MLOK",6,0,11,0.29,-9,-13,,,,,,,,1000
-,,monstrum_tactical_a_series_free_float_15inch_mlok_handguard,"Monstrum Tactical A Series Free Float 15"" MLOK",1,0,10,0.34,-11,-17,,,,,,,,1500
-,,monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,"Monstrum Tactical A Series Free Float 16.5"" MLOK",0,0,9,0.36,-12,-18,,,,,,,,1650
-,,quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,"Quix Tacticals AR-15 Ultralight MLOK 4""",16,0,10,0.13,-2,-5,,,,,,,,700
-,,mk10_rl_handguard,MK10RL,12,0,12,0.34,-12,-12,,,,,,,,1000
-,,magtap_moe_sl_carbine_handguard,Magtap MOE SL Carbine-Length,15,0,11,0.21,-4,-8,,,,,,,,500
-,,magtap_moe_sl_mid_handguard,Magtap MOE SL Mid-Length,12,0,10,0.25,-6,-10,,,,,,,,550
-,,sai_ar15_qd_10inch_handguard,"SAI AR-15 10"" QD",6,0,11,0.29,-10,-12,,,,,,,,1000
-,,sai_ar15_qd_14.5inch_handguard,"SAI AR-15 14.5"" QD",1,0,10,0.36,-12,-16,,,,,,,,1200
-,,stngr_lvnc_10i,"STRYKR Lvnc 10""",9,0,12,0.28,-7,-12,,,,,,,,950
-,,stngr_hwk_15i,"STRYKR Hkw 15""",4,0,11,0.34,-10,-15,,,,,,,,900
-,,hart_a2_std_rifle_plastic_handguard,Hart M16A2 Rifle Length Plastic,10,0,12,0.29,-11,-16,,0.03,,,,,,500
-,,pac_urx_6_mlok_13inch_handguard,"PAC URX 6 MLOK 13""",6,0,11,0.33,-10,-15,,,,,,,,1500
-,,pac_urx_4_mlok_8.5inch_handguard,"PAC URX 4 MLOK 8.5""",12,0,12,0.24,-7,-9,,,,,,,,1100
-,,pac_urx_4_mlok_13inch_handguard,"PAC URX 4 MLOK 13""",6,0,11,0.32,-11,-13,,,,,,,,1250
-,,pac_urx_4_mlok_14.5inch_handguard,"PAC URX 4 MLOK 14.5""",4,0,11,0.35,-12,-14,,,,,,,,1300
-,,hart_m4_std_carbine_plastic_handguard,Hart M4 Standard Carbine Length Plastic,13,0,13,0.2,-10,-10,,0.03,,,,,,0
-,,equinox_ex15_10.5inch_handguard,"Equinox EX // 15 AR-15 10.5""",13,0,13,0.24,-5,-9,,,,,,,,800
-,,ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,"Ardian Weapons AR-15 Model 1 M1CURGH 10""",10,0,12,0.28,-9,-11,,,,,,,,1500
-,,novacek_n4_nsr_gen3_handguard_9.15inch,"Novacek N4 NSR Gen3 AR-15 9.15""",10,0,12,0.24,-8,-10,,,,,,,,1100
-,,northpoint_industries_supp_series_sp7m_mlok_handguard,"Northpoint Industries Suppressor Series SP7M MLOK 7.25""",13,0,13,0.24,-5,-10,,,,,,,,1300
-,,northpoint_industries_supp_series_sp9m_mlok_handguard,"Northpoint Industries Suppressor Series SP9M MLOK 9.25""",10,0,12,0.27,-6,-13,,,,,,,,1350
-,,northpoint_industries_supp_series_sp10m_mlok_handguard,"Northpoint Industries Suppressor Series SP10M MLOK 10.5""",9,0,12,0.3,-7,-15,,,,,,,,1400
-,,northpoint_industries_supp_series_sp12m_mlok_handguard,"Northpoint Industries Suppressor Series SP12M MLOK 12.625""",6,0,11,0.34,-9,-17,,,,,,,,1450
-,,northpoint_industries_supp_series_sp15m_mlok_handguard,"Northpoint Industries Suppressor Series SP15M MLOK 15""",3,0,10,0.38,-11,-18,,,,,,,,1500
-,,northpoint_industries_supp_series_sp18m_mlok_handguard,"Northpoint Industries Suppressor Series SP18M MLOK 18""",0,0,9,0.42,-12,-20,,,,,,,,1600
-,,hart_607_car15_triangle_7inch_handguard,"Hart 607 CAR-15 Triangle 7""",16,0,14,0.19,-8,-10,,0.03,,,,,,550
-,,hart_633_doe_handguard,Hart 633 DOE,15,0,13,0.18,-8,-9,,0.03,,,,,,600
-,,hart_xm177_handguard_bottom_part,XM177 Carbine,20,0,12,0.2,-9,-9,,0.03,,,,,,750
+,,pac_free_float_ras_rifle_12inch_handguard,"PAC Free Float RAS Rifle 12""",1,0,13,0.33,-12,-15,,,,,,,,900
+,,pac_free_float_ras_medium_long_10.375inch_handguard,"PAC Free Float RAS Medium Long 10.375""",4,0,14,0.28,-9,-14,,,,,,,,1200
+,,pac_free_float_ras_carbine_7inch_handguard,"PAC Free Float RAS Carbine 7""",7,0,15,0.21,-6,-12,,,,,,,,750
+,,calsport_lvoa_s_13.5inch_handguard,"Cal Sport LVOA-S 13.5""",6,0,12,0.32,-9,-14,,,,,,,,900
+,,calsport_lvoa_c_16.25inch_handguard,"Cal Sport LVOA-C 16.25""",3,0,11,0.36,-11,-16,,,,,,,,950
+,,monstrum_tactical_a_series_free_float_10inch_mlok_handguard,"Monstrum Tactical A Series Free Float 10"" MLOK",8,0,12,0.27,-8,-12,,,,,,,,700
+,,monstrum_tactical_a_series_free_float_12inch_mlok_handguard,"Monstrum Tactical A Series Free Float 12"" MLOK",6,0,12,0.29,-9,-13,,,,,,,,1000
+,,monstrum_tactical_a_series_free_float_15inch_mlok_handguard,"Monstrum Tactical A Series Free Float 15"" MLOK",1,0,11,0.34,-11,-17,,,,,,,,1500
+,,monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,"Monstrum Tactical A Series Free Float 16.5"" MLOK",0,0,10,0.36,-12,-18,,,,,,,,1650
+,,quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,"Quix Tacticals AR-15 Ultralight MLOK 4""",17,0,11,0.13,-2,-5,,,,,,,,700
+,,mk10_rl_handguard,MK10RL,12,0,14,0.34,-12,-12,,,,,,,,1000
+,,magtap_moe_sl_carbine_handguard,Magtap MOE SL Carbine-Length,16,0,12,0.21,-4,-8,,,,,,,,500
+,,magtap_moe_sl_mid_handguard,Magtap MOE SL Mid-Length,13,0,11,0.25,-6,-10,,,,,,,,550
+,,sai_ar15_qd_10inch_handguard,"SAI AR-15 10"" QD",6,0,12,0.29,-10,-12,,,,,,,,1000
+,,sai_ar15_qd_14.5inch_handguard,"SAI AR-15 14.5"" QD",1,0,11,0.36,-12,-16,,,,,,,,1200
+,,stngr_lvnc_10i,"STRYKR Lvnc 10""",9,0,13,0.28,-7,-12,,,,,,,,950
+,,stngr_hwk_15i,"STRYKR Hkw 15""",4,0,12,0.34,-10,-15,,,,,,,,900
+,,hart_a2_std_rifle_plastic_handguard,Hart M16A2 Rifle Length Plastic,11,0,13,0.29,-11,-16,,0.03,,,,,,500
+,,pac_urx_6_mlok_13inch_handguard,"PAC URX 6 MLOK 13""",6,0,12,0.33,-10,-15,,,,,,,,1500
+,,pac_urx_4_mlok_8.5inch_handguard,"PAC URX 4 MLOK 8.5""",12,0,14,0.24,-7,-9,,,,,,,,1100
+,,pac_urx_4_mlok_13inch_handguard,"PAC URX 4 MLOK 13""",6,0,12,0.32,-11,-13,,,,,,,,1250
+,,pac_urx_4_mlok_14.5inch_handguard,"PAC URX 4 MLOK 14.5""",4,0,12,0.35,-12,-14,,,,,,,,1300
+,,hart_m4_std_carbine_plastic_handguard,Hart M4 Standard Carbine Length Plastic,14,0,14,0.2,-10,-10,,0.03,,,,,,0
+,,equinox_ex15_10.5inch_handguard,"Equinox EX // 15 AR-15 10.5""",14,0,14,0.24,-5,-9,,,,,,,,800
+,,ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,"Ardian Weapons AR-15 Model 1 M1CURGH 10""",11,0,13,0.28,-9,-11,,,,,,,,1500
+,,novacek_n4_nsr_gen3_handguard_9.15inch,"Novacek N4 NSR Gen3 AR-15 9.15""",11,0,13,0.24,-8,-10,,,,,,,,1100
+,,northpoint_industries_supp_series_sp7m_mlok_handguard,"Northpoint Industries Suppressor Series SP7M MLOK 7.25""",14,0,14,0.24,-5,-10,,,,,,,,1300
+,,northpoint_industries_supp_series_sp9m_mlok_handguard,"Northpoint Industries Suppressor Series SP9M MLOK 9.25""",11,0,13,0.27,-6,-13,,,,,,,,1350
+,,northpoint_industries_supp_series_sp10m_mlok_handguard,"Northpoint Industries Suppressor Series SP10M MLOK 10.5""",9,0,13,0.3,-7,-15,,,,,,,,1400
+,,northpoint_industries_supp_series_sp12m_mlok_handguard,"Northpoint Industries Suppressor Series SP12M MLOK 12.625""",6,0,12,0.34,-9,-17,,,,,,,,1450
+,,northpoint_industries_supp_series_sp15m_mlok_handguard,"Northpoint Industries Suppressor Series SP15M MLOK 15""",3,0,11,0.38,-11,-18,,,,,,,,1500
+,,northpoint_industries_supp_series_sp18m_mlok_handguard,"Northpoint Industries Suppressor Series SP18M MLOK 18""",0,0,10,0.42,-12,-20,,,,,,,,1600
+,,hart_607_car15_triangle_7inch_handguard,"Hart 607 CAR-15 Triangle 7""",17,0,15,0.19,-8,-10,,0.03,,,,,,550
+,,hart_633_doe_handguard,Hart 633 DOE,16,0,14,0.18,-8,-9,,0.03,,,,,,600
+,,hart_xm177_handguard_bottom_part,XM177 Carbine,21,0,13,0.2,-9,-9,,0.03,,,,,,750
 ,,hart_xm177e1_slim_plastic_handguard,XM177E1 Slim Plastic,0,,0,,,,,,,,,,,0
 ,,hart_xm177e2_slim_plastic_handguard,XM177E2 Slim Plastic,0,,0,,,,,,,,,,,0
 ,modtac_mounting_coupler,,,,,,,,,,,,,,,,
@@ -669,8 +669,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,taclite_mrac_low_profile_mounting_plates,TACLITE M-RAC Low Profile,0,0,0,0.03,,,,,,,,,,200
 ,,taclite_mrac_picatinny_rail_mounting_plates,TACLITE M-RAC Picatinny Rail,0,0,0,0.04,,,,,,,,,,400
 ,ar15_buffer,,,,,,,,,,,,,,,,
-,,sb_tactical_vector_brace,SB Tactical Vector Brace,21,0,13,0.28,-4,-4,,,,,,,,500
-,,starsurp_apex_m4_socom_gen4_stock,StarSurp APEX M4 SOCOM Gen4,10,0,16,0.32,-9,-9,,,,,,,,1000
+,,sb_tactical_vector_brace,SB Tactical Vector Brace,22,0,14,0.28,-4,-4,,,,,,,,500
+,,starsurp_apex_m4_socom_gen4_stock,StarSurp APEX M4 SOCOM Gen4,11,0,17,0.32,-9,-9,,,,,,,,1000
 ,,kf_416_enhanced_buffer_tube,KF416 Enhanced,-1,0,-1,0.15,,-3,,,,,,,,400
 ,,si_ar_are_t7_buffer_tube,Smite Industries Advanced Receiver Extension T7,-1,0,-1,0.13,-1,-1,,,,,,,,600
 ,,hart_buffer_tube,Hart,-2,0,-2,0.15,-2,-2,,,,,,,,0
@@ -679,15 +679,15 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hart_m4a1_castlenut_for_all,Hart M4A1 Castle Nut,0,0,0,0.02,,,,,,,,,,0
 ,,hart_m4a1_castlenut_hk,Hart M4A1 Castle Nut,0,0,0,0.02,,,,,,,,,,0
 ,,mcs_lss_stock_adapter,MCS LSS Fixed,-1,0,-1,0.04,,,,,,,,,,100
-,,leopard_atg_model_15_fixed_a2_ar15_stock,ATG A2 fixed stock,8,0,13,0.44,-12,-18,,,,,,,,700
+,,leopard_atg_model_15_fixed_a2_ar15_stock,ATG A2 fixed stock,8,0,14,0.44,-12,-18,,,,,,,,700
 ,,kf_416d_castlenut,KF416D,0,0,0,0.02,,,,,,,,,,0
 ,,kf_416a5_extended_castlenut,KF416A5 Extended,0.5,0,0.5,0.03,,,,,,,,,,100
 ,,magtap_ubr_gen2_buffer,Magtap UBR GEN2,0,,0,0.14,,,,,,,,,,400
 ,,hart_a2_buffer,Hart A2,-2,0,-2,0.15,-1,-1,,,,,,,,300
-,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,17,0,-20,0.08,5,6,,0,,,,,,250
+,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,18,0,-20,0.08,5,6,,0,,,,,,250
 ,scr_stocks,,,,,,,,,,,,,,,,
-,,strikon_scr_wooden_rifle_stock,STRIKON SCR Wooden Rifle,14,0,22,0.38,-12,-15,,,,,,,,1000
-,,strikon_scr_high_impact_polymer_stock,STRIKON SCR High Impact Polymer,12,0,18,0.28,-13,-14,,,,,,,,1100
+,,strikon_scr_wooden_rifle_stock,STRIKON SCR Wooden Rifle,15,0,23,0.38,-12,-15,,,,,,,,1000
+,,strikon_scr_high_impact_polymer_stock,STRIKON SCR High Impact Polymer,13,0,19,0.28,-13,-14,,,,,,,,1100
 ,,strikon_scr_rubber_buttpad,STRIKON SCR Rubber,0,0,4,0.04,,,,,,,,,,0
 ,ar15_charging_handle,,,,,,,,,,,,,,,,
 ,,combat_arms_rack_charging_handle,Combat arms rack,1,-0.035,0,0.07,,,,,,,,,,600
@@ -703,16 +703,16 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kf_416_e1_ambi_charging_handle,KF416 E1 Ambi,1,-0.02,0,0.04,,,,,,,,,,500
 ,ar15_endplate,,,,,,,,,,,,,,,,
 ,,hart_m4a1_receiver_endplate,Hart M4A1 Receiver Endplate,0,0,0,0.01,,,,,,,,,,0
-,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,16,0,-20,0.06,6,6,,0,,,,,,600
+,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,17,0,-20,0.06,6,6,,0,,,,,,600
 ,,equinox_ex15_endplate,Equinox EX // 15 AR-15 Receiver Endplate,0,0,0,0.01,,,,,,,,,,0
-,,hart_607_car15_buffer_tube,Hart 607 CAR-15,16,0,10,0.13,-9,-15,,,,,,,,500
+,,hart_607_car15_buffer_tube,Hart 607 CAR-15,17,0,11,0.13,-9,-15,,,,,,,,500
 ,,hart_607_car15_stock,Hart 607 CAR-15,0,,0,0.23,,,,,,,,,,500
-,,talvern_m7a1_pdw_base_stock,Talvern M7A1 PDW Base,22,0,14,0.12,-6,-7,,,,,,,,1000
+,,talvern_m7a1_pdw_base_stock,Talvern M7A1 PDW Base,23,0,15,0.12,-6,-7,,,,,,,,1000
 ,ar15_pistol_grip,,,,,,,,,,,,,,,,
 ,,timber_creek_enforcer_pistol_grip,Lumber River Enforcer,4,0,4,0.07,-1,-7,,,,,,,,900
 ,,tactical_dynamics_anodized_skeletonized_ar15_pistol_grip,Tactical Dynamics Anodized Skeletonized AR-15,5,0,1,0.04,-3,-5,,,,,,,,700
 ,,behemoth_tacticals_featureless_grip,Behemoth tacticals featureless,0,0,0,0.05,-6,-2,,,,,,,,700
-,,hera_arms_cqr_gen1_pistol_grip_stock,CQR PGS,8,0,11,0.45,-13,-18,,,,,,,,2000
+,,hera_arms_cqr_gen1_pistol_grip_stock,CQR PGS,8,0,12,0.45,-13,-18,,,,,,,,2000
 ,,gral_s_pistol_grip,Gral-S,3,0,3,0.07,-4,-5,,,,,,,,500
 ,,fit_deluxe_ar15_truegrip,FIT Deluxe AR-15 Suregrip,7,0,7,0.08,-1,0,,,,,,,,1500
 ,,fit_deluxe_truegrip_palm_shelf,FIT Deluxe Suregrip,1,0,5,0.06,0,0,,,,,,,,200
@@ -723,7 +723,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hart_a2_pistol_grip,Hart A2,6,0,6,0.08,-3,-3,,,,,,,,0
 ,,hart_a1_pistol_grip,Hart A1,5,0,5,0.07,-3,-4,,,,,,,,500
 ,,hart_a1_chopped_pistol_grip,Hart A1 Chopped,5,0,1,0.04,-2,-3,,,,,,,,550
-,,thordsen_frs_15_stock,Thordsen FRS-15,10,0,16,0.26,-6,-8,,,,,,,,1500
+,,thordsen_frs_15_stock,Thordsen FRS-15,11,0,17,0.26,-6,-8,,,,,,,,1500
 ,,magtap_moa_ar15_pistol_grip,Magtap MOA AR-15,7,0,7,0.1,-3,-4,,,,,,,,800
 ,,magtap_moa_k2_ar15_pistol_grip,Magtap MOA-K2,7,0,7,0.1,-4,-3,,,,,,,,800
 ,,magtap_moa_k2_scar_pistol_grip,Magtap MOA-K2 Modified,7,0,7,0.11,-4,-3,,,,,,,,800
@@ -883,8 +883,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aft_trigger,AF Tournai Standard,0,0,0,0.03,,,,,,,,,,0
 ,,vallais_super_fang_trigger,Vallais Super FANG,0,0,4,0.05,,,,-0.05,,,,,,750
 ,fn_scar_bottom_rail_mount,,,,,,,,,,,,,,,,
-,,aft_mk20_bottom_rail_mount,AF Tournai Mk20,4,0,3,0.15,,,,,,,,,,400
-,,aft_bottom_rail_mount,AF Tournai,2.5,0,2,0.1,,,,,,,,,,0
+,,aft_mk20_bottom_rail_mount,AF Tournai Mk20,5,0,3,0.15,,,,,,,,,,400
+,,aft_bottom_rail_mount,AF Tournai,3,0,2,0.1,,,,,,,,,,0
 ,,pmm_scar_heavy_duty_mlok_bottom_panel,Everetts Machining FANG Heavy Duty MLOK Bottom Panel,2,0,2,0.08,,,,,,,,,,300
 ,fn_scar_charging_handle,,,,,,,,,,,,,,,,
 ,,aft_charging_handle,AFT MK-16 Standard,0,-0.01,0,0.02,,,,,,,,,,0
@@ -939,13 +939,13 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,fn_scar_stock_cheek_piece,,,,,,,,,,,,,,,,
 ,,aft_stock_cheek_piece,AFT,0,,0,0.16,,,,,,,,,,0
 ,fn_scar_stock_connector,,,,,,,,,,,,,,,,
-,,aft_stock_connector,AFT,10,0,11,0.07,-10,-13,,,,,,,,0
-,,aft_ssr_stock_assembly,AFT SSR,9,0,25,0.36,-4,-4,,-0.05,,,,,,600
+,,aft_stock_connector,AFT,10,0,12,0.07,-10,-13,,,,,,,,0
+,,aft_ssr_stock_assembly,AFT SSR,10,0,26,0.36,-4,-4,,-0.05,,,,,,600
 ,,aft_ssr_std_stock_riser,AFT SSR,0,,0,0.08,,,,,,,,,,0
 ,,aft_ssr_std_stock_buttpad,AFT SSR,0,,0,0.07,,,,,,,,,,0
 ,,dynamic_development_group_sas_acr_stock_scar_adapter,Dynamic Development Group SAS Adaptive ACR,-1,0,-1,0.07,0,0,,,,,,,,300
-,,mesa_tactical_faro_scar_buffer_tube_adapter,Canyon Tactical FARO FANG Buffer Tube,-4,0,-3,0.14,0,0,,,,,,,,450
-,,aft_sc_stock_adapter,AFT SC Rear,17,0,11,0.08,-8,-8,,,,,,,,1500
+,,mesa_tactical_faro_scar_buffer_tube_adapter,Canyon Tactical FARO FANG Buffer Tube,-5,0,-3,0.14,0,0,,,,,,,,450
+,,aft_sc_stock_adapter,AFT SC Rear,18,0,12,0.08,-8,-8,,,,,,,,1500
 ,scar_sc_stock,,,,,,,,,,,,,,,,
 ,,aft_sc_stock_adjustment_lever,AFT SC Stock,,,,0.02,,,,,,,,,,
 ,,aft_sc_stock_cheekpad,AFT SC Stock,0,,0,0.04,,,,,,,,,,
@@ -966,16 +966,16 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aft_mk20_upper_receiver_for_scar47,AFT Mk20,2,0,8,0.85,3,4,,,,,,,,4000
 ,,monarch_ballistics_cypher_x_standard_scar_h_upper_receiver_for_scar47,Monarch Ballistics CypherX Standard FANG-H,3,0,3,0.65,0,0,,,,,,,,3000
 ,scar_handguard,,,,,,,,,,,,,,,,
-,,hilt_defense_scar47_mlok_handguard,Hilt Defense FANG47 MLOK,1.5,0,2,0.22,-1,-4,,,,,,,,1200
-,,pmm_scar_mlok_xl_rail_extension_mre_xl,Everetts Machining FANG MLOK XL Rail Extension (MRE XL),1.5,0,2,0.12,0,-1,,,,,,,,900
+,,hilt_defense_scar47_mlok_handguard,Hilt Defense FANG47 MLOK,1.5,0,2.5,0.22,-1,-4,,,,,,,,1200
+,,pmm_scar_mlok_xl_rail_extension_mre_xl,Everetts Machining FANG MLOK XL Rail Extension (MRE XL),1.5,0,2.5,0.12,0,-1,,,,,,,,900
 ,,madbull_pws_srx_5inch_rail_handguard,"Madbull PWS SRX 5""",0,0,2,0.15,-1,-2,,,,,,,,800
 ,,ddg_scar_mrex_mlok_6.5inch_gen1_handguard,"DDG FANG MREX MLOK 6.5"" Gen 1",3,0,3,0.25,-3,-1,,,,,,,,1750
-,,northpoint_industries_fang_socom_extended_mlok_handguard,Northpoint Industries FANG SOCOM Extended MLOK,4,0,3,0.26,-2,-1,,,,,,,,1600
+,,northpoint_industries_fang_socom_extended_mlok_handguard,Northpoint Industries FANG SOCOM Extended MLOK,5,0,3,0.26,-2,-1,,,,,,,,1600
 ,,northpoint_industries_fang_quad_rail_handguard,Northpoint Industries FANG Quad Rail Extension,2,0,4,0.3,-2,-4,,,,,,,,1500
 ,,chillset_scar_rail_extension,Chillset FANG Rail Extension,0,0,2,0.2,-2,-2,,,,,,,,1300
-,,ddg_scar_mrex_mk2_mlok_2.2inch_handguard,"DDG FANG MREX MkII MLOK 2.2""",4,0,3,0.19,-1,0,,,,,,,,1250
+,,ddg_scar_mrex_mk2_mlok_2.2inch_handguard,"DDG FANG MREX MkII MLOK 2.2""",5,0,3,0.19,-1,0,,,,,,,,1250
 ,,ddg_scar_mrex_mk2_mlok_4.25inch_handguard,"DDG FANG MREX MkII MLOK 4.25""",3,0,3,0.23,-2,-2,,,,,,,,1750
-,,ddg_scar_mrex_mk2_mlok_6.5inch_handguard,"DDG FANG MREX MkII MLOK 6.5""",1.5,0,2,0.27,-4,-2,,,,,,,,2000
+,,ddg_scar_mrex_mk2_mlok_6.5inch_handguard,"DDG FANG MREX MkII MLOK 6.5""",1.5,0,2.5,0.27,-4,-2,,,,,,,,2000
 ,fn_scar_gas_selector,,,,,,,,,,,,,,,,
 ,,edinburg_engineering_scarburator_gen3,Edinburg Engineering FANGburator Gen3,0,0,0,0.04,0,-2,,,,,,,,400
 ,,aft_oem_gas_selector,AFT OEM,0,0,0,0.02,0,0,,,,,,,,0
@@ -984,17 +984,17 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,pmm_scar_17_magwell_type2,Everetts Machining FANG 17 Type 2,1,-0.015,0,0.08,-1,,,,,,,,,700
 ,,pmm_scar_16_magwell,Everetts Machining FANG 16,0.5,-0.015,0,0.05,-1,,,,,,,,,700
 ,vector_folding_stock,,,,,,,,,,,,,,,,
-,,kalis_scalar_gen1_fsbl00_hinged_folding_stock,KALIS Scalar Gen I FSBL00 Hinged Folding,21,0,13,0.26,-7,-9,,,,,,,,0
+,,kalis_scalar_gen1_fsbl00_hinged_folding_stock,KALIS Scalar Gen I FSBL00 Hinged Folding,22,0,14,0.26,-7,-9,,,,,,,,0
 ,,kalis_scalar_gen1_sabl00_hinged_buffer_tube_adapter,KALIS Scalar Gen I SABL00 Hinged Buffer Tube Adapter,0,0,0,0.08,0,0,,,,,,,,800
 ,,kalis_scalar_gen2_late_folding_buffer_tube_adapter,KALIS Scalar Gen II Late Folding Stock Adapter,0,0,0,0.04,0,0,,,,,,,,400
 ,,kalis_scalar_ambi_folding_stock_hinge,KALIS Scalar Ambi Folding Stock Hinge,0,0,0,0.04,0,0,,,,,,,,800
-,,kalis_scalar_gen2_late_folding_stock_mount,KALIS Scalar Gen II Late Folding Stock Mount,23,0,14,0.05,-6,-11,,,,,,,,0
+,,kalis_scalar_gen2_late_folding_stock_mount,KALIS Scalar Gen II Late Folding Stock Mount,25,0,15,0.05,-6,-11,,,,,,,,0
 ,,kalis_scalar_gen2_late_folding_stock,KALIS Scalar Gen II Late Folding Stock,0,0,0,0.2,0,0,,,,,,,,1250
-,,kalis_scalar_pistol_pqdbl00_qd_sling_swivel,KALIS Scalar Pistol QD Sling Swivel,18,0,-20,0.06,7,7,,0,,,,,,500
+,,kalis_scalar_pistol_pqdbl00_qd_sling_swivel,KALIS Scalar Pistol QD Sling Swivel,20,0,-20,0.06,7,7,,0,,,,,,500
 ,vector_gen3_stock,,,,,,,,,,,,,,,,
 ,,kalis_scalar_gen3_picatinny_stock_rail,KALIS Scalar Gen III Picatinny,0,0,0,0.03,0,0,,,,,,,,100
 ,,kalis_scalar_gen3_folding_stock_hinge,KALIS Scalar Gen III Folding Stock,0,0,0,0.04,0,0,,,,,,,,500
-,,kalis_scalar_gen3_folding_stock_mount,KALIS Scalar Gen III Folding Stock,19,0,11,0.05,-7,-8,,,,,,,,0
+,,kalis_scalar_gen3_folding_stock_mount,KALIS Scalar Gen III Folding Stock,20,0,12,0.05,-7,-8,,,,,,,,0
 ,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,0,0,0,0.12,0,0,,,,,,,,1750
 ,,kalis_scalar_gen3_buffer_tube_adapter,KALIS Scalar Gen III Buffer Tube,0,0,0,0.07,0,0,,,,,,,,800
 ,vector_receiver_frame,,,,,,,,,,,,,,,,
@@ -1077,14 +1077,14 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kalis_scalar_mk3_handguard_top_rail,KALIS Scalar Mk3 Handguard,0,0,0,0.07,-1,-1,,,,,,,,0
 ,,kalis_scalar_mk1_handguard_top_rail,KALIS Scalar Mk1 Handguard,0,0,0,0.04,-1,,,,,,,,,0
 ,vector_handguard,,,,,,,,,,,,,,,,
-,,kalis_scalar_mk1_handguard,KALIS Scalar Mk1 Modular,1.5,0,2,0.2,-4,-4,,,,,,,,1000
-,,kalis_scalar_mk5_handguard,KALIS Scalar Mk5 MLOK,1.5,0,2,0.15,-2,-4,,,,,,,,2000
+,,kalis_scalar_mk1_handguard,KALIS Scalar Mk1 Modular,1.5,0,2.5,0.2,-4,-4,,,,,,,,1000
+,,kalis_scalar_mk5_handguard,KALIS Scalar Mk5 MLOK,1.5,0,2.5,0.15,-2,-4,,,,,,,,2000
 ,,kalis_scalar_mk11_handguard,"KALIS Scalar Mk11 Round Shroud 11""",2,0,4,0.24,-2,-6,,,,,,,,2000
 ,,kalis_scalar_mk9_handguard,"KALIS Scalar Mk9 Round Shroud 9""",3,0,3,0.19,-1,-5,,,,,,,,1500
 ,,kalis_scalar_mk3_handguard,KALIS Scalar Mk3,3,0,3,0.14,-3,-4,,,,,,,,1000
 ,vector_gen3_handguard,,,,,,,,,,,,,,,,
 ,,kalis_scalar_gen3_5.5inch_mlok_handguard,"KALIS Scalar Gen III 5.5""",2,0,0,0.06,-1,-1,,,,,,,,0
-,,kalis_scalar_gen3_10inch_mlok_handguard,"KALIS Scalar Gen III 10""",1.5,0,2,0.16,-3,-3,,,,,,,,1000
+,,kalis_scalar_gen3_10inch_mlok_handguard,"KALIS Scalar Gen III 10""",1.5,0,2.5,0.16,-3,-3,,,,,,,,1000
 ,,kalis_scalar_gen3_16inch_mlok_barrel_shroud,"KALIS Scalar Gen III 16""",2,0,6,0.29,-6,-7,,,,,,,,1250
 ,vector_charging_handle,,,,,,,,,,,,,,,,
 ,,kalis_scalar_std_charging_handle,KALIS Scalar Std.,0,-0.01,0,0.03,,,,,,,,,,0
@@ -1309,12 +1309,12 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mp9_foregrip,,,,,,,,,,,,,,,,
 ,,bd_mp9n_detachable_foregrip,B&D MP9-N Detachable,0,0,0,0.06,-4,-5,,,,,,,,600
 ,mp9_stock,,,,,,,,,,,,,,,,
-,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,14,0,8,0.2,-8,-12,,,,,,,,750
-,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,16,0,10,0.18,-8,-11,,,,,,,,1000
+,,lowenherz_tmp_oem_shoulder_stock,Löwenherz TMP OEM Shoulder,15,0,9,0.2,-8,-12,,,,,,,,750
+,,bd_mp9_oem_folding_stock,B&D MP9 OEM Folding,17,0,11,0.18,-8,-11,,,,,,,,1000
 ,,merv_arms_tmp_stock_1913_rail_adapter,Merv Arms TMP 1913 Stock Adapter,0,0,0,0.06,0,0,,,,,,,,400
 ,,haka_tp9_stock_1913_rail_adapter,Haka TP9 1913 Stock Adapter,0,0,0,0.05,0,0,,,,,,,,500
 ,tp9_stock,,,,,,,,,,,,,,,,
-,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,17,0,11,0.16,-7,-10,,,,,,,,1200
+,,b7_tactical_tp9_folding_stock,B7 Tactical TP9 Folding,18,0,12,0.16,-7,-10,,,,,,,,1200
 ,,b7_tactical_tp9_stock_buttpad,B7 Tactical TP9 Stock,0,,0,0.03,,,,,,,,,,0
 ,,b7_tactical_tp9_stock_cheek_pad,B7 Tactical TP9 Stock,0,,0,0.02,,,,,,,,,,0
 ,mp9_barrel,,,,,,,,,,,,,,,,
@@ -1390,7 +1390,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,custom_g3_welded_30r_magazine,Custom KG-31 Welded 30R,-3,0.04,0,0.94,,,30,,,,,,,2000
 ,,hk_g3_10r_magazine,KG-31 Steel 10R,2,-0.05,0,0.33,,,10,,,,,,,500
 ,r870_agr,,,,,,,,,,,,,,,,
-,,agr_870_protection_cap,AGR 870,11,0,-13,0.02,8,8,,,,,,,,100
+,,agr_870_protection_cap,AGR 870,12,0,-13,0.02,8,8,,,,,,,,100
 ,,agr_870_buffer_tube,AGR-870,0,0,0,0.1,0,0,,,,,,,,500
 ,r870_barrel,,,,,,,,,,,,,,,,
 ,,r870_325mm_sawn_off,Sawn Off Smoothbore 325mm,6,0,0,0.37,4,4,,0.2,-0.1,-7,0.2,,,1200
@@ -1422,11 +1422,11 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,r870_shorty_bolt,,,,,,,,,,,,,,,,
 ,,r870_shorty_std_bolt,Roosevelt Shortened Tampa,0,0,0,0.1,,,,,,,,,,0
 ,r870_stock,,,,,,,,,,,,,,,,
-,,r870_earthquake_raptor_pistol_grip,Earthquake Raptor Rem870,12,0,-12,0.09,6,6,,,,,,,,1000
-,,r870_sps_polymer_stock,Roosevelt SPS Polymer,17,0,24,0.34,-9,-8,,,,,,,,750
-,,r870_mesa_tactical_leo_stock_adapter,Canyon Tactical Roosevelt 870 LEO,-7,0,-6,0.2,-1,-2,,,,,,,,1000
+,,r870_earthquake_raptor_pistol_grip,Earthquake Raptor Rem870,13,0,-12,0.09,6,6,,,,,,,,1000
+,,r870_sps_polymer_stock,Roosevelt SPS Polymer,18,0,26,0.34,-9,-8,,,,,,,,750
+,,r870_mesa_tactical_leo_stock_adapter,Canyon Tactical Roosevelt 870 LEO,-8,0,-6,0.2,-1,-2,,,,,,,,1000
 ,,agr_870_pistol_grip,P.R.O Tactical AGR-870,1,0,1,0.17,-3,-4,,,,,,,,1000
-,,magtap_moe_870_sga_polymer_stock,Magtap MOE 870 SGA Polymer,17,0,24,0.32,-7,-9,,,,,,,,1200
+,,magtap_moe_870_sga_polymer_stock,Magtap MOE 870 SGA Polymer,18,0,26,0.32,-7,-9,,,,,,,,1200
 ,r870_top_mount,,,,,,,,,,,,,,,,
 ,,optech_asm_1_mount,Optech ASM-1,-3,0,0,0.1,,,,,,,,,,1200
 ,,hg_shortrail_ghost_ring_rear_sight,HG Shortrail Ghost Ring,-1,0,0,0.06,,,,,,,,,,1000
@@ -1515,19 +1515,19 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ak12_gen2_pistol_grip,,,,,,,,,,,,,,,,
 ,,ak12_gen2_pistol_grip,Kazarov Group AK-12 Gen 2,7,0,7,0.14,-5,-3,,,,,,,,0
 ,ak12_gen2_stock,,,,,,,,,,,,,,,,
-,,ak12_gen2_stock,Kazarov Group AK-12 Gen 2,15,0,15,0.2,-11,-6,,,,,,,,0
-,,kazarov_group_rpl_20_stock,Kazarov Group RPL-20,7,0,8,0.24,-14,-17,,0.05,,,,,,2000
+,,ak12_gen2_stock,Kazarov Group AK-12 Gen 2,16,0,16,0.2,-11,-6,,,,,,,,0
+,,kazarov_group_rpl_20_stock,Kazarov Group RPL-20,7,0,9,0.24,-14,-17,,0.05,,,,,,2000
 ,ak12_gen3_cheekpad,,,,,,,,,,,,,,,,
 ,,kazarov_group_ak12_gen3_stock_cheekpad,Kazarov Group AK-12 Gen 3 Cheek Pad,1,0,3,0.06,,,,,,,,,,600
-,,kazarov_group_ak12_gen3_stock_cheekpad_extended,Kazarov Group AK-12 Gen 3 Cheek Pad Extended,1,0,6,0.06,1,2,,,,,,,,600
+,,kazarov_group_ak12_gen3_stock_cheekpad_extended,Kazarov Group AK-12 Gen 3 Cheek Pad Extended,1,0,7,0.06,1,2,,,,,,,,600
 ,rpl20_cheekrest,,,,,,,,,,,,,,,,
-,,rpl_20_cheek_pad_high,RPL-20 Cheek Pad High,1,0,6,0.08,1,2,,,,,,,,0
+,,rpl_20_cheek_pad_high,RPL-20 Cheek Pad High,1,0,7,0.08,1,2,,,,,,,,0
 ,,rpl_20_cheek_pad_low,RPL-20 Cheek Pad Low,1,0,3,0.08,,,,,,,,,,0
 ,ak12_lower_handguard,,,,,,,,,,,,,,,,
-,,ak12_std_lower_handguard,Kazarov Group AK-12 Std.,7,0,8,0.13,0,0,,,,,,,,0
-,,lac_akvilon15,L.A.C. Akvilon-15,6,0,7,0.26,-2,-2,,,,,,,,2000
+,,ak12_std_lower_handguard,Kazarov Group AK-12 Std.,8,0,8,0.13,0,0,,,,,,,,0
+,,lac_akvilon15,L.A.C. Akvilon-15,6,0,8,0.26,-2,-2,,,,,,,,2000
 ,,kazarov_group_rpk16_handguard,Kazarov Group RPK-16 Std.,0,0,6,0.22,-4,-4,,,,,,,,1500
-,,russian_tuning_ak12_megatron_handguard,Russian Tuning AK-12 Megatron,4,0,7,0.31,-3,-4,,,,,,,,2500
+,,russian_tuning_ak12_megatron_handguard,Russian Tuning AK-12 Megatron,5,0,7,0.31,-3,-4,,,,,,,,2500
 ,ak12_lower_receiver,,,,,,,,,,,,,,,,
 ,,ak12_gen2_lower_receiver,Kazarov Group AK-12 Gen 2,4,0,4,0.46,3,1,,-0.05,,,,,,1500
 ,,ak12_gen1_lower_receiver,Kazarov Group AK-12 Gen 1,0,0,0,0.42,0,0,,0,,,,,,500
@@ -1574,9 +1574,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ak100_rear_trunnion,,,,,,,,,,,,,,,,
 ,,kazarov_ak100_series_rear_trunnion,Kazarov AK-100 series,1,0,1,0.05,,,,,,,,,,200
 ,ak_folding_stock,,,,,,,,,,,,,,,,
-,,kazarov_aks74u_6p26_sb5_skeletonized_stock,Kazarov AKS-74U 6P26 Sb.5 Folding Skeletonized,16,0,10,0.19,-8,-10,,,,,,,,0
-,,kazarov_ak74m_polymer_6p34_sb15,Kazarov AK-74M Polymer 6P34 Sb.15 Folding,11,0,17,0.22,-8,-11,,,,,,,,600
-,,kazarov_pp-19-01_vityaz_folding_stock,Kazarov PP-19-01 Vityaz Folding,11,0,17,0.2,-7,-10,,,,,,,,300
+,,kazarov_aks74u_6p26_sb5_skeletonized_stock,Kazarov AKS-74U 6P26 Sb.5 Folding Skeletonized,17,0,11,0.19,-8,-10,,,,,,,,0
+,,kazarov_ak74m_polymer_6p34_sb15,Kazarov AK-74M Polymer 6P34 Sb.15 Folding,12,0,18,0.22,-8,-11,,,,,,,,600
+,,kazarov_pp-19-01_vityaz_folding_stock,Kazarov PP-19-01 Vityaz Folding,12,0,18,0.2,-7,-10,,,,,,,,300
 ,,veles_ak74m/ak100_pt_lock,Veles AK74M/AK100 PT Lock,0,0,0,0.02,,,,,,,,,,700
 ,,ak12_gen1_buffer_tube,Kazarov Group AK-12 Gen 1,-1,0,-1,0.11,0,-1,,,,,,,,500
 ,,tas_aksfsa_ak74m/ak100_buffer_tube,TAS AKSFSA AK74M/AK100 Buffer Tube,0,0,0,0.12,0,0,,,,,,,,750
@@ -1706,52 +1706,52 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ak_carbine_hanguard_retainer,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_handguard_retainer,Kazarov AKS-74U,0,0,0,0.01,,,,,,,,,,
 ,ak_handguard,,,,,,,,,,,,,,,,
-,,cugir_pm_md63_wooden_bottom_handguard,Cugir PM MD63 Wooden Bottom,11,0,13,0.2,-9,-12,,,,,,,,300
-,,cugir_pm_md63_wooden_sharkfin_bottom_handguard,Cugir PM MD63 Wooden Sharkfin Bottom,17,0,15,0.15,-9,-8,,,,,,,,900
-,,tdiarms_ak_akm_l_lower_handguard,TDI Arms AKM-L,10,0,12,0.09,-6,-5,,,,,,,,1000
-,,northeast_industries_ak74_extended_gen1_handguard,Northeast Industries AK74 Extended Gen 1,2,0,11,0.24,-10,-12,,,,,,,,1600
-,,northeast_industries_ak74_gen1_handguard,Northeast Industries AK74 Gen 1,7,0,12,0.17,-7,-9,,,,,,,,1200
-,,magtap_ak_zhukov_u_lower_handguard,AK Magtap ZHUKOV-U,16,0,14,0.3,-4,-6,,,,,,,,1500
-,,5.45_design_aggressor_ak_lower_handguard,"5.45 DESIGN ""Aggressor"" AK Lower",4,0,11,0.11,-5,-11,,,,,,,,3000
-,,kazarov_ak74_wooden_6p20_sb6_lower_handguard,Kazarov AK-74 Wooden 6P20 Sb.6,14,0,14,0.12,-7,-9,,,,,,,,0
-,,kazarov_akm_wooden_6p1_sb6_1_lower_handguard,Kazarov AKM Wooden 6P1 Sb.6-1,14,0,14,0.12,-7,-9,,,,,,,,0
-,,veles_b_30_gen1_lower_handguard,Veles B-30 Gen 1 Lower,4,0,11,0.23,-10,-11,,,,,,,,1500
-,,kazarov_ak74_polymer_6p20_sb9_lower_handguard,Kazarov AK-74 Polymer 6P20 Sb.9,14,0,14,0.1,-7,-8,,,,,,,,0
-,,kazarov_ak100_series_polymer_railed_lower_handguard,Kazarov AK-100 series Polymer Railed,11,0,13,0.12,-5,-5,,,,,,,,800
-,,magtap_ak_moe_lower_handguard,AK Magtap MOE,14,0,14,0.14,-3,-4,,,,,,,,500
-,,tdiarms_ak_x47_rail_system,TDI Arms X47 Rail System,-1,0,12,0.36,-10,-13,,,,,,,,2000
-,,veles_b_10m_lower_handguard,Veles B-10M Gen 1 Lower,11,0,13,0.15,-6,-5,,,,,,,,1000
-,,veles_b_10l_sport_lower_handguard,"Veles B-10L ""Sport"" Lower",8,0,13,0.09,-7,-6,,,,,,,,1100
-,,northeast_industries_alpha_ak_series_6inch_mlok_lower_handguard,Northeast Industries ALPHA AK Series 6 Inch MLOK Lower,10,0,12,0.15,-8,-4,,,,,,,,1200
-,,northeast_industries_alpha_ak_series_10inch_mlok_lower_handguard,Northeast Industries ALPHA AK Series 10 Inch MLOK Lower,5,0,12,0.21,-11,-7,,,,,,,,1600
-,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,Cugir PM MD63 Wooden Sharkfin MLOK Bottom,17,0,15,0.15,-9,-8,,,,,,,,1500
-,,tas_rs47_lower_handguard,TAS RS47 Lower,7,0,12,0.14,-7,-7,,,,,,,,750
+,,cugir_pm_md63_wooden_bottom_handguard,Cugir PM MD63 Wooden Bottom,12,0,14,0.2,-9,-12,,,,,,,,300
+,,cugir_pm_md63_wooden_sharkfin_bottom_handguard,Cugir PM MD63 Wooden Sharkfin Bottom,18,0,16,0.15,-9,-8,,,,,,,,900
+,,tdiarms_ak_akm_l_lower_handguard,TDI Arms AKM-L,10,0,14,0.09,-6,-5,,,,,,,,1000
+,,northeast_industries_ak74_extended_gen1_handguard,Northeast Industries AK74 Extended Gen 1,2,0,12,0.24,-10,-12,,,,,,,,1600
+,,northeast_industries_ak74_gen1_handguard,Northeast Industries AK74 Gen 1,7,0,13,0.17,-7,-9,,,,,,,,1200
+,,magtap_ak_zhukov_u_lower_handguard,AK Magtap ZHUKOV-U,17,0,15,0.3,-4,-6,,,,,,,,1500
+,,5.45_design_aggressor_ak_lower_handguard,"5.45 DESIGN ""Aggressor"" AK Lower",4,0,12,0.11,-5,-11,,,,,,,,3000
+,,kazarov_ak74_wooden_6p20_sb6_lower_handguard,Kazarov AK-74 Wooden 6P20 Sb.6,15,0,15,0.12,-7,-9,,,,,,,,0
+,,kazarov_akm_wooden_6p1_sb6_1_lower_handguard,Kazarov AKM Wooden 6P1 Sb.6-1,15,0,15,0.12,-7,-9,,,,,,,,0
+,,veles_b_30_gen1_lower_handguard,Veles B-30 Gen 1 Lower,4,0,12,0.23,-10,-11,,,,,,,,1500
+,,kazarov_ak74_polymer_6p20_sb9_lower_handguard,Kazarov AK-74 Polymer 6P20 Sb.9,15,0,15,0.1,-7,-8,,,,,,,,0
+,,kazarov_ak100_series_polymer_railed_lower_handguard,Kazarov AK-100 series Polymer Railed,12,0,14,0.12,-5,-5,,,,,,,,800
+,,magtap_ak_moe_lower_handguard,AK Magtap MOE,15,0,15,0.14,-3,-4,,,,,,,,500
+,,tdiarms_ak_x47_rail_system,TDI Arms X47 Rail System,-1,0,13,0.36,-10,-13,,,,,,,,2000
+,,veles_b_10m_lower_handguard,Veles B-10M Gen 1 Lower,12,0,14,0.15,-6,-5,,,,,,,,1000
+,,veles_b_10l_sport_lower_handguard,"Veles B-10L ""Sport"" Lower",9,0,13,0.09,-7,-6,,,,,,,,1100
+,,northeast_industries_alpha_ak_series_6inch_mlok_lower_handguard,Northeast Industries ALPHA AK Series 6 Inch MLOK Lower,10,0,14,0.15,-8,-4,,,,,,,,1200
+,,northeast_industries_alpha_ak_series_10inch_mlok_lower_handguard,Northeast Industries ALPHA AK Series 10 Inch MLOK Lower,5,0,13,0.21,-11,-7,,,,,,,,1600
+,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,Cugir PM MD63 Wooden Sharkfin MLOK Bottom,18,0,16,0.15,-9,-8,,,,,,,,1500
+,,tas_rs47_lower_handguard,TAS RS47 Lower,7,0,13,0.14,-7,-7,,,,,,,,750
 ,zenitco_leader_kit,,,,,,,,,,,,,,,,
 ,,veles_dl_leader_handguard_extension,"Veles DL ""Leader"" Handguard",0,0,0,0.07,-1,-1,,,,,,,,600
 ,,veles_leader_insert_rail_handguard_extension,"Veles ""Leader"" Insert Rail",1,0,1,0.04,0,0,,,,,,,,750
 ,,veles_leader_handstop,"Veles ""Leader""",7,0,5,0.02,0,-1,,,,,,,,200
 ,ak_carbine_handguard,,,,,,,,,,,,,,,,
-,,kazarov_aks74u_wooden_6p26_sb6_lower_handguard,Kazarov AKS-74U Wooden 6P26 Sb.6,15,0,15,0.1,-6,-8,,,,,,,,0
-,,veles_b_11_lower_handguard,Veles B-11 Lower,10,0,14,0.12,-5,-6,,,,,,,,1500
-,,veles_b_11u_lower_handguard,Veles B-11U Lower,10,0,14,0.09,-5,-5,,,,,,,,1750
+,,kazarov_aks74u_wooden_6p26_sb6_lower_handguard,Kazarov AKS-74U Wooden 6P26 Sb.6,16,0,16,0.1,-6,-8,,,,,,,,0
+,,veles_b_11_lower_handguard,Veles B-11 Lower,11,0,15,0.12,-5,-6,,,,,,,,1500
+,,veles_b_11u_lower_handguard,Veles B-11U Lower,11,0,15,0.09,-5,-5,,,,,,,,1750
 ,caa_rs47_handguard,,,,,,,,,,,,,,,,
 ,,tas_rs47_upper_handguard,TAS RS47 Upper Handguard,0,0,0,0.07,-2,-1,,,,,,,,200
 ,,tas_rs47_handguard_side_rails,TAS RS47 Side,1,0,1,0.05,,,,,,,,,,0
 ,ak_handguard_alt,,,,,,,,,,,,,,,,
-,,kazarov_ak74_wooden_6p20_sb6_lower_handguard_alt,Kazarov AK-74 Wooden 6P20 Sb.6,14,0,14,0.12,-7,-9,,,,,,,,0
-,,kazarov_akm_wooden_6p1_sb6_1_lower_handguard_alt,Kazarov AKM Wooden 6P1 Sb.6-1,14,0,14,0.12,-7,-9,,,,,,,,0
-,,kazarov_ak74_polymer_6p20_sb9_lower_handguard_alt,Kazarov AK-74 Polymer 6P20 Sb.9,14,0,14,0.1,-7,-8,,,,,,,,0
-,,kazarov_ak100_series_polymer_railed_lower_handguard_alt,Kazarov AK-100 series Polymer Railed,11,0,13,0.12,-5,-5,,,,,,,,800
-,,cugir_pm_md63_wooden_bottom_handguard_alt,Cugir PM MD63 Wooden Bottom,11,0,13,0.2,-9,-12,,,,,,,,300
-,,cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin Bottom,17,0,15,0.15,-9,-8,,,,,,,,900
-,,tdiarms_ak_akm_l_lower_handguard_alt,TDI Arms AKM-L,10,0,12,0.09,-6,-5,,,,,,,,1000
-,,magtap_ak_zhukov_u_lower_handguard_alt,AK Magtap ZHUKOV-U,16,0,14,0.3,-4,-6,,,,,,,,1500
-,,magtap_ak_moe_lower_handguard_alt,AK Magtap MOE,14,0,14,0.14,-3,-4,,,,,,,,500
+,,kazarov_ak74_wooden_6p20_sb6_lower_handguard_alt,Kazarov AK-74 Wooden 6P20 Sb.6,15,0,15,0.12,-7,-9,,,,,,,,0
+,,kazarov_akm_wooden_6p1_sb6_1_lower_handguard_alt,Kazarov AKM Wooden 6P1 Sb.6-1,15,0,15,0.12,-7,-9,,,,,,,,0
+,,kazarov_ak74_polymer_6p20_sb9_lower_handguard_alt,Kazarov AK-74 Polymer 6P20 Sb.9,15,0,15,0.1,-7,-8,,,,,,,,0
+,,kazarov_ak100_series_polymer_railed_lower_handguard_alt,Kazarov AK-100 series Polymer Railed,12,0,14,0.12,-5,-5,,,,,,,,800
+,,cugir_pm_md63_wooden_bottom_handguard_alt,Cugir PM MD63 Wooden Bottom,12,0,14,0.2,-9,-12,,,,,,,,300
+,,cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin Bottom,18,0,16,0.15,-9,-8,,,,,,,,900
+,,tdiarms_ak_akm_l_lower_handguard_alt,TDI Arms AKM-L,10,0,14,0.09,-6,-5,,,,,,,,1000
+,,magtap_ak_zhukov_u_lower_handguard_alt,AK Magtap ZHUKOV-U,17,0,15,0.3,-4,-6,,,,,,,,1500
+,,magtap_ak_moe_lower_handguard_alt,AK Magtap MOE,15,0,15,0.14,-3,-4,,,,,,,,500
 ,,kazarov_ak74_polymer_6p20_sb9_upper_handguard,Kazarov AK-74 Polymer 6P20 Sb.9,0,0,0,0.04,-1,-1,,,,,,,,300
-,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin MLOK Bottom,17,0,15,0.15,-9,-8,,,,,,,,1500
-,,veles_b_10m_lower_handguard_alt,Veles B-10M Gen 1 Lower,11,0,13,0.15,-6,-5,,,,,,,,1000
-,,veles_b_10l_sport_lower_handguard_alt,"Veles B-10L ""Sport"" Lower",8,0,13,0.09,-7,-6,,,,,,,,1100
-,,tas_rs47_lower_handguard_alt,TAS RS47 Lower,7,0,12,0.14,-7,-7,,,,,,,,750
+,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,Cugir PM MD63 Wooden Sharkfin MLOK Bottom,18,0,16,0.15,-9,-8,,,,,,,,1500
+,,veles_b_10m_lower_handguard_alt,Veles B-10M Gen 1 Lower,12,0,14,0.15,-6,-5,,,,,,,,1000
+,,veles_b_10l_sport_lower_handguard_alt,"Veles B-10L ""Sport"" Lower",9,0,13,0.09,-7,-6,,,,,,,,1100
+,,tas_rs47_lower_handguard_alt,TAS RS47 Lower,7,0,13,0.14,-7,-7,,,,,,,,750
 ,zenitco_rail_extension,,,,,,,,,,,,,,,,
 ,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0,0.05,0,-1,,,,,,,,600
 ,ak_magwell,,,,,,,,,,,,,,,,
@@ -1781,10 +1781,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mp133_shell_feeder,,,,,,,,,,,,,,,,
 ,,mp133_shell_feeder,MP-133 Std.,0,0,0,0.03,,,,,,,,,,
 ,mp133_stock,,,,,,,,,,,,,,,,
-,,mp133_153_wooden_stock,MP-133/153 Wooden,16,0,23,0.38,-12,-13,,,,,,,,0
-,,mp133_153_plastic_stock,MP-133/153 Plastic,17,0,24,0.33,-9,-10,,,,,,,,600
-,,sigma_tek_plank,Sigma-Tek,0,0,0,0.05,0,0,,,,,,,,600
-,,mp133_153_plastic_pistol_grip,MP-133/153 Plastic,12,0,-12,0.07,5,5,,,,,,,,1000
+,,mp133_153_wooden_stock,MP-133/153 Wooden,17,0,25,0.38,-12,-13,,,,,,,,0
+,,mp133_153_plastic_stock,MP-133/153 Plastic,18,0,26,0.33,-9,-10,,,,,,,,600
+,,sigma_tek_plank,Sigma-Tek,-0.5,0,-0.5,0.05,0,0,,,,,,,,600
+,,mp133_153_plastic_pistol_grip,MP-133/153 Plastic,13,0,-12,0.07,5,5,,,,,,,,1000
 ,mp133_handguard,,,,,,,,,,,,,,,,
 ,,mp133_beechwood_handguard,MP-133 Beechwood,4,0,4,0.19,-4,-6,,,,,,,,0
 ,,mp133_plastic_handguard,MP-133 Plastic,3,0,3,0.15,-3,-3,,,,,,0.02,,800
@@ -1867,7 +1867,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,model_213_fire_selector,,,,,,,,,,,,,,,,
 ,,sanxian_model_213_fire_selector,Sanxian Model 213,0,0,0,0.01,,,,,,,,,,0
 ,model_213_stock,,,,,,,,,,,,,,,,
-,,sanxian_model_213_knife_sleeve_stock,Sanxian Model 213 Knife Sleeve,-16,0,5,0.1,-3,-7,,-0.03,,,,,,800
+,,sanxian_model_213_knife_sleeve_stock,Sanxian Model 213 Knife Sleeve,-17,0,5,0.1,-3,-7,,-0.03,,,,,,800
 ,model_213_knife,,,,,,,,,,,,,,,,
 ,,sanxian_model_213_knife,Sanxian Model 213,-2,0,0,0.15,,,,,,,,,,0
 ,,sanxian_model_213_knife_alt,Sanxian Model 213,-2,0,0,0.15,,,,,,,,,,0
@@ -1975,8 +1975,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,pachmayr_tactical_glock_grip_glove,Pachmayr Tactical Glock Grip,3,0,3,0.05,0,0,,,,,,,,750
 ,,pachmayr_rubber_grip_for_g20,Pachmayr Rubber,3,0,3,0.05,0,0,,,,,,,,750
 ,glock_stock,,,,,,,,,,,,,,,,
-,,glr_17,GLR-17,-14,0,5,0.15,-2,-8,,-0.05,,,,,,1500
-,,tsa_g,TSA G,-14,0,-14,0.14,7,7,,,,,,,,2000
+,,glr_17,GLR-17,-15,0,5,0.15,-2,-8,,-0.05,,,,,,1500
+,,tsa_g,TSA G,-15,0,-15,0.14,7,7,,,,,,,,2000
 ,glock_front_sight,,,,,,,,,,,,,,,,
 ,,truglo_glock_tfx_fs,Truglo TFX,1,0,0,0.03,,,,,,,,,,500
 ,,glock20_front_sight,Glock 20 Factory,1,0,0,0.02,,,,,,,,,,0
@@ -2209,9 +2209,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ump_stock_block,,,,,,,,,,,,,,,,
 ,,hk_ump_stock_block,UMK,0,0,0,0.08,,,,,,,,,,0
 ,ump_stock,,,,,,,,,,,,,,,,
-,,hk_ump_polymer_stock,UMK Polymer Folding,12,0,7,0.21,-9,-12,,,,,,,,0
+,,hk_ump_polymer_stock,UMK Polymer Folding,13,0,7,0.21,-9,-12,,,,,,,,0
 ,,tommybuilt_ump_tailhook_brace_adapter,Tommy Built UMP Tailhook Brace Adapter,0,0,0,0.13,0,0,,,,,,,,800
-,,bt_mp5/ump_folding_stock,B&T MP5 Folding Stock,17,0,11,0.2,-10,-7,,,,,,,,600
+,,bt_mp5/ump_folding_stock,B&T MP5 Folding Stock,18,0,12,0.2,-10,-7,,,,,,,,600
 ,,rogue_ump_buffer_tube_adapter,rogue UMP Buffer Tube Adapter,-3,0,-3,0.08,2,2,,,,,,,,1000
 ,ump_rs,,,,,,,,,,,,,,,,
 ,,hk_ump_rear_sight,UMK 25M,1,0,0,0.01,,,,,,,,,,0
@@ -2290,21 +2290,21 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,normal_length_gas_system_416a5,Normal Length,0,0,0,0.04,,,,,,,,,,0
 ,,normal_length_gas_system_416d,Normal Length,0,0,0,0.04,,,,,,,,,,0
 ,kf_416_handguard,,,,,,,,,,,,,,,,
-,,kf_416c_handguard,KF416C,15,0,6,0.26,-9,-10,,,,,,,,1000
-,,kf_416_standard_length_quad_rail_handguard,Standard Length Quad Rail,7,0,10,0.31,-10,-14,,,,,,,,0
-,,kf_416_extended_length_quad_rail_handguard,Extended Length Quad Rail,4,0,9,0.34,-12,-16,,,,,,,,500
-,,kf_416_dmr_extra_long_handguard,DMR Extra Long,1,0,10,0.43,-15,-15,,-0.05,,,,,,1000
-,,kf_416_9i_quad_rail_handguard,"9"" Quad Rail",5,0,10,0.32,-12,-14,,,,,,,,500
-,,kf_416_9i_quad_rail_handguard_with_flip_up_sight,"9"" Quad Rail w/ Flip Up Sight",5,0,10,0.33,-12,-14,,,,,,,,750
-,,kf_416_short_hkey_handguard,KF416 Short H-Key,9,0,8,0.3,-9,-16,,,,,,,,1000
-,,kf_416_long_qd_hkey_handguard,KF416 Long QD H-Key,4,0,7,0.38,-12,-19,,,,,,,,1500
-,,kf_416_11.5i_qd_mlok_handguard,"KF416 11.5"" QD MLOK",10,0,9,0.3,-13,-9,,,,,,,,1000
-,,kf_416_12.5i_qd_mlok_handguard,"KF416 12.5"" QD MLOK",9,0,8,0.32,-14,-10,,,,,,,,1250
-,,kf_416_14.5i_qd_mlok_handguard,"KF416 14.5"" QD MLOK",6,0,7,0.37,-16,-12,,,,,,,,1500
-,,northeast_industries_416_mlok_9inch_handguard,"Northeast Industries 416 MLOK 9""",10,0,9,0.24,-10,-11,,,,,,,,1250
-,,northeast_industries_416_mlok_13.5inch_handguard,"Northeast Industries 416 MLOK 13.5""",6,0,7,0.34,-12,-16,,,,,,,,1750
-,,vallais_amr_kf416_10.5inch_handguard,"Vallais MFH KF MLOK 10.5""",4,0,7,0.31,-15,-13,,,,,,,,1500
-,,vallais_amr_kf416_14.5inch_handguard,"Vallais MFH KF MLOK 14.5""",1,0,6,0.39,-18,-15,,,,,,,,2000
+,,kf_416c_handguard,KF416C,16,0,6,0.26,-9,-10,,,,,,,,1000
+,,kf_416_standard_length_quad_rail_handguard,Standard Length Quad Rail,8,0,10,0.31,-10,-14,,,,,,,,0
+,,kf_416_extended_length_quad_rail_handguard,Extended Length Quad Rail,4,0,10,0.34,-12,-16,,,,,,,,500
+,,kf_416_dmr_extra_long_handguard,DMR Extra Long,2,0,10,0.43,-15,-15,,-0.05,,,,,,1000
+,,kf_416_9i_quad_rail_handguard,"9"" Quad Rail",6,0,10,0.32,-12,-14,,,,,,,,500
+,,kf_416_9i_quad_rail_handguard_with_flip_up_sight,"9"" Quad Rail w/ Flip Up Sight",6,0,10,0.33,-12,-14,,,,,,,,750
+,,kf_416_short_hkey_handguard,KF416 Short H-Key,10,0,8,0.3,-9,-16,,,,,,,,1000
+,,kf_416_long_qd_hkey_handguard,KF416 Long QD H-Key,5,0,7,0.38,-12,-19,,,,,,,,1500
+,,kf_416_11.5i_qd_mlok_handguard,"KF416 11.5"" QD MLOK",11,0,9,0.3,-13,-9,,,,,,,,1000
+,,kf_416_12.5i_qd_mlok_handguard,"KF416 12.5"" QD MLOK",10,0,8,0.32,-14,-10,,,,,,,,1250
+,,kf_416_14.5i_qd_mlok_handguard,"KF416 14.5"" QD MLOK",6,0,8,0.37,-16,-12,,,,,,,,1500
+,,northeast_industries_416_mlok_9inch_handguard,"Northeast Industries 416 MLOK 9""",11,0,9,0.24,-10,-11,,,,,,,,1250
+,,northeast_industries_416_mlok_13.5inch_handguard,"Northeast Industries 416 MLOK 13.5""",6,0,8,0.34,-12,-16,,,,,,,,1750
+,,vallais_amr_kf416_10.5inch_handguard,"Vallais MFH KF MLOK 10.5""",5,0,7,0.31,-15,-13,,,,,,,,1500
+,,vallais_amr_kf416_14.5inch_handguard,"Vallais MFH KF MLOK 14.5""",2,0,6,0.39,-18,-15,,,,,,,,2000
 ,vallais_accessories ,,,,,,,,,,,,,,,,
 ,,vallais_2_hole_misc_rail,Vallais 2 Hole Accessory,0,,0,0.03,,,,,,,,,,100
 ,,vallais_2_hole_grip_compat_rail,Vallais 2 Hole Accessory,0,,0,0.03,,,,,,,,,,100
@@ -2349,8 +2349,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kf_416a5_sling_eyelet_endplate,KF416A5 Sling Eyelet,0,0,0,0.02,,,,,,,,,,200
 ,kf_416c_stock,,,,,,,,,,,,,,,,
 ,,kf_416c_stock_body,KF416C,-2,0,-2,0.12,,,,,,,,,,1000
-,,kf_416c_type_1_buttstock,KF416C Type 1,24,0,15,0.16,-7,-7,,,,,,,,250
-,,kf_416c_type_2_buttstock,KF416C Type 2,25,0,16,0.19,-7,-7,,,,,,,,500
+,,kf_416c_type_1_buttstock,KF416C Type 1,26,0,16,0.16,-7,-7,,,,,,,,250
+,,kf_416c_type_2_buttstock,KF416C Type 2,27,0,17,0.19,-7,-7,,,,,,,,500
 ,hk_stock_extendable_part,,,,,,,,,,,,,,,,
 ,,hk_g3a3_stock_extendable_part,KG-31a3 Stock Extendable Part,0,,0,0.3,,,,,,,,,,0
 ,hk_g3_button_mag_release,,,,,,,,,,,,,,,,
@@ -2361,17 +2361,17 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hk_g3_cocking_support,KG-31 Cocking Support,0,0,0,0.02,,,,,,,,,,0
 ,hk_g3_endplate,,,,,,,,,,,,,,,,
 ,,hk_g3_endplate,KG-31 Endplate,0,0,0,0.1,,,,,,,,,,0
-,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,18,0,12,0.14,-7,-11,,,,,,,,0
+,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,19,0,13,0.14,-7,-11,,,,,,,,0
 ,hk_g3_fire_selector,,,,,,,,,,,,,,,,
 ,,hk_g3_fire_selector,KG-31 Fire Selector,0,0,0,0.02,,,,,,,,,,0
 ,hk_g3_front_sight_assembly,,,,,,,,,,,,,,,,
 ,,hk_g3_front_sight_assembly,KG-31 Front Sight,0,0,0,0.03,,,,,,,,,,0
 ,hk_g3_handguard,,,,,,,,,,,,,,,,
-,,hk_g3_wide_tropical_handguard,KG-31 Wide Tropical,5,0,4,0.26,-15,-15,,,,,,,,0
+,,hk_g3_wide_tropical_handguard,KG-31 Wide Tropical,5,0,5,0.26,-15,-15,,,,,,,,0
 ,,pro_tactical_g3_rs_handguard,P.R.O Tactical KG-31-RS Railed,2,0,4,0.29,-13,-15,,,,,,,,2000
 ,,pac_long_ras_g3_modular_rail_handguard,PAC LONG RAS KG-31 Modular Rail,-2.5,0,4.5,0.31,-15,-16,,,,,,,,2250
 ,,pac_ras_g3_azimuth_99048_30mm_mount,PAC RAS KG-31 Azimuth 99048 30mm,3,0,0,0.08,1,,,,,,,,,250
-,,target_sports_extended_g3_mmh94_mlok_handguard,Target Sports Extended KG-31 MMH94 MLOK,3,0,4,0.24,-10,-16,,,,,,,,2500
+,,target_sports_extended_g3_mmh94_mlok_handguard,Target Sports Extended KG-31 MMH94 MLOK,3,0,5,0.24,-10,-16,,,,,,,,2500
 ,aimsports_top,,,,,,,,,,,,,,,,
 ,,target_sports_mmh94_mlok_top,Target Sports MMH94 MLOK Top,1,0,1,0.04,,,,,,,,,,250
 ,,target_sports_mmh94_picatinny_top,Target Sports MMH94 Picatinny Top,0,0,0,0.06,-1,-1,,,,,,,,250
@@ -2393,14 +2393,14 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,hk_upper_receiver_mounts,,,,,,,,,,,,,,,,
 ,,addon_hk_upper_receiver_picatinny_rail,Custom Addon Upper Receiver Picatinny,-0.5,0,0,0.07,0,0,,,,,,,,0
 ,hk_g3_stock,,,,,,,,,,,,,,,,
-,,hk_g3_std_fixed_plastic_stock,KG-31 Standard Fixed Plastic,8,0,13,0.3,-12,-12,,,,,,,,0
+,,hk_g3_std_fixed_plastic_stock,KG-31 Standard Fixed Plastic,8,0,14,0.3,-12,-12,,,,,,,,0
 ,,haga_defense_hk_g3_acr_stock_adapter,HAGA Defense KG-31 ACR,0,0,0,0.05,0,0,,,,,,,,1000
 ,,ptr_hk_g3_milspec_ar15_buffer_tube_adapter,CTR KG-31 Milspec AR-15 Buffer Tube,-2,0,-2,0.06,0,0,,,,,,,,1200
-,,spuhr_g3_r410_stock_assembly_adapter,Spuhr KG-31 R-410 Stock Assembly,6,0,16,0.09,-10,-15,,,,,,,,1000
+,,spuhr_g3_r410_stock_assembly_adapter,Spuhr KG-31 R-410 Stock Assembly,7,0,17,0.09,-10,-15,,,,,,,,1000
 ,hk_psg1_stock_assembly,,,,,,,,,,,,,,,,
 ,,hk_psg1_stock_buttpad,SKG-31 Stock,0,,0,0.07,,,,,,,,,,0
 ,,hk_psg1_stock_cheek_rest,SKG-31 Stock,0,,0,0.08,,,,,,,,,,0
-,,hk_psg1_stock_base,Sniper SKG-31 Version 2,10,0,27,0.35,-4,-6,,-0.05,,,,,,2000
+,,hk_psg1_stock_base,Sniper SKG-31 Version 2,11,0,29,0.35,-4,-6,,-0.05,,,,,,2000
 ,spuhr_stock,,,,,,,,,,,,,,,,
 ,,spuhr_g3_r410_stock_assembly_stock,Spuhr KG-31 R-410,0,,0,0.25,,,,,,,,,,0
 ,,spuhr_g3_r410_stock_assembly_cheek_pad,Spuhr KG-31 R-410 Stock Assembly,0,,0,0.04,,,,,,,,,,0
@@ -2441,7 +2441,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,hk_psg1_upper_receiver_sides,,,,,,,,,,,,,,,,
 ,,hk_psg1_upper_receiver_reinforcements,SKG-31 Receiver Side,0,0,0,0.08,-1,-1,,,,,,,,500
 ,hk_psg1_handguard,,,,,,,,,,,,,,,,
-,,hk_psg1_msg90_handguard,SKG-31/MKG-90,5,0,10,0.26,-10,-13,,,,,,,,1000
+,,hk_psg1_msg90_handguard,SKG-31/MKG-90,5,0,11,0.26,-10,-13,,,,,,,,1000
 ,hk_g3_bolt_assembly,,,,,,,,,,,,,,,,
 ,,hk_g3_bolt_assembly,KG-31 Bolt,0,0,0,0.3,,,,,,,,,,0
 ,,ferro_ordnance_mc51k_bolt_assembly,Ferro Ordnance Group KG-51K Bolt,0,0,0,0.27,,,,,,,,,,0
@@ -2531,10 +2531,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,arid_concepts_aug_mag_release_std_paddle,Arid Concepts Standard Paddle,0,-0.005,0,0.01,,,,,,,,,,0
 ,,arid_concepts_aug_mag_release_large_paddle,Arid Concepts Large Paddle,0,-0.01,0,0.02,,,,,,,,,,100
 ,aug_a3_stock,,,,,,,,,,,,,,,,
-,,lowenherz_aug_a3_para_9x19_stock,Löwenherz AUG Para 9x19,40,0,35,0.39,-15,-25,,0.35,,-1245,,,,2000
-,,rbm_aug_carbon_fiber_stock,RBM AUG Carbon Fiber,21,0,20,0.39,-6,-6,,,,,,,,4000
-,,lowenherz_aug_a3_nato_stock,Löwenherz AUG A3 NATO,15,0,15,0.3,-5,-8,,,,,,,,1000
-,,lowenherz_aug_a3_austrian_stock,Löwenherz AUG A3 Austrian,16,0,16,0.3,-7,-7,,,,,,,,0
+,,lowenherz_aug_a3_para_9x19_stock,Löwenherz AUG Para 9x19,43,0,37,0.39,-15,-25,,0.35,,-1245,,,,2000
+,,rbm_aug_carbon_fiber_stock,RBM AUG Carbon Fiber,23,0,21,0.39,-6,-6,,,,,,,,4000
+,,lowenherz_aug_a3_nato_stock,Löwenherz AUG A3 NATO,16,0,16,0.3,-5,-8,,,,,,,,1000
+,,lowenherz_aug_a3_austrian_stock,Löwenherz AUG A3 Austrian,17,0,17,0.3,-7,-7,,,,,,,,0
 ,talon_aug_grip_wrap,,,,,,,,,,,,,,,,
 ,,talon_aug_pistol_grip_wrap,TALON AUG,1,0,1,0.03,,,,,,,,,,500
 ,,talon_aug_foregrip_wrap,TALON AUG,1,0,1,0.02,,,,,,,,,,500
@@ -2603,10 +2603,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mosin_scope,,,,,,,,,,,,,,,,
 ,mosin_stock,,,,,,,,,,,,,,,,
 ,,mosin_sawn_off_stock,Mosin Sawn Off,1,0,-20,0.5,5,5,,,,,,,,1000
-,,mosin_sawn_off_full_stock,Mosin Sawn Off Full,6,0,-15,0.6,2,0,,,,,,,,1000
-,,mosin_promag_archangel_stock,ProClip Archangel Mosin PRS,-1,0,8.5,0.95,-4,-8,,,,,,,,2000
+,,mosin_sawn_off_full_stock,Mosin Sawn Off Full,6,0,-16,0.6,2,0,,,,,,,,1000
+,,mosin_promag_archangel_stock,ProClip Archangel Mosin PRS,-1,0,9,0.95,-4,-8,,,,,,,,2000
 ,,mosin_carbine_stock,Mosin Std. Carbine,5,0,1,0.8,0,-3,,,,,,,,500
-,,mosin_standard_stock,Mosin Std. Sniper,4,0,5,0.9,-1,-5,,,,,,,,0
+,,mosin_standard_stock,Mosin Std. Sniper,4,0,6,0.9,-1,-5,,,,,,,,0
 ,pp19_barrel,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_238mm_9x19_barrel,Kazarov PP-19-01 Vityaz 238mm 9x19,0,0,0,0.32,0,0,,0.05,0.04,120,,,,0
 ,,kazarov_saiga_9_345mm_9x19_barrel,Kazarov Saiga-9 345mm 9x19,-2,0,0,0.44,-2,-2,,0,0.07,170,,,,500
@@ -2788,14 +2788,14 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,sa58_fire_selector,,,,,,,,,,,,,,,,
 ,,sg58_std_fire_selector,RSA SG58,0,0,0,0.04,,,,,,,,,,0
 ,sa58_folding_stock,,,,,,,,,,,,,,,,
-,,rsa_sg58_metric_para_folding_stock,RSA SG58 Metric Para Folding,15,0,9,0.32,-7,-11,,,,,,,,500
+,,rsa_sg58_metric_para_folding_stock,RSA SG58 Metric Para Folding,16,0,10,0.32,-7,-11,,,,,,,,500
 ,,rsa_metric_para_buffer_tube_adapter,RSA Para Metric Buffer Tube,-3,0,-3,0.05,1,2,,,,,,,,1000
-,,rsa_sg58_folding_spr_para_stock_body,RSA SG58 Folding Para SPR,12,0,18,0.26,-10,-7,,-0.05,,,,,,3000
+,,rsa_sg58_folding_spr_para_stock_body,RSA SG58 Folding Para SPR,13,0,19,0.26,-10,-7,,-0.05,,,,,,3000
 ,,rsa_sg58_folding_spr_para_stock_extendable_part,RSA SG58 Folding Para SPR,0,,0,0.04,,,,,,,,,,0
 ,,rsa_sg58_folding_spr_para_stock_buttpad_mount,RSA SG58 Folding Para SPR,0,,0,0.03,,,,,,,,,,0
 ,,rsa_sg58_folding_spr_para_stock_cheek_riser,RSA SG58 Folding Para SPR,0,,0,0.06,,,,,,,,,,0
 ,,rsa_sg58_folding_spr_para_stock_buttpad,RSA SG58 Folding Para SPR,0,,0,0.04,,,,,,,,,,0
-,,rsa_sg58_adjustable_brs_stock_mount,RSA SG58 Adjustable BRS,13,0,13,0.08,-10,-14,,,,,,,,1750
+,,rsa_sg58_adjustable_brs_stock_mount,RSA SG58 Adjustable BRS,14,0,14,0.08,-10,-14,,,,,,,,1750
 ,,rsa_sg58_adjustable_brs_stock_body,RSA SG58 Adjustable BRS,0,,0,0.28,,,,,,,,,,0
 ,,rsa_sg58_adjustable_brs_cheek_rest,RSA SG58 Adjustable BRS,0,,0,0.08,,,,,,,,,,0
 ,,rsa_sg58_adjustable_brs_extendable,RSA SG58 Adjustable BRS,0,,0,0.08,,,,,,,,,,0
@@ -2813,19 +2813,19 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,fit_far_truegrip_pistol_grip,FIT FAR TrueGrip,2,0,2,0.1,-6,-5,,,,,,,,1000
 ,,rsa_sg58_wooden_grip,RSA SG58 Wooden,0,0,0,0.11,-8,-6,,,,,,,,750
 ,sa58_handguard,,,,,,,,,,,,,,,,
-,,rsa_sg58_belgian_style_full_length_handguard,RSA SG58 Belgian Style Full Length,7,0,8,0.3,-16,-17,,0.03,,,,,,0
-,,rsa_sg58_wood_full_length_handguard,SG58 Wood Full Length,9,0,8,0.5,-18,-19,,0.03,,,,,,1000
-,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,10,0,9,0.21,-13,-14,,0.03,,,,,,750
-,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",4,0,7,0.14,-9,-10,,,,,,,,1500
-,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,7,0,10,0.22,-10,-12,,,,,,,,1000
-,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,4,0,9,0.32,-13,-15,,,,,,,,1250
-,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,1,0,6,0.14,-10,-9,,,,,,,,1750
+,,rsa_sg58_belgian_style_full_length_handguard,RSA SG58 Belgian Style Full Length,8,0,8,0.3,-16,-17,,0.03,,,,,,0
+,,rsa_sg58_wood_full_length_handguard,SG58 Wood Full Length,10,0,8,0.5,-18,-19,,0.03,,,,,,1000
+,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,11,0,9,0.21,-13,-14,,0.03,,,,,,750
+,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",5,0,7,0.14,-9,-10,,,,,,,,1500
+,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,8,0,10,0.22,-10,-12,,,,,,,,1000
+,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,4,0,10,0.32,-13,-15,,,,,,,,1250
+,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,2,0,6,0.14,-10,-9,,,,,,,,1750
 ,,rsa_sg58_metric_mlok_full_length_top_handguard,RSA SG58 Metric MLOK Full Length Picatinny,3,0,3,0.12,-3,-3,,,,,,,,250
-,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,10,0,9,0.11,-7,-6,,,,,,,,1500
-,,rsa_sg58_metric_mlok_mid_length_top_handguard,RSA SG58 Metric MLOK Mid Length Picatinny,2,0,1.5,0.09,-2,-2,,,,,,,,200
-,,rsa_sg58_metric_mlok_pistol_length_bottom_handguard,RSA SG58 Metric MLOK Pistol Length,13,0,9,0.08,-4,-4,,,,,,,,1200
+,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,11,0,9,0.11,-7,-6,,,,,,,,1500
+,,rsa_sg58_metric_mlok_mid_length_top_handguard,RSA SG58 Metric MLOK Mid Length Picatinny,2.5,0,1.5,0.09,-2,-2,,,,,,,,200
+,,rsa_sg58_metric_mlok_pistol_length_bottom_handguard,RSA SG58 Metric MLOK Pistol Length,14,0,10,0.08,-4,-4,,,,,,,,1200
 ,,rsa_sg58_metric_mlok_pistol_length_top_handguard,RSA SG58 Metric MLOK Pistol Length Picatinny,1,0,1,0.06,-1,-1,,,,,,,,150
-,,rsa_sg58_tactical_pistol_v2_handguard,RSA SG58 Tactical Pistol V2,16,0,10,0.15,-8,-9,,0.03,,,,,,2000
+,,rsa_sg58_tactical_pistol_v2_handguard,RSA SG58 Tactical Pistol V2,18,0,10,0.15,-8,-9,,0.03,,,,,,2000
 ,sa58_lower_receiver,,,,,,,,,,,,,,,,
 ,,sg58_std_lower_receiver,RSA SG58 7.62x51,0,0,0,0.35,,,,,,,,,,0
 ,sa58_trigger_guard,,,,,,,,,,,,,,,,
@@ -2841,12 +2841,12 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,rsa_sg58_ramp_tall_rear_sight,RSA SG58 Ramp Tall,1,0,0,0.01,,,,,,,,,,300
 ,sa58_stock,,,,,,,,,,,,,,,,
 ,,rsa_sg58_para_fold_assembly,RSA SG58 Para Fold Assembly,0,0,0,0.06,0,0,,,,,,,,500
-,,rsa_sg58_polymer_humpback_stock,RSA Humpback Polymer Fixed,8,0,11,0.36,-10,-10,,,,,,,,0
-,,rsa_sg58_x_series_stock,RSA SG58 FAR X-Series,9,0,13,0.29,-8,-8,,,,,,,,500
+,,rsa_sg58_polymer_humpback_stock,RSA Humpback Polymer Fixed,8,0,12,0.36,-10,-10,,,,,,,,0
+,,rsa_sg58_x_series_stock,RSA SG58 FAR X-Series,10,0,14,0.29,-8,-8,,,,,,,,500
 ,,rsa_sg58_buttpad,RSA SG58 FAR X-Series,0,0,2,0.05,,,,,,,,,,0
-,,rsa_sg58_wood_humpback_stock,SG58 Humpback Wood Fixed,7,0,10,0.39,-11,-11,,,,,,,,1200
+,,rsa_sg58_wood_humpback_stock,SG58 Humpback Wood Fixed,7,0,11,0.39,-11,-11,,,,,,,,1200
 ,,sg58_wood_stock_buttpad,SG58 Wood,0,0,2,0.03,,,,,,,,,,0
-,,rsa_sg58_pistol_qd_sling_endplate,RSA SG58 Pistol QD Sling,13,0,-20,0.05,8,8,,0,,,,,,1000
+,,rsa_sg58_pistol_qd_sling_endplate,RSA SG58 Pistol QD Sling,14,0,-20,0.05,8,8,,0,,,,,,1000
 ,sa58_cheekrest,,,,,,,,,,,,,,,,
 ,,ntc_cr140a_fal_tubular_stock_cheekrest,NTC CR140A FAL Tubular Stock Cheekrest,0,0,2,0.05,-1,-1,,,,,,,,800
 ,sa58_barrel,,,,,,,,,,,,,,,,
@@ -2874,8 +2874,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,adapter_omega45k,,,,,,,,,,,,,,,,
 ,,suppressors_inc_omega45k_45acp_suppressor,Suppressors Inc. Omega45K,-4,0,0,0.13,-9,-8,,-0.1,0.1,80,,,,1200
 ,aimsports_fn_fal_universal_mlok_handguard_upper,,,,,,,,,,,,,,,,
-,,target_sports_universal_11.3inch_hg_mlok,Target Sports Universal MLOK,2,0,1.5,0.1,-2,-3,,,,,,,,500
-,,target_sports_universal_11.3inch_hg_picatinny,Target Sports Universal Picatinny,2,0,1.5,0.12,-2,-3,,,,,,,,300
+,,target_sports_universal_11.3inch_hg_mlok,Target Sports Universal MLOK,2.5,0,1.5,0.1,-2,-3,,,,,,,,500
+,,target_sports_universal_11.3inch_hg_picatinny,Target Sports Universal Picatinny,2.5,0,1.5,0.12,-2,-3,,,,,,,,300
 ,amrs_picatinny,,,,,,,,,,,,,,,,
 ,,picatinny_section,Air for mounting picatinny attachments,0,0,0,0,,,,,,,,,,0
 ,hart_sight,,,,,,,,,,,,,,,,
@@ -2919,7 +2919,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,ihs_aug_a3_sa_cqc_left_rail,IHS CQC Left,-1,0,0,0.06,-2,0,,,,,,,,0
 ,,ihs_aug_a3_sa_cqc_right_rail,IHS CQC Right,-0.5,0,0,0.04,-1,0,,,,,,,,0
 ,manticore_handguard,,,,,,,,,,,,,,,,
-,,cerberus_arms_aug_cantiliver_forend_handguard,Cerberus Arms AUG Forend,2,0,1.5,0.11,0,-4,,,,,,,,800
+,,cerberus_arms_aug_cantiliver_forend_handguard,Cerberus Arms AUG Forend,2.5,0,1.5,0.11,0,-4,,,,,,,,800
 ,manticore_side_mount,,,,,,,,,,,,,,,,
 ,,cerberus_arms_aug_cantiliver_forend_side_rail,Cerberus Arms AUG Forend Side Rail,-1,0,0,0.06,0,0,,,,,,,,0
 ,aug_a3sf_rails,,,,,,,,,,,,,,,,
@@ -2934,8 +2934,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,mcs_lss_nv_hood,MCS LSS Night Vision,-2,0,0,0.04,,,,,,,,,,500
 ,,mcs_lss_xl_nv_hood_oversize,MCS LSS-XL Gen II Night Vision,-2,0,0,0.06,,,,,,,,,,750
 ,mcs_stock,,,,,,,,,,,,,,,,
-,,mcs_v5_skeleton_rifle_stock,MCS Skeleton V5,11,0,30,0.32,0,0,,-0.05,,,,,,1200
-,,mcs_v5_skeleton_rifle_stock_short,MCS Skeleton V5 Short,11,0,30,0.3,0,0,,-0.05,,,,,,1200
+,,mcs_v5_skeleton_rifle_stock,MCS Skeleton V5,12,0,32,0.32,0,0,,-0.05,,,,,,1200
+,,mcs_v5_skeleton_rifle_stock_short,MCS Skeleton V5 Short,12,0,32,0.3,0,0,,-0.05,,,,,,1200
 ,mk10_bottom,,,,,,,,,,,,,,,,
 ,,mk10_bottom_adapter_large,MK10RL Large,0,0,0,0.1,2,2,,,,,,,,0
 ,,mk10_bottom_adapter_small,MK10RL Small,0,0,0,0.04,2,2,,,,,,,,0
@@ -2986,8 +2986,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,stanag_plate,,,,,,,,,,,,,,,,
 ,,stanag_bottom_plate,STANAG Straight Mag,0,0,0,0.02,,,,,,,,,,0
 ,stocka2,,,,,,,,,,,,,,,,
-,,magtap_prs_gen2_stock,Magtap PRS Gen2,10,0,27,0.38,-4,-15,,-0.05,,,,,,1200
-,,hera_hrs_light_stock,Hera HRS Light Fixed,12,0,18,0.16,-7,-10,,,,,,,,1000
+,,magtap_prs_gen2_stock,Magtap PRS Gen2,11,0,29,0.38,-4,-15,,-0.05,,,,,,1200
+,,hera_hrs_light_stock,Hera HRS Light Fixed,13,0,19,0.16,-7,-10,,,,,,,,1000
 ,surefire_handguard_light,,,,,,,,,,,,,,,,
 ,,lm2,SureFire LM2,-0.5,0,0,0.1,,,,,,,,,,500
 ,surefire_rc,,,,,,,,,,,,,,,,
@@ -3003,8 +3003,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,harrison_pra_adapter,Harrison PRA,0,0,0,0.04,,,,,,,,,,300
 ,,harrison_hbr_base,Harrison HBR,-4,0,0,0.2,,-2,,,,,,,,1000
 ,tailhook_brace,,,,,,,,,,,,,,,,
-,,gxw_tailhook_mod1_brace_small,GXW Tailhook MOD 1,13,0,8,0.09,-6,-6,,,,,,,,400
-,,gxw_tailhook_mod1_brace_big,GXW Tailhook MOD 1,13,0,8,0.09,-6,-6,,,,,,,,400
+,,gxw_tailhook_mod1_brace_small,GXW Tailhook MOD 1,14,0,8,0.09,-6,-6,,,,,,,,400
+,,gxw_tailhook_mod1_brace_big,GXW Tailhook MOD 1,14,0,8,0.09,-6,-6,,,,,,,,400
 ,thunderbeast_ultra,,,,,,,,,,,,,,,,
 ,,tb_5,Thunder Beast Ultra 5,-1,0,0,0.12,-14,-12,,-0.04,0.04,50,,,-0.11,1200
 ,,tb_7,Thunder Beast Ultra 7,-3,0,0,0.15,-15,-14,,-0.08,0.06,60,,,-0.15,1300
@@ -3012,7 +3012,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,troy_m7a1_pdw_extendable_stock,,,,,,,,,,,,,,,,
 ,,talvern_m7a1_pdw_extendable_stock,Talvern M7A1 PDW Extendable,0,,0,0.15,,,,,,,,,,800
 ,ubr_stock,,,,,,,,,,,,,,,,
-,,ubr_gen2_stock,Magtap UBR GEN2,10,0,14,0.29,-15,-10,,,,,,,,700
+,,ubr_gen2_stock,Magtap UBR GEN2,11,0,15,0.29,-15,-10,,,,,,,,700
 ,unity_fast_30mm_offset_mount,,,,,,,,,,,,,,,,
 ,,harmony_fast_offset_optic_base,Harmony Fast LPVO Offset,0,0,0,0.05,,,,,,,,,,200
 ,unity_offset_base_adapter,,,,,,,,,,,,,,,,
@@ -3044,9 +3044,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,veles_pt_1_klassika_base_part,"Veles PT-1 ""Klassika"" Base Part",0,0,0,0.11,,,,,,,,,,0
 ,,veles_pt_3_base_part,Veles PT-3 Adjustable,0,0,0,0.11,,,,,,,,,,0
 ,zenitco_pt_buttpad,,,,,,,,,,,,,,,,
-,,veles_pt_1_klassika_buttpad,"Veles PT-1 ""Klassika""",10,0,14,0.08,-13,-14,,,,,,,,800
-,,veles_pt_3_buttpad,Veles PT-3 Buttpad,21,0,20,0.2,-6,-7,,,,,,,,700
-,,isle_mfg_veles_pt_1_tailhook_adapter,Isle MFG Veles PT-1,7,0,4,0.03,-4,-5,,,,,,,,750
+,,veles_pt_1_klassika_buttpad,"Veles PT-1 ""Klassika""",11,0,15,0.08,-13,-14,,,,,,,,800
+,,veles_pt_3_buttpad,Veles PT-3 Buttpad,23,0,21,0.2,-6,-7,,,,,,,,700
+,,isle_mfg_veles_pt_1_tailhook_adapter,Isle MFG Veles PT-1,8,0,4,0.03,-4,-5,,,,,,,,750
 ,zenitco_pt_cheekpad,,,,,,,,,,,,,,,,
 ,,veles_pt_1_klassika_cheekpad,"Veles PT-1 ""Klassika"" Cheekpad",0,0,0,0.06,,,,,,,,,,0
 ,,veles_pt_3_cheekpad,Veles PT-3 Cheekpad,0,0,0,0.08,,,,,,,,,,0
@@ -3085,9 +3085,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,viper_stock_pad,,,,,,,,,,,,,,,,
 ,,viper_rubber_pad,Viper Rubber,0,0,2,0.02,-1,-1,,,,,,,,0
 ,acr_stock_cheek_pad,,,,,,,,,,,,,,,,
-,,dynamic_development_group_sas_acr_stock_cheek_pad,Dynamic Development Group SAS Adaptive ACR Stock,1,0,6,0.04,,,,,,,,,,0
+,,dynamic_development_group_sas_acr_stock_cheek_pad,Dynamic Development Group SAS Adaptive ACR Stock,1,0,7,0.04,,,,,,,,,,0
 ,acr_stock_moving_part,,,,,,,,,,,,,,,,
-,,dynamic_development_group_sas_acr_stock,Dynamic Development Group SAS Adaptive ACR Stock,10,0,11,0.16,-11,-8,,,,,,,,1000
+,,dynamic_development_group_sas_acr_stock,Dynamic Development Group SAS Adaptive ACR Stock,10,0,12,0.16,-11,-8,,,,,,,,1000
 ,,haga_defense_scar_acr_tailhook_adapter,Haga Defense FANG ACR Tailhook,0,0,0,0.06,,,,,,,,,,600
 ,acr_stock_retractor,,,,,,,,,,,,,,,,
 ,,dynamic_development_group_sas_acr_stock_retractor,Dynamic Development Group SAS Adaptive ACR Retractor,0,0,0,0.11,,,,,,,,,,0
@@ -3105,8 +3105,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,at700_hinge_body,,,,,,,,,,,,,,,,
 ,,precision_intercontinental_at_aics_gen2_stock_hinge_body,Precision Intercontinental AT AICS 2.0,0,0,0,0.03,,,,,,,,,,0
 ,at700_stock_variant,,,,,,,,,,,,,,,,
-,,precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_standard_stock,Precision Intercontinental AT AICS 2.0 Standard,9,0,27,0.27,-1,-1,,,,,,,,0
-,,precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_thumbhole_stock,Precision Intercontinental AT AICS 2.0 Thumbhole,10,0,27,0.31,-3,-3,,,,,,,,2000
+,,precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_standard_stock,Precision Intercontinental AT AICS 2.0 Standard,9,0,29,0.27,-1,-1,,,,,,,,0
+,,precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_thumbhole_stock,Precision Intercontinental AT AICS 2.0 Thumbhole,11,0,29,0.31,-3,-3,,,,,,,,2000
 ,at700_frame_mount,,,,,,,,,,,,,,,,
 ,,precision_intercontinental_at_aics_gen2_frame_mount,Precision Intercontinental AT AICS 2.0,0,0,0,0.02,,,,,,,,,,0
 ,at700_cover,,,,,,,,,,,,,,,,
@@ -3182,8 +3182,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,roosevelt_walker_model_700_safety,Roosevelt-Walker Model 700,0,0,0,0.01,,,,,,,,,,0
 ,,lockwood_impact_700_safety,Lockwood Impact 700,1,0,0,0.01,,,,,,,,,,0
 ,r700_stock,,,,,,,,,,,,,,,,
-,,rogue_roosevelt_model_700_overmolded_bdl_full_bed_block_stock,Rogue Roosevelt 700 Overmolded BDL Full Bed Block,17,0,47,0.7,-2,-5,,,,,,,,0
-,,magtap_hunter700_short_action,Magtap Hunter 700 Short Action,19,0,52,0.8,-4,-5,,0,,,,,,1000
+,,rogue_roosevelt_model_700_overmolded_bdl_full_bed_block_stock,Rogue Roosevelt 700 Overmolded BDL Full Bed Block,17,0,51,0.7,-2,-5,,,,,,,,0
+,,magtap_hunter700_short_action,Magtap Hunter 700 Short Action,20,0,56,0.8,-4,-5,,0,,,,,,1000
 ,,mcs_lss_gen2_carbine_chassis,MCS LSS-XL Gen II Carbine,18,0,18,0.55,-3,-4,,,,,,,,3000
 ,,precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_frame,Precision Intercontinental Rem700 SA AT AICS 2.0 Folding Chassis,25,0,25,0.47,-3,-3,,-0.05,,,,,,6000
 ,r700_stock_pad,,,,,,,,,,,,,,,,
@@ -3204,7 +3204,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,corvus_mounts_c1_30mm_12oclock_t1_optical_half_tube_plate,Corvus Mounts Condition 1 30mm 12 O'Clock T1/T2 Optical Half Tube Plate,0,0,0,0.03,,,,,,,,,,200
 ,mp5_a3_stock,,,,,,,,,,,,,,,,
 ,,hk_mp5a3_early_gen_stock_endplate,MPi-54A3 Early Gen,0,0,0,0.1,,,,,,,,,,1500
-,,hk_mp5a3_early_gen_collapsible_stock,MPi-54A3 Early Gen Collapsible,14,0,8,0.2,-9,-9,,,,,,,,0
+,,hk_mp5a3_early_gen_collapsible_stock,MPi-54A3 Early Gen Collapsible,15,0,9,0.2,-9,-9,,,,,,,,0
 ,mp5_barrel,,,,,,,,,,,,,,,,
 ,,hk_mp5_9x19_225mm_barrel,MPi-54 225mm 9x19,0,0,0,0.31,-3,-7,,0,0.03,100,,,,0
 ,,pcm_mpi54n_9x19_225mm_barrel,PCM MPi-54N 225mm 9x19,0,0,0,0.32,-3,-7,,0,0.03,100,,,,750
@@ -3217,28 +3217,28 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mp5_front_sight,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_front_sight_assembly,MPi-54 Front Sight,0,0,0,0.03,,,,,,,,,,
 ,mp5_handguard,,,,,,,,,,,,,,,,
-,,hk_mp5_wide_tropical_handguard,MPi-54 Wide Tropical,8,0,9,0.17,-10,-10,,,,,,,,0
-,,hk_mp5sd_polymer_handguard,MPi-54SD Polymer,10,0,11,0.16,-7,-8,,,,,,,,1000
-,,bt_bt21343_3x_nar_mp5sd_handguard,B&T BT-21343 3x NAR MPi54SD,4,0,9,0.22,-6,-7,,,,,,,,1200
-,,bt_bt401003_tl99_3x_nar_mp5_handguard,B&T BT-401003 TL99 3x NAR MP5,7,0,8,0.16,-6,-8,,,,,,,,600
-,,hk_mp5_slim_checkered_handguard,MPi-54 Slim Checkered,16,0,8,0.15,-7,-6,,,,,,,,1500
-,,centrefire_628lmf_b_mp5_handguard,Centrefire 628LMF-B MPi-54,7,0,8,0.2,-9,-9,,,,,,,,1200
-,,northpoint_industries_mp5_mlok_handguard,Northpoint Industries MPi-54 MLOK,8,0,9,0.14,-6,-7,,,,,,,,1000
-,,ptr_mp5_trirail_handguard,CTR Tri-Rail MP5,3,0,10,0.11,-8,-6,,,,,,,,900
-,,tas_hx5_mp5_picatinny_handguard,TAS HX-5 MP5,7,0,8,0.18,-7,-6,,,,,,,,2500
+,,hk_mp5_wide_tropical_handguard,MPi-54 Wide Tropical,9,0,9,0.17,-10,-10,,,,,,,,0
+,,hk_mp5sd_polymer_handguard,MPi-54SD Polymer,11,0,11,0.16,-7,-8,,,,,,,,1000
+,,bt_bt21343_3x_nar_mp5sd_handguard,B&T BT-21343 3x NAR MPi54SD,5,0,9,0.22,-6,-7,,,,,,,,1200
+,,bt_bt401003_tl99_3x_nar_mp5_handguard,B&T BT-401003 TL99 3x NAR MP5,7,0,9,0.16,-6,-8,,,,,,,,600
+,,hk_mp5_slim_checkered_handguard,MPi-54 Slim Checkered,17,0,9,0.15,-7,-6,,,,,,,,1500
+,,centrefire_628lmf_b_mp5_handguard,Centrefire 628LMF-B MPi-54,7,0,9,0.2,-9,-9,,,,,,,,1200
+,,northpoint_industries_mp5_mlok_handguard,Northpoint Industries MPi-54 MLOK,9,0,9,0.14,-6,-7,,,,,,,,1000
+,,ptr_mp5_trirail_handguard,CTR Tri-Rail MP5,4,0,10,0.11,-8,-6,,,,,,,,900
+,,tas_hx5_mp5_picatinny_handguard,TAS HX-5 MP5,7,0,9,0.18,-7,-6,,,,,,,,2500
 ,mp5_lower_receiver,,,,,,,,,,,,,,,,
 ,,hk_mp5_plastic_4_position_trigger_housing,MPi-54 Plastic 4-Position Trigger,0,0,0,0.34,0,0,,,,,,,,0
 ,,equinox_ex_mp5_trigger_housing,Equinox EX // MPi-54 Trigger,-5,0,-5,0.32,3,2,,,,,,,,1000
 ,,hk_mp5_sef_polymer_contoured_trigger_housing,MPi-54 SEF Polymer Contoured Trigger,1,0,1,0.3,0,1,,,,,,,,1500
 ,,hk_mp5_hk94_sef_metal_trigger_housing,MP5/HK94 SEF Metal Trigger,-2,0,-2,0.34,2,4,,,,,,,,1750
 ,mp5_stock,,,,,,,,,,,,,,,,
-,,hk_mp5a2_plastic_fixed_stock,MPi-54A2 Standard Fixed Plastic,6,0,9,0.25,-10,-12,,,,,,,,0
+,,hk_mp5a2_plastic_fixed_stock,MPi-54A2 Standard Fixed Plastic,6,0,10,0.25,-10,-12,,,,,,,,0
 ,,kfp_mpi54_ar_buffer_adapter,KFP MPi-54 AR Buffer Tube,-2,0,-2,0.05,0,0,,,,,,,,1000
 ,hk_mp5_hk94_choate_stock,,,,,,,,,,,,,,,,
 ,,hk_mp5_hk94_cartman_stock_base,MP5/HK94 Cartman,0,0,0,0.05,,,,,,,,,,750
-,,hk_mp5_hk94_cartman_stock,MP5/HK94 Cartman,10,0,7,0.12,-8,-13,,,,,,,,0
+,,hk_mp5_hk94_cartman_stock,MP5/HK94 Cartman,11,0,7,0.12,-8,-13,,,,,,,,0
 ,,hk_mp5_hk94_stock_endcap,MPi-54/KF-94,0,0,0,0.07,,,,,,,,,,1000
-,,hk_mp5_endcap_sling_swivel,MPi-54 Endcap,9,0,-20,0.01,10,10,,0,,,,,,250
+,,hk_mp5_endcap_sling_swivel,MPi-54 Endcap,10,0,-20,0.01,10,10,,0,,,,,,250
 ,mp5_upper_receiver,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_upper_receiver,MPi-54 Standard 9x19 Upper,0,0,0,0.4,,,,,,,,,,
 ,,hk_mp5sd_upper_receiver,MPi54SD 9x19 Upper,-3,0,-3,0.45,-2,,,,,,,,,2000

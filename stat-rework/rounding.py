@@ -2,8 +2,8 @@
 
 Every part's handling and stability, except parts with values in values/*.csv, are rounded to
 whole points as the last step of the generator. For each part the candidates are the integers just below and above each stat, and the
-pair with the lowest cost wins: how far the part's value (EV, 0.60 h + 0.47 s) moves, plus half a
-point of EV per point the furthest-moved stat travels, so the value is kept without pushing one
+pair with the lowest cost wins: how far the part's value (h + s, twice its stat term in strength.py)
+moves, plus one point per point the furthest-moved stat travels, so the value is kept without pushing one
 stat far from its own number (a cheek riser at 0.4 / 2.7 becomes 0 / 3, not 1 / 2). A tie goes to
 the smaller total move, then to the pair nearer zero. An even part (h equal to s before
 rounding) takes the same integer for both.
@@ -20,7 +20,7 @@ profile, so a red dot is not held apart from a mount):
   reload_time and stability all equal).
 
 A part in such a conflict first tries its other whole-number pair, if that pair keeps its value
-within ALT_LIMIT EV; otherwise it keeps half points (the nearest half-point pair that resolves the
+within ALT_LIMIT; otherwise it keeps half points (the nearest half-point pair that resolves the
 conflict, else plain half rounding, which can never reverse an order). review/half_points.csv
 lists every half value that remains, with the part it is separated from.
 
@@ -33,10 +33,9 @@ from itertools import product
 
 import profiles
 
-W_H, W_S = 0.60, 0.47
 EPS = 1e-6
-MOVE_COST = 0.5  # EV per point the furthest-moved stat travels: keeps value without pushing a stat far from its own number
-ALT_LIMIT = 0.55  # EV; about what rounding both stats to the nearest whole point can cost anyway
+MOVE_COST = 1.0  # per point the furthest-moved stat travels: keeps value without pushing a stat far from its own number
+ALT_LIMIT = 1.0  # h + s; about what rounding both stats to the nearest whole point can cost anyway
 
 
 def round_int(x):
@@ -51,7 +50,8 @@ def round_half(x):
 
 
 def _ev(h, s):
-    return W_H * h + W_S * s
+    """Handling and stability count the same (strength.py)."""
+    return h + s
 
 
 def _near(x, step):

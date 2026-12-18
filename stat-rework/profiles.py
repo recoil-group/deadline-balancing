@@ -6,24 +6,24 @@ stability. It replaces the family rules' handling/stability splits, the weight-i
 x2 lean pass; nothing leans by weight.
 
 The part's value V is its old ergonomics (or the row's `value`, when the old number is a known
-anomaly), less what it already carries as reload_time (reload hardware outside the magazine
-families) or fire_rate (cycling parts). Handling and stability count the same: a split keeps
-h + s = 1.87 V. The profile splits V:
+anomaly), less what it already carries as reload_time (0.5 per % saved, strength.py; reload hardware
+outside the magazine families) or fire_rate (cycling parts). Handling and stability count the same:
+a split keeps h + s = 2 V (rebalance 2). The profile splits V:
 
-    even                     h = s = 0.935 V
+    even                     h = s = V
     handling, optic_compact,
-    mount, barrel            h = V, s = 0                      (today's ADS effect)
+    mount, barrel            h = V, s = 0                      (today's ADS effect; their family pass is to come)
     optic_scope              h = V, s = 0.2 V
     stock_precision,
-    grip_vertical, grip_pod  h = 0.5 V,  s = 1.37 V
-    stock_fixed              h = 0.75 V, s = 1.12 V
+    grip_vertical, grip_pod  h = 0.53 V, s = 1.47 V
+    stock_fixed              h = 0.8 V,  s = 1.2 V
     stock_adjustable         even
     stock_compact,
-    grip_angled              h = 1.15 V, s = 0.72 V
-    handguard_long           h = 0.8 V,  s = 1.07 V
-    handguard_short          h = 1.1 V,  s = 0.77 V
-    cheek_riser              h = 0.25 V, s = 1.62 V
-    buttpad                  s = 1.87 V
+    grip_angled              h = 1.23 V, s = 0.77 V
+    handguard_long           h = 0.86 V, s = 1.14 V
+    handguard_short          h = 1.18 V, s = 0.82 V
+    cheek_riser              h = 0.27 V, s = 1.73 V
+    buttpad                  s = 2 V
     reload_only, zero        h = s = 0
     magazine                 the magazine rule's handling, never a bonus (large magazines cost a
                              little handling, short and standard ones none; a drum is no handier
@@ -31,19 +31,19 @@ h + s = 1.87 V. The profile splits V:
                              0.5 handling per old point against the standard cap (their old
                              reload share is not moved into handling); s = 0
     stockless                5 handling below the handiest stock on the weapons it
-                             reaches, and clearly unsteady: stability from what is left of V,
-                             kept between -12 and -4; set in finalize()
+                             reaches, stability -20 (-12 on shotguns); set in finalize()
+
+The leans are those of the earlier 1.87 V splits, scaled to 2 V.
 
 A penalty (V < 0) on a stability-leaning profile goes to handling (a heavy precision stock, a
 bulky vertical grip, a long handguard are slow to bring up, not unsteady), but the part still
-steadies: it keeps stability max(2, -V) and handling takes the rest, so h + s = V as for a
-handling part. A penalty on a
+steadies: it keeps stability max(2, -V) and handling takes the rest, so h + s = 2 V. A penalty on a
 handling-leaning profile splits evenly. optic_scope stability is 0.2 min(V, 0): a scope accessory
 with a positive value does not cancel the magnification tax.
 
-Handling-only parts keep h = V rather than the 1.67 V that EV-neutrality would give: their old
-ergonomics was their ADS effect, and the reload and draw it also bought were never physical for a
-sight, a muzzle device or a barrel.
+Handling-only parts still keep h = V, today's ADS effect, so their stat term is half their old
+ergonomics. Under the strength formula they too total 2 V, split by what the part is; that is their
+family pass, still to come.
 
 Roles are a point-for-point swing on top of the profile, the same size for every part of a class:
 marksman  h - H, s + H;  compact  h + H, s - H;  H = 3 on major parts (stocks, barrels,
@@ -61,11 +61,8 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(HERE, "profiles")
 
-W_H, W_S = 0.60, 0.47
-EVEN = 1 / (W_H + W_S)
-
-
-TOTAL = 2 * EVEN  # h + s per point of V
+TOTAL = 2.0  # h + s per point of V
+EVEN = TOTAL / 2
 
 
 def _split(a_h):
@@ -80,15 +77,15 @@ COEF = {
     "mount": (1.0, 0.0),
     "barrel": (1.0, 0.0),
     "optic_scope": (1.0, 0.2),
-    "stock_precision": _split(0.5),
-    "grip_vertical": _split(0.5),
-    "grip_pod": _split(0.5),
-    "stock_fixed": _split(0.75),
-    "stock_compact": _split(1.15),
-    "grip_angled": _split(1.15),
-    "handguard_long": _split(0.8),
-    "handguard_short": _split(1.1),
-    "cheek_riser": _split(0.25),
+    "stock_precision": _split(0.53),
+    "grip_vertical": _split(0.53),
+    "grip_pod": _split(0.53),
+    "stock_fixed": _split(0.8),
+    "stock_compact": _split(1.23),
+    "grip_angled": _split(1.23),
+    "handguard_long": _split(0.86),
+    "handguard_short": _split(1.18),
+    "cheek_riser": _split(0.27),
     "buttpad": _split(0.0),
     "reload_only": (0.0, 0.0),
     "zero": (0.0, 0.0),
@@ -114,7 +111,7 @@ DEFAULT = {
 
 NEG_SUPPORT = 2.0  # round 8: least stability a stability-leaning part keeps when its value is negative
 STOCKLESS_MARGIN = -5.0
-STOCKLESS_STABILITY = (-12.0, -4.0)
+STOCKLESS_STABILITY, STOCKLESS_STABILITY_SHOTGUN = -20.0, -12.0
 
 _rows = None
 
@@ -159,7 +156,7 @@ def apply(item, vals, ctx=None):
     stability from the part's profile and role; returns a note."""
     import cycling
     import reload_scope
-    import rules
+    import strength
 
     r = row(item["name"]) or {}
     p = profile_of(item)
@@ -168,7 +165,7 @@ def apply(item, vals, ctx=None):
     v = e if v is None else v
     fam = item["family"]
     if fam not in ("magazine", "mag_control") and vals.get("reload_time"):
-        v -= rules.W_R * rules.points_of(vals["reload_time"])
+        v -= 0.5 * strength.pct_saved(vals["reload_time"])
     v -= cycling.ev(item["name"])
 
     if p == "magazine" and ctx is not None and reload_scope.is_tube(item):
@@ -184,7 +181,7 @@ def apply(item, vals, ctx=None):
         a_h, a_s = COEF[p]
         if v < 0 and p in STABILITY_LEANING:
             s = max(NEG_SUPPORT, -v)
-            h = v - s
+            h = TOTAL * v - s
         else:
             if v < 0 and p in HANDLING_LEANING:
                 a_h, a_s = EVEN, EVEN
@@ -215,7 +212,8 @@ def apply(item, vals, ctx=None):
 
 
 def finalize(ctx, out):
-    """Stockless options: less handy than the handiest stock on their weapons, clearly unsteady.
+    """Stockless options: 5 less handy than the handiest stock on their weapons, stability -20
+    (-12 on shotguns).
     Drums: no handier than the least handy stick they compete with (round 8)."""
     notes = {}
     from rules import magazine as M
@@ -241,11 +239,9 @@ def finalize(ctx, out):
             continue
         ws = set(it["weapons"])
         best = max((out[m]["handling"] for m, mw in stocks if mw & ws), default=0.0)
-        v = out[n].get("_v")
-        v = it["ergonomics"] if v is None else v
         h = best + STOCKLESS_MARGIN
-        lo, hi = STOCKLESS_STABILITY
-        s = min(max((v - W_H * h) / W_S, lo), hi)
+        shotgun = any(ctx.items.get(w, {}).get("sheet_class") == "shotgun" for w in ws)
+        s = STOCKLESS_STABILITY_SHOTGUN if shotgun else STOCKLESS_STABILITY
         out[n]["handling"], out[n]["stability"] = h, s
         notes[n] = f"stockless: handling {h:.1f} (handiest stock on its weapons {best:.1f} {STOCKLESS_MARGIN:+g}), stability {s:.1f}"
     return notes

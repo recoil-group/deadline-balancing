@@ -36,9 +36,6 @@ RELOAD_EXCEPTIONS = {  # values/reload.csv parts set off the rule on purpose
     "nm_far_polymer_mag_20r": "magazine twins: the two polymer FAL 20R are equal",
     "rsa_sg58_far_metric_polymer_magazine_20r": "magazine twins: the two polymer FAL 20R are equal",
 }
-PENDING_FAMILIES = {"barrel", "muzzle", "bayonet"}
-SUPPRESSOR_SHIELDS = {"taclite_rac_gen2_6inch_suppressor_shield", "taclite_rac_gen2_7inch_suppressor_shield",
-                      "taclite_rac_gen3_6inch_suppressor_shield", "taclite_rac_gen3_7inch_suppressor_shield"}
 
 
 def _f(x):
@@ -63,8 +60,6 @@ def reason(it, v, fixed, p, e):
     n = it["name"]
     f = fixed.get(n)
     why = (f or {}).get("why", "")
-    if not f and (it["family"] in PENDING_FAMILIES or p == "barrel" or n in SUPPRESSOR_SHIELDS):
-        return "pending: barrel and muzzle split"
     if p == "stockless" or why.startswith(("No stock", "Obrez")):
         return "stockless: handiest real stock - 5, stability -20 (-12 on shotguns)"
     if n in cycling.PARTS:

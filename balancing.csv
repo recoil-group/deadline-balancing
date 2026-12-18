@@ -1234,16 +1234,16 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,proclip_paragon_mag_bottom_plate,ProClip Paragon Magazine,0,-0.01,0,0.02,,,,,,,,,,100
 ,,custom_paragon_357_44mag_2r_mag_extension,Custom Paragon 2R Extension,-2,0.03,0,0.12,,,2,,,,,,,1500
 ,magazine_12g_r870,,,,,,,,,,,,,,,,
-,,dragoon_systems_lsx_2rnd_extension,Dragoon Systems LSX +2,-4,0,0,0.07,,,,,,,,,,550
-,,dragoon_systems_lsx_3rnd_extension,Dragoon Systems LSX +3,-6,0,0,0.1,,,,,,,,,,750
-,,dragoon_systems_lsx_4rnd_extension,Dragoon Systems LSX +4,-8,0,0,0.13,,,,,,,,,,1100
-,,dragoon_systems_lsx_5rnd_extension,Dragoon Systems LSX +5,-12,0,0,0.16,,,,,,,,,,1500
-,,dragoon_systems_lsx_6rnd_extension,Dragoon Systems LSX +6,-16,0,0,0.19,,,,,,,,,,2000
-,,dragoon_systems_lsx_7rnd_extension,Dragoon Systems LSX +7,-20,0,0,0.22,,,,,,,,,,2500
-,,dragoon_systems_lsx_8rnd_extension,Dragoon Systems LSX +8,-24,0,0,0.25,,,,,,,,,,3000
-,,r870_4rnd_extension,Roosevelt +4,-8,0,0,0.13,,,,,,,,,,1000
+,,dragoon_systems_lsx_2rnd_extension,Dragoon Systems LSX +2,-3,0,-1,0.07,,,,,,,,,,550
+,,dragoon_systems_lsx_3rnd_extension,Dragoon Systems LSX +3,-4,0,-2,0.1,,,,,,,,,,750
+,,dragoon_systems_lsx_4rnd_extension,Dragoon Systems LSX +4,-6,0,-2,0.13,,,,,,,,,,1100
+,,dragoon_systems_lsx_5rnd_extension,Dragoon Systems LSX +5,-9,0,-3,0.16,,,,,,,,,,1500
+,,dragoon_systems_lsx_6rnd_extension,Dragoon Systems LSX +6,-12,0,-4,0.19,,,,,,,,,,2000
+,,dragoon_systems_lsx_7rnd_extension,Dragoon Systems LSX +7,-15,0,-5,0.22,,,,,,,,,,2500
+,,dragoon_systems_lsx_8rnd_extension,Dragoon Systems LSX +8,-18,0,-6,0.25,,,,,,,,,,3000
+,,r870_4rnd_extension,Roosevelt +4,-6,0,-2,0.13,,,,,,,,,,1000
 ,,r870_std_4r_mag_cap,Roosevelt 870 4R,0,0,0,0.02,,,,,,,,,,0
-,,r870_2rnd_extension,Roosevelt +2,-4,0,0,0.07,,,,,,,,,,500
+,,r870_2rnd_extension,Roosevelt +2,-3,0,-1,0.07,,,,,,,,,,500
 ,magazine_5.45x39,,,,,,,,,,,,,,,,
 ,,5.45x39_6l26,6L26,-8,0.06,0,0.63,,,45,,,,,,,1600
 ,,5.45x39_6l31,6L31,-12,0.12,0,0.8,,,60,,,,,,,3000
@@ -1775,9 +1775,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mp133_bolt,,,,,,,,,,,,,,,,
 ,,mp133_bolt,MP-133 Std.,0,0,0,0.1,,,,,,,,,,0
 ,mp133_mag_cap,,,,,,,,,,,,,,,,
-,,mp133_+2r_mag_ex,Baikal MP-133 +2R,-6,0,0,0.07,,,,,,,,,,600
+,,mp133_+2r_mag_ex,Baikal MP-133 +2R,-4,0,-2,0.07,,,,,,,,,,600
 ,,mp153_4r_mag_cap,MP-153 4R Std.,0,0,0,0.03,,,,,,,,,,0
-,,mp133_+4r_mag_ex,Baikal MP-133 +4R,-10,0,0,0.13,,,,,,,,,,1200
+,,mp133_+4r_mag_ex,Baikal MP-133 +4R,-7,0,-3,0.13,,,,,,,,,,1200
 ,mp133_shell_feeder,,,,,,,,,,,,,,,,
 ,,mp133_shell_feeder,MP-133 Std.,0,0,0,0.03,,,,,,,,,,
 ,mp133_stock,,,,,,,,,,,,,,,,

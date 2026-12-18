@@ -83,15 +83,15 @@ hpf_concepts_rcm_ar15_milspec_magwell,2,-0.02,0,2,4,"flared well, something to i
 tactispec_rhino_r23_tactical_magwell,3,-0.03,0,3,6,"big flared well, also a support-hand hold"
 glock20_10mm_15r,0,0,0,0,0,slot default
 kosch_10mm_15r_magazine,0,0,0,0,0,slot default
-dragoon_systems_lsx_2rnd_extension,-4,0,0,-2,-4,tube weight forward
-dragoon_systems_lsx_3rnd_extension,-6,0,0,-3,-6,tube weight forward
-dragoon_systems_lsx_4rnd_extension,-8,0,0,-4,-8,tube weight forward
-dragoon_systems_lsx_5rnd_extension,-12,0,0,-6,-12,tube weight forward
-dragoon_systems_lsx_6rnd_extension,-16,0,0,-8,-16,tube weight forward
-dragoon_systems_lsx_7rnd_extension,-20,0,0,-10,-20,tube weight forward
-dragoon_systems_lsx_8rnd_extension,-24,0,0,-12,-24,full-length tube
-r870_2rnd_extension,-4,0,0,-2,-4,tube weight forward
-r870_4rnd_extension,-8,0,0,-4,-8,tube weight forward
+dragoon_systems_lsx_2rnd_extension,-3,0,-1,-2,-4,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+dragoon_systems_lsx_3rnd_extension,-4,0,-2,-3,-6,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+dragoon_systems_lsx_4rnd_extension,-6,0,-2,-4,-8,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+dragoon_systems_lsx_5rnd_extension,-9,0,-3,-6,-12,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+dragoon_systems_lsx_6rnd_extension,-12,0,-4,-8,-16,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+dragoon_systems_lsx_7rnd_extension,-15,0,-5,-10,-20,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+dragoon_systems_lsx_8rnd_extension,-18,0,-6,-12,-24,"full-length tube; barrel split, 3/4 handling, 1/4 stability"
+r870_2rnd_extension,-3,0,-1,-2,-4,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+r870_4rnd_extension,-6,0,-2,-4,-8,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
 r870_std_4r_mag_cap,0,0,0,0,0,slot default
 kosch_40sv_10r_magazine,0,0,0,0,0,slot default
 kosch_40sv_15r_magazine,-2,0.03,0,-2.5,-5,slightly longer pistol mag
@@ -232,8 +232,8 @@ proclip_paragon_mag_bottom_plate,0,-0.01,0,0.5,1,"own E 0.5: small reload gain, 
 iwrm_vulcan_paragon_357mag_9r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_44mag_8r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_50ae_7r_mag,0,0,0,0,0,"standard part, same as default"
-mp133_+2r_mag_ex,-6,0,0,-3,-6,tube weight forward
-mp133_+4r_mag_ex,-10,0,0,-5,-10,tube weight forward
+mp133_+2r_mag_ex,-4,0,-2,-3,-6,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
+mp133_+4r_mag_ex,-7,0,-3,-5,-10,"tube weight forward; barrel split, 3/4 handling, 1/4 stability"
 mp153_4r_mag_cap,0,0,0,0,0,slot default
 mp133_shell_feeder,0,0,0,0,0,slot default
 hk_mp5_std_charging_handle,0,0,0,0,0,own E 0

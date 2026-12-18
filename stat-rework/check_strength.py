@@ -9,6 +9,8 @@ and blank E are left out. `reason` names the stated special case a part falls un
 section 18); a part without one is off the rule.
 """
 
+import csv
+import glob
 import os
 import sys
 from collections import defaultdict
@@ -32,6 +34,17 @@ def _f(x):
         return None
 
 
+def relative_bases():
+    out = {}
+    for path in glob.glob(os.path.join(HERE, "values", "*.csv")):
+        with open(path, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                x = _f(r.get("old_E_relative"))
+                if x is not None:
+                    out[r["name"].strip()] = x
+    return out
+
+
 def reason(it, v, fixed, p):
     n = it["name"]
     f = fixed.get(n)
@@ -47,10 +60,10 @@ def reason(it, v, fixed, p):
     r = profiles.row(n) or {}
     if _f(r.get("value")) is not None:
         return f"known anomaly: profile value {r['value']} instead of E"
+    if p in HANDLING_ONLY and (not f or not v.get("stability")):
+        return f"family pass to come: handling-only profile {p}"
     if f:
         return ""
-    if p in HANDLING_ONLY:
-        return f"family pass to come: handling-only profile {p}"
     if p in ("magazine", "reload_only"):
         return f"family pass to come: reload part, profile {p}"
     return ""
@@ -59,6 +72,7 @@ def reason(it, v, fixed, p):
 def main(fams):
     ctx, out, _ = generate()
     fixed = load_values()
+    rel = relative_bases()
     by_fam = defaultdict(list)
     checked = defaultdict(int)
     for n, v in out.items():
@@ -67,7 +81,7 @@ def main(fams):
         if fam == "weapon" or (fams and fam not in fams) or it["raw"].get("ergonomics", "") == "":
             continue
         checked[fam] += 1
-        base = _f((fixed.get(n) or {}).get("old_E_relative"))
+        base = rel.get(n)
         e = it["ergonomics"] if base is None else base
         term = strength.stat_term(v.get("handling"), v.get("reload_time"), v.get("stability"))
         if abs(term - e) > TOLERANCE + 1e-9:

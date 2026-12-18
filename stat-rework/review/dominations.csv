@@ -84,8 +84,8 @@ ammo,slot:ammo_9x18|#be18e8,9x18_underworld_xtreme_penetrator_95gr_sm,9x18_hawth
 ammo,slot:ammo_9x18|#be18e8,9x18_kazarov_7n25_pbm_56gr_ap,9x18_tsniitekhmash_sp7_gzh_80gr,"ammunition: rounds differ in calibers.csv (penetration, damage curve), not visible here",True,handling+stability+horizontal_recoil+vertical_recoil+bullet_velocity+barrel_deviation,2000.0,2000.0
 ammo,class:ammo_44_mag,44mag_cliptech_240gr_fmj,test_44mag,"ammunition: rounds differ in calibers.csv (penetration, damage curve), not visible here",True,vertical_recoil,0.0,0.0
 ammo,class:ammo_50_action_express,50ae_underworld_300gr_fmj,test_50ae,"ammunition: rounds differ in calibers.csv (penetration, damage curve), not visible here",True,horizontal_recoil+vertical_recoil,0.0,0.0
-barrel,slot:ak308_barrel|#16e150,ak308_std_415mm_barrel,custom_ak308_7.62x51_415mm_threaded_barrel,stat difference,True,handling+horizontal_recoil+vertical_recoil+barrel_deviation,0.0,1000.0
-barrel,slot:ump_barrel|ump45#81117a,hk_ump45_200mm_flanged_barrel,hdts_ump45_200mm_threaded_barrel,stat difference,True,handling+horizontal_recoil+vertical_recoil+bullet_velocity+barrel_deviation,0.0,750.0
+barrel,slot:ak308_barrel|#16e150,ak308_std_415mm_barrel,custom_ak308_7.62x51_415mm_threaded_barrel,stat difference,True,handling+stability+horizontal_recoil+vertical_recoil+barrel_deviation,0.0,1000.0
+barrel,slot:ump_barrel|ump45#81117a,hk_ump45_200mm_flanged_barrel,hdts_ump45_200mm_threaded_barrel,stat difference,True,handling+stability+horizontal_recoil+vertical_recoil+bullet_velocity+barrel_deviation,0.0,750.0
 barrel,class:deagle_357mag_barrel,iwrm_vulcan_paragon_L6_357mag_barrel,iwrm_vulcan_paragon_L5_357mag_barrel,stat difference,True,bullet_velocity+bullet_damage+barrel_deviation,0.0,0.0
 barrel,class:deagle_357mag_barrel,iwrm_vulcan_paragon_mk19_357mag_barrel,iwrm_vulcan_paragon_L5_357mag_barrel,stat difference,True,bullet_velocity+bullet_damage+barrel_deviation,0.0,0.0
 barrel,class:deagle_357mag_barrel,iwrm_vulcan_paragon_mk1_357mag_barrel,iwrm_vulcan_paragon_L5_357mag_barrel,stat difference,True,bullet_velocity+bullet_damage+barrel_deviation,0.0,0.0

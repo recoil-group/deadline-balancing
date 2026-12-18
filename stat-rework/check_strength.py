@@ -120,6 +120,14 @@ def main(fams):
             print(f"  {n[:56]:56s} E{e:+6.2f}{'r' if rel else ' '} term{term:+7.2f}  h{h:+6.1f} s{s:+6.1f}"
                   f" rl{strength.pct_saved(rt):+5.1f}%  {note[:100]}")
     print(f"\n{total_off} parts off, {total_bare} without a stated reason ('r': against old_E_relative)")
+    print("\n== summary: family, parts checked, within 0.5, off by stated reason")
+    for fam in sorted(checked):
+        kinds = defaultdict(int)
+        for x in by_fam.get(fam, []):
+            kinds[x[5].split(":")[0].split(",")[0] if x[5] else "OFF RULE"] += 1
+        within = checked[fam] - len(by_fam.get(fam, []))
+        print(f"  {fam:12s} {checked[fam]:4d} {within:4d} ({within / checked[fam]:4.0%})  "
+              + "; ".join(f"{k} {v}" for k, v in sorted(kinds.items(), key=lambda kv: -kv[1])))
 
 
 if __name__ == "__main__":

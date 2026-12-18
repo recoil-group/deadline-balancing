@@ -1486,7 +1486,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 686,,northeast_industries_ak74_gen1_t1_mount_topcover,Midwest Industries AK74 Handguard T1 Mount Top Cover,-3,0.06,-1,-2,,,,,,,750
 687,,northeast_industries_ak74_gen1_30mm_topcover,Midwest Industries AK74 Handguard 30mm Mount Top Cover,-3,0.09,-1,-2,,,,,,,750
 688,,magtap_ak_moe_top_cover,AK Magpul MOE,1,0.04,-0.5,0,,,,,,,500
-689,,veles_b_31s_gen1_rail_mount,Zenitco B-31S Gen 1 Rail Mount,0,0.1,-2,-2,,,,,,,1000
+689,,veles_b_31_gen1_rail_mount,Zenitco B-31S Gen 1 Rail Mount,0,0.1,-2,-2,,,,,,,1000
 690,,veles_b_19_rail_mount,Zenitco B-19 Rail Mount,0,0.08,-1.5,-2,,,,,,,750
 ,,veles_b_19n_rail_mount,Zenitco B-19N Rail Mount,0,0.06,-1,-2,,,,,,,800
 ,,veles_b_31_leader_rail_mount,"Zenitco B-31 ""Leader"" Rail Mount",1,0.13,-3,-1,,,,,,,1600
@@ -1527,7 +1527,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kazarov_ak100_series_polymer_railed_lower_handguard,Izhmash AK-100 Series Polymer Railed,13,0.12,-5,-5,,,,,,,800
 712,,magtap_ak_moe_lower_handguard,AK Magpul MOE,15,0.14,-3,-4,,,,,,,500
 713,,tdiarms_ak_x47_rail_system,TDI Arms X47 Rail System,6,0.36,-10,-13,,,,,,,2000
-714,,veles_b_10m_gen1_lower_handguard,Zenitco B-10M Gen 1 Lower,13,0.15,-6,-5,,,,,,,1000
+714,,veles_b_10m_lower_handguard,Zenitco B-10M Gen 1 Lower,13,0.15,-6,-5,,,,,,,1000
 715,,veles_b_10l_sport_lower_handguard,"Zenitco B-10L ""Sport"" Lower",11,0.09,-7,-6,,,,,,,1100
 ,,northeast_industries_alpha_ak_series_6inch_mlok_lower_handguard,"Midwest Industries ALPHA AK Series 6"" MLOK Lower",12,0.15,-8,-4,,,,,,,1200
 ,,northeast_industries_alpha_ak_series_10inch_mlok_lower_handguard,"Midwest Industries ALPHA AK Series 10"" MLOK Lower",9,0.21,-11,-7,,,,,,,1600
@@ -1555,7 +1555,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 720,,magtap_ak_moe_lower_handguard_alt,AK Magpul MOE,15,0.14,-3,-4,,,,,,,500
 721,,kazarov_ak74_polymer_6p20_sb9_upper_handguard,Izhmask AK-74 Polymer 6P20 Sb.9 Upper Handguard,0,0.04,-1,-1,,,,,,,300
 ,,was_woodworks_lower_ak_handguard_with_handstop_alt,WAS Woodworks Lower AK Handguard with Handstop,16,0.15,-8,-7,,,,,,,1000
-,,veles_b_10m_gen1_lower_handguard_alt,Zenitco B-10M Gen 1 Lower,13,0.15,-6,-5,,,,,,,1000
+,,veles_b_10m_lower_handguard_alt,Zenitco B-10M Gen 1 Lower,13,0.15,-6,-5,,,,,,,1000
 ,,veles_b_10l_sport_lower_handguard_alt,"Zenitco B-10L ""Sport"" Lower",11,0.09,-7,-6,,,,,,,1100
 ,,tas_rs47_lower_handguard_alt,CAA RS47 Lower Handguard,10,0.14,-7,-7,,,,,,,750
 ,zenitco_rail_extension,,,,,,,,,,,,,

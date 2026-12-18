@@ -89,9 +89,9 @@ kalis_scalar_ambi_folding_stock_hinge,zero,,,,,,KRISS Vector ambidextrous foldin
 kalis_scalar_gen1_fsbl00_hinged_folding_stock,stock_compact,,,,,,KRISS Vector Gen I folding stock,high,"Fixed-length skeletal side-folding SMG stock; folding-minimal, compact type",
 kalis_scalar_gen1_sabl00_hinged_buffer_tube_adapter,zero,,,,,,KRISS Vector Gen I hinged buffer tube adapter,high,Stock host adapter; value sits on child stock,
 kalis_scalar_gen2_late_folding_buffer_tube_adapter,zero,,,,,,KRISS Vector Gen II folding buffer tube adapter,high,Stock host adapter; value sits on child stock,
-kalis_scalar_gen2_late_folding_stock,stock_compact,,,,,,KRISS Vector Gen 2.1 ambidextrous folding stock,medium,"Slim folding 3-position SMG stock: folding-minimal, handling first",special: only choice on its Vector receiver
+kalis_scalar_gen2_late_folding_stock,zero,,,,,,KRISS Vector Gen 2.1 ambidextrous folding stock,medium,Value moved to its mount (PR 71); no own value,special: only choice on its Vector receiver
 kalis_scalar_gen3_buffer_tube_adapter,zero,,,,,,KRISS Vector Gen III M4 buffer tube adapter,high,Stock host adapter; value sits on child stock,
-kalis_scalar_gen3_folding_stock,stock_compact,,,,,,KRISS Vector Gen 3 folding stock,medium,"Light slim folding adjustable SMG stock: folding-minimal, handling first",special: only choice on its Vector receiver
+kalis_scalar_gen3_folding_stock,zero,,,,,,KRISS Vector Gen 3 folding stock,medium,Value moved to its mount (PR 71); no own value,special: only choice on its Vector receiver
 kalis_scalar_gen3_folding_stock_hinge,zero,,,,,,KRISS Vector Gen 3 Picatinny folding stock hinge,high,Hinge host for the Gen 3 stock; no own value,
 kalis_scalar_gen3_picatinny_stock_rail,zero,,,,,,KRISS Vector Gen III picatinny stock adapter,high,Stock host rail; value sits on child stock,
 kalis_scalar_pistol_pqdbl00_qd_sling_swivel,stockless,,,,,,KRISS Vector SDP pistol QD sling swivel end cap,high,The no-stock option for the Vector: a QD swivel cap where the stock would go.,special: stockless option in castlenut set

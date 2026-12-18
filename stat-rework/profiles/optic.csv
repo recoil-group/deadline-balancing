@@ -142,8 +142,8 @@ holotec_xps3_holo_sight,optic_compact,,,,,,EOTech XPS3,high,Holographic sight; c
 ihs_aug_a3_sa_cqc_handguard,even,,,,,,Steyr AUG A3 SA CQC rail handguard,medium,Railed AUG forend replacing the folding grip; handguard default even,misfiled: really handguard;special: only choice
 ihs_aug_a3_sa_cqc_top_rail,even,,,,,,unidentified (AUG A3 CQC top rail with forend),low,Top rail with attached handguard; handguard default even,misfiled: handguard (top rail with forend)
 insight_technology_an_paq_4a_carry_handle_mount,mount,,,,,,Insight Technology AN/PAQ-4 carry handle mount,high,Carry-handle laser mount; mount handling only,
-kalis_scalar_gen2_late_folding_stock_mount,zero,,,,,,KRISS Vector Gen II folding stock adapter,high,Hinge host for the folding stock; value sits on the child stock.,misfiled: stock family (stock host/container)
-kalis_scalar_gen3_folding_stock_mount,zero,,,,,,KRISS Vector Gen III folding stock adapter,high,Hinge host for the folding stock; value sits on the child stock.,misfiled: stock family (stock host/container); special: only-choice part
+kalis_scalar_gen2_late_folding_stock_mount,stock_compact,,,,,,KRISS Vector Gen II folding stock adapter,high,"Carries the Gen II Late folding stock's value since PR 71 moved it here; slim folding SMG stock, handling first",misfiled: stock family (stock host/container)
+kalis_scalar_gen3_folding_stock_mount,stock_compact,,,,,,KRISS Vector Gen III folding stock adapter,high,"Carries the Gen III folding stock's value since PR 71 moved it here; light folding SMG stock, handling first",misfiled: stock family (stock host/container); special: only-choice part
 kazarov_74m_p_dovetail_mount,mount,,,,,,Kalashnikov AK-74M side dovetail rail,medium,Receiver side dovetail rail hosting dovetail mounts; mount handling only,special: positive value on a bare dovetail rail; it hosts all dovetail mounts
 kazarov_rmp3_dovetail_mount,mount,,,,,,Kalashnikov receiver dovetail rail,low,Receiver side dovetail rail hosting dovetail mounts; mount handling only,
 kazarov_rmp5_dovetail_mount,mount,,,,,,Kalashnikov receiver dovetail rail,low,Receiver side dovetail rail hosting dovetail mounts; mount handling only,

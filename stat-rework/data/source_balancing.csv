@@ -979,14 +979,14 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,kalis_scalar_gen1_sabl00_hinged_buffer_tube_adapter,KALIS Scalar Gen I SABL00 Hinged Buffer Tube Adapter,0,0.08,0,0,,,,,,,,800
 ,,kalis_scalar_gen2_late_folding_buffer_tube_adapter,KALIS Scalar Gen II Late Folding Stock Adapter,0,0.04,0,0,,,,,,,,400
 ,,kalis_scalar_ambi_folding_stock_hinge,KALIS Scalar Ambi Folding Stock Hinge,0,0.04,0,0,,,,,,,,800
-,,kalis_scalar_gen2_late_folding_stock_mount,KALIS Scalar Gen II Late Folding Stock Mount,0,0.05,0,0,,,,,,,,0
-,,kalis_scalar_gen2_late_folding_stock,KALIS Scalar Gen II Late Folding Stock,20,0.2,-6,-11,,,,,,,,1250
+,,kalis_scalar_gen2_late_folding_stock_mount,KALIS Scalar Gen II Late Folding Stock Mount,20,0.05,-6,-11,,,,,,,,0
+,,kalis_scalar_gen2_late_folding_stock,KALIS Scalar Gen II Late Folding Stock,0,0.2,0,0,,,,,,,,1250
 ,,kalis_scalar_pistol_pqdbl00_qd_sling_swivel,KALIS Scalar Pistol QD Sling Swivel,5,0.06,7,7,,0.5,,,,,,500
 ,vector_gen3_stock,,,,,,,,,,,,,,
 ,,kalis_scalar_gen3_picatinny_stock_rail,KALIS Scalar Gen III Picatinny,0,0.03,0,0,,,,,,,,100
 ,,kalis_scalar_gen3_folding_stock_hinge,KALIS Scalar Gen III Folding Stock,0,0.04,0,0,,,,,,,,500
-,,kalis_scalar_gen3_folding_stock_mount,KALIS Scalar Gen III Folding Stock,0,0.05,0,0,,,,,,,,0
-,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,16,0.12,-7,-8,,,,,,,,1750
+,,kalis_scalar_gen3_folding_stock_mount,KALIS Scalar Gen III Folding Stock,16,0.05,-7,-8,,,,,,,,0
+,,kalis_scalar_gen3_folding_stock,KALIS Scalar Gen III Folding,0,0.12,0,0,,,,,,,,1750
 ,,kalis_scalar_gen3_buffer_tube_adapter,KALIS Scalar Gen III Buffer Tube,0,0.07,0,0,,,,,,,,800
 ,vector_receiver_frame,,,,,,,,,,,,,,
 ,,kalis_scalar_receiver_metal_frame,KALIS Scalar Receiver,0,0.18,,,,,,,,,,0
@@ -2113,11 +2113,11 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,5.8x42_sanxian_dvc12_85gr_ap,Sanxian DVC12 85gr AP,-2,0.12,2,1,,-0.1,,-125,,,0,5000
 ,,5.8x42_sanxian_dvf18_76gr_hp,Sanxian DVF18 76gr HP,1,0.08,0,1,,-0.05,,-100,,,0,2500
 ,ammo_762x25,,,,,,,,,,,,,,
-,,7.62x25_s&b_85gr_fmj,7.62x25 Sellier & Bellot 85gr FMJ,0,0,0,0,,0,0,0,,0,0,0
-,,7.62x25_kazarov_57t133_90gr_red_tracer,7.62x25 Tula 57-T-133 90gr Red Tracer,2,0.01,-1,-1,,0.15,0,-50,,0,0,1000
-,,7.62x25_kazarov_57n134s_85gr_pst,7.62x25 Tula 57-N-134S 85gr Pst,-1,0,1,3,,-0.1,0,100,,0,0,1500
+,,7.62x25_s&b_85gr_fmj,7.62x25 Serrano & Belmonte 85gr FMJ,0,0,0,0,,0,0,0,,0,0,0
+,,7.62x25_kazarov_57t133_90gr_red_tracer,7.62x25 Kazarov 57-T-133 90gr Red Tracer,2,0.01,-1,-1,,0.15,0,-50,,0,0,1000
+,,7.62x25_kazarov_57n134s_85gr_pst,7.62x25 Kazarov 57-N-134S 85gr Pst,-1,0,1,3,,-0.1,0,100,,0,0,1500
 ,,7.62x25_kazarov_57t132p_85gr_fmj,7.62x25 57-T-132 P 85gr FMJ,0,0,1,1,,0.05,0,50,,0,0,500
-,,7.62x25_pga_defense_line_85gr_jhp,7.62x25 PPU Defense Line 85gr JHP,-1,0,2,4,,0.05,0,0,,0,0,1500
+,,7.62x25_pga_defense_line_85gr_jhp,7.62x25 Prva Garda Defense Line 85gr JHP,-1,0,2,4,,0.05,0,0,,0,0,1500
 ,,7.62x25_kazarov_57t134s_85gr_pts_ap,7.62x25 57-T-134S PTS AP,-1,0,2,4,,-0.1,0,150,,0,0,2000
 ,,7.62x25_z113_ds_k51xg_80gr_ap,7.62x25 Z113 Factory ĐS-K51XG 80gr AP,-2,-0.01,2,5,,-0.15,0,200,,0,0,2500
 ,,7.62x25_sanxian_type64p_120gr_subsonic,7.62x25 Type 64/P Subsonic,3,0.09,-1,-1,,0.05,0,-400,,0,-0.6,2000

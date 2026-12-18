@@ -206,6 +206,7 @@ rsa_sg58_enhanced_extended_trigger_guard,even,,,,,,DSA SA58 extended trigger gua
 rsa_sg58_pistol_gas_piston,even,compact,,,,,DSA SA58 pistol-length gas system,medium,Gas system made for short-barrel SA58 pistols and carbines; a CQB-length build part.,special: only makes sense with a short SA58 barrel; consider tying to barrel choice
 rsa_sg58_rifle_gas_piston,even,,,,,,DSA SA58 rifle-length gas system,high,Default rifle-length gas system; no value.,
 rsa_sg58_std_trigger_guard,even,,,,,,DSA SA58 trigger guard,high,Standard trigger guard; family default even,
+sanxian_model_213_fire_selector,handling,,,,,,,medium,Selector you operate; handling like the other selectors; zero today (PR 78),
 sanxian_qbz95_bolt,zero,,,,,,Norinco QBZ-95 bolt carrier,high,Hidden carrier with no value.,
 sanxian_qbz95_fire_selector,zero,,,,,,Norinco QBZ-95 selector,high,Factory selector with no value.,
 sanxian_qbz95_gasblock,zero,,,,,,Norinco QBZ-95 gas block,high,Gas block with no value; hosts front sight post.,special: container hosting front iron sight post

@@ -39,6 +39,7 @@ ewc_scar_sd_blackout_51_tooth_flashhider_supp_mount,handling,,,,,,AAC Blackout 5
 fd917,handling,,,,,,Fischer Development FD917 (Glock slide suppressor),medium,Glock integrally mounted suppressor; muzzle default,"misfiled: it is a suppressor, not a flash hider (cur_rule says flash_hider); special: no slot/set"
 felix_defense_rumbler_muzzle_brake,handling,,,,,,unidentified AR brake,none,"AR brake; muzzle device, handling only",
 ferro_ordnance_mc51sd_suppressor,handling,,,,,,HK MC51SD suppressor,medium,Integral-style G3 SD suppressor; muzzle default,"special: only choice on G3 SD slot; other: (round 8) Price empty, like the AUG A1 tulip, every other suppressor here has a price."
+fristadt_arms_46cal_oracle_suppressor,handling,,,,,,,medium,Suppressor; muzzle default like the other suppressors (PR 78),
 gsd_9x19_3_lug_quick_detach_flash_hider,handling,,,,,,,medium,3-lug SMG flash hider like the 3-lug brake (PR 73); muzzle default,
 hallen_engineering_m4_delta_5.56x45_suppressor,handling,,,,,,Allen Engineering M4-Delta,high,Sleeves over carbine barrel; muzzle mass costs handling,
 hart_607_car15_3.5inch_flash_moderator,handling,,,,,,Colt 607 CAR-15 3.5in moderator,high,Vintage CAR-15 moderator; handling only,

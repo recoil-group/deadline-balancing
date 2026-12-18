@@ -10,3 +10,6 @@ izhevsk_akm_type2_bayonet_grip,zero,,,,,,AKM 6H4 bayonet handle,high,Bayonet sub
 izhevsk_akm_type2_bayonet_sling,zero,,,,,,AKM 6H4 scabbard strap,high,Bayonet sub-part; weight only; its +1 already folded into the blade,special: keep zero so the +1 is not counted twice
 ontarioknife_m11_eod_knife_blade,handling,,,-3,,,Ontario Knife M11 EOD utility knife,high,"Fixed-blade EOD utility knife, not a true bayonet; front bulk, handling only Round 8: old net -3 (blade -4, grip +1); the grip is zeroed.",special: real item is a utility knife with no muzzle ring; net V -3 incl. grip;special: not in any set and reaches no weapon; currently unused
 ontarioknife_m11_eod_knife_grip,zero,,,,,,Ontario Knife M11 EOD knife handle,high,Knife sub-part; value folded into the blade,special: sub-part of the M11 blade;special: not in any set and reaches no weapon; currently unused
+sanxian_model_213_knife,handling,,,,,,,medium,Knife carried in the sleeve stock; weight costs handling (PR 78),
+sanxian_model_213_knife_alt,handling,,,,,,,medium,Knife carried in the sleeve stock; weight costs handling (PR 78),
+sanxian_model_213_knife_handle,zero,,,,,,,medium,Knife handle with no value (PR 78),

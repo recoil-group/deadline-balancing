@@ -180,6 +180,7 @@ roosevelt_870_mod_rmp3_receiver,even,,,,,,unidentified (870 receiver with doveta
 roosevelt_model_700_short_action_receiver,even,,,,,,Remington 700 short action,high,Only-choice action with no value; even,special: only-choice
 roosevelt_walker_model_700_trigger_housing,even,,,,,,Remington 700 Walker/X-Mark trigger housing,medium,Set default trigger housing with no value; even,
 rsa_extreme_duty_extended_dust_cover,mount,,,,,,DSA SA58 Extreme Duty extended rail dust cover,high,Railed top cover is the optic mount for the FAL; mount,misfiled: functionally an optic mount
+sanxian_model_213_frame,zero,,,,,,,medium,Only frame of its variant with no value (PR 78),
 sanxian_qbz95_handguard_trigger_housing,even,,,,,,Norinco QBZ-95 handguard/trigger housing,high,Set default handguard housing; even,
 sanxian_qbz95_lower_receiver,even,,,,,,Norinco QBZ-95 lower receiver,high,Only-choice receiver with no value; even,special: only-choice
 sanxian_qbz95_upper_receiver,even,,,,,,Norinco QBZ-95 upper receiver,high,Only-choice receiver with no value; even,special: only-choice

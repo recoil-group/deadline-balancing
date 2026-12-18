@@ -32,6 +32,8 @@ ferro_ordnance_mc51_211mm_7.62x51_barrel,barrel,,,,,,FR Ordnance MC51 8.3in barr
 ferro_ordnance_mc51k_145mm_7.62x51_barrel,barrel,,,,,,FR Ordnance MC51K short barrel,high,Very short MC51K barrel; length rule already gives large handling so no compact role.,
 ferro_ordnance_mc51sd_125mm_7.62x51_barrel,barrel,,,,,,FR Ordnance MC51SD integrally suppressed barrel,medium,Short integrally suppressed barrel; length rule covers it.,special: hosts mc51sd_suppressor; pairs with integral can
 fireline_bayonet_thread_adapter_for_ak12,handling,,,,,,AK-12 bayonet lug / thread adapter,low,AK-12 muzzle adapter with bayonet lug; muzzle hardware is handling only.,misfiled: muzzle device (thread adapter) filed under barrel
+fristadt_arms_5.56x45_406mm_oracle_barrel,barrel,,,,,,,medium,16in carbine barrel like the other 16in M4 barrels (PR 78); length cost,
+fristadt_arms_9x19_406mm_oracle_barrel,barrel,,,,,,,medium,16in 9x19 carbine barrel like the Mk9 16in barrels (PR 78); length cost,
 gt_24_1/2,handling,,,,,,Griffin Armament M24x1.5 to 1/2x28 thread adapter,medium,AK-74 thread adapter; front-end muzzle hardware costs handling only.,misfiled: muzzle device (thread adapter) filed under barrel
 hahn_precision_works_pm_9x18_110mm_threaded_barrel,barrel,,,,,,aftermarket Makarov PM threaded barrel,medium,Extended threaded PM barrel; length and muzzle host cost handling.,
 hart_633_doe_178mm_9x19_barrel,barrel,,,,,,,medium,Short 9x19 AR barrel like the Mk9 barrels (PR 73); length rule,

@@ -195,6 +195,7 @@ rsa_sg58_pistol_qd_sling_endplate,stockless,,,,,,DS Arms SA58 pistol QD sling en
 rsa_sg58_polymer_humpback_stock,stock_fixed,,,,,,FAL Type 3 / humpback polymer fixed stock,high,Fixed polymer FAL rifle stock and set default,
 rsa_sg58_wood_humpback_stock,stock_fixed,,,,,,FAL humpback wood fixed stock,high,Fixed wood FAL rifle stock,
 rsa_sg58_x_series_stock,stock_fixed,,,,,,DS Arms FAL X-Series synthetic buttstock,medium,Fixed synthetic FAL rifle stock,
+sanxian_model_213_knife_sleeve_stock,stock_precision,,,,,,,medium,"Shoulder stock on a pistol like the GLR-17: steadier, much slower (PR 78); value in values/handguard_stock.csv",
 sb_tactical_vector_brace,stock_compact,,,,,,SB Tactical KRISS Vector pistol stabilizing brace,high,arm brace: the compact stock type carries the trade; no extra role (lead),special: brace is below even minimal stocks in steadiness; round 6 gave it negative stability
 sg58_wood_stock_buttpad,buttpad,,,,,,FAL wood stock buttplate,medium,Shoulder pad; stability only,
 si_ar_are_t7_buffer_tube,even,,,,,,Strike Industries Advanced Receiver Extension T7,high,Buffer tube host with small negative value; no lean.,

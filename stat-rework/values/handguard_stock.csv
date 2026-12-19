@@ -484,7 +484,7 @@ mosin_sawn_off_full_stock,stock,6,-16,,-5,-5,"1:1: lean kept, h+s = 2E"
 mosin_sawn_off_stock,stock,1,-20,,-10,-9.5,"No stock: handiest real stock (mosin_sawn_off_full_stock 6) -5, stability -20"
 mosin_standard_stock,stock,4,6,,5,5,"1:1: lean kept, h+s = 2E"
 mp133_153_plastic_stock,stock,18,26,,22,22,"1:1: lean kept, h+s = 2E"
-mp133_153_wooden_stock,stock,17,25,,21,21,"1:1: lean kept, h+s = 2E"
+mp133_153_wooden_stock,stock,18,28,,21,23,"Tezu 2026-12-19: same handling as the plastic stock, +2 stability for +0.05 kg (the SCR wood vs polymer ratio, +4 per 0.1 kg)"
 ntc_cr140a_fal_tubular_stock_cheekrest,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 precision_intercontinental_at_aics_gen2_10mm_spacer,stock,0,1,,0.5,0.5,"Unchanged, already 1:1 within 0.5"
 precision_intercontinental_at_aics_gen2_buttpad,stock,0,0,,0,0,No value
@@ -526,7 +526,7 @@ sb_tactical_vector_brace,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
 sg58_wood_stock_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 si_ar_are_t7_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
 si_viper_mod1_stock,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
-sigma_tek_plank,stock,-0.5,-0.5,,-0.5,-0.5,"1:1: lean kept, h+s = 2E"
+sigma_tek_plank,stock,-1,-0.5,,-0.5,-0.75,"Tezu 2026-12-19: -1 handling (extra length and joints)"
 spuhr_g3_r410_stock_assembly_adapter,stock,7,17,,12,12,"1:1: lean kept, h+s = 2E"
 spuhr_g3_r410_stock_assembly_cheek_pad,stock,0,0,,0,0,No value
 spuhr_g3_r410_stock_assembly_stock,stock,0,0,,0,0,No value

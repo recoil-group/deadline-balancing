@@ -702,7 +702,7 @@ hart_retro_a1_scope_carry_handle_mount,optic,-1,-1,-1,"Mount, riser or rail: wei
 hetzel_z24_fero_4x24,optic,-2,-2,-2,"Magnified scope: even split, magnification shows sway"
 hetzel_zf_6x42_eye_cup,optic,4,5,4.5,"Scope cup or cover: follows its scope, even split"
 hetzel_zf_6x42_psg1_scope,optic,-5,-5,-5,"Magnified scope: even split, magnification shows sway"
-hg_shortrail_ghost_ring_rear_sight,optic,-1,-1,-1,"Default 3/4 handling, 1/4 stability"
+hg_shortrail_ghost_ring_rear_sight,optic,-1,0,-1,"Ghost ring rear sight on a short rail: mount -1 handling, no stability cost; counts as an iron (not_magnified), so the irons slot bonus nets it 0/+1 (Tezu 2026-12-19)"
 hk_mp5_g3_rear_sight_rmr_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 holostar_aero_front_cover,optic,1,0,0.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_front_cover_folded,optic,1,1,1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
@@ -748,7 +748,7 @@ kosch_04_adapter_plate,optic,0,0,0,E 0 stays 0/0
 launchtron_psrl_front_ironsight_base,optic,,,,Blank E stays blank
 launchtron_psrl_ironsight_base_mount,optic,,,,Blank E stays blank
 launchtron_psrl_rear_ironsight_base,optic,,,,Blank E stays blank
-leopard_atg_pro_mtu_028sg_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
+leopard_atg_pro_mtu_028sg_mount,optic,-1,0,-0.5,"Flat receiver rail: -1 handling (raised sight line), no stability cost (Tezu 2026-12-19)"
 leroux_qd_lt_101,optic,0,0,0,E 0 stays 0/0
 m16_m4_carryhandle_z_rail,optic,-4,-5,-4.5,"Mount, riser or rail: weight on top, even split"
 m27_bayonet_mount,optic,0,0,0,E 0 stays 0/0
@@ -776,7 +776,7 @@ npz_pso_front_cup,optic,1,1,1,"Scope cup or cover: follows its scope, even split
 npz_pso_rear_cup,optic,2,2,2,"Scope cup or cover: follows its scope, even split"
 npz_usp_1_4x_1p29_tulip,optic,-2,-2,-2,"Magnified scope: even split, magnification shows sway"
 optech_amp_1r_kosch_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-optech_asm_1_mount,optic,-3,-3,-3,"Mount, riser or rail: weight on top, even split"
+optech_asm_1_mount,optic,0,0,-3,"Saddle mount: handling and stability neutral, its 0.1 weight is the cost (Tezu 2026-12-19)"
 optech_kosch_semi_auto_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 pac_azimuth_micro_nvg_high_rise_picatinny_mount,optic,0,0,0,E 0 stays 0/0
 pac_ras_g3_azimuth_99048_30mm_mount,optic,3,3,3,"Mount, riser or rail: weight on top, even split"

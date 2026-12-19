@@ -1428,9 +1428,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,agr_870_pistol_grip,P.R.O Tactical AGR-870,1,1,0.17,-3,-4,,,,,,,,,1000
 ,,magtap_moe_870_sga_polymer_stock,Magtap MOE 870 SGA Polymer,18,26,0.32,-7,-9,,,,,,,,,1200
 ,r870_top_mount,,,,,,,,,,,,,,,,
-,,optech_asm_1_mount,Optech ASM-1,-3,-3,0.1,,,,,,,,,,,1200
-,,hg_shortrail_ghost_ring_rear_sight,HG Shortrail Ghost Ring,-1,-1,0.06,,,,,,,,,,,1000
-,,leopard_atg_pro_mtu_028sg_mount,Leopard ATG PRO MTU-028SG,0,-1,0.05,,,,,,,,,,,900
+,,optech_asm_1_mount,Optech ASM-1,0,0,0.1,,,,,,,,,,,1200
+,,hg_shortrail_ghost_ring_rear_sight,HG Shortrail Ghost Ring,-1,0,0.06,,,,,,,,,,,1000
+,,leopard_atg_pro_mtu_028sg_mount,Leopard ATG PRO MTU-028SG,-1,0,0.05,,,,,,,,,,,900
 ,r870_trigger,,,,,,,,,,,,,,,,
 ,,r870_std_trigger,Roosevelt 870 Standard,0,0,0.02,,,,,,,,,,,0
 ,r870_barrel_rear_sight,,,,,,,,,,,,,,,,

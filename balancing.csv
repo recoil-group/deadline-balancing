@@ -1145,16 +1145,16 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,Dragoon Systems L5AWM Gen2 Translucent 5.56x45 30R,-1.5,0,0,0.28,,,30,,,,,,,1700
 ,magazine_762x39_akm,,,,,,,,,,,,,,,,
 ,,7.62x39_akms_aluminium_30r_mag,AKMS Aluminium 7.62x39 30R,0,0,0,0.58,,,30,,,,,,,750
-,,7.62x39_kazarov_akm_6l10_30r_mag,Kazarov AKM 6L10 7.62x39 30R,0,0,0,0.63,,,30,,,,,,,800
+,,7.62x39_kazarov_akm_6l10_30r_mag,Kazarov AKM 6L10 7.62x39 30R,1,0,0,0.63,,,30,,,,,,,800
 ,,7.62x39_magtap_pmag_akm_30r,Magtap PMAG AK/AKM 7.62x39 30R,0,0,0,0.55,,,30,,,,,,,1200
-,,7.62x39_promag_ak47_polymer_mag_30r,ProClip AK-47 7.62x39 Polymer 30R,0,0,0,0.6,,,30,,,,,,,1000
-,,7.62x39_promag_ak47_polymer_mag_40r,ProClip AK-47 7.62x39 Polymer 40R,-8,0.06,0,0.78,,,40,,,,,,,1500
-,,7.62x39_kazarov_akm_ribbed_1955_30r_mag,Kazarov AKM Ribbed 1955 7.62x39 30R,0,0,0,0.65,,,30,,,,,,,500
-,,7.62x39_ati_schmeisser_ak47_windowed_60r_mag,ATI Schmeisser AK47 Windowed 7.62x39 60R,-8,0.1,0,1.09,,,60,,,,,,,3500
-,,7.62x39_rwb_ak47_75r_drum_mag,RWB AK47 7.62x39 75R Drum,-11,0.13,0,1.51,,,75,,,,,,,5000
-,,7.62x39_rwb_ak47_100r_drum_mag,RWB AK47 7.62x39 100R Drum,-16,0.16,0,1.86,,,100,,,,,,,6000
-,,7.62x39_veg_amd65_hungarian_20r_mag,Hungarian AMD65 20R,1,-0.06,0,0.5,,,20,,,,,,,600
-,,7.62x39_rkm_korean_ak_10r_mag,ProClip AK-47 7.62x39 Polymer 40R,4,-0.12,0,0.36,,,10,,,,,,,500
+,,7.62x39_promag_ak47_polymer_mag_30r,ProClip AK-47 7.62x39 Polymer 30R,0.5,0,0,0.6,,,30,,,,,,,1000
+,,7.62x39_promag_ak47_polymer_mag_40r,ProClip AK-47 7.62x39 Polymer 40R,-6,0.1,0,0.78,,,40,,,,,,,1500
+,,7.62x39_kazarov_akm_ribbed_1955_30r_mag,Kazarov AKM Ribbed 1955 7.62x39 30R,1,0,0,0.65,,,30,,,,,,,500
+,,7.62x39_ati_schmeisser_ak47_windowed_60r_mag,ATI Schmeisser AK47 Windowed 7.62x39 60R,-8,0.3,0,1.09,,,60,,,,,,,3500
+,,7.62x39_rwb_ak47_75r_drum_mag,RWB AK47 7.62x39 75R Drum,-11,0.45,0,1.51,,,75,,,,,,,5000
+,,7.62x39_rwb_ak47_100r_drum_mag,RWB AK47 7.62x39 100R Drum,-15,0.7,0,1.86,,,100,,,,,,,6000
+,,7.62x39_veg_amd65_hungarian_20r_mag,Hungarian AMD65 20R,4.5,-0.1,0,0.5,,,20,,,,,,,600
+,,7.62x39_rkm_korean_ak_10r_mag,ProClip AK-47 7.62x39 Polymer 40R,9,-0.2,0,0.36,,,10,,,,,,,500
 ,magazine_762x51_ak308,,,,,,,,,,,,,,,,
 ,,7.62x51_kazarov_group_ak308_20r_mag,Kazarov Group 7.62x51 AK-308 20R,0,0,0,0.59,,,20,,,,,,,0
 ,,springfield_armory_m14_7.62x51_modified_30r_mag,Springfield Armory M14/M1A 7.62x51 Modified 30R,-7,0.1,0,0.93,,,30,,,,,,,1000
@@ -1245,14 +1245,14 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,r870_std_4r_mag_cap,Roosevelt 870 4R,0,0,0,0.02,,,,,,,,,,0
 ,,r870_2rnd_extension,Roosevelt +2,-3,0,-1,0.07,,,,,,,,,,500
 ,magazine_5.45x39,,,,,,,,,,,,,,,,
-,,5.45x39_6l26,6L26,-8,0.06,0,0.63,,,45,,,,,,,1600
-,,5.45x39_6l31,6L31,-12,0.12,0,0.8,,,60,,,,,,,3000
-,,5.45x39_rpk16_mag,RPK 16 95R,-18,0.18,0,1.16,,,95,,,,,,,6000
-,,5.45x39_saiga10r,Saiga 5.45 10R,6,-0.12,0,0.16,,,10,,,,,,,300
-,,5.45x39_romanian30r,Romanian Steel 30R,0,0,0,0.49,,,30,,,,,,,750
+,,5.45x39_6l26,6L26,-7,0.15,0,0.63,,,45,,,,,,,1600
+,,5.45x39_6l31,6L31,-12,0.3,0,0.8,,,60,,,,,,,3000
+,,5.45x39_rpk16_mag,RPK 16 95R,-18,0.65,0,1.16,,,95,,,,,,,6000
+,,5.45x39_saiga10r,Saiga 5.45 10R,9,-0.2,0,0.16,,,10,,,,,,,300
+,,5.45x39_romanian30r,Romanian Steel 30R,1,0,0,0.49,,,30,,,,,,,750
 ,,kazarov_ak74_5.45x39_6l20_30r_mag,Kazarov AK-74 Bakelite 6L20,0,0,0,0.41,,,30,,,,,,,500
-,,kuvalda_rpk_5.45x39_6l18_45r_mag,Kuvalda 5.45x39 AK74/RPK 6L18 45R,-8,0.06,0,0.66,,,45,,,,,,,1600
-,,5.45x39_magtap_pmag_ak74_30r,Magtap PMAG 5.45x39 30R,0,0,0,0.38,,,30,,,,,,,1200
+,,kuvalda_rpk_5.45x39_6l18_45r_mag,Kuvalda 5.45x39 AK74/RPK 6L18 45R,-6.5,0.15,0,0.66,,,45,,,,,,,1600
+,,5.45x39_magtap_pmag_ak74_30r,Magtap PMAG 5.45x39 30R,-0.5,0,0,0.38,,,30,,,,,,,1200
 ,,kazarov_ak74m_5.45x39_6l23_30r_mag,Kazarov AK-74M Plastic 6L23,0,0,0,0.41,,,30,,,,,,,600
 ,,5.45x39_kazarov_ak12_magazine_30r,Kazarov AK-12 Windowed Polymer 30R,0,0,0,0.42,,,30,,,,,,,1200
 ,,banan_magazine,Banana Magazine,0,0,0,0.39,,,30,,,,,,,5000

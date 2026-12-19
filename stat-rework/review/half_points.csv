@@ -75,8 +75,12 @@ internals,lockwood_trigger,2.5,2.5,half point kept: stays distinct from hart_m4a
 internals,talvern_enhanced_ar15_trigger_guard,2.5,2.5,half point kept: stays distinct from hart_m4a1_trigger_guard (2.5/2.5 vs 2/2 at half points)
 internals,tsa_custom_trigger,3.5,3.5,half point kept: stays distinct from ardian_weapons_ar15_flat_vertex_fb_trigger (3.5/3.5 vs 3/3 at half points)
 mag_control,sig_sauer_p320_mag_long_sleeve,1.5,1.5,
+magazine,5.45x39_magtap_pmag_ak74_30r,-0.5,0,
 magazine,5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-1.5,0,
 magazine,5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-1.5,0,
 magazine,5.56x45_steyr_aug_austrian_30r,1.5,0,
+magazine,7.62x39_promag_ak47_polymer_mag_30r,0.5,0,
+magazine,7.62x39_veg_amd65_hungarian_20r_mag,4.5,0,
+magazine,kuvalda_rpk_5.45x39_6l18_45r_mag,-6.5,0,
 stock,kf_416a5_extended_castlenut,0.5,0.5,
 stock,sigma_tek_plank,-0.5,-0.5,

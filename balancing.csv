@@ -1414,7 +1414,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,r870_receiver,,,,,,,,,,,,,,,,
 ,,r870_std_receiver,Standard Roosevelt Model 870,0,0,1.3,0,0,,,,,,,,,0
 ,,r870_serbu_shorty_receiver,Roosevelt Tampa Shorty,11,5,1.1,2,2,,,,,,,,-0.1,1000
-,,roosevelt_870_mod_rmp3_receiver,Roosevelt Model 870 Mod. RMP3 Dovetail,-2,-2,1.12,0,-1,,,,,,,,,800
+,,roosevelt_870_mod_rmp3_receiver,Roosevelt Model 870 Mod. RMP3 Dovetail,1,1,1.34,0,0,,,,,,,,,800
 ,r870_shell_carrier,,,,,,,,,,,,,,,,
 ,,r870_shell_carrier,Roosevelt Standard,0,0,0.03,,,,,,,,,,,0
 ,r870_shell_extractor,,,,,,,,,,,,,,,,

@@ -563,3 +563,4 @@ r870_magtap_moe_handguard,foregrip,8,8,,8,8,"Pump forend: h = s = old ergo; shot
 pro_tactical_pr870_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 mp133_beechwood_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 mp133_plastic_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
+roosevelt_870_mod_rmp3_receiver,receiver,1,1,,1,1,"Tezu 2026-12-19: standard 870 receiver (0/0) plus the integral dovetail rail, +1/+1 like the AK side rails (Kazarov RMP-3/RMP-5/74M-P)"

@@ -1121,28 +1121,28 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kalis_scalar_gen2_early_barrel_shroud,KALIS Scalar Gen II Early,3,0,3,0.14,-3,-4,,,,,,,,1000
 ,,kalis_scalar_gen2_late_barrel_shroud,KALIS Scalar Gen II Late,3,0,3,0.16,-3,-5,,,,,,,,1250
 ,magazine_556x45,,,,,,,,,,,,,,,,
-,,5.56x45_magtap_pmag_60r,Magtap PMAG D60 60R Drum,-10,0.12,0,1.12,,,60,,,,,,,4000
-,,5.56x45_x15m_drum_50r,X-15M Drum,-4,0.08,0,1.05,,,50,,,,,,,3000
-,,5.56x45_magtap_pmag_m3_10r,Magtap PMAG M3 5.56x45 10R,8,-0.12,0,0.15,,,10,,,,,,,500
-,,5.56x45_magtap_pmag_m3_20r,Magtap PMAG M3 5.56x45 20R,3,-0.06,0,0.28,,,20,,,,,,,750
+,,5.56x45_magtap_pmag_60r,Magtap PMAG D60 60R Drum,-10,0.3,0,1.12,,,60,,,,,,,4000
+,,5.56x45_x15m_drum_50r,X-15M Drum,-5,0.2,0,1.05,,,50,,,,,,,3000
+,,5.56x45_magtap_pmag_m3_10r,Magtap PMAG M3 5.56x45 10R,11,-0.2,0,0.15,,,10,,,,,,,500
+,,5.56x45_magtap_pmag_m3_20r,Magtap PMAG M3 5.56x45 20R,6,-0.1,0,0.28,,,20,,,,,,,750
 ,,5.56x45_hart_ar15_stanag_30r,Hart STANAG AR-15 30R,0,0,0,0.39,,,30,,,,,,,0
-,,5.56x45_whtnls_stanag_25r,Whitnalls STANAG Mag 5.56x45 25R,1,-0.03,0,0.34,,,25,,,,,,,750
-,,5.56x45_whtnls_stanag_ss_20r,Whitnalls STANAG SS Mag 5.56x45 20R,3,-0.06,0,0.25,,,20,,,,,,,600
-,,5.56x45_magtap_pmag_m3_windowed_30r,Magtap PMAG M3 5.56x45 Windowed 30R,0,0,0,0.4,,,30,,,,,,,1500
-,,5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,Magtap PMAG AUS Gen M3 5.56x45 Windowed 30R,0,0,0,0.41,,,30,,,,,,,1500
-,,5.56x45_magtap_pmag_m3_40r,Magtap PMAG M3 5.56x45 40R,-8,0.06,0,0.54,,,40,,,,,,,1600
-,,5.56x45_steyr_aug_austrian_10r,Löwenherz AUG A3 Austrian 5.56x45 10R,6,-0.12,0,0.16,,,10,,,,,,,500
-,,5.56x45_steyr_aug_austrian_42r,Löwenherz AUG A3 Austrian 5.56x45 42R,-7,0.08,0,0.58,,,42,,,,,,,1600
-,,5.56x45_steyr_aug_austrian_30r,Löwenherz AUG A3 Austrian 5.56x45 30R,0,0,0,0.44,,,30,,,,,,,0
-,,5.56x45_magtap_pmag_m3_30r,Magtap PMAG M3 5.56x45 30R,0,0,0,0.41,,,30,,,,,,,1000
-,,5.56x45_adapt2_mod3_30r,ADAPT2 MOD3 5.56x45 30R,0,0,0,0.45,,,30,,,,,,,2000
-,,5.56x45_kf_416_gen_3_magazine,KF-416 30R Gen 3,0,0,0,0.41,,,30,,,,,,,1500
-,,5.56x45_hk_polymer_transparent_30r,Polymer 30R Transparent Mag,0,0,0,0.41,,,30,,,,,,,1300
-,,5.56x45_aft_30r,AF Tournai 30R,0,0,0,0.42,,,30,,,,,,,1200
-,,5.56x45_centrefire_mag560_60r_mag,Centrefire MAG560 60R,-20,0.16,0,0.87,,,60,,,,,,,4000
-,,5.56x45_centrefire_mag5100_100r_mag,Centrefire MAG5100 100R,-25,0.24,0,1.29,,,100,,,,,,,5500
-,,5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,Dragoon Systems L5AWM Gen2 Opaque 5.56x45 30R,-4,0,0,0.28,,,30,,,,,,,1500
-,,5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,Dragoon Systems L5AWM Gen2 Translucent 5.56x45 30R,-4,0,0,0.28,,,30,,,,,,,1700
+,,5.56x45_whtnls_stanag_25r,Whitnalls STANAG Mag 5.56x45 25R,3,-0.05,0,0.34,,,25,,,,,,,750
+,,5.56x45_whtnls_stanag_ss_20r,Whitnalls STANAG SS Mag 5.56x45 20R,5,-0.1,0,0.25,,,20,,,,,,,600
+,,5.56x45_magtap_pmag_m3_windowed_30r,Magtap PMAG M3 5.56x45 Windowed 30R,1,0,0,0.4,,,30,,,,,,,1500
+,,5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,Magtap PMAG AUS Gen M3 5.56x45 Windowed 30R,1,0,0,0.41,,,30,,,,,,,1500
+,,5.56x45_magtap_pmag_m3_40r,Magtap PMAG M3 5.56x45 40R,-6,0.1,0,0.54,,,40,,,,,,,1600
+,,5.56x45_steyr_aug_austrian_10r,Löwenherz AUG A3 Austrian 5.56x45 10R,11,-0.2,0,0.16,,,10,,,,,,,500
+,,5.56x45_steyr_aug_austrian_42r,Löwenherz AUG A3 Austrian 5.56x45 42R,-6,0.12,0,0.58,,,42,,,,,,,1600
+,,5.56x45_steyr_aug_austrian_30r,Löwenherz AUG A3 Austrian 5.56x45 30R,1.5,0,0,0.44,,,30,,,,,,,0
+,,5.56x45_magtap_pmag_m3_30r,Magtap PMAG M3 5.56x45 30R,1,0,0,0.41,,,30,,,,,,,1000
+,,5.56x45_adapt2_mod3_30r,ADAPT2 MOD3 5.56x45 30R,2,0,0,0.45,,,30,,,,,,,2000
+,,5.56x45_kf_416_gen_3_magazine,KF-416 30R Gen 3,1,0,0,0.41,,,30,,,,,,,1500
+,,5.56x45_hk_polymer_transparent_30r,Polymer 30R Transparent Mag,1,0,0,0.41,,,30,,,,,,,1300
+,,5.56x45_aft_30r,AF Tournai 30R,1,0,0,0.42,,,30,,,,,,,1200
+,,5.56x45_centrefire_mag560_60r_mag,Centrefire MAG560 60R,-17,0.3,0,0.87,,,60,,,,,,,4000
+,,5.56x45_centrefire_mag5100_100r_mag,Centrefire MAG5100 100R,-25,0.7,0,1.29,,,100,,,,,,,5500
+,,5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,Dragoon Systems L5AWM Gen2 Opaque 5.56x45 30R,-1.5,0,0,0.28,,,30,,,,,,,1500
+,,5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,Dragoon Systems L5AWM Gen2 Translucent 5.56x45 30R,-1.5,0,0,0.28,,,30,,,,,,,1700
 ,magazine_762x39_akm,,,,,,,,,,,,,,,,
 ,,7.62x39_akms_aluminium_30r_mag,AKMS Aluminium 7.62x39 30R,0,0,0,0.58,,,30,,,,,,,750
 ,,7.62x39_kazarov_akm_6l10_30r_mag,Kazarov AKM 6L10 7.62x39 30R,0,0,0,0.63,,,30,,,,,,,800

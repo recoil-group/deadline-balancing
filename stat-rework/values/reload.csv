@@ -110,28 +110,28 @@ kazarov_ak74_5.45x39_6l20_30r_mag,0,0,0,0,0,"standard part, same as default"
 kazarov_ak74m_5.45x39_6l23_30r_mag,0,0,0,0,0,"standard part, same as default"
 kuvalda_rpk_5.45x39_6l18_45r_mag,-8,0.06,0,-6.5,-14,"same size as 6L26, kept equal"
 magazine_5.8x42mm_qbz95,0,0,0,,0,slot default
-5.56x45_adapt2_mod3_30r,0,0,0,1,0,"standard part, same as default"
-5.56x45_aft_30r,0,0,0,0,0,"standard part, same as default"
-5.56x45_centrefire_mag5100_100r_mag,-25,0.24,0,-26,-49,"longest casket; handling at the drum floor, reload under stack guide"
-5.56x45_centrefire_mag560_60r_mag,-20,0.16,0,-18,-36,"quad-stack casket: long, wide, hard to index"
-5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-4,0,0,-2.5,-4,slightly wider body than other 30Rs
-5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-4,0,0,-2.5,-4,same as opaque L5AWM
-5.56x45_hart_ar15_stanag_30r,0,0,0,-1,0,"standard part, same as default"
-5.56x45_hk_polymer_transparent_30r,0,0,0,0,0,"standard part, same as default"
-5.56x45_kf_416_gen_3_magazine,0,0,0,0,0,"standard part, same as default"
-5.56x45_magtap_pmag_60r,-10,0.12,0,-11,-22,"D60 drum: wide, catches on gear and the support arm"
-5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,0,0,0,-0.5,0,"standard part, same as default"
-5.56x45_magtap_pmag_m3_10r,8,-0.12,0,10,20,"10R: quick to seat, nothing below the grip"
-5.56x45_magtap_pmag_m3_20r,3,-0.06,0,5,9,"20R tier, short body; equal to SS 20R"
-5.56x45_magtap_pmag_m3_30r,0,0,0,0,0,slot default
-5.56x45_magtap_pmag_m3_40r,-8,0.06,0,-7,-14,"40R: long below the grip, hits the ground prone"
-5.56x45_magtap_pmag_m3_windowed_30r,0,0,0,0,0,"standard part, same as default"
-5.56x45_steyr_aug_austrian_10r,6,-0.12,0,9.5,18,"bullpup: mag sits at the shoulder, smaller handling gain"
-5.56x45_steyr_aug_austrian_30r,0,0,0,0,0,slot default
-5.56x45_steyr_aug_austrian_42r,-7,0.08,0,-7.5,-15,"bullpup long mag, awkward to index behind the grip"
-5.56x45_whtnls_stanag_25r,1,-0.03,0,2,4,between the 20R and 30R tiers
-5.56x45_whtnls_stanag_ss_20r,3,-0.06,0,4,9,"same size as PMAG 20R, kept equal"
-5.56x45_x15m_drum_50r,-4,0.08,0,-6,-12,small latch-in drum: some bulk at the support hand
+5.56x45_adapt2_mod3_30r,2,0,0,2,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_aft_30r,1,0,0,1,1,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_centrefire_mag5100_100r_mag,-25,0.7,0,-25,-95,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_centrefire_mag560_60r_mag,-17,0.3,0,-17,-47,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-1.5,0,0,-1.5,-1.5,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-1.5,0,0,-1.5,-1.5,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_hart_ar15_stanag_30r,0,0,0,0,0,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_hk_polymer_transparent_30r,1,0,0,1,1,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_kf_416_gen_3_magazine,1,0,0,1,1,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_60r,-10,0.3,0,-10,-40,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,1,0,0,1,1,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_m3_10r,11,-0.2,0,11,31,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_m3_20r,6,-0.1,0,6,16,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_m3_30r,1,0,0,1,1,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_m3_40r,-6,0.1,0,-6,-16,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_magtap_pmag_m3_windowed_30r,1,0,0,1,1,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_steyr_aug_austrian_10r,11,-0.2,0,11,31,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_steyr_aug_austrian_30r,1.5,0,0,1.5,1.5,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_steyr_aug_austrian_42r,-6,0.12,0,-6,-18,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_whtnls_stanag_25r,3,-0.05,0,3,8,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_whtnls_stanag_ss_20r,5,-0.1,0,5,15,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
+5.56x45_x15m_drum_50r,-5,0.2,0,-5,-25,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
 cartesia_productions_x_far_drum_mag_50r,-14,0.3,0,-14,-44,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
 enfield_l1a1_slr_pattern_mag_30r,-6,0.1,0,-6,-16,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
 nm_far_polymer_mag_20r,-1,0,0,-1,-1,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R

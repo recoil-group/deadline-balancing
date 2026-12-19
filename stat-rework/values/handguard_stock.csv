@@ -24,7 +24,7 @@ aug_a3_std_side_rail_mount,handguard,0,0,,0,0,No value
 aug_a3sf_left_rail,handguard,0,0,,0,0,No value
 aug_a3sf_right_rail_1,handguard,0,0,,0,0,No value
 aug_a3sf_right_rail_2,handguard,0,0,,0,0,No value
-aug_a3sf_top_rail_1,handguard,0,0,,0,0,No value
+aug_a3sf_top_rail_1,handguard,1,1,,0,0,"Built-in front and rear irons on the AUG A3SF top rail: counts as an iron, +1 handling and stability (Tezu)"
 axtell_defense_3inch_picatinny_rail_panel,handguard,1,1,,1,1,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 axtell_defense_5inch_picatinny_rail_panel,handguard,1.5,1.5,,1.5,1.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 axtell_defense_7inch_picatinny_rail_panel,handguard,2,2,,2,2,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"

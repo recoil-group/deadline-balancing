@@ -1822,7 +1822,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,sanxian_qbz95_mag_release,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_mag_release,Sanxian QBZ-95,,,,0.02,,,,,,,,,,
 ,sanxian_qbz95_rear_ironsight_base,,,,,,,,,,,,,,,,
-,,sanxian_qbz95_rear_ironsight_base,Sanxian QBZ-95 Rear Ironsight,,,,0.01,,,,,,,,,,0
+,,sanxian_qbz95_rear_ironsight_base,Sanxian QBZ-95 Rear Ironsight,,,,0.03,,,,,,,,,,0
 ,sanxian_qbz95_barrel,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_463mm_barrel,Sanxian QBZ-95 463mm 5.8x42mm,,,,0.7,,,,,,,,,,0
 ,acp95_mount_side_rails,,,,,,,,,,,,,,,,
@@ -1904,7 +1904,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,fireline_pm_straight_trigger,FireLine PM Straight,1,0,1,0.03,,1,,,,,,0.05,,300
 ,makarov_rear_sight,,,,,,,,,,,,,,,,
 ,,izhevsk_pm_std_rear_sight,Izhevsk PM Standard,1,0,1,0.01,,,,,,,,,,0
-,,rtm_pm1_makarov_rear_sight,RTM PM-1 Makarov,1,0,1,0.02,,,,,,,,,,500
+,,rtm_pm1_makarov_rear_sight,RTM PM-1 Makarov,1,0,1,0.03,,,,,,,,,,500
 ,makarov_laser,,,,,,,,,,,,,,,,
 ,,est_pm_laser_sight,EST PM-Laser,-1,0,-1,0.04,,,,,,,,,,700
 ,glock_slide,,,,,,,,,,,,,,,,
@@ -1985,17 +1985,17 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kosch_default_front_sight,KOSCH Default Front Sight,1,0,1,0.01,,,,,,,,,,0
 ,glock_rear_sight,,,,,,,,,,,,,,,,
 ,,virticon_rm44_rear_sight_mount,Virticon RM44 DRD Rear,0,0,0,0.03,,,,,,,,,,500
-,,truglo_glock_tfx_rs,Truglo TFX,1,0,1,0.02,,,,,,,,,,500
+,,truglo_glock_tfx_rs,Truglo TFX,1,0,1,0.03,,,,,,,,,,500
 ,,glock20_lf_rear_sight,PF940 20 Factory Large Frame,1,0,1,0.02,,,,,,,,,,0
-,,virticon_glock_supp_height_rear_sights_wh_sf,Virticon Suppressor / Optic Height White Outline Std. Frame,1,0,1,0.02,,,,,,,,,,300
+,,virticon_glock_supp_height_rear_sights_wh_sf,Virticon Suppressor / Optic Height White Outline Std. Frame,1,0,1,0.04,,,,,,,,,,300
 ,,glock17_gen4_sf_rear_sight,PF940 17 Gen4 Factory Small Frame,1,0,1,0.01,,,,,,,,,,100
 ,,kosch_default_rear_sight,KOSCH Default Rear Sight,1,0,1,0.01,,,,,,,,,,0
-,,hughnitions_company_extra_high_rear_sight,Hughnitions Company Extra High,1,0,1,0.02,,,,,,,,,,500
-,,sof_industries_aim_glock_rear_sight,SOF Industries A.I.M. PF940,1,0,1,0.02,,,,,,,,,,600
+,,hughnitions_company_extra_high_rear_sight,Hughnitions Company Extra High,1,0,1,0.03,,,,,,,,,,500
+,,sof_industries_aim_glock_rear_sight,SOF Industries A.I.M. PF940,1,0,1,0.05,,,,,,,,,,600
 ,edc_x9_front_sight,,,,,,,,,,,,,,,,
 ,,whitner_defense_edc_x9_snagfree_front_sight_red,Whitner Defense EDC X9 Snag-Free Red Fiber,1,0,1,0.01,,,,,,,,,,0
 ,,whitner_defense_edc_x9_snagfree_front_sight_green,Whitner Defense EDC X9 Snag-Free Green Fiber,1,0,1,0.01,,,,,,,,,,0
-,,hughnitions_company_extra_high_front_sight,Hughnitions Company Extra High,1,0,1,0.02,,,,,,,,,,200
+,,hughnitions_company_extra_high_front_sight,Hughnitions Company Extra High,1,0,1,0.03,,,,,,,,,,200
 ,edc_x9_rear_sight,,,,,,,,,,,,,,,,
 ,,whitner_defense_1911_tab_rear_battlesight,Whitner Defense 1911 TAB,1,0,1,0.02,,,,,,,,,,0
 ,edc_x9_receiver,,,,,,,,,,,,,,,,
@@ -2216,7 +2216,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ump_rs,,,,,,,,,,,,,,,,
 ,,hk_ump_rear_sight,UMK 25M,1,0,1,0.01,,,,,,,,,,0
 ,ump_rear_sight_base,,,,,,,,,,,,,,,,
-,,hk_ump_rear_sight_base,UMK,0,0,0,0.01,,,,,,,,,,0
+,,hk_ump_rear_sight_base,UMK,0,0,0,0.03,,,,,,,,,,0
 ,ump_mag_release,,,,,,,,,,,,,,,,
 ,,hk_ump_paddle_mag_release,UMK Paddle,0,0,0,0.02,,,,,,,,,,0
 ,ump_lower_receiver,,,,,,,,,,,,,,,,
@@ -2430,12 +2430,12 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,mc51sd_suppressor,,,,,,,,,,,,,,,,
 ,,ferro_ordnance_mc51sd_suppressor,Ferro Ordnance Group KG-51SD,-9,0,-3,0.26,-8,-8,,-0.15,0.13,90,,,-0.19,
 ,hk_g3_rear_sight_assembly_top,,,,,,,,,,,,,,,,
-,,hk_g3_rear_sight_assembly_top,KG-31 Rear Sight Assembly,0,0,0,0.02,,,,,,,,,,0
+,,hk_g3_rear_sight_assembly_top,KG-31 Rear Sight Assembly,0,0,0,0.01,,,,,,,,,,0
 ,,hk_mp5_g3_rear_sight_rmr_mount,MPi54/KG-31 Rear Sight RMR,-1,0,-1,0.05,,,,,,,,,,600
 ,hk_g3_rear_sight_assembly_base,,,,,,,,,,,,,,,,
-,,hk_g3_rear_sight_assembly_base,KG-31 Rear Sight Assembly,0,0,0,0.02,,,,,,,,,,0
+,,hk_g3_rear_sight_assembly_base,KG-31 Rear Sight Assembly,0,0,0,0,,,,,,,,,,0
 ,hk_g3_rear_sight,,,,,,,,,,,,,,,,
-,,hk_g3_rear_drum_sight,KG-31 Drum,1,0,1,0.02,,,,,,,,,,0
+,,hk_g3_rear_drum_sight,KG-31 Drum,1,0,1,0.01,,,,,,,,,,0
 ,hk_10r_mag_bottom_plate,,,,,,,,,,,,,,,,
 ,,hk_g3_us_made_10r_bottom_plate,KG-31 US-Made Magazine,0,0,0,0.03,,,,,,,,,,0
 ,hk_psg1_upper_receiver_sides,,,,,,,,,,,,,,,,
@@ -2926,8 +2926,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aug_a3sf_left_rail,AUG A3SF Left,,,,,,,,,,,,,,0
 ,,aug_a3sf_right_rail_1,AUG A3SF Right,,,,,,,,,,,,,,0
 ,,aug_a3sf_right_rail_2,AUG A3SF Right,,,,,,,,,,,,,,0
-,,aug_a3sf_top_rail_1,AUG A3SF Top,,,,,,,,,,,,,,0
-,,aug_a3sf_top_rail_2,AUG A3SF Top,,,,,,,,,,,,,,0
+,,aug_a3sf_top_rail_1,AUG A3SF Top,1,,1,,,,,,,,,,,0
+,,aug_a3sf_top_rail_2,AUG A3SF Top,1,,1,,,,,,,,,,,0
 ,mcs_buttpad,,,,,,,,,,,,,,,,
 ,,mcs_buttpad,MCS V5,0,0,2,0.05,-1,-1,,,,,,,,0
 ,mcs_hood,,,,,,,,,,,,,,,,
@@ -3290,9 +3290,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,sno_vulkan_rpg_7_trigger,SNO Vulkan RPG-7,,,,0.04,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_pistol_grip,SNO Vulkan RPG-7,4,0,4,0.08,-2,-2,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_grip,SNO Vulkan RPG-7,4,0,4,0.1,-2,-2,,,,,,,,0
-,,sno_vulkan_rpg_7_front_sight,SNO Vulkan RPG-7,1,0,1,0.02,,,,,,,,,,0
-,,sno_vulkan_rpg_7_front_sight_folded,SNO Vulkan RPG-7 Folded,1,0,1,0.02,,,,,,,,,,0
-,,sno_vulkan_rpg_7_rear_sight,SNO Vulkan RPG-7,1,0,1,0.02,,,,,,,,,,0
+,,sno_vulkan_rpg_7_front_sight,SNO Vulkan RPG-7,1,0,1,0.05,,,,,,,,,,0
+,,sno_vulkan_rpg_7_front_sight_folded,SNO Vulkan RPG-7 Folded,1,0,1,0.05,,,,,,,,,,0
+,,sno_vulkan_rpg_7_rear_sight,SNO Vulkan RPG-7,1,0,1,0.03,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_sight_zeroing_rail,SNO Vulkan RPG-7 Rear Sight,1,0,1,0.03,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_sight_zeroing_rail_folded,SNO Vulkan RPG-7 Rear Sight Folded,1,0,1,0.03,,,,,,,,,,0
 ,psrl,,,,,,,,,,,,,,,,

@@ -978,3 +978,4 @@ veles_perst_3_classic_gen4_green,tactical,0,-1,-0.5,"Laser or light: side weight
 wepmod_plhv2_light_head,tactical,0,0,0,E 0 stays 0/0
 whitehouse_rush_qe_g14_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0
 whitehouse_rush_qe_g18_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0
+aug_a3sf_top_rail_2,optic,1,1,0,"Built-in front and rear irons on the AUG A3SF top rail: counts as an iron, +1 handling and stability (Tezu)"

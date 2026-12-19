@@ -34,10 +34,9 @@ Why:
 ## Misfiled items (re-statted with their real family's rules)
 
 - `ak12_std_415mm_barrel`, `kazarov_group_ak12k_314mm_barrel`,
-  `kazarov_group_std_rpk16_559mm_barrel` → barrel. **They carry `is_iron_sight` in Studio**, so
-  they compete with real iron sights for the "first two iron sights" stacking slots. On an AK12
-  with two more flagged sights, either a sight's or the barrel's non-weight stats may be dropped,
-  depending on order. This looks like a Studio flag bug worth checking.
+  `kazarov_group_std_rpk16_559mm_barrel` → barrel. They carry `is_iron_sight` in Studio on
+  purpose: each has the front sight built in (confirmed by Tezu, 2026-12-19), so they count as
+  one of the "first two iron sights" stacking slots like any other front sight.
 - `ak12_gen2_dustcover` → receiver (also flagged `is_iron_sight`; it has the integrated rear
   sight).
 - `archient_technologies_elysium_addon_module` → handguard. It is also **flagged

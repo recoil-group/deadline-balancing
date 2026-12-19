@@ -1404,7 +1404,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,r870_508mm_fixed_sight,Roosevelt 508mm Smoothbore With Fixed Sight,6,2,0.66,0,0,,0.05,0,168,-0.05,,,,1100
 ,,wesson_slug_610mm_cantilever,Wesson's Slug 610mm w/ cantilever,-5,3,0.72,-2,-1,,-0.5,0.1,390,0.5,,,,2500
 ,r870_barrel_front_sight,,,,,,,,,,,,,,,,
-,,r870_std_front_sight,Roosevelt Standard Barrel,1,1,0.1,,,,,,,,,,,0
+,,r870_std_front_sight,Roosevelt Standard Barrel,1,1,0.02,,,,,,,,,,,0
 ,r870_bolt,,,,,,,,,,,,,,,,
 ,,r870_std_bolt,Standard,0,0,0.15,,,,,,,,,,,0
 ,r870_handguard,,,,,,,,,,,,,,,,

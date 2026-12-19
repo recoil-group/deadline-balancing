@@ -36,6 +36,7 @@ aft_rear_sight_rifle_aperture,weight,,0,"E 0 stays 0/0; iron sight extra part (a
 kalis_scalar_pistol_pqdbl00_qd_sling_swivel,barrel_deviation,0.5,0,"No stock: handiest real stock (kalis_scalar_gen2_late_folding_stock_mount 25) -5, stability -20; deviation moved into stability"
 promag_scar17_7.62x51_50r_drum,weight,1.46,1.45,"SCAR-H: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum; SCAR 50R drums equalized to the lightest (PMAG D-50, 1.45)"
 cartesia_productions_x25_7.62x51_drum_50r,weight,1.5,1.45,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum; SCAR 50R drums equalized to the lightest (PMAG D-50, 1.45)"
+r870_std_front_sight,weight,0.1,0.02,"Iron sight: sight picture, 3/4 handling, 1/4 stability; Iron sight 0.02 rule, like the R870 rear sight (Tezu 2026-12-19)"
 r870_magtap_moe_handguard,fire_rate,,-0.03,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 pro_tactical_pr870_handguard,fire_rate,,0.06,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 roosevelt_870_mod_rmp3_receiver,weight,1.12,1.35,"Tezu 2026-12-19: standard 870 receiver (0/0) plus the integral dovetail rail, +1/+1 like the AK side rails (Kazarov RMP-3/RMP-5/74M-P); Standard 870 receiver (1.3) + 0.04 for the dovetail rail, +0.01 so it isn't too strong (Tezu 2026-12-19)"

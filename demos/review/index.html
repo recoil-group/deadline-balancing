@@ -80,7 +80,7 @@ summary small{color:var(--mute);font-variant-numeric:tabular-nums}
 @keyframes pulse{to{box-shadow:0 0 22px #e4002b}}
 @media(prefers-reduced-motion:reduce){.st button.term.armed{animation:none}}
 .st button[aria-pressed=true].dis{background:var(--dis);border-color:var(--dis);color:#fff}
-.nt input{width:100%;padding:8px 10px;border:1px solid var(--line);background:var(--bg);font-size:16px}
+.nt textarea{display:block;width:100%;padding:8px 10px;border:1px solid var(--line);background:var(--bg);font:inherit;font-size:16px;line-height:1.4;resize:vertical;min-height:42px;overflow:hidden;field-sizing:content;overflow-wrap:anywhere}
 .meta{font-size:13px;color:var(--mute);margin-top:3px}
 .meta b{color:var(--ink);font-weight:600}
 .recent{margin-top:34px;border-top:2px solid var(--ink);padding-top:10px}
@@ -167,7 +167,7 @@ function rowHTML(k){
   return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(k)}">
    <div><div class="nm">${esc(it.n)}</div><div class="id">${esc(k.startsWith('gun:')?it.c:k)}${it.cat?' · '+esc(it.cat):''}</div>${statBlock(it)}${also?`<div class="also">${esc(also)}</div>`:''}</div>
    <div class="st" role="group" aria-label="Status">${Object.entries(ST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}" title="${s==='term'?'Remove from review: not in the current game':l}">${s==='term'&&r.status==='term'?'Terminated':l}</button>`).join('')}</div>
-   <div class="nt"><input aria-label="Note" placeholder="Note (optional)" value="${esc(r.note||'')}" id="n-${esc(docId(k))}"><div class="meta">${metaHTML(r)}</div></div></div>`;
+   <div class="nt"><textarea rows="1" maxlength="500" aria-label="Note" placeholder="Note (optional)" id="n-${esc(docId(k))}">${esc(r.note||'')}</textarea><div class="meta">${metaHTML(r)}</div></div></div>`;
 }
 function visible(k){
   const it=D.items[k]||{},r=R[k];
@@ -178,7 +178,7 @@ function visible(k){
   return true;
 }
 const openState={};
-function renderBody(){
+function renderBody(){requestAnimationFrame(()=>fitAll());
   const s=cur;$('title').textContent=s.name;
   $('hint').textContent=s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts shared with other guns show where else they fit, and a mark here counts there too. Rail attachments and ammo have their own sections.';
   $('body').innerHTML=s.groups.map(([g,keys],i)=>{
@@ -191,7 +191,7 @@ function patch(k){
     const r=R[k]||{};
     el.className='row '+(ST[r.status]?r.status:'');
     el.querySelectorAll('.st button').forEach(b=>{b.setAttribute('aria-pressed',String(r.status===b.dataset.s));if(b.dataset.s==='term'&&!b.classList.contains('armed'))b.textContent=r.status==='term'?'Terminated':'Terminate'});
-    const inp=el.querySelector('.nt input');if(document.activeElement!==inp)inp.value=r.note||'';
+    const inp=el.querySelector('.nt textarea');if(document.activeElement!==inp){inp.value=r.note||'';fit(inp)}
     el.querySelector('.meta').innerHTML=metaHTML(r);
   }
   for(const d of document.querySelectorAll('details.sec')){const g=cur.groups.find(x=>x[0]===d.dataset.g);if(g&&g[1].includes(k)){const c=counts(g[1]);d.querySelector('summary small').textContent=c.done+'/'+c.n;d.querySelector('summary .bar').innerHTML=barHTML(c)}}
@@ -209,7 +209,7 @@ const queue={};
 const SB_URL='https://watxswzkeszorqchhwaz.supabase.co',SB_KEY='sb_publishable_jVWX4_gfEYZCmMwNJi-zRg_XPQSCOjg';
 const configured=true;
 const H={apikey:SB_KEY,'Content-Type':'application/json'};
-async function api(path,opt={}){const r=await fetch(SB_URL+'/rest/v1/'+path,{...opt,headers:{...H,...(opt.headers||{})}});if(!r.ok){const t=await r.text().catch(()=>'');throw new Error(r.status+' '+t)}return r.status===204||r.status===201?null:r.json()}
+async function api(path,opt={}){const r=await fetch(SB_URL+'/rest/v1/'+path,{...opt,headers:{...H,...(opt.headers||{})}});if(!r.ok){const t=await r.text().catch(()=>'');throw new Error(r.status+' '+t)}const t=await r.text();return t?JSON.parse(t):null}
 const fromRow=x=>({key:x.key,status:x.status||'',note:x.note||'',by:x.reviewer,at:Date.parse(x.updated_at)});
 function save(k,change){
   const name=$('who').value.trim();
@@ -242,11 +242,14 @@ $('body').addEventListener('click',e=>{
   if((ns==='term'&&filt!=='term')||(r.status==='term'&&filt==='term'))b.closest('.row').remove();
 });
 $('body').addEventListener('change',e=>{
-  const inp=e.target.closest('.nt input');if(!inp)return;
+  const inp=e.target.closest('.nt textarea');if(!inp)return;
   const k=inp.closest('.row').dataset.k;if((R[k]?.note||'')===inp.value.trim())return;
   save(k,{note:inp.value.trim()});
 });
-$('body').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.nt input'))e.target.blur()});
+$('body').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&e.target.matches('.nt textarea')){e.preventDefault();e.target.blur()}});
+const fit=t=>{if(CSS.supports&&CSS.supports('field-sizing','content'))return;t.style.height='auto';t.style.height=(t.scrollHeight+2)+'px'};
+const fitAll=()=>document.querySelectorAll('.nt textarea').forEach(fit);
+$('body').addEventListener('input',e=>{if(e.target.matches('.nt textarea'))fit(e.target)});
 $('body').addEventListener('toggle',e=>{if(e.target.matches('details.sec'))openState[cur.id+'|'+e.target.dataset.g]=e.target.open},true);
 let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim().toLowerCase();renderBody()},150)});
 $('filt').addEventListener('change',e=>{filt=e.target.value;renderBody()});

@@ -24,9 +24,9 @@ OLD_COLUMNS = [
     "buck_barrel_deviation", "fire_rate", "muzzle_loudness", "price",
 ]
 NEW_COLUMNS = [
-    "id", "class", "name", "pretty_name", "handling", "reload_time", "stability", "weight",
-    "horizontal_recoil", "vertical_recoil", "magazine_capacity", "barrel_deviation", "bullet_damage",
-    "bullet_velocity", "buck_barrel_deviation", "fire_rate", "muzzle_loudness", "price",
+    "id", "class", "name", "pretty_name", "handling", "stability", "weight", "horizontal_recoil",
+    "vertical_recoil", "magazine_capacity", "barrel_deviation", "bullet_damage", "bullet_velocity",
+    "buck_barrel_deviation", "fire_rate", "muzzle_loudness", "reload_time", "price",
 ]
 NUMERIC = [c for c in NEW_COLUMNS[4:] if c != "price"] + ["ergonomics", "price"]
 

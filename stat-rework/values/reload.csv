@@ -60,7 +60,7 @@ hk_g3_button_mag_release,0,0,0,0,0,own E 0
 hk_g3_charging_handle,0,0,0,0,0,own E 0
 hk_g3_paddle_mag_release,0,0,0,0,0,own E 0
 hk_mag_plate,0,0,0,0,0,own E 0
-corvus_mounts_m4_trigger_guard,7,-0.07,0,7,14,bottom metal: flared well and big release
+corvus_mounts_m4_trigger_guard,7,0,0,7,7,"R700 internal 5R bottom plate: same 5 rounds as the PMAG AC 5R, reload 0; handling old ergo 1:1"
 magtap_hunter_ac_magwell,0,0,0,0,0,own E 0
 fireline_5_rnd_545_223_ak_mag_extension,-2,0.02,0,-2,-4,"+5R: longer base, longer seat"
 kazarov_ak74_mag_bottomplate,0,0,0,0,0,own E 0
@@ -132,38 +132,38 @@ magazine_5.8x42mm_qbz95,0,0,0,,0,slot default
 5.56x45_whtnls_stanag_25r,1,-0.03,0,2,4,between the 20R and 30R tiers
 5.56x45_whtnls_stanag_ss_20r,3,-0.06,0,4,9,"same size as PMAG 20R, kept equal"
 5.56x45_x15m_drum_50r,-4,0.08,0,-6,-12,small latch-in drum: some bulk at the support hand
-cartesia_productions_x_far_drum_mag_50r,-14,0.14,0,-14,-28,".308 50R drum: heavy, wide"
-enfield_l1a1_slr_pattern_mag_30r,-7,0.06,0,-6,-13,"same size as metric 30R, kept equal"
-nm_far_polymer_mag_20r,-4,0,0,-1,-4,polymer FAL mags: thicker body; equal to RSA polymer 20R
-rsa_sg58_far_metric_magazine_10r,6,-0.08,0,7,14,10R on a 20R gun
-rsa_sg58_far_metric_magazine_20r,0,0,0,0,0,slot default
-rsa_sg58_far_metric_magazine_30r,-7,0.06,0,-7,-13,30R .308 stick; equal to L1A1 30R
-rsa_sg58_far_metric_magazine_5r,10,-0.12,0,11,22,short .308 box; 5R tier reload
-rsa_sg58_far_metric_polymer_magazine_10r,2,-0.08,0,5,10,"polymer FAL mags: thicker, wider body"
-rsa_sg58_far_metric_polymer_magazine_20r,-4,0,0,-3,-4,polymer FAL mags: thicker body; equal to NM 20R
-custom_g3_welded_30r_magazine,-8,0.06,0,-7,-14,"welded 30R: long, heavy steel"
-hk_g3_10r_magazine,6,-0.08,0,7,14,10R on a 20R gun
+cartesia_productions_x_far_drum_mag_50r,-14,0.3,0,-14,-44,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+enfield_l1a1_slr_pattern_mag_30r,-6,0.1,0,-6,-16,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+nm_far_polymer_mag_20r,-1,0,0,-1,-1,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+rsa_sg58_far_metric_magazine_10r,7,-0.1,0,7,17,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+rsa_sg58_far_metric_magazine_20r,0,0,0,0,0,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+rsa_sg58_far_metric_magazine_30r,-7,0.1,0,-7,-17,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+rsa_sg58_far_metric_magazine_5r,11,-0.15,0,11,26,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+rsa_sg58_far_metric_polymer_magazine_10r,5,-0.1,0,5,15,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+rsa_sg58_far_metric_polymer_magazine_20r,-3,0,0,-3,-3,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+custom_g3_welded_30r_magazine,-7,0.1,0,-7,-17,"G3: reload 1% per round vs the 20R; handling steel 30R, matched to the FAL Metric 30R and Sheffield L4 30R"
+hk_g3_10r_magazine,7,-0.1,0,7,17,"G3: reload 1% per round vs the 20R; handling steel 10R, matched to the FAL Metric 10R (0.32)"
 hk_g3_std_20r_magazine,0,0,0,0,0,slot default
-aft_mk_17_7.62x51_10r,4,-0.08,0,6,12,10R on a 20R gun; equal to CDI 10R
-aft_mk_17_7.62x51_20r,0,0,0,0,0,slot default
-carpe_diem_industries_scar_7.62x51_polymer_10r,4,-0.08,0,5.5,12,"same size as AFT 10R, kept equal"
-carpe_diem_industries_scar_7.62x51_polymer_15r,0,-0.02,0,1,2,"15R on a 20R gun, polymer body"
-carpe_diem_industries_scar_7.62x51_polymer_20r,-4,0,0,-2,-4,polymer body wider than steel AFT
-carpe_diem_industries_scar_7.62x51_polymer_30r,-10,0.06,0,-8,-16,"30R .308 polymer stick, thick body"
-promag_scar17_7.62x51_50r_drum,-14,0.18,0,-16,-32,ProMag drum: fiddly to seat
-cartesia_productions_x25_7.62x51_drum_50r,-14,0.14,0,-14,-28,".308 50R drum: heavy, wide"
-dragoon_systems_l7awm_7.62x51_20r,0,0,0,0,0,slot default
-dragoon_systems_l7awm_7.62x51_25r,-5,0.03,0,-4,-8,slightly longer than 20R
-dragoon_systems_l7awm_translucent_7.62x51_20r,0,0,0,0,0,"standard part, same as default"
-dragoon_systems_l7awm_translucent_7.62x51_25r,-5,0.03,0,-4,-8,same as opaque 25R
-magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,-15,0.15,0,-15,-30,".308 50R drum, old E one lower than X25"
-magtap_pmag_ac_10r,-5,0.05,0,-5,-10,10R box hangs below the stock line
-magtap_pmag_ac_5r,0,0,0,0,0,slot default
-scrubs_outdoors_roosevelt_700_.308_10r_mag,-5,0.05,0,-5,-10,10R box hangs below the stock line
+aft_mk_17_7.62x51_10r,6,-0.1,0,6,16,"SCAR-H: reload 1% per round vs the 20R; handling steel 10R, 1 above the FANG-H Polymer 10R (set by lead)"
+aft_mk_17_7.62x51_20r,0,0,0,0,0,SCAR-H: reload 1% per round vs the 20R; handling slot default
+carpe_diem_industries_scar_7.62x51_polymer_10r,5,-0.1,0,5.5,15,"SCAR-H: reload 1% per round vs the 20R; handling polymer 10R, matched to the FAL Polymer Metric 10R"
+carpe_diem_industries_scar_7.62x51_polymer_15r,2,-0.05,0,1,7,"SCAR-H: reload 1% per round vs the 20R; handling polymer 15R, matched to the Saiga .308 15R"
+carpe_diem_industries_scar_7.62x51_polymer_20r,-2,0,0,-2,-2,SCAR-H: reload 1% per round vs the 20R; handling polymer 20R: 2 below the steel AFT 20R, set by lead
+carpe_diem_industries_scar_7.62x51_polymer_30r,-8,0.1,0,-8,-18,"SCAR-H: reload 1% per round vs the 20R; handling polymer 30R: steel 30R (-7), polymer -1"
+promag_scar17_7.62x51_50r_drum,-14,0.3,0,-16,-44,"SCAR-H: reload 1% per round vs the 20R; handling .308 50R drum, matched to the X-FAR drum"
+cartesia_productions_x25_7.62x51_drum_50r,-14,0.3,0,-14,-44,"SR-25: reload 1% per round vs the 20R; handling .308 50R drum, matched to the X-FAR drum"
+dragoon_systems_l7awm_7.62x51_20r,0,0,0,0,0,SR-25: reload 1% per round vs the 20R; handling slot default
+dragoon_systems_l7awm_7.62x51_25r,-4,0.05,0,-4,-9,"SR-25: reload 1% per round vs the 20R; handling polymer 25R, matched to the Saiga .308 25R"
+dragoon_systems_l7awm_translucent_7.62x51_20r,0,0,0,0,0,SR-25: reload 1% per round vs the 20R; handling same as opaque 20R
+dragoon_systems_l7awm_translucent_7.62x51_25r,-4,0.05,0,-4,-9,SR-25: reload 1% per round vs the 20R; handling same as opaque 25R
+magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,-14,0.3,0,-15,-44,"SR-25: reload 1% per round vs the 20R; handling .308 50R drum, matched to the X-FAR drum"
+magtap_pmag_ac_10r,-5,0.05,0,-5,-10,R700 PMAG well: reload 1% per round vs the 5R; handling old ergo 1:1; 10R box hangs below the stock line
+magtap_pmag_ac_5r,0,0,0,0,0,R700 PMAG well: slot default (zero point)
+scrubs_outdoors_roosevelt_700_.308_10r_mag,-5,0.05,0,-5,-10,R700: reload 1% per round vs the 5R; handling 10R box hangs below the stock line; old ergo 1:1
 scrubs_outdoors_roosevelt_700_.308_5r_mag,0,0,0,0,0,slot default
 7.62x54_mosin_5r,0,0,0,0,0,slot default
-7.62x54_promag_10r,-8,0.06,0,-7,-14,10R box hangs well below
-7.62x54_promag_5r,-3,0.03,0,-3,-6,detachable box protrudes; old E below fixed box
+7.62x54_promag_10r,-7,0.05,0,-7,-12,Mosin: reload 1% per round vs the 5R; handling 10R box hangs well below; old ergo 1:1
+7.62x54_promag_5r,-3,0,0,-3,-3,Mosin: reload 1% per round vs the 5R; handling detachable box protrudes; old ergo 1:1
 tt33_extended_16r_mag,-8,0.06,0,-7,-14,pistol stick doubles length below the grip
 tt33_std_8rnd,0,0,0,0,0,slot default
 7.62x39_akms_aluminium_30r_mag,0,0,0,-1,0,"standard part, same as default"
@@ -177,16 +177,16 @@ tt33_std_8rnd,0,0,0,0,0,slot default
 7.62x39_rwb_ak47_100r_drum_mag,-16,0.16,0,-16,-32,heaviest magazine; big drum
 7.62x39_rwb_ak47_75r_drum_mag,-11,0.13,0,-12,-24,"75R drum: wide, catches on the support arm"
 7.62x39_veg_amd65_hungarian_20r_mag,1,-0.06,0,3.5,7,20R tier
-7.62x51_kazarov_group_ak308_20r_mag,0,0,0,0,0,slot default
-promag_saiga308_sai_a5_polymer_mag_24r,-2,0.03,0,-2.5,-5,slightly longer than 20R
-sgm_tactical_saiga308_10r_mag,5,-0.08,0,6.5,13,10R on a 20R gun
-sgm_tactical_saiga308_15r_mag,2,-0.03,0,2.5,5,15R on a 20R gun
-sgm_tactical_saiga308_20r_mag,0,0,0,-0.5,0,"standard part, same as default"
-sgm_tactical_saiga308_25r_mag,-3,0.03,0,-3,-6,"25R, a bit longer"
-sgm_tactical_saiga308_3r_mag,12,-0.13,0,19,25,"old 19 generous; stick handling cap +12, one step past the 5R"
-sgm_tactical_saiga308_5r_mag,11,-0.12,0,13,23,stick handling cap; stays a step below the 3R
-springfield_armory_m14_7.62x51_modified_20r_mag,0,0,0,0.5,0,"standard part, same as default"
-springfield_armory_m14_7.62x51_modified_30r_mag,-6,0.06,0,-6,-12,30R .308 stick
+7.62x51_kazarov_group_ak308_20r_mag,0,0,0,0,0,AK-308 rule: handling = old ergo 1:1; reload 1% per round vs the 20R
+promag_saiga308_sai_a5_polymer_mag_24r,-4,0.04,0,-2.5,-8,"AK-308: reload 1% per round vs the 20R; handling polymer 24R: FAL 20R-30R steel curve, polymer -1"
+sgm_tactical_saiga308_10r_mag,5,-0.1,0,6.5,15,"AK-308: reload 1% per round vs the 20R; handling polymer 10R, matched to the FAL Polymer Metric 10R (0.28)"
+sgm_tactical_saiga308_15r_mag,2,-0.05,0,2.5,7,AK-308: reload 1% per round vs the 20R; handling polymer 15R: halfway between the polymer 10R and 20R
+sgm_tactical_saiga308_20r_mag,-1,0,0,-0.5,-1,"AK-308: reload 1% per round vs the 20R; handling polymer 20R, matched to the Noah Polymer 20R (0.55)"
+sgm_tactical_saiga308_25r_mag,-4,0.05,0,-3,-9,"AK-308: reload 1% per round vs the 20R; handling polymer 25R: FAL 20R-30R steel curve, polymer -1"
+sgm_tactical_saiga308_3r_mag,15,-0.17,0,19,32,AK-308: reload 1% per round vs the 20R; handling 3R: set by lead
+sgm_tactical_saiga308_5r_mag,11,-0.15,0,13,26,AK-308: reload 1% per round vs the 20R; handling 5R: matched to the FAL 5R
+springfield_armory_m14_7.62x51_modified_20r_mag,1,0,0,0.5,1,"AK-308: reload 1% per round vs the 20R; handling steel 20R, +1 by lead (heavier than the other 20Rs)"
+springfield_armory_m14_7.62x51_modified_30r_mag,-7,0.1,0,-6,-17,"AK-308: reload 1% per round vs the 20R; handling steel 30R, matched to the FAL Metric 30R (0.92)"
 custom_pm_ppsh_9x18_84r_drum_mag,-12,0.12,0,-12,-24,drum on a small pistol: handling hit
 izhevsk_pm_9x18_8r_magazine,0,0,0,0,0,slot default
 9x19_glock_stick_31r,-2,0.04,0,-3,-6,31R stick inside a carbine well
@@ -263,7 +263,7 @@ kazarov_pp-19-01_vityaz_magwell,0,0,0,0,0,own E 0
 scrubs_outdoors_roosevelt_700_.308_magwell,0,0,0,0,0,own E 0
 mcs_rev21_gen2_r700_mag_release,0,-0.02,0,1,2,only choice; keeps own value
 r870_shell_carrier,0,0,0,0,0,slot default
-rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat
+rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat
 rsa_sg58_mag_bottom_plate,0,0,0,0,0,own E 0
 sg58_std_charging_handle,0,-0.02,0,1,2,only choice; own E 1
 sanxian_qbz95_mag_release,0,0,0,,0,own E 0

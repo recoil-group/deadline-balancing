@@ -84,6 +84,16 @@ VALUE_COLUMNS = ("handling", "reload_time", "stability", "barrel_deviation")
 VALUE_GRID = {"handling": 0.5, "stability": 0.5, "reload_time": 0.001}
 
 
+def load_weights():
+    """weights.csv: name -> (weight, why) for parts whose weight is set by hand (overrides the source sheet)."""
+    path = os.path.join(HERE, "weights.csv")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return {r["name"].strip(): (r["weight"].strip(), (r.get("why") or "").strip())
+                for r in csv.DictReader(f) if (r.get("name") or "").strip()}
+
+
 def load_values():
     """values/*.csv: name -> {column: value, "why", "_source"} for parts whose values are set by hand.
     Any file there counts; a file needs `name` and any of VALUE_COLUMNS, other columns are ignored.
@@ -189,6 +199,7 @@ def generate(ctx=None, families=None):
     for n in sorted(set(fixed) - set(ctx.items)):
         print(f"warning: values/{fixed[n]['_source']}: {n} is not in the sheet", file=sys.stderr)
     fixed = {n: v for n, v in fixed.items() if n in ctx.items}
+    weights = load_weights()
     bases = load_weapon_bases()
     out = {}
     rules_of = {}
@@ -265,6 +276,10 @@ def generate(ctx=None, families=None):
                 vals["barrel_deviation"] = f["barrel_deviation"]
             note = f["why"]
             rule = f"fixed value (values/{f['_source']})"
+        w = weights.get(n)
+        if w:
+            vals["weight"] = w[0]
+            note = (note + "; " if note else "") + w[1]
         for k in OTHER_COLUMNS:
             if str(vals[k]) != str(raw.get(k, "")):
                 log.append({"name": n, "column": k, "old": raw.get(k, ""), "new": vals[k], "why": note or rule})

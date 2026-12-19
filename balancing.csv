@@ -1157,15 +1157,15 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,7.62x39_rkm_korean_ak_10r_mag,ProClip AK-47 7.62x39 Polymer 40R,4,-0.12,0,0.36,,,10,,,,,,,500
 ,magazine_762x51_ak308,,,,,,,,,,,,,,,,
 ,,7.62x51_kazarov_group_ak308_20r_mag,Kazarov Group 7.62x51 AK-308 20R,0,0,0,0.59,,,20,,,,,,,0
-,,springfield_armory_m14_7.62x51_modified_30r_mag,Springfield Armory M14/M1A 7.62x51 Modified 30R,-6,0.06,0,0.93,,,30,,,,,,,1000
-,,springfield_armory_m14_7.62x51_modified_20r_mag,Springfield Armory M14/M1A 7.62x51 Modified 20R,0,0,0,0.62,,,20,,,,,,,750
-,,sgm_tactical_saiga308_15r_mag,SGM Tactical Saiga .308 15R,2,-0.03,0,0.42,,,15,,,,,,,700
-,,sgm_tactical_saiga308_20r_mag,SGM Tactical Saiga .308 20R,0,0,0,0.57,,,20,,,,,,,750
-,,sgm_tactical_saiga308_25r_mag,SGM Tactical Saiga .308 25R,-3,0.03,0,0.69,,,25,,,,,,,950
-,,sgm_tactical_saiga308_10r_mag,SGM Tactical Saiga .308 10R,5,-0.08,0,0.28,,,10,,,,,,,500
-,,sgm_tactical_saiga308_3r_mag,SGM Tactical Saiga .308 3R,12,-0.13,0,0.09,,,3,,,,,,,100
-,,sgm_tactical_saiga308_5r_mag,SGM Tactical Saiga .308 5R,11,-0.12,0,0.14,,,5,,,,,,,300
-,,promag_saiga308_sai_a5_polymer_mag_24r,ProClip Saiga 308 7.62x51 SAI-A5 Polymer 24R,-2,0.03,0,0.68,,,24,,,,,,,900
+,,springfield_armory_m14_7.62x51_modified_30r_mag,Springfield Armory M14/M1A 7.62x51 Modified 30R,-7,0.1,0,0.93,,,30,,,,,,,1000
+,,springfield_armory_m14_7.62x51_modified_20r_mag,Springfield Armory M14/M1A 7.62x51 Modified 20R,1,0,0,0.62,,,20,,,,,,,750
+,,sgm_tactical_saiga308_15r_mag,SGM Tactical Saiga .308 15R,2,-0.05,0,0.42,,,15,,,,,,,700
+,,sgm_tactical_saiga308_20r_mag,SGM Tactical Saiga .308 20R,-1,0,0,0.57,,,20,,,,,,,750
+,,sgm_tactical_saiga308_25r_mag,SGM Tactical Saiga .308 25R,-4,0.05,0,0.69,,,25,,,,,,,950
+,,sgm_tactical_saiga308_10r_mag,SGM Tactical Saiga .308 10R,5,-0.1,0,0.28,,,10,,,,,,,500
+,,sgm_tactical_saiga308_3r_mag,SGM Tactical Saiga .308 3R,15,-0.17,0,0.09,,,3,,,,,,,100
+,,sgm_tactical_saiga308_5r_mag,SGM Tactical Saiga .308 5R,11,-0.15,0,0.14,,,5,,,,,,,300
+,,promag_saiga308_sai_a5_polymer_mag_24r,ProClip Saiga 308 7.62x51 SAI-A5 Polymer 24R,-4,0.04,0,0.68,,,24,,,,,,,900
 ,magazine_10mm_glock20,,,,,,,,,,,,,,,,
 ,,glock20_10mm_15r,Glock Standard 15R 10mm,0,0,0,0.18,,,15,,,,,,,500
 ,magazine_10mm_kosch,,,,,,,,,,,,,,,,
@@ -1262,8 +1262,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,magtap_pmag_ac_10r,Magtap PMAG AC .308 10R,-5,0.05,0,0.32,,,10,,,,,,,1250
 ,,scrubs_outdoors_roosevelt_700_.308_10r_mag,Scrubs' Outdoors .308 10R,-5,0.05,0,0.36,,,10,,,,,,,1000
 ,magazine_7.62x54_mosin,,,,,,,,,,,,,,,,
-,,7.62x54_promag_10r,ProClip AA762R 02 10R,-8,0.06,0,0.33,,,10,,,,,,,1000
-,,7.62x54_promag_5r,ProClip AA762R 01 5R,-3,0.03,0,0.19,,,5,,,,,,,500
+,,7.62x54_promag_10r,ProClip AA762R 02 10R,-7,0.05,0,0.33,,,10,,,,,,,1000
+,,7.62x54_promag_5r,ProClip AA762R 01 5R,-3,0,0,0.19,,,5,,,,,,,500
 ,,7.62x54_mosin_5r,Mosin Standard 5R,0,0,0,0.24,,,5,,,,,,,0
 ,magazine_9x19_mp5,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_curved_30r_9x19_magazine,MPi-54 Std. Curved 9x19 30R Mag,0,0,0,0.35,,,30,,,,,,,0
@@ -1359,36 +1359,36 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,lowenherz_tmp_oem_top_rail_adapter,Löwenherz TMP OEM Top Rail Adapter,0,0,0,0.04,,,,,,,,,,300
 ,,merv_arms_tmp_top_rail_adapter,Merv Arms TMP Top Rail Adapter,0,0,0,0.03,,,,,,,,,,600
 ,magazine_7.62x51_fn_fal,,,,,,,,,,,,,,,,
-,,rsa_sg58_far_metric_magazine_5r,RSA FAR SG58 U.S. Made Metric 5R,10,-0.12,0,0.16,,,5,,,,,,,200
-,,rsa_sg58_far_metric_magazine_10r,RSA FAR SG58 U.S. Made Metric 10R,6,-0.08,0,0.32,,,10,,,,,,,500
+,,rsa_sg58_far_metric_magazine_5r,RSA FAR SG58 U.S. Made Metric 5R,11,-0.15,0,0.16,,,5,,,,,,,200
+,,rsa_sg58_far_metric_magazine_10r,RSA FAR SG58 U.S. Made Metric 10R,7,-0.1,0,0.32,,,10,,,,,,,500
 ,,rsa_sg58_far_metric_magazine_20r,RSA FAR SG58 U.S. Made Metric 20R,0,0,0,0.62,,,20,,,,,,,0
-,,rsa_sg58_far_metric_magazine_30r,RSA FAR SG58 U.S. Made Metric 30R,-7,0.06,0,0.92,,,30,,,,,,,2000
-,,rsa_sg58_far_metric_polymer_magazine_10r,RSA FAR SG58 U.S. Made Polymer Metric 10R,2,-0.08,0,0.28,,,10,,,,,,,800
-,,rsa_sg58_far_metric_polymer_magazine_20r,RSA FAR SG58 U.S. Made Polymer Metric 20R,-4,0,0,0.48,,,20,,,,,,,1000
-,,enfield_l1a1_slr_pattern_mag_30r,Sheffield L4 Pattern 30R,-7,0.06,0,0.94,,,30,,,,,,,2500
-,,nm_far_polymer_mag_20r,Noah Magazines Polymer 20R,-4,0,0,0.55,,,20,,,,,,,1500
-,,cartesia_productions_x_far_drum_mag_50r,Cartesia Productions X-FAR .308 50R Drum,-14,0.14,0,1.5,,,50,,,,,,,4500
+,,rsa_sg58_far_metric_magazine_30r,RSA FAR SG58 U.S. Made Metric 30R,-7,0.1,0,0.92,,,30,,,,,,,2000
+,,rsa_sg58_far_metric_polymer_magazine_10r,RSA FAR SG58 U.S. Made Polymer Metric 10R,5,-0.1,0,0.28,,,10,,,,,,,800
+,,rsa_sg58_far_metric_polymer_magazine_20r,RSA FAR SG58 U.S. Made Polymer Metric 20R,-3,0,0,0.48,,,20,,,,,,,1000
+,,enfield_l1a1_slr_pattern_mag_30r,Sheffield L4 Pattern 30R,-6,0.1,0,0.94,,,30,,,,,,,2500
+,,nm_far_polymer_mag_20r,Noah Magazines Polymer 20R,-1,0,0,0.55,,,20,,,,,,,1500
+,,cartesia_productions_x_far_drum_mag_50r,Cartesia Productions X-FAR .308 50R Drum,-14,0.3,0,1.5,,,50,,,,,,,4500
 ,magazine_7.62x51_nato_scarh,,,,,,,,,,,,,,,,
-,,promag_scar17_7.62x51_50r_drum,ProClip AF Tournai 17 .308 50R Drum,-14,0.18,0,1.46,,,50,,,,,,,4500
-,,aft_mk_17_7.62x51_10r,AFT MK-17 7.62x51 NATO 10R,4,-0.08,0,0.32,,,10,,,,,,,500
-,,carpe_diem_industries_scar_7.62x51_polymer_15r,Carpe Diem Industries FANG-H 7.62x51 Polymer 15R,0,-0.02,0,0.43,,,15,,,,,,,1500
-,,carpe_diem_industries_scar_7.62x51_polymer_20r,Carpe Diem Industries FANG-H 7.62x51 Polymer 20R,-4,0,0,0.57,,,20,,,,,,,1250
-,,carpe_diem_industries_scar_7.62x51_polymer_30r,Carpe Diem Industries FANG-H 7.62x51 Polymer 30R,-10,0.06,0,0.86,,,30,,,,,,,3000
-,,carpe_diem_industries_scar_7.62x51_polymer_10r,Carpe Diem Industries FANG-H 7.62x51 Polymer 10R,4,-0.08,0,0.29,,,10,,,,,,,750
+,,promag_scar17_7.62x51_50r_drum,ProClip AF Tournai 17 .308 50R Drum,-14,0.3,0,1.45,,,50,,,,,,,4500
+,,aft_mk_17_7.62x51_10r,AFT MK-17 7.62x51 NATO 10R,6,-0.1,0,0.32,,,10,,,,,,,500
+,,carpe_diem_industries_scar_7.62x51_polymer_15r,Carpe Diem Industries FANG-H 7.62x51 Polymer 15R,2,-0.05,0,0.43,,,15,,,,,,,1500
+,,carpe_diem_industries_scar_7.62x51_polymer_20r,Carpe Diem Industries FANG-H 7.62x51 Polymer 20R,-2,0,0,0.57,,,20,,,,,,,1250
+,,carpe_diem_industries_scar_7.62x51_polymer_30r,Carpe Diem Industries FANG-H 7.62x51 Polymer 30R,-8,0.1,0,0.86,,,30,,,,,,,3000
+,,carpe_diem_industries_scar_7.62x51_polymer_10r,Carpe Diem Industries FANG-H 7.62x51 Polymer 10R,5,-0.1,0,0.29,,,10,,,,,,,750
 ,,aft_mk_17_7.62x51_20r,AFT MK-17 7.62x51 NATO 20R,0,0,0,0.65,,,20,,,,,,,0
 ,magazine_7.62x51_nato_sr25,,,,,,,,,,,,,,,,
-,,cartesia_productions_x25_7.62x51_drum_50r,Cartesia Productions X-25 .308 50R Drum,-14,0.14,0,1.5,,,50,,,,,,,5000
-,,magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,Magtap PMAG D-50 LR/SR Gen M3 .308 50R Drum,-15,0.15,0,1.45,,,50,,,,,,,4500
-,,dragoon_systems_l7awm_translucent_7.62x51_25r,Dragoon Systems L7AWM Translucent 7.62x51 25R,-5,0.03,0,0.72,,,25,,,,,,,1500
-,,dragoon_systems_l7awm_7.62x51_25r,Dragoon Systems L7AWM 7.62x51 25R,-5,0.03,0,0.72,,,25,,,,,,,1500
+,,cartesia_productions_x25_7.62x51_drum_50r,Cartesia Productions X-25 .308 50R Drum,-14,0.3,0,1.45,,,50,,,,,,,5000
+,,magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,Magtap PMAG D-50 LR/SR Gen M3 .308 50R Drum,-14,0.3,0,1.45,,,50,,,,,,,4500
+,,dragoon_systems_l7awm_translucent_7.62x51_25r,Dragoon Systems L7AWM Translucent 7.62x51 25R,-4,0.05,0,0.72,,,25,,,,,,,1500
+,,dragoon_systems_l7awm_7.62x51_25r,Dragoon Systems L7AWM 7.62x51 25R,-4,0.05,0,0.72,,,25,,,,,,,1500
 ,,dragoon_systems_l7awm_translucent_7.62x51_20r,Dragoon Systems L7AWM Translucent 7.62x51 20R,0,0,0,0.58,,,20,,,,,,,1250
 ,,dragoon_systems_l7awm_7.62x51_20r,Dragoon Systems L7AWM 7.62x51 20R,0,0,0,0.58,,,20,,,,,,,1250
 ,l7awm_mag_assist,,,,,,,,,,,,,,,,
 ,,magtap_223_mag_assist_l7awm,Magtap 223,0,-0.02,0,0.03,,,,,,,,,,200
 ,magazine_7.62x51_g3,,,,,,,,,,,,,,,,
 ,,hk_g3_std_20r_magazine,KG-31 Standard 20R,0,0,0,0.64,,,20,,,,,,,1000
-,,custom_g3_welded_30r_magazine,Custom KG-31 Welded 30R,-8,0.06,0,0.94,,,30,,,,,,,2000
-,,hk_g3_10r_magazine,KG-31 Steel 10R,6,-0.08,0,0.33,,,10,,,,,,,500
+,,custom_g3_welded_30r_magazine,Custom KG-31 Welded 30R,-7,0.1,0,0.94,,,30,,,,,,,2000
+,,hk_g3_10r_magazine,KG-31 Steel 10R,7,-0.1,0,0.33,,,10,,,,,,,500
 ,r870_agr,,,,,,,,,,,,,,,,
 ,,agr_870_protection_cap,AGR 870,12,0,-13,0.02,8,8,,,,,,,,100
 ,,agr_870_buffer_tube,AGR-870,0,0,0,0.1,0,0,,,,,,,,500
@@ -3133,7 +3133,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,hunter_cheekrest_.5_sga,Hunter SGA .5,0,0,2,0.04,,,,,,,,,,0
 ,hunter700_magwell,,,,,,,,,,,,,,,,
 ,,magtap_hunter_ac_magwell,Magtap Hunter AC AICS Roosevelt 700 .308,0,0,0,0.08,,,,,,,,,,0
-,,corvus_mounts_m4_trigger_guard,Badger Ordnance M4 R700 Bottom Plate,7,-0.07,0,0.21,,,5,,,,,,,600
+,,corvus_mounts_m4_trigger_guard,Badger Ordnance M4 R700 Bottom Plate,7,0,0,0.21,,,5,,,,,,,600
 ,hunter700_pad,,,,,,,,,,,,,,,,
 ,,hunterstock_lop_0.5_1,Hunter 700 Stock 0.5,0,0,1,0.04,0,0,,,,,,,,0
 ,,hunterstock_lop_0.5_2,Hunter 700 Stock 0.5,0,0,1,0.04,0,0,,,,,,,,0

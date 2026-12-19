@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadline balancing review</title>
+<meta name="description" content="A shared review checklist for a game's weapon balancing. Every gun is split into handguards, magazines, barrels, stocks, receivers and other parts, with separate lists for rail attachments and ammunition. Reviewers type their name, then mark each item as looks good, needs change or discuss, with a note. Works like a team QA tracker or audit sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#666,#9a9a9a);--line:light-dark(#e2e2e2,#262626);--soft:light-dark(#f4f4f4,#181818);--red:#e4002b;--ok:light-dark(#0b7a3b,#3fbf74);--chg:light-dark(#c24a00,#ff8a3d);--dis:light-dark(#1d4fd8,#6f9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+header{border-top:6px solid var(--red);border-bottom:1px solid var(--line);padding:18px 20px 14px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0;font-stretch:112%;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:14px;margin-top:4px}
+.who{display:flex;flex-direction:column;gap:4px;margin-left:auto}
+.who label{font-size:13px;color:var(--mute)}
+.who input{font-size:16px;padding:9px 12px;border:2px solid var(--ink);border-radius:0;background:var(--bg);width:min(260px,70vw)}
+.who input.need{border-color:var(--red);animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(prefers-reduced-motion:reduce){.who input.need{animation:none}}
+.total{min-width:220px}
+.big{font-size:40px;font-weight:800;font-stretch:112%;line-height:1}
+.bar{height:8px;background:var(--soft);display:flex;margin-top:6px}
+.bar i{display:block;height:100%}
+.bar .ok{background:var(--ok)}.bar .chg{background:var(--chg)}.bar .dis{background:var(--dis)}
+#banner{display:none;padding:10px 20px;background:var(--red);color:#fff;font-size:15px}
+#banner.on{display:block}
+.wrap{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:70vh}
+nav{border-right:1px solid var(--line);padding:12px 0;position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto}
+nav h3{font-size:13px;color:var(--mute);margin:16px 20px 4px;font-weight:600}
+nav a{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 20px;color:inherit;text-decoration:none;font-size:15px;border-left:4px solid transparent}
+nav a:hover{background:var(--soft)}
+nav a.cur{border-left-color:var(--red);background:var(--soft);font-weight:700}
+nav a small{color:var(--mute);font-variant-numeric:tabular-nums}
+nav a.done small{color:var(--ok);font-weight:700}
+main{padding:18px 24px 60px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:10px}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.05;margin:0;font-stretch:112%;font-weight:800}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools input[type=search]{padding:9px 12px;border:1px solid var(--line);background:var(--bg);font-size:16px;width:220px}
+.tools label{font-size:14px;display:flex;gap:6px;align-items:center;min-height:44px}
+.btn{border:1px solid var(--line);background:var(--bg);padding:9px 14px;cursor:pointer;min-height:44px}
+.btn:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--dis);outline-offset:2px}
+.hint{color:var(--mute);font-size:14px;margin:4px 0 14px;max-width:80ch}
+details.sec{border-top:2px solid var(--ink);margin-top:18px}
+details.sec>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;padding:10px 0}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary b{font-size:20px;font-stretch:112%}
+details.sec>summary::before{content:"▸";transition:transform .15s}
+details.sec[open]>summary::before{transform:rotate(90deg)}
+summary .bar{flex:1 1 160px;max-width:260px;margin:0}
+summary small{color:var(--mute);font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) auto minmax(0,1fr);gap:6px 16px;padding:10px 0 10px 12px;border-bottom:1px solid var(--line);border-left:4px solid transparent;align-items:start}
+.row.ok{border-left-color:var(--ok)}.row.chg{border-left-color:var(--chg)}.row.dis{border-left-color:var(--dis)}
+.nm{font-weight:600}
+.id{font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.chips span{font-size:13px;background:var(--soft);padding:1px 6px;font-variant-numeric:tabular-nums}
+.chips em{font-style:normal;font-size:12px;font-weight:700;width:2.6em;padding-top:2px}
+.chips.old span{background:transparent;border:1px solid var(--line)}
+.chips span.diff{box-shadow:inset 0 -2px 0 var(--chg)}
+.chips span.ergo{border-color:var(--ink)}
+.chips span b{font-weight:600;color:var(--mute);margin-right:3px}
+.also{font-size:13px;color:var(--mute);margin-top:3px}
+.st{display:flex;gap:4px}
+.st button{border:1px solid var(--line);background:var(--bg);min-height:40px;min-width:44px;padding:4px 10px;cursor:pointer;font-size:14px}
+.st button[aria-pressed=true].ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.st button[aria-pressed=true].chg{background:var(--chg);border-color:var(--chg);color:#fff}
+.row.term{border-left-color:#000;background:repeating-linear-gradient(135deg,transparent 0 14px,light-dark(#00000008,#ff000010) 14px 28px)}
+.row.term .nm{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.st button.term{margin-left:10px;background:#0a0a0a;border:1px solid #5a0010;color:#ff1a3c;font-weight:800;letter-spacing:.14em;font-stretch:125%;text-transform:uppercase;font-size:12px;text-shadow:0 0 6px #ff002b88;box-shadow:inset 0 0 10px #5a001080}
+.st button.term:hover{background:#1a0005;box-shadow:0 0 14px #e4002baa,inset 0 0 12px #e4002b66}
+.st button.term.armed{background:#e4002b;color:#000;text-shadow:none;animation:pulse .8s infinite alternate}
+.st button[aria-pressed=true].term{background:#000;border-color:#e4002b;color:#ff1a3c}
+@keyframes pulse{to{box-shadow:0 0 22px #e4002b}}
+@media(prefers-reduced-motion:reduce){.st button.term.armed{animation:none}}
+.st button[aria-pressed=true].dis{background:var(--dis);border-color:var(--dis);color:#fff}
+.nt input{width:100%;padding:8px 10px;border:1px solid var(--line);background:var(--bg);font-size:16px}
+.meta{font-size:13px;color:var(--mute);margin-top:3px}
+.meta b{color:var(--ink);font-weight:600}
+.recent{margin-top:34px;border-top:2px solid var(--ink);padding-top:10px}
+.recent li{font-size:14px;padding:3px 0}
+.recent ol{padding-left:20px;margin:6px 0}
+.empty{color:var(--mute);padding:14px 0}
+#menu{display:none}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line);display:none}nav.open{display:block}#menu{display:inline-block}.row{grid-template-columns:1fr}.who{margin-left:0}main{padding:14px 16px 50px}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Balancing review</h1>
+    <div class="sub" id="sub">Every gun, rail attachment and ammo load in Deadline, to mark off as reviewed.</div>
+  </div>
+  <div class="total"><div class="big" id="pct">0%</div><div class="sub" id="tot">Loading…</div><div class="bar" id="totbar"></div></div>
+  <div class="who"><label for="who">Your name (required to mark anything)</label><input id="who" autocomplete="nickname" placeholder="e.g. Tezu" maxlength="40"></div>
+</header>
+<div id="banner" role="status"></div>
+<div class="wrap">
+  <nav id="nav" aria-label="Sections"></nav>
+  <main>
+    <div class="top">
+      <div><button class="btn" id="menu" aria-controls="nav">Sections</button><h2 id="title">Loading the list…</h2></div>
+      <div class="tools">
+        <input type="search" id="q" placeholder="Search this section" aria-label="Search this section">
+        <select id="filt" class="btn" aria-label="Show">
+          <option value="all">Show all</option><option value="todo">Not reviewed</option><option value="ok">Looks good</option><option value="chg">Needs change</option><option value="dis">Discuss</option><option value="term">Terminated</option>
+        </select>
+        <button class="btn" id="copy">Copy results as CSV</button>
+      </div>
+    </div>
+    <p class="hint" id="hint"></p>
+    <div id="body"></div>
+    <section class="recent"><b>Latest marks</b><ol id="recent"></ol></section>
+  </main>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ST={ok:'Looks good',chg:'Needs change',dis:'Discuss',term:'Terminate'};
+const LBL={ok:'Looks good',chg:'Needs change',dis:'Discuss',term:'Terminate'};
+const SD={ok:'Looks good',chg:'Needs change',dis:'Discuss',term:'Terminated'};
+const SL={ergonomics:'Ergo',handling:'H',stability:'Stab',reload_time:'Reload',weight:'kg',horizontal_recoil:'HRec',vertical_recoil:'VRec',magazine_capacity:'Cap',barrel_deviation:'Dev',bullet_damage:'Dmg',bullet_velocity:'Vel',fire_rate:'RoF',muzzle_loudness:'Loud',price:'$'};
+const CAL={ammo_9x18:'9×18mm Makarov',ammo_9x19:'9×19mm',ammo_762x25:'7.62×25mm Tokarev',ammo_45acp:'.45 ACP',ammo_40sv:'.40 S&W',ammo_10mm:'10mm Auto',ammo_357_mag:'.357 Magnum',ammo_44_mag:'.44 Magnum',ammo_50_action_express:'.50 AE',ammo_556x45:'5.56×45mm','ammo_5.45x39':'5.45×39mm','ammo_5.8x42':'5.8×42mm',ammo_762x39:'7.62×39mm',ammo_762x51:'7.62×51mm / .308','ammo_7.62x54r':'7.62×54mmR',ammo_12g:'12 gauge',rpg7_warhead:'RPG-7 warheads'};
+const TYPES=['Pistols','SMGs','Rifles','Shotguns','Launchers','Other'];
+let D=null,R={},cur=null,q='',filt='all';
+const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+$('who').value=store.get('dl-review-name')||'';
+$('who').addEventListener('input',e=>{store.set('dl-review-name',e.target.value.trim());e.target.classList.remove('need')});
+const docId=k=>k.replace(/[^A-Za-z0-9_\-~:@+.]/g,c=>'~'+c.charCodeAt(0).toString(16).padStart(2,'0')).replace(/^\.+$/,'~2e');
+const banner=t=>{const b=$('banner');b.textContent=t;b.classList.toggle('on',!!t)};
+
+function sections(){
+  const s=[];
+  for(const g of D.guns) s.push({id:'gun-'+g.id.toLowerCase().replace(/_/g,'-'),name:g.name,type:g.type,groups:[['Weapon base',g.base],...Object.entries(g.secs)]});
+  s.push({id:'rail',name:'MLOK / Picatinny attachments',type:'Shared',groups:Object.entries(D.rail).filter(x=>x[1].length)});
+  s.push({id:'ammo',name:'Ammo',type:'Shared',groups:Object.entries(D.ammo).sort((a,b)=>{const o=Object.keys(CAL);return (o.indexOf(a[0])+1||99)-(o.indexOf(b[0])+1||99)}).map(([c,v])=>[CAL[c]||c,v])});
+  return s;
+}
+let SECS=[];
+const keysOf=s=>s.groups.flatMap(g=>g[1]);
+function counts(keys){const c={ok:0,chg:0,dis:0,term:0,n:0};for(const k of keys){const r=R[k];if(r&&ST[r.status])c[r.status]++;if(!r||r.status!=='term')c.n++}c.done=c.ok+c.chg+c.dis;return c}
+const barHTML=c=>['ok','chg','dis'].map(x=>`<i class="${x}" style="width:${c.n?c[x]/c.n*100:0}%"></i>`).join('');
+
+function renderNav(){
+  const by={};for(const s of SECS)(by[s.type]=by[s.type]||[]).push(s);
+  $('nav').innerHTML=[...TYPES,'Shared'].filter(t=>by[t]).map(t=>`<h3>${t==='Shared'?'Attachments & ammo':t}</h3>`+by[t].map(s=>{const c=counts(keysOf(s));return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small></a>`}).join('')).join('');
+  const all=[...new Set(SECS.flatMap(keysOf))],c=counts(all);
+  $('pct').textContent=(c.n?Math.floor(c.done/c.n*100):100)+'%';
+  $('tot').textContent=`${c.done} of ${c.n} items marked · ${c.chg} need changes · ${c.dis} to discuss`+(c.term?` · ${c.term} terminated`:'');
+  $('totbar').innerHTML=barHTML(c);
+}
+function chips(s,cmp){return Object.entries(s||{}).filter(([k,v])=>v!==''&&v!=null).map(([k,v])=>{const ch=cmp&&k in cmp&&String(cmp[k])!==String(v);return `<span class="${ch?'diff':''}${k==='ergonomics'?' ergo':''}"><b>${SL[k]||esc(k)}</b>${esc(v)}</span>`}).join('')}
+function statBlock(it){if(!it.s&&!it.o)return'';const now=Object.keys(it.s||{}).length?`<div class="chips"><em>Now</em>${chips(it.s,it.o)}</div>`:'';const old=it.o?`<div class="chips old"><em>Old</em>${chips(it.o,it.s)}</div>`:(it.c==='check'?'':'<div class="chips old"><em>Old</em><span>not in the pre-rework sheet</span></div>');return now+old}
+function fmtDate(t){if(!t)return'';const d=new Date(t);return d.toLocaleDateString(undefined,{month:'short',day:'numeric'})+' '+d.toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})}
+function metaHTML(r){if(!r||!r.by)return'';return `<b>${esc(r.by)}</b> · ${esc(SD[r.status]||'cleared')} · ${esc(fmtDate(r.at))}`+''}
+function rowHTML(k){
+  const it=D.items[k]||{n:k},r=R[k]||{};
+  const gunNames=(it.w||[]).map(w=>D.guns.find(g=>g.id===w)?.name||w);
+  const also=cur.id==='rail'||cur.id==='ammo'?(gunNames.length?'Fits: '+gunNames.join(', '):''):(gunNames.length>1?'Shared with: '+gunNames.filter(n=>n!==cur.name).join(', '):'');
+  return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(k)}">
+   <div><div class="nm">${esc(it.n)}</div><div class="id">${esc(k.startsWith('gun:')?it.c:k)}${it.cat?' · '+esc(it.cat):''}</div>${statBlock(it)}${also?`<div class="also">${esc(also)}</div>`:''}</div>
+   <div class="st" role="group" aria-label="Status">${Object.entries(ST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}" title="${s==='term'?'Remove from review: not in the current game':l}">${s==='term'&&r.status==='term'?'Terminated':l}</button>`).join('')}</div>
+   <div class="nt"><input aria-label="Note" placeholder="Note (optional)" value="${esc(r.note||'')}" id="n-${esc(docId(k))}"><div class="meta">${metaHTML(r)}</div></div></div>`;
+}
+function visible(k){
+  const it=D.items[k]||{},r=R[k];
+  if(filt!=='term'&&r&&r.status==='term')return false;
+  if(filt==='todo'&&r&&ST[r.status])return false;
+  if(filt in ST&&(!r||r.status!==filt))return false;
+  if(q){const s=(String(it.n)+' '+k+' '+(it.cat||'')+' '+(r?.note||'')+' '+(r?.by||'')).toLowerCase();if(!q.split(/\s+/).every(w=>s.includes(w)))return false}
+  return true;
+}
+const openState={};
+function renderBody(){
+  const s=cur;$('title').textContent=s.name;
+  $('hint').textContent=s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts shared with other guns show where else they fit, and a mark here counts there too. Rail attachments and ammo have their own sections.';
+  $('body').innerHTML=s.groups.map(([g,keys],i)=>{
+    const vk=keys.filter(visible),c=counts(keys),o=openState[s.id+'|'+g]??(i<3||!!q||filt!=='all');
+    return `<details class="sec" data-g="${esc(g)}" ${o?'open':''}><summary><b>${esc(g)}</b><small>${c.done}/${c.n}${vk.length!==keys.length?` · ${vk.length} shown`:''}</small><span class="bar">${barHTML(c)}</span></summary>${vk.length?vk.map(rowHTML).join(''):'<div class="empty">Nothing here matches.</div>'}</details>`}).join('');
+}
+function patch(k){
+  for(const el of document.querySelectorAll('.row')){
+    if(el.dataset.k!==k)continue;
+    const r=R[k]||{};
+    el.className='row '+(ST[r.status]?r.status:'');
+    el.querySelectorAll('.st button').forEach(b=>{b.setAttribute('aria-pressed',String(r.status===b.dataset.s));if(b.dataset.s==='term'&&!b.classList.contains('armed'))b.textContent=r.status==='term'?'Terminated':'Terminate'});
+    const inp=el.querySelector('.nt input');if(document.activeElement!==inp)inp.value=r.note||'';
+    el.querySelector('.meta').innerHTML=metaHTML(r);
+  }
+  for(const d of document.querySelectorAll('details.sec')){const g=cur.groups.find(x=>x[0]===d.dataset.g);if(g&&g[1].includes(k)){const c=counts(g[1]);d.querySelector('summary small').textContent=c.done+'/'+c.n;d.querySelector('summary .bar').innerHTML=barHTML(c)}}
+}
+function renderRecent(){
+  const l=Object.entries(R).filter(([k,r])=>r.at&&D.items[k]).sort((a,b)=>b[1].at-a[1].at).slice(0,15);
+  $('recent').innerHTML=l.length?l.map(([k,r])=>`<li><b>${esc(r.by)}</b> marked ${esc(D.items[k]?.n||k)} as ${esc(SD[r.status]||'cleared')}${r.note?` (“${esc(r.note)}”)`:''} · ${esc(fmtDate(r.at))}</li>`).join(''):'<li>No marks yet.</li>';
+}
+function go(){
+  const h=location.hash.slice(1);
+  cur=SECS.find(s=>s.id===h)||SECS[0];
+  renderNav();renderBody();$('nav').classList.remove('open');
+}
+const queue={};
+const SB_URL='https://watxswzkeszorqchhwaz.supabase.co',SB_KEY='sb_publishable_jVWX4_gfEYZCmMwNJi-zRg_XPQSCOjg';
+const configured=true;
+const H={apikey:SB_KEY,'Content-Type':'application/json'};
+async function api(path,opt={}){const r=await fetch(SB_URL+'/rest/v1/'+path,{...opt,headers:{...H,...(opt.headers||{})}});if(!r.ok){const t=await r.text().catch(()=>'');throw new Error(r.status+' '+t)}return r.status===204||r.status===201?null:r.json()}
+const fromRow=x=>({key:x.key,status:x.status||'',note:x.note||'',by:x.reviewer,at:Date.parse(x.updated_at)});
+function save(k,change){
+  const name=$('who').value.trim();
+  if(!name){const w=$('who');w.classList.remove('need');void w.offsetWidth;w.classList.add('need');w.focus();banner('Type your name at the top first, so everyone knows who marked it.');return false}
+  if(!configured){banner('Saving is not set up yet: the database link is missing from this page.');return false}
+  banner('');
+  const prev=R[k]||{};
+  const next={key:k,status:prev.status||'',note:prev.note||'',...change,by:name,at:Date.now()};
+  R[k]=next;patch(k);renderNav();renderRecent();
+  const row={key:k,status:next.status,note:next.note,reviewer:name};
+  queue[k]=(queue[k]||Promise.resolve()).then(async()=>{
+    await api('reviews?on_conflict=key',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify(row)});
+    api('review_log',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(row)}).catch(()=>{});
+  }).catch(e=>{
+    banner('That mark did not save. Check your connection and try again.');
+    if(prev.key)R[k]=prev;else delete R[k];patch(k);renderNav();renderRecent();
+  });
+  return true;
+}
+$('body').addEventListener('click',e=>{
+  const b=e.target.closest('.st button');if(!b)return;
+  const k=b.closest('.row').dataset.k,r=R[k]||{};
+  if(b.dataset.s==='term'&&r.status!=='term'&&!b.classList.contains('armed')){
+    if(!$('who').value.trim()){save(k,{});return}
+    b.classList.add('armed');b.textContent='Confirm termination';
+    setTimeout(()=>{if(b.isConnected&&b.classList.contains('armed')){b.classList.remove('armed');b.textContent='Terminate'}},4000);return}
+  b.classList.remove('armed');
+  const ns=r.status===b.dataset.s?'':b.dataset.s;
+  if(!save(k,{status:ns}))return;
+  if((ns==='term'&&filt!=='term')||(r.status==='term'&&filt==='term'))b.closest('.row').remove();
+});
+$('body').addEventListener('change',e=>{
+  const inp=e.target.closest('.nt input');if(!inp)return;
+  const k=inp.closest('.row').dataset.k;if((R[k]?.note||'')===inp.value.trim())return;
+  save(k,{note:inp.value.trim()});
+});
+$('body').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.nt input'))e.target.blur()});
+$('body').addEventListener('toggle',e=>{if(e.target.matches('details.sec'))openState[cur.id+'|'+e.target.dataset.g]=e.target.open},true);
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim().toLowerCase();renderBody()},150)});
+$('filt').addEventListener('change',e=>{filt=e.target.value;renderBody()});
+$('menu').addEventListener('click',()=>$('nav').classList.toggle('open'));
+addEventListener('hashchange',()=>{q='';$('q').value='';go();scrollTo(0,0)});
+$('copy').addEventListener('click',async()=>{
+  const rows=[['section','item','internal_name','status','note','reviewer','when']];
+  for(const s of SECS)for(const [g,keys] of s.groups)for(const k of keys){const r=R[k];if(r&&(r.status||r.note))rows.push([s.name+' / '+g,D.items[k]?.n||k,k,SD[r.status]||'',r.note||'',r.by||'',r.at?new Date(r.at).toISOString():''])}
+  const csv=rows.map(r=>r.map(v=>/[",\n]/.test(v)?'"'+String(v).replace(/"/g,'""')+'"':v).join(',')).join('\n');
+  try{await navigator.clipboard.writeText(csv);$('copy').textContent='Copied '+(rows.length-1)+' rows'}catch(e){$('copy').textContent='Copy blocked by browser'}
+  setTimeout(()=>$('copy').textContent='Copy results as CSV',2500);
+});
+
+(async()=>{
+  try{
+    const res=await fetch('data.json');D=await res.json();
+  }catch(e){$('title').textContent='Could not load the item list.';return}
+  $('sub').textContent=`Every gun, rail attachment and ammo load in Deadline (balancing sheet ${D.version}), to mark off as reviewed.`;
+  SECS=sections();go();renderRecent();
+  if(!configured){banner('Saving is not set up yet: the database link is missing from this page.');return}
+  let since='1970-01-01T00:00:00Z',fails=0;
+  async function pull(full){
+    let off=0,got=[];
+    for(;;){const rows=await api(`reviews?select=*&updated_at=gt.${encodeURIComponent(full?'1970-01-01T00:00:00Z':since)}&order=updated_at.asc&limit=1000&offset=${off}`);got=got.concat(rows);if(rows.length<1000)break;off+=1000}
+    for(const x of got){if(x.updated_at>since)since=x.updated_at;R[x.key]=fromRow(x)}
+    if(got.length>40)renderBody();else for(const x of got)patch(x.key);
+    if(got.length||full){renderNav();renderRecent()}
+  }
+  try{await pull(true)}catch(e){banner('Saved marks can’t be reached right now. Reload the page in a moment.')}
+  setInterval(async()=>{if(document.hidden)return;try{await pull(false);if(fails){fails=0;banner('')}}catch(e){if(++fails===3)banner('Lost the connection to saved marks. New marks from others will show when it comes back.')}},15000);
+  addEventListener('visibilitychange',()=>{if(!document.hidden)pull(false).catch(()=>{})});
+})();
+}
+</script>
+</body>
+</html>

@@ -1783,11 +1783,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,mp133_stock,,,,,,,,,,,,,,,,
 ,,mp133_153_wooden_stock,MP-133/153 Wooden,18,28,0.38,-12,-13,,,,,,,,,0
 ,,mp133_153_plastic_stock,MP-133/153 Plastic,18,26,0.33,-9,-10,,,,,,,,,600
-,,sigma_tek_plank,Sigma-Tek,-1,-0.5,0.05,0,0,,,,,,,,,600
+,,sigma_tek_plank,Sigma-Tek,-1,0,0.05,0,0,,,,,,,,,600
 ,,mp133_153_plastic_pistol_grip,MP-133/153 Plastic,13,-12,0.07,5,5,,,,,,,,,1000
 ,mp133_handguard,,,,,,,,,,,,,,,,
 ,,mp133_beechwood_handguard,MP-133 Beechwood,4,4,0.19,-4,-6,,,,,,0.03,,,0
-,,mp133_plastic_handguard,MP-133 Plastic,6,6,0.15,-3,-3,,,,,,,,,800
+,,mp133_plastic_handguard,MP-133 Plastic,5,5,0.15,-3,-3,,,,,,,,,800
 ,mp133_receiver,,,,,,,,,,,,,,,,
 ,,mp133_std_receiver,MP-133 Std.,0,0,1.29,0,0,,,,,,,,,0
 ,sanxian_qbz95_lower_receiver,,,,,,,,,,,,,,,,

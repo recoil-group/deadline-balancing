@@ -168,3 +168,8 @@ id,name,aim_fov,brightness_default,brightness_nv,eye_relief_sensitivity,is_black
 166,kazarov_group_ak12k_314mm_barrel,not_magnified, , , ,false,false
 167,ak308_std_415mm_barrel,not_magnified, , , ,false,false
 168,custom_ak308_7.62x51_415mm_threaded_barrel,not_magnified, , , ,false,false
+169,hart_front_ironsight_post,not_magnified, , , ,false,false
+170,virticon_ar15_night_fighter_rear_sight_aperture,not_magnified, , , ,false,false
+171,virticon_ar15_night_fighter_front_sight_post,not_magnified, , , ,false,false
+172,vectorworks_peak01_fixed_front_ironsight,not_magnified, , , ,false,false
+173,vectorworks_peak01_fixed_rear_ironsight,not_magnified, , , ,false,false

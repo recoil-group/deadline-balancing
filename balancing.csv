@@ -9,9 +9,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,b7_tactical_angled_foregrip,B7 Tactical Angled,1,0,1,0.16,-1,-7,,,,,,,,900
 ,,abom_cnc_works_picatinny_susat_adapter,Abom's CNC Works Picatinny SUSAT Adapter,0,0,0,0.06,,,,,,,,,,300
 ,,virticon_ac32062_mount,Virticon AC32062 DRD Mount,0,0,0,0.05,,,,,,,,,,350
-,,equinox_ex15_front_sight_base,Equinox EX // 15 Base,0,0,0,0.02,,,,,,,,,,400
-,,equinox_ex15_rear_sight_base,Equinox EX // 15 Base,0,0,0,0.02,,,,,,,,,,400
-,,target_sports_low_profile_45_degree_sight_base,Target Sports Low Profile 45 Degree,0,0,0,0.02,,,,,,,,,,400
+,,equinox_ex15_front_sight_base,Equinox EX // 15 Base,0,0,0,0.01,,,,,,,,,,400
+,,equinox_ex15_rear_sight_base,Equinox EX // 15 Base,0,0,0,0.01,,,,,,,,,,400
+,,target_sports_low_profile_45_degree_sight_base,Target Sports Low Profile 45 Degree,0,0,0,0.01,,,,,,,,,,400
 ,,azimuth_30mm_low_ring_mount,Azimuth 30mm Low Ring,0,0,0,0.03,,,,,,,,,,200
 ,,azimuth_amm_dovetail_11mm_mount,Azimuth AMM Dovetail Groove 11mm,0,0,0,0.02,,,,,,,,,,200
 ,,azimuth_electronic_g2_red_dot,Azimuth Electronic G2,0,0,0,0.17,,,,,,,,,,500
@@ -24,7 +24,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,adron_kobra_ekp_8_sight,Adron Kobra EKP-8,-1,0,-1,0.16,,,,,,,,,,700
 ,,adron_kobra_ekp_8_18_mount,Adron Kobra EKP-8-18 Picatinny,0,0,0,0.03,,,,,,,,,,400
 ,,adron_kobra_ekp_8_sunshade,Adron Kobra EKP-8,0,0,0,0.02,,,,,,,,,,50
-,,hart_ca2r,Hart CA2R,0,0,0,0.07,,,,,,,,,,400
+,,hart_ca2r,Hart CA2R,0,0,0,0.01,,,,,,,,,,400
 ,,hart_m4a1_carry_handle,Hart M4A1 Carry Handle,4,0,2,0.14,,,,,,,,,,0
 ,,hera_arms_cqr_gen1_foregrip,CQR FG,3,0,9,0.23,-1,-3,,,,,,,,1000
 ,,hera_arms_cqr_gen2_foregrip,Eris Arms CQR Gen2,3,0,9,0.23,-3,0,,,,,,,,1500
@@ -52,7 +52,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,holostar_hx510c_gr_reflex,HoloStar HX510C-GR,-3,0,-1,0.08,,,,,,,,,,1700
 ,,pro_tactical_tactical_lightweight_vertical_grip,P.R.O Tactical Lightweight Vertical,3,0,7,0.11,-4,-1,,,,,,,,400
 ,,emberfield_mg_kemper_xl_reflex_sight,EmberField MG Kemper XL Reflex,-10,0,-4,0.19,,-1,,0.25,,,,,,2000
-,,aft_rear_sight_base,AFT Standard,0,0,0,0.02,,,,,,,,,,200
+,,aft_rear_sight_base,AFT Standard,0,0,0,0.01,,,,,,,,,,200
 ,,gbrs_group_azimuth_hydra_mount_kit,GBRS Group Hydra Mount Kit For Azimuth,0,0,0,0.17,,,,,,,,,,1000
 ,,grip_pod_gps_02_body,Grip Pod Systems GPS-02,0,0,0,0.15,0,0,,,,,,,,1100
 ,,holosun_hs401g5,HoloStar HS401G5,-3,0,-1,0.2,,,,,,,,,,800
@@ -66,10 +66,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,pac_5rib_railpanel,PAC 5 Rib,1,0,1,0.04,,,,,,,,,,300
 ,,pac_6rib_railpanel,PAC 6 Rib,1,0,1.5,0.05,,,,,,,,,,400
 ,,pac_9rib_railpanel,PAC 9 Rib,1.5,0,1.5,0.06,,,,,,,,,,500
-,,pac_front_sight_base,PAC Front Base,0,0,0,0.02,,,,,,,,,,200
+,,pac_front_sight_base,PAC Front Base,0,0,0,0.01,,,,,,,,,,200
 ,,pac_micro_front_sight_base,PAC Micro Front Base,0,0,0,0.01,,,,,,,,,,200
 ,,pac_micro_rear_sight_base,PAC Micro Rear Base,0,0,0,0.01,,,,,,,,,,200
-,,pac_rear_sight_base,PAC Rear Base,0,0,0,0.02,,,,,,,,,,200
+,,pac_rear_sight_base,PAC Rear Base,0,0,0,0.01,,,,,,,,,,200
 ,,pac_vpg,PAC VPG,1,0,3,0.09,-6,-3,,,,,,,,700
 ,,khf_34mm_iea,KHF I-E-A 34mm,-1,0,-1,0.11,,,,,,,,,,500
 ,,l3harrison_atpial_an_peq_15,N4 Harrison ATPIAL AN/PEQ-15,0,0,-1,0.11,,-1,,,,,,,,1200
@@ -80,7 +80,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,strauss_deltapoint_pro_cross_slot,Strauss DeltaPoint Pro Cross Slot,0,0,0,0.02,,,,,,,,,,200
 ,,strauss_deltapoint_pro_ar_dloc,Strauss DeltaPoint PRO DLOC,0,0,0,0.05,,,,,,,,,,250
 ,,magtap_afg_2_grip,Magtap AFG-2,5,0,3,0.09,-4,-3,,,,,,,,600
-,,magtap_mbus_gen2_base,Magtap MBUS Gen2,0,0,0,0.02,,,,,,,,,,400
+,,magtap_mbus_gen2_base,Magtap MBUS Gen2,0,0,0,0.01,,,,,,,,,,400
 ,,magtap_rcp_mag412_foregrip,Magtap RCP MAG412,2,0,6,0.08,-2,-5,,,,,,,,300
 ,,xtm_2_piece,Magtap XTM 2-Piece Panel,1,0,1,0.04,,,,,,,,,,200
 ,,xtm_4_piece,Magtap XTM 4-Piece Panel,1.5,0,2,0.07,,,,,,,,,,400
@@ -89,7 +89,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,magtap_xtm_enhanced_panel_1,Magtap XTM Enhanced Modular Panel Piece,0.5,0,0.5,0.02,,,,,,,,,,50
 ,,magtap_xtm_enhanced_short_handstop_1,Magtap XTM Enhanced Short Handstop Piece,1,0,0,0.02,,,,,,,,,,50
 ,,xtm_full_handstop,Magtap XTM Full Handstop,7,0,5,0.09,-2,-2,,,,,,,,500
-,,fab_tech_usgi_rear_buis_base,MaTech USGI Rear BUIS Base,0,0,0,0.03,,,,,,,,,,200
+,,fab_tech_usgi_rear_buis_base,MaTech USGI Rear BUIS Base,0,0,0,0.01,,,,,,,,,,200
 ,,maxwell_grip,Legally Distinct Feline,,,,4,,,,,,,,,,10000
 ,,mission_first_folding_grip,Mission First Tactical Folding,2,0,4,0.1,-6,-2,,,,,,,,400
 ,,monstrum_tactical_compact_scope_mount,Monstrum Tactical Compact,0,0,0,0.05,,,,,,,,,,400
@@ -170,8 +170,8 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,smite_industries_bipod_foregrip_collapsed_legs,Smite Industries Bipod Foregrip Collapsed,-4,0,2,0.06,-3,-4,,,,,,,,0
 ,,smite_industries_bipod_foregrip_extended_legs,Smite Industries Bipod Foregrip Extended,-9,0,3,0.06,-5,-6,,,,,,,,0
 ,,smite_industries_cobra_tactical_foregrip,Smite Industries Cobra Tactical,6,0,4,0.06,-4,0,,,,,,,,500
-,,vectorworks_peak01_fixed_front_ironsight,Vectorworks PEAK/01 Front Fixed Ironsight,0,0,0,0.03,,,,,,,,,,750
-,,vectorworks_peak01_fixed_rear_ironsight,Vectorworks PEAK/01 Rear Fixed Ironsight,0,0,0,0.03,,,,,,,,,,750
+,,vectorworks_peak01_fixed_front_ironsight,Vectorworks PEAK/01 Front Fixed Ironsight,0,0,0,0.015,,,,,,,,,,750
+,,vectorworks_peak01_fixed_rear_ironsight,Vectorworks PEAK/01 Rear Fixed Ironsight,0,0,0,0.015,,,,,,,,,,750
 ,,squadsight_orion_3x_gen1_plus_nv_scope,Squadsight Orion 3X Gen1 Plus,-12,0,-4,0.36,,-3,,,,,,,,3000
 ,,ecm_gunslinger_mod3_picatinny_foregrip,ECM Gunslinger Mod 3 Picatinny,3,0,7,0.07,-3,-2,,,,,,,,300
 ,,ecm_gunslinger_mod3_picatinny_foregrip_flipped,ECM Gunslinger Mod 3 Picatinny Flipped,3,0,7,0.07,-3,-2,,,,,,,,300
@@ -189,28 +189,28 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,volhov_zt310_picatinny_mount,Volhov JSC Optics ZT-310 Picatinny,0,0,0,0.03,,,,,,,,,,100
 ,,arbalet_patriot_k_pu_20mm_picatinny_mount,Arbalet Patriot K-PU 20mm Picatinny,0,0,0,0.06,,,,,,,,,,400
 ,,virticon_dr34_ac12036_mount,Virticon DR34 AC12036,0,0,0,0.04,,,,,,,,,,400
-,,talvern_battlesight_round_aperture,Talvern Battlesight Round Rear Aperture,0,0,0,0.005,,,,,,,,,,0
-,,talvern_battlesight_round_aperture_for_folded,Talvern Battlesight Round Rear Aperture,0,0,0,0.005,,,,,,,,,,0
-,,talvern_battlesight_std_front_post,Talvern Battlesight Std. Front Post,0,0,0,0.005,,,,,,,,,,0
+,,talvern_battlesight_round_aperture,Talvern Battlesight Round Rear Aperture,0,0,0,0,,,,,,,,,,0
+,,talvern_battlesight_round_aperture_for_folded,Talvern Battlesight Round Rear Aperture,0,0,0,0,,,,,,,,,,0
+,,talvern_battlesight_std_front_post,Talvern Battlesight Std. Front Post,0,0,0,0,,,,,,,,,,0
 ,,talvern_front_hk_battlesight,Talvern Front Battlesight,1,0,1,0.01,,,,,,,,,,0
 ,,talvern_front_hk_battlesight_folded,Talvern Front Battlesight Folded,1,0,1,0.01,,,,,,,,,,0
 ,,talvern_rear_battlesight,Talvern Rear Battlesight,1,0,1,0.01,,,,,,,,,,0
 ,,talvern_rear_battlesight_folded,Talvern Rear Battlesight Folded,1,0,1,0.01,,,,,,,,,,0
-,,talvern_battlesight_picatinny_base,Talvern Battlesight Base,0,0,0,0.02,,,,,,,,,,400
-,,axtell_defense_rock_lock_rail_mounted_fixed_front_sight,Axtell Defense Rock & Lock Rail Mounted Fixed,0,0,0,0.02,,,,,,,,,,700
-,,axtell_defense_rock_lock_a1.5_fixed_rear_sight,Axtell Defense Rock & Lock A1.5 Fixed,0,0,0,0.03,,,,,,,,,,700
+,,talvern_battlesight_picatinny_base,Talvern Battlesight Base,0,0,0,0.01,,,,,,,,,,400
+,,axtell_defense_rock_lock_rail_mounted_fixed_front_sight,Axtell Defense Rock & Lock Rail Mounted Fixed,0,0,0,0.015,,,,,,,,,,700
+,,axtell_defense_rock_lock_a1.5_fixed_rear_sight,Axtell Defense Rock & Lock A1.5 Fixed,0,0,0,0.015,,,,,,,,,,700
 ,,axtell_defense_fixed_sight_front_post,Axtell Defense Fixed,1,0,1,0.005,,,,,,,,,,0
 ,,axtell_defense_fixed_sight_rear_aperture,Axtell Defense Fixed,1,0,1,0.005,,,,,,,,,,0
-,,firm_#40_rear_sight_base,F.I.R.M. #40 Base,0,0,0,0.02,,,,,,,,,,400
-,,firm_#40_rear_sight,F.I.R.M. #40,1,0,1,0.02,,,,,,,,,,0
-,,firm_#40_rear_sight_folded,F.I.R.M. #40 Folded,1,0,1,0.02,,,,,,,,,,0
-,,firm_#40_rear_sight_aperture,F.I.R.M. #40,0,0,0,0.005,,,,,,,,,,0
+,,firm_#40_rear_sight_base,F.I.R.M. #40 Base,0,0,0,0.01,,,,,,,,,,400
+,,firm_#40_rear_sight,F.I.R.M. #40,1,0,1,0.01,,,,,,,,,,0
+,,firm_#40_rear_sight_folded,F.I.R.M. #40 Folded,1,0,1,0.01,,,,,,,,,,0
+,,firm_#40_rear_sight_aperture,F.I.R.M. #40,0,0,0,0,,,,,,,,,,0
 ,,dams_mangonel_front_sight,DAMS Mangonel,1,0,1,0.01,,,,,,,,,,0
 ,,dams_mangonel_rear_sight,DAMS Mangonel,1,0,1,0.01,,,,,,,,,,0
 ,,dams_mangonel_rear_sight_folded,DAMS Mangonel Folded,1,0,1,0.01,,,,,,,,,,0
 ,,dams_mangonel_front_sight_folded,DAMS Mangonel Folded,1,0,1,0.01,,,,,,,,,,0
-,,dams_mangonel_rear_sight_base,DAMS Mangonel Base,0,0,0,0.04,,,,,,,,,,400
-,,dams_mangonel_front_sight_base,DAMS Mangonel Base,0,0,0,0.04,,,,,,,,,,400
+,,dams_mangonel_rear_sight_base,DAMS Mangonel Base,0,0,0,0.01,,,,,,,,,,400
+,,dams_mangonel_front_sight_base,DAMS Mangonel Base,0,0,0,0.01,,,,,,,,,,400
 ,,stellartac_saturn_scope_mount,StellarTAC SATURN Scope,,,,0.04,,,,,,,,,,100
 ,,cosmotac_vism_gen2_carry_handle,CosmoTac VISM Gen2,1,0,1,0.13,,,,,,,,,,1000
 ,,cosmotac_vism_micro_green_dot_red_laser_vdgrlb,CosmoTac VISM Micro Green Dot w/ Red Laser VDGRLB,-4,0,-2,0.06,,,,,,,,,,700
@@ -243,7 +243,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,cgr_dingler_flipped,CGR Dingler Flipped,0.5,0,0.5,0.02,,,,,,,,,,1000
 ,,cgr_aeon,CGR Aeon,0.5,0,0.5,0.02,,,,,,,,,,1000
 ,,cgr_aeon_flipped,CGR Aeon Flipped,0.5,0,0.5,0.02,,,,,,,,,,1000
-,,kf_416_2mm_flip_up_sight,KF416 2mm Flip Up,0,0,0,0.02,,,,,,,,,,0
+,,kf_416_2mm_flip_up_sight,KF416 2mm Flip Up,0,0,0,0.01,,,,,,,,,,0
 ,,kf_416_2mm_flip_up_sight_aperture,Default,1,0,1,0.01,,,,,,,,,,0
 ,,kf_416_2mm_flip_up_sight_aperture_folded,Folded,1,0,1,0.01,,,,,,,,,,0
 ,,centrefire_r300u_b_flashlight,Centrefire R300U-B,0,0,0,0.07,,,,,,,,,,2000
@@ -389,10 +389,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,insight_tech_anpaq4a,,,,,,,,,,,,,,,,
 ,,insight_technology_an_paq_4a_ir_laser,Percept Technology AN/PAQ-4A,-1,0,-1,0.14,,-2,,,,,,,,1000
 ,magtap_mbus_frontsight_post,,,,,,,,,,,,,,,,
-,,magtap_mbus_gen2_frontsight_post,Magtap MBUS Gen2 Sight,0,0,0,0.005,,,,,,,,,,0
+,,magtap_mbus_gen2_frontsight_post,Magtap MBUS Gen2 Sight,0,0,0,0,,,,,,,,,,0
 ,magtap_mbus_rearsight_post,,,,,,,,,,,,,,,,
-,,magtap_rearsight_post200m,Magtap MBUS Gen2 200m,0,0,0,0.005,,,,,,,,,,0
-,,magtap_rearsight_post600m,Magtap MBUS Gen2 600m,0,0,0,0.005,,,,,,,,,,0
+,,magtap_rearsight_post200m,Magtap MBUS Gen2 200m,0,0,0,0,,,,,,,,,,0
+,,magtap_rearsight_post600m,Magtap MBUS Gen2 600m,0,0,0,0,,,,,,,,,,0
 ,scalarworks_apertures,,,,,,,,,,,,,,,,
 ,,vectorworks_peak01_front_post,Vectorworks PEAK/01,1,0,1,0.005,,,,,,,,,,0
 ,,vectorworks_peak01_rear_aperture,Vectorworks PEAK/01,1,0,1,0.005,,,,,,,,,,0
@@ -503,10 +503,10 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,strauss_deltapoint_pro_sight,Strauss DeltaPoint Pro,-3,0,-1,0.05,,,,,,,,,,1200
 ,,holotec_helx_mini_red_dot,HOLOTEC HELX Mini Red Dot,-3,0,-1,0.05,,,,,,,,,,1100
 ,aim_sport_low_profile_sight,,,,,,,,,,,,,,,,
-,,target_sports_front_sight,Target Sports Low Profile 45 Degree,1,0,1,0.02,,,,,,,,,,0
-,,target_sports_rear_sight_folded,Target Sports Low Profile 45 Degree Folded,1,0,1,0.02,,,,,,,,,,0
-,,target_sports_front_sight_folded,Target Sports Low Profile 45 Degree Folded Folded,1,0,1,0.02,,,,,,,,,,0
-,,target_sports_rear_sight,Target Sports Low Profile 45 Degree,1,0,1,0.02,,,,,,,,,,0
+,,target_sports_front_sight,Target Sports Low Profile 45 Degree,1,0,1,0.01,,,,,,,,,,0
+,,target_sports_rear_sight_folded,Target Sports Low Profile 45 Degree Folded,1,0,1,0.01,,,,,,,,,,0
+,,target_sports_front_sight_folded,Target Sports Low Profile 45 Degree Folded Folded,1,0,1,0.01,,,,,,,,,,0
+,,target_sports_rear_sight,Target Sports Low Profile 45 Degree,1,0,1,0.01,,,,,,,,,,0
 ,azimuth_micro_footprint,,,,,,,,,,,,,,,,
 ,,sic_sturmer_scipio4b_sight,Sic Stürmer Scipio4B,-2,0,-1,0.08,,,,,,,,,,1000
 ,,sic_sturmer_scipio4t_sight,Sic Stürmer Scipio4T,-2,0,-1,0.08,,,,,,,,,,1100
@@ -865,7 +865,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,aft_rear_sight,AFT Standard,1,0,1,0.01,,,,,,,,,,0
 ,,aft_rear_sight_folded,AFT Standard Folded,1,0,1,0.01,,,,,,,,,,0
 ,fn_scar_rear_sight_apertures,,,,,,,,,,,,,,,,
-,,aft_rear_sight_rifle_aperture,AFT Rifle Aperture,0,0,0,,,,,,,,,,,0
+,,aft_rear_sight_rifle_aperture,AFT Rifle Aperture,0,0,0,0,,,,,,,,,,0
 ,fn_scar_h_gasblock,,,,,,,,,,,,,,,,
 ,,aft_mk20_gas_block,AFT Mk20,3,0,3,0.15,2,2,,-0.05,,100,,,,1000
 ,,aft_mk_17_gasblock,AFT MK-17 Standard,0,0,0,0.12,0,0,,,,,,,,0
@@ -1509,7 +1509,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,ak12_gen2_dustcover,Kazarov Group AK-12 Gen2,1,0,1,0.27,0,0,,,,,,,,800
 ,,ak12_gen1_dustcover,Kazarov Group AK-12 Gen1,0,0,0,0.24,0,0,,,,,,,,0
 ,ak12_rear_sight,,,,,,,,,,,,,,,,
-,,kazarov_group_ak12_gen1_rear_sight,Kazarov Group AK-12 Gen1,1,0,1,0.03,,,,,,,,,,0
+,,kazarov_group_ak12_gen1_rear_sight,Kazarov Group AK-12 Gen1,1,0,1,0.02,,,,,,,,,,0
 ,ak12_fire_selector,,,,,,,,,,,,,,,,
 ,,ak12_std_fire_selector,AK-12 Std.,0,0,0,0.02,,,,,,,,,,0
 ,ak12_gen2_pistol_grip,,,,,,,,,,,,,,,,
@@ -1822,7 +1822,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,sanxian_qbz95_mag_release,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_mag_release,Sanxian QBZ-95,,,,0.02,,,,,,,,,,
 ,sanxian_qbz95_rear_ironsight_base,,,,,,,,,,,,,,,,
-,,sanxian_qbz95_rear_ironsight_base,Sanxian QBZ-95 Rear Ironsight,,,,0.03,,,,,,,,,,0
+,,sanxian_qbz95_rear_ironsight_base,Sanxian QBZ-95 Rear Ironsight,,,,0.01,,,,,,,,,,0
 ,sanxian_qbz95_barrel,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_463mm_barrel,Sanxian QBZ-95 463mm 5.8x42mm,,,,0.7,,,,,,,,,,0
 ,acp95_mount_side_rails,,,,,,,,,,,,,,,,
@@ -1904,7 +1904,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,fireline_pm_straight_trigger,FireLine PM Straight,1,0,1,0.03,,1,,,,,,0.05,,300
 ,makarov_rear_sight,,,,,,,,,,,,,,,,
 ,,izhevsk_pm_std_rear_sight,Izhevsk PM Standard,1,0,1,0.01,,,,,,,,,,0
-,,rtm_pm1_makarov_rear_sight,RTM PM-1 Makarov,1,0,1,0.03,,,,,,,,,,500
+,,rtm_pm1_makarov_rear_sight,RTM PM-1 Makarov,1,0,1,0.02,,,,,,,,,,500
 ,makarov_laser,,,,,,,,,,,,,,,,
 ,,est_pm_laser_sight,EST PM-Laser,-1,0,-1,0.04,,,,,,,,,,700
 ,glock_slide,,,,,,,,,,,,,,,,
@@ -1985,17 +1985,17 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,kosch_default_front_sight,KOSCH Default Front Sight,1,0,1,0.01,,,,,,,,,,0
 ,glock_rear_sight,,,,,,,,,,,,,,,,
 ,,virticon_rm44_rear_sight_mount,Virticon RM44 DRD Rear,0,0,0,0.03,,,,,,,,,,500
-,,truglo_glock_tfx_rs,Truglo TFX,1,0,1,0.03,,,,,,,,,,500
+,,truglo_glock_tfx_rs,Truglo TFX,1,0,1,0.02,,,,,,,,,,500
 ,,glock20_lf_rear_sight,PF940 20 Factory Large Frame,1,0,1,0.02,,,,,,,,,,0
-,,virticon_glock_supp_height_rear_sights_wh_sf,Virticon Suppressor / Optic Height White Outline Std. Frame,1,0,1,0.04,,,,,,,,,,300
+,,virticon_glock_supp_height_rear_sights_wh_sf,Virticon Suppressor / Optic Height White Outline Std. Frame,1,0,1,0.02,,,,,,,,,,300
 ,,glock17_gen4_sf_rear_sight,PF940 17 Gen4 Factory Small Frame,1,0,1,0.01,,,,,,,,,,100
 ,,kosch_default_rear_sight,KOSCH Default Rear Sight,1,0,1,0.01,,,,,,,,,,0
-,,hughnitions_company_extra_high_rear_sight,Hughnitions Company Extra High,1,0,1,0.03,,,,,,,,,,500
-,,sof_industries_aim_glock_rear_sight,SOF Industries A.I.M. PF940,1,0,1,0.05,,,,,,,,,,600
+,,hughnitions_company_extra_high_rear_sight,Hughnitions Company Extra High,1,0,1,0.02,,,,,,,,,,500
+,,sof_industries_aim_glock_rear_sight,SOF Industries A.I.M. PF940,1,0,1,0.02,,,,,,,,,,600
 ,edc_x9_front_sight,,,,,,,,,,,,,,,,
 ,,whitner_defense_edc_x9_snagfree_front_sight_red,Whitner Defense EDC X9 Snag-Free Red Fiber,1,0,1,0.01,,,,,,,,,,0
 ,,whitner_defense_edc_x9_snagfree_front_sight_green,Whitner Defense EDC X9 Snag-Free Green Fiber,1,0,1,0.01,,,,,,,,,,0
-,,hughnitions_company_extra_high_front_sight,Hughnitions Company Extra High,1,0,1,0.03,,,,,,,,,,200
+,,hughnitions_company_extra_high_front_sight,Hughnitions Company Extra High,1,0,1,0.02,,,,,,,,,,200
 ,edc_x9_rear_sight,,,,,,,,,,,,,,,,
 ,,whitner_defense_1911_tab_rear_battlesight,Whitner Defense 1911 TAB,1,0,1,0.02,,,,,,,,,,0
 ,edc_x9_receiver,,,,,,,,,,,,,,,,
@@ -2216,7 +2216,7 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,ump_rs,,,,,,,,,,,,,,,,
 ,,hk_ump_rear_sight,UMK 25M,1,0,1,0.01,,,,,,,,,,0
 ,ump_rear_sight_base,,,,,,,,,,,,,,,,
-,,hk_ump_rear_sight_base,UMK,0,0,0,0.03,,,,,,,,,,0
+,,hk_ump_rear_sight_base,UMK,0,0,0,0.01,,,,,,,,,,0
 ,ump_mag_release,,,,,,,,,,,,,,,,
 ,,hk_ump_paddle_mag_release,UMK Paddle,0,0,0,0.02,,,,,,,,,,0
 ,ump_lower_receiver,,,,,,,,,,,,,,,,
@@ -2409,9 +2409,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,hk_pattern_front_sight,,,,,,,,,,,,,,,,
 ,,kf_pattern_round_front_sight_post,Pattern Round,1,0,1,0.01,,,,,,,,,,0
 ,,kf_pattern_half_front_sight_post,Pattern Half,1,0,1,0.01,,,,,,,,,,0
-,,kf_std_picatinny_front_sight_base,KF Std. Picatinny Front Base,0,0,0,0.02,,,,,,,,,,200
-,,kf_std_picatinny_rear_diopter_sight_base,KF Std. Picatinny Rear Diopter Base,0,0,0,0.02,,,,,,,,,,200
-,,kf_std_picatinny_rear_diopter_sight,KF Std. Picatinny Rear Diopter,1,0,1,0.02,,,,,,,,,,0
+,,kf_std_picatinny_front_sight_base,KF Std. Picatinny Front Base,0,0,0,0.01,,,,,,,,,,200
+,,kf_std_picatinny_rear_diopter_sight_base,KF Std. Picatinny Rear Diopter Base,0,0,0,0.01,,,,,,,,,,200
+,,kf_std_picatinny_rear_diopter_sight,KF Std. Picatinny Rear Diopter,1,0,1,0.01,,,,,,,,,,0
 ,hk_g3/mp5_trigger,,,,,,,,,,,,,,,,
 ,,hk_g3_std_trigger,KG-31 Standard,0,0,0,0.04,,,,,,,,,,0
 ,hk_g3_barrel,,,,,,,,,,,,,,,,
@@ -3290,9 +3290,9 @@ id,class,name,pretty_name,handling,reload_time,stability,weight,horizontal_recoi
 ,,sno_vulkan_rpg_7_trigger,SNO Vulkan RPG-7,,,,0.04,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_pistol_grip,SNO Vulkan RPG-7,4,0,4,0.08,-2,-2,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_grip,SNO Vulkan RPG-7,4,0,4,0.1,-2,-2,,,,,,,,0
-,,sno_vulkan_rpg_7_front_sight,SNO Vulkan RPG-7,1,0,1,0.05,,,,,,,,,,0
-,,sno_vulkan_rpg_7_front_sight_folded,SNO Vulkan RPG-7 Folded,1,0,1,0.05,,,,,,,,,,0
-,,sno_vulkan_rpg_7_rear_sight,SNO Vulkan RPG-7,1,0,1,0.03,,,,,,,,,,0
+,,sno_vulkan_rpg_7_front_sight,SNO Vulkan RPG-7,1,0,1,0.02,,,,,,,,,,0
+,,sno_vulkan_rpg_7_front_sight_folded,SNO Vulkan RPG-7 Folded,1,0,1,0.02,,,,,,,,,,0
+,,sno_vulkan_rpg_7_rear_sight,SNO Vulkan RPG-7,1,0,1,0.02,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_sight_zeroing_rail,SNO Vulkan RPG-7 Rear Sight,1,0,1,0.03,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_sight_zeroing_rail_folded,SNO Vulkan RPG-7 Rear Sight Folded,1,0,1,0.03,,,,,,,,,,0
 ,psrl,,,,,,,,,,,,,,,,

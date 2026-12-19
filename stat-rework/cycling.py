@@ -28,11 +28,13 @@ PRICE = {"pump": 1.5, "bolt": 3.0}
 BASE_RPM = {"Remington870": 128, "MP133": 156, "MosinNagant": 50, "Remington700": 50}
 
 PARTS = {  # name: (fire_rate, action, reason)
-    # Remington 870 pump forends (default: SpeedFeed)
-    "r870_magtap_moe_handguard": (0.03, "pump", "contoured, ridged pump forend: a fast, sure stroke"),
-    "pro_tactical_pr870_handguard": (-0.02, "pump", "railed pump forend: more mass to cycle, slower stroke, steadier"),
-    # MP-133 pump forends (default: beechwood)
-    "mp133_plastic_handguard": (0.02, "pump", "lighter synthetic pump forend: a quicker stroke"),
+    # Pump forends (2026-12-19, Tezu): handling and stability are fixed at h = s = old ergo in
+    # values/handguard_stock.csv; fire_rate is set by hand.
+    # Remington 870 pump forends (default: SpeedFeed, old ergo 4, no fire_rate)
+    "r870_magtap_moe_handguard": (-0.03, "pump", "Tezu: -3%, the highest-ergo forend pays in pump speed"),
+    "pro_tactical_pr870_handguard": (0.06, "pump", "Tezu: largest pump bonus, +6%"),
+    # MP-133 pump forends (default: beechwood, old ergo 4; plastic 6 gets no fire_rate)
+    "mp133_beechwood_handguard": (0.03, "pump", "Tezu: +3% on the wood forend instead of the plastic"),
     # Mosin bolts (default: Mosin Default with its own handle) and bolt handles (on the infantry bolt)
     "resolute_bolt": (0.01, "bolt", "smoother aftermarket bolt: quicker to work"),
     "ivan_bolt_handle": (0.01, "bolt", "enlarged bolt knob: quicker to work"),

@@ -1409,11 +1409,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,r870_std_bolt,Standard,0,0,0.15,,,,,,,,,,,0
 ,r870_handguard,,,,,,,,,,,,,,,,
 ,,r870_speedfeed_handguard,Roosevelt SpeedFeed,4,4,0.14,-5,-5,,,,,,,,,0
-,,r870_magtap_moe_handguard,Magtap MOE Rem870,3,3,0.17,-2,-2,,,,,,0.03,,,750
-,,pro_tactical_pr870_handguard,P.R.O Tactical PR870,9,9,0.22,-4,-5,,,,,,-0.02,,,600
+,,r870_magtap_moe_handguard,Magtap MOE Rem870,8,8,0.17,-2,-2,,,,,,-0.03,,,750
+,,pro_tactical_pr870_handguard,P.R.O Tactical PR870,6,6,0.22,-4,-5,,,,,,0.06,,,600
 ,r870_receiver,,,,,,,,,,,,,,,,
 ,,r870_std_receiver,Standard Roosevelt Model 870,0,0,1.3,0,0,,,,,,,,,0
-,,r870_serbu_shorty_receiver,Roosevelt Tampa Shorty,7,1,1.1,2,2,,,,,,,,,1000
+,,r870_serbu_shorty_receiver,Roosevelt Tampa Shorty,11,5,1.1,2,2,,,,,,,,,1000
 ,,roosevelt_870_mod_rmp3_receiver,Roosevelt Model 870 Mod. RMP3 Dovetail,-2,-2,1.12,0,-1,,,,,,,,,800
 ,r870_shell_carrier,,,,,,,,,,,,,,,,
 ,,r870_shell_carrier,Roosevelt Standard,0,0,0.03,,,,,,,,,,,0
@@ -1786,8 +1786,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sigma_tek_plank,Sigma-Tek,-0.5,-0.5,0.05,0,0,,,,,,,,,600
 ,,mp133_153_plastic_pistol_grip,MP-133/153 Plastic,13,-12,0.07,5,5,,,,,,,,,1000
 ,mp133_handguard,,,,,,,,,,,,,,,,
-,,mp133_beechwood_handguard,MP-133 Beechwood,4,4,0.19,-4,-6,,,,,,,,,0
-,,mp133_plastic_handguard,MP-133 Plastic,3,3,0.15,-3,-3,,,,,,0.02,,,800
+,,mp133_beechwood_handguard,MP-133 Beechwood,4,4,0.19,-4,-6,,,,,,0.03,,,0
+,,mp133_plastic_handguard,MP-133 Plastic,6,6,0.15,-3,-3,,,,,,,,,800
 ,mp133_receiver,,,,,,,,,,,,,,,,
 ,,mp133_std_receiver,MP-133 Std.,0,0,1.29,0,0,,,,,,,,,0
 ,sanxian_qbz95_lower_receiver,,,,,,,,,,,,,,,,

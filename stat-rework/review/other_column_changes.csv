@@ -38,6 +38,7 @@ promag_scar17_7.62x51_50r_drum,weight,1.46,1.45,"SCAR-H: reload 1% per round und
 cartesia_productions_x25_7.62x51_drum_50r,weight,1.5,1.45,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum; SCAR 50R drums equalized to the lightest (PMAG D-50, 1.45)"
 r870_magtap_moe_handguard,fire_rate,,0.03,"cycling (pump): fire_rate +3% (contoured, ridged pump forend: a fast, sure stroke), 4.5 EV taken from handling and stability; profile even (V +3.50)"
 pro_tactical_pr870_handguard,fire_rate,,-0.02,"cycling (pump): fire_rate -2% (railed pump forend: more mass to cycle, slower stroke, steadier), 3.0 EV given back to handling and stability; profile even (V +9.00)"
+ak12_gen2_dustcover,weight,0.27,0.26,"AK-12 Gen2 dust cover -0.01 (Tezu, built-in rear iron)"
 kazarov_group_ak12_gen1_rear_sight,weight,0.03,0.02,"Iron sight: sight picture, 3/4 handling, 1/4 stability; single-part iron sight capped at 0.02, non_magnified slot weight"
 mp133_plastic_handguard,fire_rate,,0.02,"cycling (pump): fire_rate +2% (lighter synthetic pump forend: a quicker stroke), 3.0 EV taken from handling and stability; profile even (V +3.00)"
 kf_std_picatinny_front_sight_base,weight,0.02,0.01,"iron sight: base + sight = 0.02 per side (PAC Micro), non_magnified slot weight"

@@ -307,3 +307,4 @@ stanag_bottom_plate,0,0,0,0,0,own E 0
 aft_mk_16_std_magplate,0,0,0,0,0,slot default
 sic_sturmer_p_series_oem_slide_release,0,0,0,,0,own E blank
 izhevsk_pm_mag_release_spring,0,0,0,,0,own E blank
+r870_serbu_shorty_receiver,11,-0.1,5,,,"Tezu 2026-12-19: profile result (even V 4 + compact role, 7/1) plus 4 handling and 4 stability; 10% faster reload to help the weakest 870 receiver"

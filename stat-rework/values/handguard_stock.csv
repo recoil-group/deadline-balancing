@@ -526,7 +526,7 @@ sb_tactical_vector_brace,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
 sg58_wood_stock_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 si_ar_are_t7_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
 si_viper_mod1_stock,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
-sigma_tek_plank,stock,-1,-0.5,,-0.5,-0.75,"Tezu 2026-12-19: -1 handling (extra length and joints)"
+sigma_tek_plank,stock,-1,0,,-0.5,-0.5,"Tezu 2026-12-19: -1 handling (extra length and joints), no stability effect"
 spuhr_g3_r410_stock_assembly_adapter,stock,7,17,,12,12,"1:1: lean kept, h+s = 2E"
 spuhr_g3_r410_stock_assembly_cheek_pad,stock,0,0,,0,0,No value
 spuhr_g3_r410_stock_assembly_stock,stock,0,0,,0,0,No value
@@ -562,5 +562,5 @@ r870_speedfeed_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old e
 r870_magtap_moe_handguard,foregrip,8,8,,8,8,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 pro_tactical_pr870_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 mp133_beechwood_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old ergo; shotguns take no grip, so no no-grip bonus"
-mp133_plastic_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
+mp133_plastic_handguard,foregrip,5,5,,6,5,"Pump forend: 1 above the beechwood (4/4, +3% fire_rate) on handling and stability (Tezu 2026-12-19)"
 roosevelt_870_mod_rmp3_receiver,receiver,1,1,,1,1,"Tezu 2026-12-19: standard 870 receiver (0/0) plus the integral dovetail rail, +1/+1 like the AK side rails (Kazarov RMP-3/RMP-5/74M-P)"

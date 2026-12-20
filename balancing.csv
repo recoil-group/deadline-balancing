@@ -539,7 +539,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,asr_mounts,,,,,,,,,,,,,,,,
 ,,suppressors_inc_qd_asr_mount,Suppressors Inc. QD ASR Mount,0,0,0.03,,,,,,,,,0,,200
 ,asr_suppressors,,,,,,,,,,,,,,,,
-,,suppressors_inc_omega_300_suppressor,Suppressors Inc. OMEGA 300,-9,-3,0.18,-13,-13,,-0.12,0.04,150,,,-0.17,,1000
+,,suppressors_inc_omega_300_suppressor,Suppressors Inc. OMEGA 300,-5,-7,0.18,-13,-13,,-0.12,0.04,150,,,-0.17,,1000
 ,hetzel_zf_6x42_scope_eye_cup,,,,,,,,,,,,,,,,
 ,,hetzel_zf_6x42_eye_cup,Hetzel AG ZF 6x42,4,5,0.05,0,0,,,,,,,,,0
 ,dual_ring_30mm_sight_mount,,,,,,,,,,,,,,,,
@@ -814,7 +814,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,"Quix Tacticals AR-15 Nitride 5"" Custom Length Gastube 5.56x45",7,3,0.24,0,1,,0.4,-0.18,-450,,0.063,,,1400
 ,,custom_2inch_ar15_barrel,"Custom 2"" AR-15 5.56x45",9,3,0.12,5,5,,5,-0.4,-866,,0.125,,,2000
 ,fristadt_arms_oracle_suppressor,,,,,,,,,,,,,,,,
-,,fristadt_arms_46cal_oracle_suppressor,Fristadt Arms Oracle .46 Cal,-4,-2,0.15,-13,-15,,-0.09,0.11,60,,,-0.17,,2500
+,,fristadt_arms_46cal_oracle_suppressor,Fristadt Arms Oracle .46 Cal,-2,-4,0.15,-13,-15,,-0.09,0.11,60,,,-0.17,,2500
 ,m4_gasblock_mount,,,,,,,,,,,,,,,,
 ,,target_sports_mt026_mount,Target Sports MT026 Tri-Rail,0,0,0.1,,,,,,,,,,,400
 ,,diemaco_tri_ad_i_mount,Diemaco TRI-AD I,0,0,0.06,,,,,,,,,,,600
@@ -1327,9 +1327,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,mp9_suppressor_mount,,,,,,,,,,,,,,,,
 ,,bd_mp9_suppressor_mount,B&D MP9 Suppressor Mount,0,0,0.03,,,,,,,,,,,500
 ,mp9_suppressor,,,,,,,,,,,,,,,,
-,,lowenherz_tmp_oem_9x19_suppressor,Löwenherz TMP OEM 9x19,-7,-3,0.22,-7,-10,,-0.07,0.11,60,,,-0.2,,1500
-,,bd_mp9_rbs_9x19_suppressor,B&D MP9 RBS 9x19,-9,-3,0.24,-10,-13,,-0.08,0.15,80,,,-0.18,,2000
-,,bd_mp9_rbs_compact_9x19_suppressor,B&D MP9 RBS Compact 9x19,-4,-2,0.16,-7,-9,,-0.05,0.1,50,,,-0.12,,1500
+,,lowenherz_tmp_oem_9x19_suppressor,Löwenherz TMP OEM 9x19,-4,-6,0.22,-7,-10,,-0.07,0.11,60,,,-0.2,,1500
+,,bd_mp9_rbs_9x19_suppressor,B&D MP9 RBS 9x19,-5,-7,0.24,-10,-13,,-0.08,0.15,80,,,-0.18,,2000
+,,bd_mp9_rbs_compact_9x19_suppressor,B&D MP9 RBS Compact 9x19,-2,-4,0.16,-7,-9,,-0.05,0.1,50,,,-0.12,,1500
 ,mp9_bolt,,,,,,,,,,,,,,,,
 ,,lowenherz_tmp_oem_9x19_bolt,Löwenherz TMP OEM 9x19,0,0,0.12,,,,,,,,,,,0
 ,,bd_mp9_oem_9x19_bolt,B&D MP9 OEM 9x19,0,0,0.12,,,,,,,,,,,300
@@ -1662,12 +1662,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_aks74u_5.45x39_6p26_020_muzzle_brake,Kazarov AKS-74U 5.45x39mm (6P26 0-20),0,0,0.07,-11,-14,,0,0,10,,0.123,0.04,,400
 ,,gt_24_1/2,Gryphon Tactical 24-1/2,-1,-1,0.04,1,1,,0.05,0,10,,,0,,1000
 ,,i_24_14_ta,Infinite 24mm-1/2mm,-1,-1,0.06,0,2,,0.05,0,10,,,0,,1000
-,,tsniitochmash_pbs_4_5.45x39_suppressor,TochMash PBS-4 5.45x39,-7,-3,0.32,-14,-18,,-0.12,0.12,80,,,-0.18,,2000
-,,hexagon_545,Hex. Tactical 5.45,-6,-2,0.3,-16,-15,,-0.1,0.1,70,,,-0.16,,2000
-,,hexagon_dtkp_ak74_5.45x39_suppressor,Hex Tactical DTKP AK74 5.45x39,-4,-2,0.27,-17,-13,,-0.08,0.1,60,,,-0.16,,3000
-,,hexagon_dtkp_ak12_5.45x39_suppressor,Hex Tactical DTKP AK12 5.45x39,-4,-2,0.28,-17,-13,,-0.08,0.1,60,,,-0.16,,3000
-,,hexagon_dtkp_ak74_shortened_5.45x39_suppressor,Hex Tactical DTKP AK74 Shortened 5.45x39,-3,-1,0.22,-16,-12,,-0.05,0.06,40,,,-0.11,,3500
-,,hexagon_dtkp_ak12_shortened_5.45x39_suppressor,Hex Tactical DTKP AK12 Shortened 5.45x39,-3,-1,0.23,-16,-12,,-0.05,0.06,40,,,-0.11,,3500
+,,tsniitochmash_pbs_4_5.45x39_suppressor,TochMash PBS-4 5.45x39,-4,-6,0.32,-14,-18,,-0.12,0.12,80,,,-0.18,,2000
+,,hexagon_545,Hex. Tactical 5.45,-3,-5,0.3,-16,-15,,-0.1,0.1,70,,,-0.16,,2000
+,,hexagon_dtkp_ak74_5.45x39_suppressor,Hex Tactical DTKP AK74 5.45x39,-2,-4,0.27,-17,-13,,-0.08,0.1,60,,,-0.16,,3000
+,,hexagon_dtkp_ak12_5.45x39_suppressor,Hex Tactical DTKP AK12 5.45x39,-2,-4,0.28,-17,-13,,-0.08,0.1,60,,,-0.16,,3000
+,,hexagon_dtkp_ak74_shortened_5.45x39_suppressor,Hex Tactical DTKP AK74 Shortened 5.45x39,-2,-2,0.22,-16,-12,,-0.05,0.06,40,,,-0.11,,3500
+,,hexagon_dtkp_ak12_shortened_5.45x39_suppressor,Hex Tactical DTKP AK12 Shortened 5.45x39,-2,-2,0.23,-16,-12,,-0.05,0.06,40,,,-0.11,,3500
 ,,veles_dtk_1_muzzle_brake,Veles DTK-1,-3,-1,0.1,-17,-14,,0,0,10,,,0.06,,1000
 ,ak_handguard_top_cover,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_wooden_6p20_sb6_upper_handguard,Kazarov AK-74 Wooden 6P20 Sb.6,0,0,0.05,-1,-1,,,,,,,,,0
@@ -2428,7 +2428,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ptr_32_7.62x39_406mm_m14x1lh_barrel,CTR-32 406mm 7.62x39,0,0,0.74,0,0,,0,0,-59,,,,,2000
 ,,ptr_32_7.62x39_406mm_5-8x24_barrel,CTR-32 406mm 7.62x39 5/8x24 Thread,-1,-1,0.74,0,0,,0,0,-59,,,,,2250
 ,mc51sd_suppressor,,,,,,,,,,,,,,,,
-,,ferro_ordnance_mc51sd_suppressor,Ferro Ordnance Group KG-51SD,-9,-3,0.26,-8,-8,,-0.15,0.13,90,,,-0.19,,
+,,ferro_ordnance_mc51sd_suppressor,Ferro Ordnance Group KG-51SD,-5,-7,0.26,-8,-8,,-0.15,0.13,90,,,-0.19,,
 ,hk_g3_rear_sight_assembly_top,,,,,,,,,,,,,,,,
 ,,hk_g3_rear_sight_assembly_top,KG-31 Rear Sight Assembly,0,0,0.01,,,,,,,,,,,0
 ,,hk_mp5_g3_rear_sight_rmr_mount,MPi54/KG-31 Rear Sight RMR,-1,-1,0.05,,,,,,,,,,,600
@@ -2502,7 +2502,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,steyr_aug_a3_5.56x45_closed_flash_hider,Löwenherz AUG A3 5.56x45 Closed,1,1,0.09,-12,-13,,0,0,60,,,0,,500
 ,,rat_worx_aug_5.56x45_supp_adapter,Rat Worx AUG 5.56x45 1/2x28,0,0,0.06,0,0,,0.05,0.01,30,,,0,,1500
 ,,steyr_aug_a3_5.56x45_original_closed_muzzle_brake,Löwenherz AUG A3 5.56x45 Original Closed,0,0,0.1,-13,-14,,0,0,0,,,0.04,,750
-,,lowenherz_breezer_ums_5.56x45_aug_suppressor,Löwenherz Breezer UMS 5.56x45 AUG,-4,-2,0.29,-16,-17,,-0.08,0.06,50,,,-0.13,,1800
+,,lowenherz_breezer_ums_5.56x45_aug_suppressor,Löwenherz Breezer UMS 5.56x45 AUG,-2,-4,0.29,-16,-17,,-0.08,0.06,50,,,-0.13,,1800
 ,steyr_aug_austrian_mag_bottom_plates,,,,,,,,,,,,,,,,
 ,,steyr_aug_austrian_mag_bottom_plate,Löwenherz AUG A3 Austrian Mag,0,0,0.02,,,,,,,,,,,0
 ,aug_case_deflector,,,,,,,,,,,,,,,,
@@ -2573,7 +2573,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,mosin_514mm_barrel,Mosin Regular 514mm,10,4,1,0,-2,,0.15,0,219,,,,,1000
 ,,uk_vz59_546mm_straight_profile_barrel,UK VZ59 546mm Straight Profile,5,7,1.06,1,-1,,0.1,0.02,240,,,,,3000
 ,mosin_barrel_end,,,,,,,,,,,,,,,,
-,,mosin_bramit_7.62x54r_suppressor,Mosin Bramit 7.62x54R Suppressor,-7,-3,0.26,-5,-5,,-0.1,0.08,150,,,,,2000
+,,mosin_bramit_7.62x54r_suppressor,Mosin Bramit 7.62x54R Suppressor,-4,-6,0.26,-5,-5,,-0.1,0.08,150,,,,,2000
 ,mosin_bolt,,,,,,,,,,,,,,,,
 ,,mosin_default_bolt,Mosin Default,3,1,0.16,,,,,,,,,,,0
 ,,infantry_bolt,Infantry,0,0,0.13,,,,,,,,,,,0
@@ -2656,7 +2656,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kaleva_corvette_556,Kaleva Corvette 5.56x45,0,0,0.08,-15,-11,,0,0,0,,,0,,400
 ,,annihilator_556,Annihilator 5.56,1,1,0.1,-11,-16,,0,0,0,,,0.01,,500
 ,,zetac_cqbm_suppressor,ZETAC Cqbm 5.56x45,-1,-1,0.3,-13,-19,,-0.04,0.04,40,,,-0.08,,1500
-,,zetac_cqb_suppressor,ZETAC Cqb 5.56x45,-6,-2,0.35,-15,-20,,-0.08,0.08,60,,,-0.14,,1600
+,,zetac_cqb_suppressor,ZETAC Cqb 5.56x45,-3,-5,0.35,-15,-20,,-0.08,0.08,60,,,-0.14,,1600
 ,,ss_combo_mount,Spike's Tactical Combo,-1,-1,0.1,-10,-16,,0,0.02,20,,,0.01,,500
 ,,jt_5.5inch_flashsuppressor,"JT 5.5"" Flash Suppressor",1,1,0.13,-8,-18,,0,0.02,40,,,0.01,,300
 ,,jg_usgi_a2_birdcage_m4a1_flash_hider,JG Standard birdcage M4A1,3,1,0.06,-9,-9,,0,0,0,,,0,,0
@@ -2673,29 +2673,29 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,smite_industries_jcomp_gen2_5.56x45_muzzle_brake,Smite Industries JCOMP Gen2 5.56x45,-1,-1,0.08,-13,-16,,0,0,0,,,0.04,,500
 ,,hart_607_car15_3.5inch_flash_moderator,"Hart 607 CAR-15 3.5"" Flash Moderator",3,1,0.12,-11,-12,,0,0,0,,,0,,500
 ,,ewc_5.56x45_blackout_18_tooth_flash_hider,EWC 5.56x45 Blackout 18-Teeth,3,1,0.04,-11,-13,,0,0,0,,,0,,500
-,,hel_e4a_m16a1_5.56x45_suppressor,HEL E4A M16A1 5.56x45,-7,-3,0.38,-16,-18,,-0.1,0.09,60,,,-0.18,,1700
-,,hallen_engineering_m4_delta_5.56x45_suppressor,Hallen Engineering M4 Delta 5.56x45,-7,-3,0.42,-16,-19,,-0.13,0.09,70,,,-0.2,,2000
+,,hel_e4a_m16a1_5.56x45_suppressor,HEL E4A M16A1 5.56x45,-4,-6,0.38,-16,-18,,-0.1,0.09,60,,,-0.18,,1700
+,,hallen_engineering_m4_delta_5.56x45_suppressor,Hallen Engineering M4 Delta 5.56x45,-4,-6,0.42,-16,-19,,-0.13,0.09,70,,,-0.2,,2000
 ,,noxtec_5.56x45_qd_flash_hider,Noxtec 5.56x45 QD,3,1,0.07,-10,-13,,0,0,0,,,0,,500
 ,,noxtec_stream_556k_suppressor,Noxtec Stream 556K,0,0,0.23,-14,-15,,-0.08,0.02,30,,,-0.05,,2500
 ,,felix_defense_rumbler_muzzle_brake,Felix Defense Rumbler,-1,-1,0.11,-12,-18,,0,0,0,,,0.06,,1000
 ,9x19_muzzle_device,,,,,,,,,,,,,,,,
 ,,custom4port,CUSTOM4PORT,-3,-1,0.07,-10,-2,,0,0,10,,,,,500
-,,fd917,FD917,-12,-4,0.25,-6,-14,,-0.08,0.14,200,,,,,2000
+,,fd917,FD917,-6,-10,0.25,-6,-14,,-0.08,0.14,200,,,,,2000
 ,,mp5_nowa_style_muzzle_brake_th,MPi-54 Nowa Style,-1,-1,0.06,-8,-6,,0,0,20,,,0.07,,600
-,,alphadog_alpha9_flipped,Alpha Dog Alpha 9 9x19 Flipped,-9,-3,0.22,-7,-9,,-0.08,0.14,75,,,-0.13,,1000
-,,alphadog_alpha9,Alpha Dog Alpha 9 9x19,-9,-3,0.22,-7,-9,,-0.08,0.14,75,,,-0.13,,1000
-,,kazarov_pp-19-01_vityaz_9x19_suppressor,Kazarov PP-19-01 Vityaz 9x19,-7,-3,0.23,-10,-10,,-0.08,0.13,25,,,-0.2,,1200
+,,alphadog_alpha9_flipped,Alpha Dog Alpha 9 9x19 Flipped,-5,-7,0.22,-7,-9,,-0.08,0.14,75,,,-0.13,,1000
+,,alphadog_alpha9,Alpha Dog Alpha 9 9x19,-5,-7,0.22,-7,-9,,-0.08,0.14,75,,,-0.13,,1000
+,,kazarov_pp-19-01_vityaz_9x19_suppressor,Kazarov PP-19-01 Vityaz 9x19,-4,-6,0.23,-10,-10,,-0.08,0.13,25,,,-0.2,,1200
 ,,kazarov_pp-19-01_vityaz_std_muzzle_brake_compensator,Kazarov PP-19-01 Vityaz Std.,-1,-1,0.04,-6,-7,,0,0,0,,,0.03,,100
-,,sig_srd9_9x19,SIC SRD 9 9x19mm,-6,-2,0.23,-10,-9,,-0.04,0.12,50,,,-0.15,,1500
-,,9x19_rotor43_8chamber_pf940_suppressor,Rotor 43 8 Chambered 9x19 PF940,-7,-3,0.24,-9,-11,,-0.05,0.14,100,,,-0.18,,1000
-,,9x19_naughty_9,Naughty-9,-3,-1,0.18,-8,-8,,-0.02,0.06,25,,,-0.05,,900
+,,sig_srd9_9x19,SIC SRD 9 9x19mm,-3,-5,0.23,-10,-9,,-0.04,0.12,50,,,-0.15,,1500
+,,9x19_rotor43_8chamber_pf940_suppressor,Rotor 43 8 Chambered 9x19 PF940,-4,-6,0.24,-9,-11,,-0.05,0.14,100,,,-0.18,,1000
+,,9x19_naughty_9,Naughty-9,-2,-2,0.18,-8,-8,,-0.02,0.06,25,,,-0.05,,900
 ,,whitner_defense_9x19_thread_protector,Whitner Defense 9x19,4,2,0.01,0,0,,0,0,0,,,,,100
 ,,9x19_thread_protector,Generic 9x19,4,2,0.01,0,0,,0,0,0,,,,,100
 ,,suppressors_inc_9x19_thread_protector,Suppressors Inc. 9x19,4,2,0.01,0,0,,0,0,0,,,,,100
 ,,sic_sturmer_p_series_9x19_thread_protector,Sic Stürmer P-Series 9x19,4,2,0.01,0,0,,0,0,0,,,,,100
 ,,vai_9x19_thread_protector,VAI 9x19,4,2,0.01,0,0,,0,0,0,,,,,100
-,,suppressors_inc_osprey9_gen1_9x19_suppressor,Suppressors Inc. Osprey 9 Gen 1 9x19,-9,-3,0.19,-8,-12,,-0.06,0.15,75,,,-0.1,,1500
-,,suppressors_inc_osprey9_gen1_9x19_suppressor_flipped,Suppressors Inc. Osprey 9 Gen 1 9x19 Flipped,-9,-3,0.19,-8,-12,,-0.06,0.15,75,,,-0.1,,1500
+,,suppressors_inc_osprey9_gen1_9x19_suppressor,Suppressors Inc. Osprey 9 Gen 1 9x19,-5,-7,0.19,-8,-12,,-0.06,0.15,75,,,-0.1,,1500
+,,suppressors_inc_osprey9_gen1_9x19_suppressor_flipped,Suppressors Inc. Osprey 9 Gen 1 9x19 Flipped,-5,-7,0.19,-8,-12,,-0.06,0.15,75,,,-0.1,,1500
 ,,vyctor_vc9_9x19_compensator,VYCTOR VC-9 9x19,-3,-1,0.05,-7,-9,,0,0,20,,,0.03,,1800
 ,,ips_9x19_1inch_barrel_extension,"IPS 1"" 9x19",-1,-1,0.03,1,1,,0.06,0.01,30,,,,,500
 ,,resiliant_suppressors_obsidian_9_9x19_piston,Resiliant Suppressors Obsidian9 9x19 Piston,0,0,0.03,0,0,,0,0,0,,,,,300
@@ -2705,13 +2705,13 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,egs_orthocone_45_9x19_piston,EGS Orthocone 45 9x19 Piston,0,0,0.03,0,0,,,,,,,,,400
 ,,axom_a2_9x19_flashhider,AXOM A2 9x19,1,1,0.05,-5,-6,,0,0,0,,,0,,150
 ,resiliant_suppressors_obsidian_9,,,,,,,,,,,,,,,,
-,,resiliant_suppressors_obsidian_9_body,Resiliant Suppressors Obsidian9 9x19 Body,-6,-2,0.09,-9,-8,,-0.03,0.09,35,,,-0.08,,1500
-,,resiliant_suppressors_obsidian_9_extension,Resiliant Suppressors Obsidian9 9x19 Extension,-4,-2,0.07,-3,-2,,-0.02,0.05,25,,,-0.04,,1000
+,,resiliant_suppressors_obsidian_9_body,Resiliant Suppressors Obsidian9 9x19 Body,-3,-5,0.09,-9,-8,,-0.03,0.09,35,,,-0.08,,1500
+,,resiliant_suppressors_obsidian_9_extension,Resiliant Suppressors Obsidian9 9x19 Extension,-2,-4,0.07,-3,-2,,-0.02,0.05,25,,,-0.04,,1000
 ,,resiliant_suppressors_obsidian_9_cap,Resiliant Suppressors Obsidian9 9x19 Cap,0,0,0.02,,,,,,,,,,,0
 ,7.62x39_muzzle_device,,,,,,,,,,,,,,,,
 ,,kazarov_akm_6p1_0_14_compensator,Kazarov AKM 6P1 0-14,0,0,0.04,-10,-13,,0,0,0,,,,,0
 ,,izmash_akml_flash_hider,Kazarov AKML System,3,1,0.1,-11,-11,,0,0,20,,,,,500
-,,tsniitochmash_pbs_1_7.62x39_suppressor,TSNIITochMash PBS-1 7.62x39,-7,-3,0.29,-13,-15,,-0.05,0.06,120,,,-0.09,,1200
+,,tsniitochmash_pbs_1_7.62x39_suppressor,TSNIITochMash PBS-1 7.62x39,-4,-6,0.29,-13,-15,,-0.05,0.06,120,,,-0.09,,1200
 ,,cnc_warrior_m14x1lh_to_5_8x24rh_muzzle_thread_adapter,CNC Arms M14x1LH to 5/8x24RH Thread,-1,-1,0.03,2,2,,0.15,0,-30,,,,,1500
 ,,lantac_dgnak47b_7.62x39_muzzle_brake,PGTac DGNAK47B 7.62x39,-3,-1,0.09,-14,-15,,0.05,0,20,,,,,900
 ,,smite_industries_jcomp_gen2_7.62x39_muzzle_brake,Smite Industries JCOMP Gen2 7.62x39,-1,-1,0.08,-11,-17,,0.05,0,0,,,,,500
@@ -2721,7 +2721,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_dtk_1l_muzzle_brake,Veles DTK-1L,-3,-1,0.12,-16,-14,,0.05,0,0,,,,,1000
 ,ak12_5.45x39_muzzle_device,,,,,,,,,,,,,,,,
 ,,ak12_std_muzzle_device,Kazarov Group AK-12 Std.,0,0,0.09,-12,-14,,0,0,10,,,0,,0
-,,kazarov_group_6ch60_ak12_suppressor,Kazarov Group 6Ch60 AK-12,-7,-3,0.3,-15,-17,,-0.12,0.12,80,,,-0.19,,1000
+,,kazarov_group_6ch60_ak12_suppressor,Kazarov Group 6Ch60 AK-12,-4,-6,0.3,-15,-17,,-0.12,0.12,80,,,-0.19,,1000
 ,,fireline_bayonet_thread_adapter_for_ak12,Fireline AK-12 Bayonet,0,0,0.03,0,0,,0,0,0,,,0,,1500
 ,,kazarov_group_ak12k_5.45x39_flash_hider,Kazarov Group AK-12K 5.45x39,4,2,0.06,-10,-12,,0,0,0,,,,,500
 ,7.62x51nato_m15x1rh_muzzle_device,,,,,,,,,,,,,,,,
@@ -2734,32 +2734,32 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,af_far_7.62x51_belgian_flash_hider,AF FAR Belgian Style 7.62x51,0,0,0.08,-13,-11,,0,0,10,,,0,,500
 ,,af_far_austrian_7.62x51_stg58_flash_hider,AF FAR Austrian STG58 7.62x51,1,1,0.12,-10,-14,,0,0,20,,,0,,500
 ,,rsa_warz_series_7.62x51_flash_hider,RSA WarZ Series 7.62x51,3,1,0.05,-9,-11,,0,0,0,,,0.01,,600
-,,sig_srd762ti_suppressor,SRD762Ti,-9,-3,0.26,-11,-13,,-0.1,0.05,200,,,-0.18,,2000
-,,spiderweb_bpr_suppressor_system_bpr_1425,Spiderweb BPR System BPR-1425,-6,-2,0.16,-10,-10,,-0.08,0.03,150,,,-0.1,,2500
+,,sig_srd762ti_suppressor,SRD762Ti,-5,-7,0.26,-11,-13,,-0.1,0.05,200,,,-0.18,,2000
+,,spiderweb_bpr_suppressor_system_bpr_1425,Spiderweb BPR System BPR-1425,-3,-5,0.16,-10,-10,,-0.08,0.03,150,,,-0.1,,2500
 ,,aft17_7.62x51_3prong_european_flash_hider,AF Tournai Mk17 .308 3-Prong European,1,1,0.09,-11,-12,,0,0,10,,,0,,0
 ,,ewc_scar_sd_blackout_51_tooth_flashhider_supp_mount,EWC AFT-SD Blackout 51-Tooth Flash Hider,1,1,0.1,-14,-10,,0,0,10,,,0,,750
-,,suppressors_inc_osprey45_gen1_45acp_suppressor_7.62x51_piston,Suppressors Inc. Osprey 45 Gen 1 .45ACP w/ 7.62x51 Piston,-7,-3,0.21,-9,-14,,-0.08,0.05,100,,,-0.12,,1500
-,,suppressors_inc_osprey45_gen1_45acp_suppressor_7.62x51_piston_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP w/ 7.62x51 Piston Flipped,-7,-3,0.21,-9,-14,,-0.08,0.05,100,,,-0.12,,1500
+,,suppressors_inc_osprey45_gen1_45acp_suppressor_7.62x51_piston,Suppressors Inc. Osprey 45 Gen 1 .45ACP w/ 7.62x51 Piston,-4,-6,0.21,-9,-14,,-0.08,0.05,100,,,-0.12,,1500
+,,suppressors_inc_osprey45_gen1_45acp_suppressor_7.62x51_piston_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP w/ 7.62x51 Piston Flipped,-4,-6,0.21,-9,-14,,-0.08,0.05,100,,,-0.12,,1500
 ,,lantac_dgn762b_asr_muzzle_brake,PGTac DGN762B-ASR,-1,-1,0.09,-15,-12,,0,0,0,,,0.05,,1000
 ,,ips_7.62x51_1inch_barrel_extension,"IPS 1"" 7.62x51",-1,-1,0.05,0,-1,,0.05,0,20,,,0,,500
 ,,ips_7.62x51_2inch_barrel_extension,"IPS 2"" 7.62x51",-3,-1,0.09,0,-2,,0.1,0,40,,,-0.01,,750
 ,,ips_7.62x51_4inch_barrel_extension,"IPS 4"" 7.62x51",-4,-2,0.17,0,-4,,0.2,0,80,,,-0.02,,1000
 ,,centrefire_socom762_sfmb_muzzle_brake,Centrefire SOCOM 7.62 SFMB,-3,-1,0.09,-16,-13,,0,0,0,,,0.07,,900
 ,,odin_works_tiduro_thread_adapter_module,Odin Works Tiduro Thread Adapter Module,-1,-1,0.04,-9,-9,,0,0,-30,,,0,,300
-,,odin_works_tiduro_.338_modular_no_baffle_suppressor,Odin Works Tiduro .338 Modular No Baffle,-4,-2,0.12,-10,-8,,-0.06,0.04,120,,,-0.11,,1500
-,,odin_works_tiduro_.338_modular_3_baffle_suppressor,Odin Works Tiduro .338 Modular 3 Baffle,-7,-3,0.15,-11,-9,,-0.09,0.05,160,,,-0.14,,2000
-,,odin_works_tiduro_.338_modular_5_baffle_suppressor,Odin Works Tiduro .338 Modular 5 Baffle,-10,-4,0.18,-12,-10,,-0.12,0.06,200,,,-0.17,,3000
+,,odin_works_tiduro_.338_modular_no_baffle_suppressor,Odin Works Tiduro .338 Modular No Baffle,-2,-4,0.12,-10,-8,,-0.06,0.04,120,,,-0.11,,1500
+,,odin_works_tiduro_.338_modular_3_baffle_suppressor,Odin Works Tiduro .338 Modular 3 Baffle,-4,-6,0.15,-11,-9,,-0.09,0.05,160,,,-0.14,,2000
+,,odin_works_tiduro_.338_modular_5_baffle_suppressor,Odin Works Tiduro .338 Modular 5 Baffle,-6,-8,0.18,-12,-10,,-0.12,0.06,200,,,-0.17,,3000
 ,,smite_industries_jcomp_gen2_7.62x51_muzzle_brake,Smite Industries JCOMP Gen2 7.62x51,-1,-1,0.08,-13,-14,,0,0,0,,,0.04,,500
 ,odin_mount,,,,,,,,,,,,,,,,
 ,,odin_works_tiduro_modular_compensator,Odin Works Tiduro Modular,-1,-1,0.05,-5,-5,,0.05,-0.01,-30,,,0,,700
 ,45acp_muzzle_device,,,,,,,,,,,,,,,,
 ,,direct_thread_adapter_omega45k,.45ACP Direct thread adapter for Omega 45K suppressor,0,0,0.03,0,0,,0.05,0,5,,,,,200
 ,,45acp_thread_protector,.45ACP Thread Protector,4,2,0.01,0,0,,0,0,,,,,,200
-,,suppressors_inc_osprey45_gen1_45acp_suppressor,Suppressors Inc. Osprey 45 Gen 1 .45ACP,-9,-3,0.19,-8,-12,,-0.15,0.1,150,,,,,1500
-,,suppressors_inc_osprey45_gen1_45acp_suppressor_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP Flipped,-9,-3,0.19,-8,-12,,-0.15,0.1,150,,,,,1500
+,,suppressors_inc_osprey45_gen1_45acp_suppressor,Suppressors Inc. Osprey 45 Gen 1 .45ACP,-5,-7,0.19,-8,-12,,-0.15,0.1,150,,,,,1500
+,,suppressors_inc_osprey45_gen1_45acp_suppressor_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP Flipped,-5,-7,0.19,-8,-12,,-0.15,0.1,150,,,,,1500
 ,,egs_orthocone_45_piston,EGS Orthocone Piston,0,0,0.03,0,0,,,,,,,,,400
-,,egs_orthocone_suppressor,EGS Orthocone Suppressor,-7,-3,0.14,-10,-10,,-0.07,0.1,75,,,-0.15,,2600
-,,bd_umk45_45acp_flanged_suppressor,B&D UMK-45 .45ACP Flanged,-10,-4,0.28,-12,-15,,-0.05,0.13,175,,,-0.2,,2500
+,,egs_orthocone_suppressor,EGS Orthocone Suppressor,-4,-6,0.14,-10,-10,,-0.07,0.1,75,,,-0.15,,2600
+,,bd_umk45_45acp_flanged_suppressor,B&D UMK-45 .45ACP Flanged,-6,-8,0.28,-12,-15,,-0.05,0.13,175,,,-0.2,,2500
 ,10mm_muzzle_device,,,,,,,,,,,,,,,,
 ,,10mm_thread_protector,10mm Thread Protector,4,2,0.01,0,0,,0,0,,,,,,200
 ,,krn_10mm_kosch_thread_protector,KRN Precision 10mm Auto KOSCH,4,2,0.01,0,0,,0,0,,,,,,200
@@ -2768,7 +2768,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,5.8x42_muzzle_device,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_factory_type1_bird_cage_flash_hider,Sanxian QBZ-95 Factory Type 1 Bird Cage,3,1,0.06,-9,-4,,0,0,45,,,,,300
 ,,sanxian_qbz95_factory_type2_bird_cage_flash_hider,Sanxian QBZ-95 Factory Type 2 Bird Cage,3,1,0.07,-6,-7,,0,0,45,,,,,300
-,,sanxian_qbz95_5.8x42mm_suppressor,Sanxian QBZ-95 5.8x42mm,-6,-2,0.24,-8,-12,,-0.05,0.06,100,,,,,2000
+,,sanxian_qbz95_5.8x42mm_suppressor,Sanxian QBZ-95 5.8x42mm,-3,-5,0.24,-8,-12,,-0.05,0.06,100,,,,,2000
 ,50_muzzle_device,,,,,,,,,,,,,,,,
 ,,brevon_bers_50_suppressor,Brevon Group BERS 50,-7,-6,0.31,-13,-15,,-0.12,0.07,60,,,-0.15,,2900
 ,,brevon_bers_3_4-24_suppressor_adapter,Brevon Group BERS 3/4-24,,,0.02,,,,,,,,,,,100
@@ -2872,7 +2872,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,virticon_rm35_arcs_mount,Virticon RM35 ARCS,-1,-1,0.03,,,,,,,,,,,200
 ,,acog_rs,Acog Rear Backup Sight,1,1,0.03,,,,,,,,,,,0
 ,adapter_omega45k,,,,,,,,,,,,,,,,
-,,suppressors_inc_omega45k_45acp_suppressor,Suppressors Inc. Omega45K,-6,-2,0.13,-9,-8,,-0.1,0.1,80,,,,,1200
+,,suppressors_inc_omega45k_45acp_suppressor,Suppressors Inc. Omega45K,-3,-5,0.13,-9,-8,,-0.1,0.1,80,,,,,1200
 ,aimsports_fn_fal_universal_mlok_handguard_upper,,,,,,,,,,,,,,,,
 ,,target_sports_universal_11.3inch_hg_mlok,Target Sports Universal MLOK,0,0,0,0,0,,,,,,,,,0
 ,,target_sports_universal_11.3inch_hg_picatinny,Target Sports Universal Picatinny,0,0,0,0,0,,,,,,,,,0
@@ -2883,7 +2883,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_rear_ironsight_600m,Hart 600m,1,1,0.01,,,,,,,,,,,0
 ,,virticon_ar15_night_fighter_rear_sight_aperture,Virticon AR-15 Night Fighter,1,1,0.01,,,,,,,,,,,200
 ,ddw,,,,,,,,,,,,,,,,
-,,adw_qd,Axtell Defence Wave QD,-9,-3,0.28,-17,-19,,-0.1,0.1,70,,,-0.17,,1200
+,,adw_qd,Axtell Defence Wave QD,-5,-7,0.28,-17,-19,,-0.1,0.1,70,,,-0.17,,1200
 ,starsurp_ace_recoil_pad,,,,,,,,,,,,,,,,
 ,,starsurp_starsurp_apex_0.5_recoil_pad,StarSurp APEX M4 SOCOM Gen4,0,4,0.03,-1,-1,,,,,,,,,0
 ,rsa_sa58_mag_plate,,,,,,,,,,,,,,,,
@@ -2892,7 +2892,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,fn_fal_halbek,,,,,,,,,,,,,,,,
 ,,rhodesian_halbek_muzzle_device,Rhodesian Reproduction Halbek,-4,-2,0.07,10,-22,,0.05,0,0,,,0.06,,1200
 ,onyx_adapter,,,,,,,,,,,,,,,,
-,,onyx_1_762,Onyx One 7.62,-7,-3,0.27,-19,-14,,-0.08,0.06,70,,,-0.18,,1400
+,,onyx_1_762,Onyx One 7.62,-4,-6,0.27,-19,-14,,-0.08,0.06,70,,,-0.18,,1400
 ,hk_mag_plate,,,,,,,,,,,,,,,,
 ,,hk_mag_plate,Mag,0,0,0.02,,,,,,,,,,,0
 ,l7awm_bottom_plate,,,,,,,,,,,,,,,,
@@ -2912,7 +2912,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,deltapoint_attachment,Strauss DeltaPoint Cap,0,0,0.01,,,,,,,,,,,0
 ,,strauss_cq_deltapoint_pro_rear_ironsight,Strauss CQ DeltaPoint Pro Rear,1,0,0.02,,,,,,,,,,,200
 ,lrs_1_suppressor,,,,,,,,,,,,,,,,
-,,ss_lrs1_suppressor,Spike's Tactical Lrs-1,-7,-3,0.33,-12,-22,,-0.15,0.1,80,,,-0.18,,1200
+,,ss_lrs1_suppressor,Spike's Tactical Lrs-1,-4,-6,0.33,-12,-22,,-0.15,0.1,80,,,-0.18,,1200
 ,pjs_cqc_handguard,,,,,,,,,,,,,,,,
 ,,ihs_aug_a3_sa_cqc_handguard,IHS AUG A3 SA CQC Handguard,3,3,0.14,-2,-2,,,,,,,,,800
 ,pjs_cqc_handguard_rails,,,,,,,,,,,,,,,,
@@ -2951,7 +2951,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,calsport_handguard_short_accessory_rail_bottom,Cal Sport Short Accessory Rail,0,-1,0.04,,,,,,,,,,,300
 ,,calsport_handguard_short_accessory_rail_side,Cal Sport Short Accessory Rail,0,-1,0.04,,,,,,,,,,,300
 ,oss_bpr_supp,,,,,,,,,,,,,,,,
-,,spiderweb_bpr_suppressor_system_srm_6,Spiderweb BPR System SRM-6,-4,-2,0.14,-3,-3,,-0.06,0.03,130,,,-0.16,,1000
+,,spiderweb_bpr_suppressor_system_srm_6,Spiderweb BPR System SRM-6,-2,-4,0.14,-3,-3,,-0.06,0.03,130,,,-0.16,,1000
 ,prs_adjustment,,,,,,,,,,,,,,,,
 ,,prs_adjustable_piece,Magtap PRS Gen3,0,0,0.05,,,,,,,,,,,0
 ,pso_cup,,,,,,,,,,,,,,,,
@@ -2991,9 +2991,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,surefire_handguard_light,,,,,,,,,,,,,,,,
 ,,lm2,SureFire LM2,0,-1,0.1,,,,,,,,,,,500
 ,surefire_rc,,,,,,,,,,,,,,,,
-,,centrefire_socom556_rc2_suppressor,CentreFire SOCOM556-RC2 Fast-Attach,-6,-2,0.28,-18,-16,,-0.08,0.08,60,,,-0.17,,1500
+,,centrefire_socom556_rc2_suppressor,CentreFire SOCOM556-RC2 Fast-Attach,-3,-5,0.28,-18,-16,,-0.08,0.08,60,,,-0.17,,1500
 ,qdc_suppressors,,,,,,,,,,,,,,,,
-,,pac_qdc_crs_prt_5.56x45_suppressor,PAC QDC/CRS-PRT 5.56x45,-7,-3,0.31,-18,-18,,-0.1,0.08,70,,,-0.14,,2000
+,,pac_qdc_crs_prt_5.56x45_suppressor,PAC QDC/CRS-PRT 5.56x45,-4,-6,0.31,-18,-18,,-0.1,0.08,70,,,-0.14,,2000
 ,,pac_crs_prt_suppressor_cover,PAC CRS-PRT,0,0,0.04,,,,,,,,,,,500
 ,,pac_qdc_mcq_prt_5.56x45_suppressor,PAC QDC/MCQ-PRT 5.56x45,-1,-1,0.23,-15,-15,,-0.06,0.04,50,,,-0.06,,1800
 ,,pac_mcq_prt_suppressor_cover,PAC MCQ-PRT,0,0,0.03,,,,,,,,,,,500
@@ -3007,8 +3007,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,gxw_tailhook_mod1_brace_big,GXW Tailhook MOD 1,14,8,0.09,-6,-6,,,,,,,,,400
 ,thunderbeast_ultra,,,,,,,,,,,,,,,,
 ,,tb_5,Thunder Beast Ultra 5,-1,-1,0.12,-14,-12,,-0.04,0.04,50,,,-0.11,,1200
-,,tb_7,Thunder Beast Ultra 7,-4,-2,0.15,-15,-14,,-0.08,0.06,60,,,-0.15,,1300
-,,tb_9,Thunder Beast Ultra 9,-7,-3,0.18,-17,-14,,-0.12,0.08,70,,,-0.19,,1400
+,,tb_7,Thunder Beast Ultra 7,-2,-4,0.15,-15,-14,,-0.08,0.06,60,,,-0.15,,1300
+,,tb_9,Thunder Beast Ultra 9,-4,-6,0.18,-17,-14,,-0.12,0.08,70,,,-0.19,,1400
 ,troy_m7a1_pdw_extendable_stock,,,,,,,,,,,,,,,,
 ,,talvern_m7a1_pdw_extendable_stock,Talvern M7A1 PDW Extendable,,,0.15,,,,,,,,,,,800
 ,ubr_stock,,,,,,,,,,,,,,,,
@@ -3018,7 +3018,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,unity_offset_base_adapter,,,,,,,,,,,,,,,,
 ,,harmony_offset_optic_rmr_adapter_plate,Harmony Offset Optic RMR Adapter Plate,0,-1,0.03,,,,,,,,,,,200
 ,usgi_a2_extension,,,,,,,,,,,,,,,,
-,,onyx_gmt_halo,Onyx GMT Halo,-7,-3,0.22,-15,-16,,-0.12,0.1,80,,,-0.16,,1300
+,,onyx_gmt_halo,Onyx GMT Halo,-4,-6,0.22,-15,-16,,-0.12,0.1,80,,,-0.16,,1300
 ,vism_sight,,,,,,,,,,,,,,,,
 ,,vism_pro_rear_200m,CosmoTac VISM Pro Rear 200m,1,1,0.01,,,,,,,,,,,0
 ,,vism_pro_rear_600m,CosmoTac VISM Pro Rear 600m,1,1,0.01,,,,,,,,,,,0
@@ -3036,7 +3036,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,z24_covers,,,,,,,,,,,,,,,,
 ,,z24_covers,Z24,4,4,0.03,,,,,,,,,,,0
 ,pac_qd_suppressor,,,,,,,,,,,,,,,,
-,,pac_qdss_nt4_5.56x45_suppressor,PAC QDSS NT-4 5.56x45,-7,-3,0.33,-16,-20,,-0.12,0.1,70,,,-0.15,,1900
+,,pac_qdss_nt4_5.56x45_suppressor,PAC QDSS NT-4 5.56x45,-4,-6,0.33,-16,-20,,-0.12,0.1,70,,,-0.15,,1900
 ,grip_pod_gps_02_legs,,,,,,,,,,,,,,,,
 ,,grip_pod_gps_02_legs_ext,GPS-02 Extended,-9,3,0.09,-6,-7,,,,,,,,,0
 ,,grip_pod_gps_02_legs_col,GPS-02 Collapsed,-4,2,0.09,-4,-5,,,,,,,,,0
@@ -3255,7 +3255,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,mp5sd_barrel,,,,,,,,,,,,,,,,
 ,,hk_mp5sd_9x19_146mm_barrel,MPi-54SD 146mm 9x19,3,1,0.22,-1,-4,,0.05,0,80,,,,,1000
 ,mp5sd_suppressor,,,,,,,,,,,,,,,,
-,,hk_mp5sd_9x19_suppressor,MPi54SD 9x19,-7,-3,0.26,-12,-16,,-0.1,0.15,-180,,,-0.25,,3000
+,,hk_mp5sd_9x19_suppressor,MPi54SD 9x19,-4,-6,0.26,-12,-16,,-0.1,0.15,-180,,,-0.25,,3000
 ,surefire_mp5_flashlight,,,,,,,,,,,,,,,,
 ,,centrefire_lm1_bk_flashlight,Centrefire LM1-BK Visible Light Flashlight,0,0,0.03,,,,,,,,,,,200
 ,,centrefire_lm1_b_bk_flashlight,Centrefire LM1-B-BK Visible Light Flashlight,0,0,0.04,,,,,,,,,,,300

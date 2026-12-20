@@ -1,0 +1,10 @@
+name,horizontal_recoil,vertical_recoil,price,note
+rsa_sg58_metric_mlok_full_length_bottom_handguard,-13,-12,2000,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_mid_length_bottom_handguard,-9,-8,1700,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_pistol_length_bottom_handguard,-5,-5,1350,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+target_sports_universal_11.3inch_mlok_hg_lower,-11,-13,2000,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_full_length_top_handguard,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_mid_length_top_handguard,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_pistol_length_top_handguard,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
+target_sports_universal_11.3inch_hg_mlok,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
+target_sports_universal_11.3inch_hg_picatinny,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)

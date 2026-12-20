@@ -3544,8 +3544,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,placer,,,,,,,,,,,,,,,,
 ,,PlacingTool,AN/PRC 152 Type A Radio,,,0.2,,,,,,,,,,,100
 ,launcher,,,,,,,,,,,,,,,,
-,,RPG7,RPG-7,-1,39,0,80,90,0,2.5,1,220,,,1,-0.093,100000
-,,PSRL,PSRL,-6,38,0,75,95,0,2.5,1,220,,,1,-0.076,140000
+,,RPG7,RPG-7,0,39,0,80,90,0,2.5,1,220,,,1,-0.093,100000
+,,PSRL,PSRL,-10,38,0,75,95,0,2.5,1,220,,,1,-0.076,140000
 ,wearable,,,,,,,,,,,,,,,,
 ,,cummerbund_magazine,default_cummerbund,,,,,,,,,,,,,,
 ,,technix_black_gloves,,,,,,,,,,,,,,,

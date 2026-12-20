@@ -43,7 +43,7 @@ hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,1,1,1,"Barrel: 3/4 of 2E to handlin
 hart_m4a1_5.56x45_368mm_govt_c_barrel,barrel,0,0,0,E 0 stays 0/0
 hart_m4a1_5.56x45_368mm_socom_c_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 hart_m4a1_front_side_sling_swivel,barrel,3,1,2,"Default 3/4 handling, 1/4 stability"
-hdts_ump45_200mm_threaded_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+hdts_ump45_200mm_threaded_barrel,barrel,0,0,-2,"0/0; old ergo -2 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
 hi_dog_hdd_tactical_scarh_267mm_7.62x51_barrel,barrel,18,6,12,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 hilt_defense_scar47_394mm_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_g3_406mm_barrel,barrel,0,0,0,E 0 stays 0/0
@@ -54,7 +54,7 @@ hk_msg90a1_threaded_600mm_barrel,barrel,-13,1,-6,"Marksman barrel: barrel rule, 
 hk_psg1_bull_650mm_barrel,barrel,-13,1,-5,"Marksman barrel: barrel rule, then 4 points handling to stability; round-8 value -6"
 hk_ump45_200mm_flanged_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_ump9_200mm_flanged_barrel,barrel,0,0,0,E 0 stays 0/0
-hk_ump9_200mm_trilug_threaded_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+hk_ump9_200mm_trilug_threaded_barrel,barrel,0,0,-2,"0/0; old ergo -2 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
 i_24_14_ta,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 ips_1_2x28_to_5_8x24_knurled_thread_adapter,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 ips_5.56x45_1inch_barrel_extension,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
@@ -135,7 +135,7 @@ mp_133_750mm_barrel,barrel,-5,-5,-10,"Barrel: handling as before; stability +1 (
 mp_133_750mm_rib_barrel,barrel,-4,-5,-9.5,"Barrel: handling as before; stability +1 (set default) - 0.6 per inch vs the 510mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 mp_133_sawn_off_340mm_barrel,barrel,4,5,4,"Barrel: handling as before; stability +1 (set default) - 0.6 per inch vs the 510mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 odin_works_tiduro_modular_compensator,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-omega_ump45_200mm_trilug_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+omega_ump45_200mm_trilug_barrel,barrel,0,0,-1,"0/0; old ergo -1 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
 pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,1,1,1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 pcm_mpi54n_9x19_225mm_barrel,barrel,-1,0,-0.5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"

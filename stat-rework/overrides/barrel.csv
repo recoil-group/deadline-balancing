@@ -1,0 +1,4 @@
+name,horizontal_recoil,vertical_recoil,note
+hk_ump9_200mm_trilug_threaded_barrel,2,3,"Old ergo -2 moved to recoil: +1 HRec, +2 VRec; h/s 0/0 (Tezu 2026-12-20)"
+hdts_ump45_200mm_threaded_barrel,2,2,"Old ergo -2 moved to recoil: +1 HRec, +2 VRec; h/s 0/0 (Tezu 2026-12-20)"
+omega_ump45_200mm_trilug_barrel,1,-1,"Old ergo -1 moved to recoil: +0.5 HRec rounded up to +1, +1 VRec; h/s 0/0 (Tezu 2026-12-20)"

@@ -2238,7 +2238,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_ump9_bcg,UMK-9,0,0,0.15,0,0,0,0,0,0,,0,,,500
 ,ump9_barrel,,,,,,,,,,,,,,,,
 ,,hk_ump9_200mm_flanged_barrel,UMK-9 200mm 9x19 Flanged,0,0,0.28,-1,0,,0,,70,,,,,500
-,,hk_ump9_200mm_trilug_threaded_barrel,UMK-9 200mm 9x19 Tri-Lug Threaded,-3,-1,0.28,1,1,,0.05,,70,,,,,1000
+,,hk_ump9_200mm_trilug_threaded_barrel,UMK-9 200mm 9x19 Tri-Lug Threaded,0,0,0.28,2,3,,0.05,,70,,,,,1000
 ,ump45_bcg,,,,,,,,,,,,,,,,
 ,,hk_ump45_bcg,UMK-45,0,0,0.16,0,0,0,0,0,0,,,,,0
 ,ump_bolt_catch,,,,,,,,,,,,,,,,
@@ -2253,8 +2253,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_mp5k_polymer_handguard,MP5K Polymer,15,15,0.15,-7,-5,,,,,,,,,1500
 ,ump45_barrel,,,,,,,,,,,,,,,,
 ,,hk_ump45_200mm_flanged_barrel,UMK45 200mm .45ACP Flanged,0,0,0.3,-2,-1,,0,0.06,-15,,,,,0
-,,hdts_ump45_200mm_threaded_barrel,HDTS UMK45 200mm .45ACP Threaded,-3,-1,0.31,1,0,,0.08,0.06,-21,,,,,750
-,,omega_ump45_200mm_trilug_barrel,OMEGA UMK45 200mm .45ACP Tri-Lug,-1,-1,0.3,0,-2,,0.05,0.06,-18,,,,,300
+,,hdts_ump45_200mm_threaded_barrel,HDTS UMK45 200mm .45ACP Threaded,0,0,0.31,2,2,,0.08,0.06,-21,,,,,750
+,,omega_ump45_200mm_trilug_barrel,OMEGA UMK45 200mm .45ACP Tri-Lug,0,0,0.3,1,-1,,0.05,0.06,-18,,,,,300
 ,kf_416_barrel_sight,,,,,,,,,,,,,,,,
 ,,33mm_open_front_folding_iron_sight,33mm Open Front,1,1,0.02,,,,,,,,,,,0
 ,,33mm_open_front_folding_iron_sight_folded,33mm Open Front Folded,1,1,0.02,,,,,,,,,,,0

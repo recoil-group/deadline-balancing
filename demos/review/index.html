@@ -128,6 +128,7 @@ const LBL={ok:'Looks good',chg:'Needs change',dis:'Discuss',term:'Terminate'};
 const SD={ok:'Looks good',chg:'Needs change',dis:'Discuss',term:'Terminated'};
 const SL={ergonomics:'Ergo',handling:'H',stability:'Stab',reload_time:'Reload',weight:'kg',horizontal_recoil:'HRec',vertical_recoil:'VRec',magazine_capacity:'Cap',barrel_deviation:'Dev',bullet_damage:'Dmg',bullet_velocity:'Vel',fire_rate:'RoF',muzzle_loudness:'Loud',price:'$'};
 const CAL={ammo_9x18:'9×18mm Makarov',ammo_9x19:'9×19mm',ammo_762x25:'7.62×25mm Tokarev',ammo_45acp:'.45 ACP',ammo_40sv:'.40 S&W',ammo_10mm:'10mm Auto',ammo_357_mag:'.357 Magnum',ammo_44_mag:'.44 Magnum',ammo_50_action_express:'.50 AE',ammo_556x45:'5.56×45mm','ammo_5.45x39':'5.45×39mm','ammo_5.8x42':'5.8×42mm',ammo_762x39:'7.62×39mm',ammo_762x51:'7.62×51mm / .308','ammo_7.62x54r':'7.62×54mmR',ammo_12g:'12 gauge',rpg7_warhead:'RPG-7 warheads'};
+const CST={ok:'Approve',chg:'Disapprove'},CSD={ok:'Approved',chg:'Disapproved'};let CH={},CHG=[];
 const TYPES=['Pistols','SMGs','Rifles','Shotguns','Launchers','Other'];
 let D=null,R={},cur=null,q='',filt='all';
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
@@ -138,6 +139,7 @@ const banner=t=>{const b=$('banner');b.textContent=t;b.classList.toggle('on',!!t
 
 function sections(){
   const s=[];
+  s.push({id:'recent',name:'Recently updated',type:'Changes',groups:CHG});
   for(const g of D.guns) s.push({id:'gun-'+g.id.toLowerCase().replace(/_/g,'-'),name:g.name,type:g.type,groups:[['Weapon base',g.base],...Object.entries(g.secs)]});
   s.push({id:'rail',name:'MLOK / Picatinny attachments',type:'Shared',groups:Object.entries(D.rail).filter(x=>x[1].length)});
   s.push({id:'ammo',name:'Ammo',type:'Shared',groups:Object.entries(D.ammo).sort((a,b)=>{const o=Object.keys(CAL);return (o.indexOf(a[0])+1||99)-(o.indexOf(b[0])+1||99)}).map(([c,v])=>[CAL[c]||c,v])});
@@ -150,8 +152,8 @@ const barHTML=c=>['ok','chg','dis'].map(x=>`<i class="${x}" style="width:${c.n?c
 
 function renderNav(){
   const by={};for(const s of SECS)(by[s.type]=by[s.type]||[]).push(s);
-  $('nav').innerHTML=[...TYPES,'Shared'].filter(t=>by[t]).map(t=>`<h3>${t==='Shared'?'Attachments & ammo':t}</h3>`+by[t].map(s=>{const c=counts(keysOf(s));return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small></a>`}).join('')).join('');
-  const all=[...new Set(SECS.flatMap(keysOf))],c=counts(all);
+  $('nav').innerHTML=['Changes',...TYPES,'Shared'].filter(t=>by[t]).map(t=>`<h3>${t==='Shared'?'Attachments & ammo':t==='Changes'?'Repo changes':t}</h3>`+by[t].map(s=>{const c=counts(keysOf(s));return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small></a>`}).join('')).join('');
+  const all=[...new Set(SECS.filter(x=>x.id!=='recent').flatMap(keysOf))],c=counts(all);
   $('pct').textContent=(c.n?Math.floor(c.done/c.n*100):100)+'%';
   $('tot').textContent=`${c.done} of ${c.n} items marked · ${c.chg} need changes · ${c.dis} to discuss`+(c.term?` · ${c.term} terminated`:'');
   $('totbar').innerHTML=barHTML(c);
@@ -159,8 +161,18 @@ function renderNav(){
 function chips(s,cmp){return Object.entries(s||{}).filter(([k,v])=>v!==''&&v!=null).map(([k,v])=>{const ch=cmp&&k in cmp&&String(cmp[k])!==String(v);return `<span class="${ch?'diff':''}${k==='ergonomics'?' ergo':''}"><b>${SL[k]||esc(k)}</b>${esc(v)}</span>`}).join('')}
 function statBlock(it){if(!it.s&&!it.o)return'';const now=Object.keys(it.s||{}).length?`<div class="chips"><em>Now</em>${chips(it.s,it.o)}</div>`:'';const old=it.o?`<div class="chips old"><em>Old</em>${chips(it.o,it.s)}</div>`:(it.c==='check'?'':'<div class="chips old"><em>Old</em><span>not in the pre-rework sheet</span></div>');return now+old}
 function fmtDate(t){if(!t)return'';const d=new Date(t);return d.toLocaleDateString(undefined,{month:'short',day:'numeric'})+' '+d.toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})}
-function metaHTML(r){if(!r||!r.by)return'';return `<b>${esc(r.by)}</b> · ${esc(SD[r.status]||'cleared')} · ${esc(fmtDate(r.at))}`+''}
+function metaHTML(r,k){if(!r||!r.by)return'';return `<b>${esc(r.by)}</b> · ${esc(((k||'').startsWith('chg:')?CSD:SD)[r.status]||'cleared')} · ${esc(fmtDate(r.at))}`+''}
+function changeRowHTML(k){
+  const e=CH[k],r=R[k]||{};
+  const d=e.diff.map(([f,a,b])=>`<span><b>${SL[f]||esc(f)}</b>${esc(a===''?'none':a)} → ${esc(b===''?'none':b)}</span>`).join('');
+  const kind=e.kind==='added'?'New item':e.kind==='removed'?'Removed':'Changed';
+  return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(k)}">
+   <div><div class="nm">${esc(e.name)}</div><div class="id">${kind} · ${esc(e.key)}</div><div class="chips">${d}</div></div>
+   <div class="st" role="group" aria-label="Verdict">${Object.entries(CST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}">${r.status===s?CSD[s]:l}</button>`).join('')}</div>
+   <div class="nt"><textarea rows="1" maxlength="500" aria-label="Note" placeholder="Note (optional)" id="n-${esc(docId(k))}">${esc(r.note||'')}</textarea><div class="meta">${metaHTML(r,k)}</div></div></div>`;
+}
 function rowHTML(k){
+  if(k.startsWith('chg:'))return changeRowHTML(k);
   const it=D.items[k]||{n:k},r=R[k]||{};
   const gunNames=(it.w||[]).map(w=>D.guns.find(g=>g.id===w)?.name||w);
   const also=cur.id==='rail'||cur.id==='ammo'?(gunNames.length?'Fits: '+gunNames.join(', '):''):(gunNames.length>1?'Shared with: '+gunNames.filter(n=>n!==cur.name).join(', '):'');
@@ -170,7 +182,7 @@ function rowHTML(k){
    <div class="nt"><textarea rows="1" maxlength="500" aria-label="Note" placeholder="Note (optional)" id="n-${esc(docId(k))}">${esc(r.note||'')}</textarea><div class="meta">${metaHTML(r)}</div></div></div>`;
 }
 function visible(k){
-  const it=D.items[k]||{},r=R[k];
+  const it=CH[k]?{n:CH[k].name+' '+CH[k].msg+' '+CH[k].author}:(D.items[k]||{}),r=R[k];
   if(filt!=='term'&&r&&r.status==='term')return false;
   if(filt==='todo'&&r&&ST[r.status])return false;
   if(filt in ST&&(!r||r.status!==filt))return false;
@@ -180,10 +192,10 @@ function visible(k){
 const openState={};
 function renderBody(){requestAnimationFrame(()=>fitAll());
   const s=cur;$('title').textContent=s.name;
-  $('hint').textContent=s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts shared with other guns show where else they fit, and a mark here counts there too. Rail attachments and ammo have their own sections.';
+  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Approve or disapprove each change, with a note if you disagree.':s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts shared with other guns show where else they fit, and a mark here counts there too. Rail attachments and ammo have their own sections.';
   $('body').innerHTML=s.groups.map(([g,keys],i)=>{
     const vk=keys.filter(visible),c=counts(keys),o=openState[s.id+'|'+g]??(i<3||!!q||filt!=='all');
-    return `<details class="sec" data-g="${esc(g)}" ${o?'open':''}><summary><b>${esc(g)}</b><small>${c.done}/${c.n}${vk.length!==keys.length?` · ${vk.length} shown`:''}</small><span class="bar">${barHTML(c)}</span></summary>${vk.length?vk.map(rowHTML).join(''):'<div class="empty">Nothing here matches.</div>'}</details>`}).join('');
+    return `<details class="sec" data-g="${esc(g)}" ${o?'open':''}><summary><b>${esc(g)}</b><small>${c.done}/${c.n}${vk.length!==keys.length?` · ${vk.length} shown`:''}</small><span class="bar">${barHTML(c)}</span></summary>${vk.length?vk.map(rowHTML).join(''):'<div class="empty">Nothing here matches.</div>'}</details>`}).join('')||(s.id==='recent'?'<div class="empty">No stat changes have been pushed since the page went live. New ones appear here a minute or two after a push.</div>':'');
 }
 function patch(k){
   for(const el of document.querySelectorAll('.row')){
@@ -192,13 +204,14 @@ function patch(k){
     el.className='row '+(ST[r.status]?r.status:'');
     el.querySelectorAll('.st button').forEach(b=>{b.setAttribute('aria-pressed',String(r.status===b.dataset.s));if(b.dataset.s==='term'&&!b.classList.contains('armed'))b.textContent=r.status==='term'?'Terminated':'Terminate'});
     const inp=el.querySelector('.nt textarea');if(document.activeElement!==inp){inp.value=r.note||'';fit(inp)}
-    el.querySelector('.meta').innerHTML=metaHTML(r);
+    el.querySelector('.meta').innerHTML=metaHTML(r,k);
+    if(k.startsWith('chg:'))el.querySelectorAll('.st button').forEach(b=>b.textContent=r.status===b.dataset.s?CSD[b.dataset.s]:CST[b.dataset.s]);
   }
   for(const d of document.querySelectorAll('details.sec')){const g=cur.groups.find(x=>x[0]===d.dataset.g);if(g&&g[1].includes(k)){const c=counts(g[1]);d.querySelector('summary small').textContent=c.done+'/'+c.n;d.querySelector('summary .bar').innerHTML=barHTML(c)}}
 }
 function renderRecent(){
-  const l=Object.entries(R).filter(([k,r])=>r.at&&D.items[k]).sort((a,b)=>b[1].at-a[1].at).slice(0,15);
-  $('recent').innerHTML=l.length?l.map(([k,r])=>`<li><b>${esc(r.by)}</b> marked ${esc(D.items[k]?.n||k)} as ${esc(SD[r.status]||'cleared')}${r.note?` (“${esc(r.note)}”)`:''} · ${esc(fmtDate(r.at))}</li>`).join(''):'<li>No marks yet.</li>';
+  const l=Object.entries(R).filter(([k,r])=>r.at&&(D.items[k]||CH[k])).sort((a,b)=>b[1].at-a[1].at).slice(0,15);
+  $('recent').innerHTML=l.length?l.map(([k,r])=>`<li><b>${esc(r.by)}</b> ${CH[k]?`${esc(CSD[r.status]?CSD[r.status].toLowerCase():'cleared')} the change to ${esc(CH[k].name)}`:`marked ${esc(D.items[k]?.n||k)} as ${esc(SD[r.status]||'cleared')}`}${r.note?` (“${esc(r.note)}”)`:''} · ${esc(fmtDate(r.at))}</li>`).join(''):'<li>No marks yet.</li>';
 }
 function go(){
   const h=location.hash.slice(1);
@@ -265,7 +278,8 @@ $('copy').addEventListener('click',async()=>{
 
 (async()=>{
   try{
-    const res=await fetch('data.json');D=await res.json();
+    const res=await fetch('data.json',{cache:'no-cache'});D=await res.json();
+    try{const cr=await fetch('changes.json',{cache:'no-cache'});const L=cr.ok?await cr.json():[];const by={};for(const e of L.slice().reverse()){const k='chg:'+e.id;CH[k]=e;const g=(e.msg||'').split('\n')[0]+' · '+(e.author||'')+' · '+fmtDate(e.date)+' · '+e.sha.slice(0,7);(by[g]=by[g]||[]).push(k)}CHG=Object.entries(by)}catch(e){}
   }catch(e){$('title').textContent='Could not load the item list.';return}
   $('sub').textContent=`Every gun, rail attachment and ammo load in Deadline (balancing sheet ${D.version}), to mark off as reviewed.`;
   SECS=sections();go();renderRecent();

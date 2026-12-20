@@ -159,8 +159,12 @@ function sections(){
   s.push({id:'recent',name:'Recently updated',type:'Changes',groups:CHG});
   for(const g of D.guns) s.push({id:'gun-'+g.id.toLowerCase().replace(/_/g,'-'),name:g.name,type:g.type,groups:[['Weapon base',g.base],...Object.entries(g.secs)]});
   for(const x of D.shared||[]) s.push({id:x.id,name:x.name,type:'Shared parts',groups:x.groups});
-  s.push({id:'rail',name:'MLOK / Picatinny attachments',type:'Shared',groups:Object.entries(D.rail).filter(x=>x[1].length)});
-  s.push({id:'ammo',name:'Ammo',type:'Shared',groups:Object.entries(D.ammo).sort((a,b)=>{const o=Object.keys(CAL);return (o.indexOf(a[0])+1||99)-(o.indexOf(b[0])+1||99)}).map(([c,v])=>[CAL[c]||c,v])});
+  const MNT=k=>{const c=D.items[k]?.c;return c==='picatinny'?'Picatinny':c==='mlok'?'MLOK':c==='ak_dovetail_mount'?'AK dovetail':'Parts that attach to other attachments'};
+  const MO=['Picatinny','MLOK','AK dovetail','Parts that attach to other attachments'];
+  for(const [n,keys] of Object.entries(D.rail)){if(!keys.length)continue;const by={};for(const k of keys)(by[MNT(k)]=by[MNT(k)]||[]).push(k);
+    s.push({id:'rail-'+n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),name:n,type:'Rail attachments',groups:MO.filter(m=>by[m]).map(m=>[m,by[m]])})}
+  for(const [c,v] of Object.entries(D.ammo).sort((a,b)=>{const o=Object.keys(CAL);return (o.indexOf(a[0])+1||99)-(o.indexOf(b[0])+1||99)}))
+    s.push({id:'ammo-'+c.toLowerCase().replace(/[^a-z0-9]+/g,'-'),name:CAL[c]||c,type:'Ammo',groups:[[CAL[c]||c,v]]});
   return s;
 }
 let SECS=[];
@@ -181,9 +185,9 @@ const barHTML=c=>['ok','chg','dis'].map(x=>`<i class="${x}" style="width:${c.n?c
 function renderNav(){
   const by={};for(const s of SECS)(by[s.type]=by[s.type]||[]).push(s);
   const me=$('who').value.trim().toLowerCase();
-  $('nav').innerHTML=['Changes',...TYPES,'Shared parts','Shared'].filter(t=>by[t]).map(t=>{
+  $('nav').innerHTML=['Changes',...TYPES,'Shared parts','Rail attachments','Ammo'].filter(t=>by[t]).map(t=>{
     const gc=counts([...new Set(by[t].flatMap(keysOf))]);
-    return `<div class="grp ${shut.has(t)?'shut':''}"><h3><button type="button" data-t="${esc(t)}" aria-expanded="${!shut.has(t)}">${t==='Shared'?'Attachments & ammo':t==='Changes'?'Repo changes':t}<small>${gc.done}/${gc.n}</small></button></h3><div class="items">`+by[t].map(s=>{const c=counts(keysOf(s)),cl=claimOf(s.id);return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''} ${cl&&cl.by.toLowerCase()===me?'mine':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small>${cl?`<span class="cl">Claimed by ${esc(cl.by)}</span>`:''}</a>`}).join('')+'</div></div>'}).join('');
+    return `<div class="grp ${shut.has(t)?'shut':''}"><h3><button type="button" data-t="${esc(t)}" aria-expanded="${!shut.has(t)}">${t==='Rail attachments'?'MLOK / Picatinny attachments':t==='Changes'?'Repo changes':t}<small>${gc.done}/${gc.n}</small></button></h3><div class="items">`+by[t].map(s=>{const c=counts(keysOf(s)),cl=claimOf(s.id);return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''} ${cl&&cl.by.toLowerCase()===me?'mine':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small>${cl?`<span class="cl">Claimed by ${esc(cl.by)}</span>`:''}</a>`}).join('')+'</div></div>'}).join('');
   renderClaim();
   const all=[...new Set(SECS.filter(x=>x.id!=='recent').flatMap(keysOf))],c=counts(all);
   $('pct').textContent=(c.n?Math.floor(c.done/c.n*100):100)+'%';
@@ -207,7 +211,7 @@ function rowHTML(k){
   if(k.startsWith('chg:'))return changeRowHTML(k);
   const it=D.items[k]||{n:k},r=R[k]||{};
   const gunNames=(it.w||[]).map(w=>D.guns.find(g=>g.id===w)?.name||w);
-  const also=cur.id==='rail'||cur.id==='ammo'||cur.id.startsWith('shared-')?(gunNames.length?'Fits: '+gunNames.join(', '):''):(gunNames.length>1?'Shared with: '+gunNames.filter(n=>n!==cur.name).join(', '):'');
+  const also=cur.id.startsWith('rail-')||cur.id.startsWith('ammo-')||cur.id.startsWith('shared-')?(gunNames.length?'Fits: '+gunNames.join(', '):''):(gunNames.length>1?'Shared with: '+gunNames.filter(n=>n!==cur.name).join(', '):'');
   return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(k)}">
    <div><div class="nm">${esc(it.n)}</div><div class="id">${esc(k.startsWith('gun:')?it.c:k)}${it.cat?' · '+esc(it.cat):''}</div>${statBlock(it)}${also?`<div class="also">${esc(also)}</div>`:''}</div>
    <div class="st" role="group" aria-label="Status">${Object.entries(ST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}" title="${s==='term'?'Remove from review: not in the current game':l}">${s==='term'&&r.status==='term'?'Terminated':l}</button>`).join('')}</div>
@@ -224,7 +228,7 @@ function visible(k){
 const openState={};
 function renderBody(){requestAnimationFrame(()=>fitAll());
   const s=cur;$('title').textContent=s.name;
-  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Each row is the item’s normal review mark, so marking it here is the same as marking it on its gun or shared page.':s.id.startsWith('shared-')?(/suppress|thread/i.test(s.name)?'Every '+(/suppress/i.test(s.name)?'suppressor':'thread adapter')+' in the game, grouped by caliber, including ones that only fit one gun.':'Parts that fit more than one gun, listed once here instead of on every gun page, grouped by '+(/muzzle/i.test(s.name)?'caliber.':'the guns they fit.'))+' A mark here counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts that fit other guns too, and all suppressors and thread adapters, are listed once under Shared parts (links below). Rail attachments and ammo have their own sections.';
+  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Each row is the item’s normal review mark, so marking it here is the same as marking it on its gun or shared page.':s.id.startsWith('shared-')?(/suppress|thread/i.test(s.name)?'Every '+(/suppress/i.test(s.name)?'suppressor':'thread adapter')+' in the game, grouped by caliber, including ones that only fit one gun.':'Parts that fit more than one gun, listed once here instead of on every gun page, grouped by '+(/muzzle/i.test(s.name)?'caliber.':'the guns they fit.'))+' A mark here counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id.startsWith('rail-')?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id.startsWith('ammo-')?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts that fit other guns too, and all suppressors and thread adapters, are listed once under Shared parts (links below). Rail attachments and ammo have their own sections.';
   const g=s.id.startsWith('gun-')&&D.guns.find(x=>'gun-'+x.id.toLowerCase().replace(/_/g,'-')===s.id);
   $('links').hidden=!(g&&g.shared&&g.shared.length);
   $('links').innerHTML=g&&g.shared?'Shared parts that fit this gun: '+g.shared.map(([id,n,c])=>`<a href="#${esc(id)}">${esc(n)} (${c})</a>`).join(' · '):'';
@@ -250,7 +254,7 @@ function renderRecent(){
 }
 function go(){
   const h=location.hash.slice(1);
-  cur=SECS.find(s=>s.id===h)||SECS[0];
+  cur=SECS.find(s=>s.id===h)||(h==='rail'||h==='ammo'?SECS.find(s=>s.id.startsWith(h+'-')):null)||SECS[0];
   renderNav();renderBody();$('nav').classList.remove('open');
 }
 const queue={};

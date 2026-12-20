@@ -23,8 +23,10 @@ def oldof(n):
 
 WTYPE={'pistol':'Pistols','rifle':'Rifles','shotgun':'Shotguns','smg':'SMGs','launcher':'Launchers','turret':'Other'}
 weap={}
+DROPW={'Turret'}  # unused content (Tezu 2026-12-20): handheld turret is not reviewed
+DROPC={'theoretical_barrel'}  # the turret's placeholder barrel
 for c,r in items:
-    if c in WTYPE: weap[r['name']]={'id':r['name'],'name':r['pretty_name'] or r['name'],'type':WTYPE[c]}
+    if c in WTYPE and r['name'] not in DROPW: weap[r['name']]={'id':r['name'],'name':r['pretty_name'] or r['name'],'type':WTYPE[c]}
 # native class reachability from tree.json (stop at rails)
 T=json.load(open(f'{D}/stat-rework/data/tree.json',encoding='utf-8'));TC=T['classes'];TA=T['attachments']
 STOP={'picatinny','mlok','ak_dovetail_mount'}
@@ -92,12 +94,15 @@ out_items=[]; rail=[]; ammo=[]
 for c,r in items:
     n=r['name']
     if c in WTYPE or c in ('wearable','throwable','placer'): 
-        if c in WTYPE: weap[n]['stats']={k:r[k] for k in STATS if r.get(k)}; weap[n]['old']=oldof(n)
+        if n in weap: weap[n]['stats']={k:r[k] for k in STATS if r.get(k)}; weap[n]['old']=oldof(n)
         continue
+    if c in DROPC: continue
+    raw=wfor(c,n)
+    if raw and raw<=DROPW: continue  # parts that only fit a dropped weapon
     i=idx.get(n,{})
     fam=i.get('family') or (cfam[c].most_common(1)[0][0] if cfam.get(c) else fam_guess(c,n,''))
     cat=i.get('category','')
-    ws=sorted(wfor(c,n))
+    ws=sorted(raw&set(weap))
     it={'k':n,'n':r['pretty_name'] or n,'c':c,'cat':cat,'s':{k:r[k] for k in STATS if r.get(k)},'o':oldof(n)}
     if fam=='ammo' or (c or '').startswith('ammo_') or c in('rpg7_warhead',):
         it['cal']=c; it['w']=ws; ammo.append(it); continue
@@ -115,6 +120,61 @@ for c,r in items:
         else: sub='Other rail parts'
         it['sec']=sub; it['w']=ws; rail.append(it); continue
     it['sec']=SEC.get(fam,'Other'); it['w']=ws; out_items.append(it)
+# shared parts: suppressors and thread adapters always, everything else when it fits 2+ guns
+def muzkind(it):
+    n=it['k'].lower();cat=(it.get('cat') or '').lower()
+    if 'thread adapter' in cat or 'thread_adapter' in n or cat=='muzzle adapter' or 'adapter_module' in n or 'supp_adapter' in n: return 'Thread adapters'
+    if 'mount' in cat or 'shield' in n: return None
+    if ('suppressor' in cat and 'flash' not in cat) or ('suppressor' in n and not re.search('flash_?suppressor|flashsuppressor',n)): return 'Suppressors'
+    return None
+CALRX=[(r'5\.56|556|_223|223cb|stanag','5.56×45mm'),(r'5\.45|545|ak74|ak12|aks74','5.45×39mm'),(r'5\.8x42|qbz95','5.8×42mm'),(r'7\.62x39|akm|sr47|ak47','7.62×39mm'),
+ (r'7\.62x54|mosin','7.62×54mmR'),(r'7\.62x51|\.308|_308|762|\.338|ar10|scar_h|srd762','7.62×51mm / .308'),(r'10mm','10mm Auto'),(r'40sw|40sv','.40 S&W'),(r'45acp|omega45|osprey45|umk45|\.45','.45 ACP'),
+ (r'50ae|50_muzzle|bers','.50 AE'),(r'9x18|_pm_','9×18mm'),(r'9x19|9mm|_9_|naughty_9|srd9|alpha9|osprey9|mp9|mp5|vityaz|obsidian','9×19mm'),(r'ak_barrel_end','AK 5.45 / 7.62×39')]
+def calof(it):
+    for src in (it['c'] or '',it['k']):
+        for rx,lab in CALRX:
+            if re.search(rx,src.lower()): return lab
+    return None
+PLAT=[('AR-15',{'M4A1','KF416','MK9'}),('AK',{'AK12','AK308','AK_762','AK_545','AK_545_Carbine','AK_9'}),('MK-16/17',{'SCARL','SCARH','SCAR47'}),
+ ('KF roller (KG-31, MPi-54)',{'G3','MP5'}),('KOSCH / Glock 20',{'KOSCH','Glock20'}),('Sic P-series',{'P226','P320'}),('Pump shotguns',{'Remington870','MP133'})]
+def platlabel(ws):
+    out=[];left=set(ws)
+    for lab,gs in PLAT:
+        if left&gs: out.append(lab);left-=gs
+    out+=sorted(weap[w]['name'] for w in left)
+    return ' + '.join(out) if len(out)<=4 else 'Cross-platform (5+ gun families)'
+SHORDER=['Suppressors','Muzzle devices','Thread adapters','Handguards','Magazines','Barrels','Stocks','Receivers','Pistol grips','Iron sights','Magazine controls','Internals & controls','Gun-specific optics & mounts','Other']
+SHNAME={'Other':'Other shared parts','Gun-specific optics & mounts':'Shared optics & mounts','Suppressors':'Suppressors','Thread adapters':'Thread adapters'}
+shared=collections.defaultdict(lambda:collections.defaultdict(list))
+for it in out_items:
+    mk=muzkind(it) if it['sec'] in('Muzzle devices','Barrels','Other','Gun-specific optics & mounts') else None
+    if mk: it['shsec']=mk
+    elif len(it['w'])>=2: it['shsec']=it['sec']
+    else: continue
+    sec=it['shsec']
+    if sec in('Suppressors','Muzzle devices','Thread adapters'): grp=calof(it)
+    else: grp=platlabel(it['w'])
+    it['grp']=grp
+# muzzle items with no caliber in the name: borrow the caliber most common among muzzle parts with the same guns
+bys=collections.defaultdict(collections.Counter)
+for it in out_items:
+    if it.get('shsec') in('Suppressors','Muzzle devices','Thread adapters') and it['grp']: bys[tuple(it['w'])][it['grp']]+=1
+for it in out_items:
+    if 'shsec' not in it: continue
+    if it['grp'] is None:
+        cc=bys.get(tuple(it['w']))
+        it['grp']=cc.most_common(1)[0][0] if cc else 'Other calibers'
+    shared[it['shsec']][it['grp']].append(it['k'])
+CALORDER=['9×18mm','9×19mm','.45 ACP','.40 S&W','10mm Auto','.50 AE','5.56×45mm','5.45×39mm','AK 5.45 / 7.62×39','5.8×42mm','7.62×39mm','7.62×51mm / .308','7.62×54mmR']
+sharedsecs=[]
+for sec in SHORDER:
+    if sec not in shared: continue
+    g=shared[sec]
+    if sec in('Suppressors','Muzzle devices','Thread adapters'): keys=sorted(g,key=lambda x:(CALORDER.index(x) if x in CALORDER else 99,x))
+    else: keys=sorted(g,key=lambda x:(-len(g[x]),x))
+    sharedsecs.append({'id':'shared-'+re.sub('[^a-z0-9]+','-',sec.lower()).strip('-'),'name':SHNAME.get(sec,'Shared '+sec.lower()),
+        'groups':[[k,sorted(g[k],key=lambda i:i)] for k in keys]})
+SECID={s['name']:s['id'] for s in sharedsecs}
 # per gun
 order=['Weapon base','Handguards','Magazines','Barrels','Stocks','Receivers','Other','Muzzle devices','Pistol grips','Iron sights','Magazine controls','Internals & controls','Gun-specific optics & mounts']
 guns=[]
@@ -123,11 +183,15 @@ for wid,w in weap.items():
     secs['Weapon base']=[{'k':'gun:'+wid+':base','n':w['name']+' base stats','c':'weapon row','s':w.get('stats',{}),'o':w.get('old')},
         {'k':'gun:'+wid+':default','n':'Default build feel (handling, stability, recoil)','c':'check','s':{}},
         {'k':'gun:'+wid+':progression','n':'Unlock level and price','c':'check','s':{}}]
+    shc=collections.Counter()
     for it in out_items:
-        if wid in it['w']: secs[it['sec']].append(it['k'])
+        if wid not in it['w']: continue
+        if 'shsec' in it: shc[it['shsec']]+=1
+        else: secs[it['sec']].append(it['k'])
     for s in secs:
         if s!='Weapon base': secs[s]=sorted(secs[s],key=lambda k:k)
-    guns.append({'id':wid,'name':w['name'],'type':w['type'],'base':secs['Weapon base'],'secs':{s:v for s,v in secs.items() if s!='Weapon base' and v}})
+    guns.append({'id':wid,'name':w['name'],'type':w['type'],'base':secs['Weapon base'],'secs':{s:v for s,v in secs.items() if s!='Weapon base' and v},
+        'shared':[[next(x['id'] for x in sharedsecs if x['name']==SHNAME.get(k,'Shared '+k.lower())),SHNAME.get(k,'Shared '+k.lower()),n] for k,n in sorted(shc.items(),key=lambda x:SHORDER.index(x[0]))]})
 unmapped=[it['k'] for it in out_items if not it['w']]
 GUESSED=[k for k in (it['k'] for it in out_items) if False]
 allitems={it['k']:{x:it[x] for x in ('n','c','cat','s','w','o') if it.get(x)} for it in out_items+rail+ammo}
@@ -141,9 +205,10 @@ CALN={}
 ammosecs=collections.OrderedDict()
 for it in sorted(ammo,key=lambda i:(i['cal'],i['n'].lower())):
     ammosecs.setdefault(it['cal'],[]).append(it['k'])
-data={'version':ver,'guns':guns,'rail':railsecs,'ammo':ammosecs,'items':allitems,'unmapped':unmapped,'guess':sorted(GUESS)}
+data={'version':ver,'guns':guns,'shared':sharedsecs,'rail':railsecs,'ammo':ammosecs,'items':allitems,'unmapped':unmapped,'guess':sorted(GUESS)}
 json.dump(data,open(OUT,'w',encoding='utf-8'),separators=(',',':'),ensure_ascii=False)
 print(len(guns),len(out_items),len(rail),len(ammo),'unmapped',len(unmapped),unmapped[:30])
 for s,v in railsecs.items(): print(s,len(v))
 for g in guns: print(g['id'],{s:len(v) for s,v in g['secs'].items()})
 print({k:len(v) for k,v in ammosecs.items()})
+for x in sharedsecs: print(x['name'],[(g,len(k)) for g,k in x['groups']])

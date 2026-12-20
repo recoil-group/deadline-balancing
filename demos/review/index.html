@@ -31,7 +31,23 @@ h1{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0;font-stretch:112%;fo
 #banner.on{display:block}
 .wrap{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:70vh}
 nav{border-right:1px solid var(--line);padding:12px 0;position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto}
-nav h3{font-size:13px;color:var(--mute);margin:16px 20px 4px;font-weight:600}
+nav h3{margin:10px 0 0;font-size:13px;font-weight:600}
+nav h3 button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:8px;align-items:center;width:100%;padding:8px 20px;color:var(--mute);min-height:36px}
+nav h3 button:hover{color:var(--ink);background:var(--soft)}
+nav h3 button:focus-visible{outline:3px solid var(--dis);outline-offset:-3px}
+nav h3 button::before{content:"▾";display:inline-block;width:1em;transition:transform .15s}
+nav .grp.shut h3 button::before{transform:rotate(-90deg)}
+nav .grp.shut .items{display:none}
+nav h3 small{margin-left:auto;font-variant-numeric:tabular-nums}
+nav a .cl{grid-column:1/-1;font-size:12px;color:var(--mute);margin-top:-2px}
+nav a.mine .cl{color:var(--dis);font-weight:700}
+.claim{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0;font-size:14px}
+.claim .who-has{color:var(--mute)}
+.claim .who-has b{color:var(--ink)}
+.claim .btn{min-height:36px;padding:5px 12px}
+.claim .btn.take{border-color:var(--dis);color:var(--dis)}
+.links{font-size:14px;margin:-6px 0 14px;max-width:80ch}
+.links a{color:var(--dis)}
 nav a{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 20px;color:inherit;text-decoration:none;font-size:15px;border-left:4px solid transparent}
 nav a:hover{background:var(--soft)}
 nav a.cur{border-left-color:var(--red);background:var(--soft);font-weight:700}
@@ -105,7 +121,7 @@ summary small{color:var(--mute);font-variant-numeric:tabular-nums}
   <nav id="nav" aria-label="Sections"></nav>
   <main>
     <div class="top">
-      <div><button class="btn" id="menu" aria-controls="nav">Sections</button><h2 id="title">Loading the list…</h2></div>
+      <div><button class="btn" id="menu" aria-controls="nav">Sections</button><h2 id="title">Loading the list…</h2><div class="claim" id="claim"></div></div>
       <div class="tools">
         <input type="search" id="q" placeholder="Search this section" aria-label="Search this section">
         <select id="filt" class="btn" aria-label="Show">
@@ -115,6 +131,7 @@ summary small{color:var(--mute);font-variant-numeric:tabular-nums}
       </div>
     </div>
     <p class="hint" id="hint"></p>
+    <p class="links" id="links" hidden></p>
     <div id="body"></div>
     <section class="recent"><b>Latest marks</b><ol id="recent"></ol></section>
   </main>
@@ -141,18 +158,32 @@ function sections(){
   const s=[];
   s.push({id:'recent',name:'Recently updated',type:'Changes',groups:CHG});
   for(const g of D.guns) s.push({id:'gun-'+g.id.toLowerCase().replace(/_/g,'-'),name:g.name,type:g.type,groups:[['Weapon base',g.base],...Object.entries(g.secs)]});
+  for(const x of D.shared||[]) s.push({id:x.id,name:x.name,type:'Shared parts',groups:x.groups});
   s.push({id:'rail',name:'MLOK / Picatinny attachments',type:'Shared',groups:Object.entries(D.rail).filter(x=>x[1].length)});
   s.push({id:'ammo',name:'Ammo',type:'Shared',groups:Object.entries(D.ammo).sort((a,b)=>{const o=Object.keys(CAL);return (o.indexOf(a[0])+1||99)-(o.indexOf(b[0])+1||99)}).map(([c,v])=>[CAL[c]||c,v])});
   return s;
 }
 let SECS=[];
+const shut=new Set((store.get('dl-review-shut')||'').split('|').filter(Boolean));
+const claimOf=id=>{const r=R['claim:'+id];return r&&r.note==='claimed'&&r.by?r:null};
+function renderClaim(){
+  if(!cur||cur.id==='recent'){$('claim').innerHTML='';return}
+  const cl=claimOf(cur.id),me=$('who').value.trim();
+  $('claim').innerHTML=!cl?`<span class="who-has">Nobody is handling this section yet.</span><button class="btn" data-claim="take">Claim this section</button>`
+    :cl.by.toLowerCase()===me.toLowerCase()?`<span class="who-has">You’re handling this section (claimed ${esc(fmtDate(cl.at))}).</span><button class="btn" data-claim="drop">Release</button>`
+    :`<span class="who-has">Handled by <b>${esc(cl.by)}</b> since ${esc(fmtDate(cl.at))}.</span><button class="btn take" data-claim="take">Take over</button>`;
+}
 const keysOf=s=>s.groups.flatMap(g=>g[1]);
 function counts(keys){const c={ok:0,chg:0,dis:0,term:0,n:0};for(const k of keys){const r=R[k];if(r&&ST[r.status])c[r.status]++;if(!r||r.status!=='term')c.n++}c.done=c.ok+c.chg+c.dis;return c}
 const barHTML=c=>['ok','chg','dis'].map(x=>`<i class="${x}" style="width:${c.n?c[x]/c.n*100:0}%"></i>`).join('');
 
 function renderNav(){
   const by={};for(const s of SECS)(by[s.type]=by[s.type]||[]).push(s);
-  $('nav').innerHTML=['Changes',...TYPES,'Shared'].filter(t=>by[t]).map(t=>`<h3>${t==='Shared'?'Attachments & ammo':t==='Changes'?'Repo changes':t}</h3>`+by[t].map(s=>{const c=counts(keysOf(s));return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small></a>`}).join('')).join('');
+  const me=$('who').value.trim().toLowerCase();
+  $('nav').innerHTML=['Changes',...TYPES,'Shared parts','Shared'].filter(t=>by[t]).map(t=>{
+    const gc=counts([...new Set(by[t].flatMap(keysOf))]);
+    return `<div class="grp ${shut.has(t)?'shut':''}"><h3><button type="button" data-t="${esc(t)}" aria-expanded="${!shut.has(t)}">${t==='Shared'?'Attachments & ammo':t==='Changes'?'Repo changes':t}<small>${gc.done}/${gc.n}</small></button></h3><div class="items">`+by[t].map(s=>{const c=counts(keysOf(s)),cl=claimOf(s.id);return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n?'done':''} ${cl&&cl.by.toLowerCase()===me?'mine':''}"><span>${esc(s.name)}</span><small>${c.done}/${c.n}</small>${cl?`<span class="cl">Claimed by ${esc(cl.by)}</span>`:''}</a>`}).join('')+'</div></div>'}).join('');
+  renderClaim();
   const all=[...new Set(SECS.filter(x=>x.id!=='recent').flatMap(keysOf))],c=counts(all);
   $('pct').textContent=(c.n?Math.floor(c.done/c.n*100):100)+'%';
   $('tot').textContent=`${c.done} of ${c.n} items marked · ${c.chg} need changes · ${c.dis} to discuss`+(c.term?` · ${c.term} terminated`:'');
@@ -175,7 +206,7 @@ function rowHTML(k){
   if(k.startsWith('chg:'))return changeRowHTML(k);
   const it=D.items[k]||{n:k},r=R[k]||{};
   const gunNames=(it.w||[]).map(w=>D.guns.find(g=>g.id===w)?.name||w);
-  const also=cur.id==='rail'||cur.id==='ammo'?(gunNames.length?'Fits: '+gunNames.join(', '):''):(gunNames.length>1?'Shared with: '+gunNames.filter(n=>n!==cur.name).join(', '):'');
+  const also=cur.id==='rail'||cur.id==='ammo'||cur.id.startsWith('shared-')?(gunNames.length?'Fits: '+gunNames.join(', '):''):(gunNames.length>1?'Shared with: '+gunNames.filter(n=>n!==cur.name).join(', '):'');
   return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(k)}">
    <div><div class="nm">${esc(it.n)}</div><div class="id">${esc(k.startsWith('gun:')?it.c:k)}${it.cat?' · '+esc(it.cat):''}</div>${statBlock(it)}${also?`<div class="also">${esc(also)}</div>`:''}</div>
    <div class="st" role="group" aria-label="Status">${Object.entries(ST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}" title="${s==='term'?'Remove from review: not in the current game':l}">${s==='term'&&r.status==='term'?'Terminated':l}</button>`).join('')}</div>
@@ -192,7 +223,10 @@ function visible(k){
 const openState={};
 function renderBody(){requestAnimationFrame(()=>fitAll());
   const s=cur;$('title').textContent=s.name;
-  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Approve or disapprove each change, with a note if you disagree.':s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts shared with other guns show where else they fit, and a mark here counts there too. Rail attachments and ammo have their own sections.';
+  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Approve or disapprove each change, with a note if you disagree.':s.id.startsWith('shared-')?(/suppress|thread/i.test(s.name)?'Every '+(/suppress/i.test(s.name)?'suppressor':'thread adapter')+' in the game, grouped by caliber, including ones that only fit one gun.':'Parts that fit more than one gun, listed once here instead of on every gun page, grouped by '+(/muzzle/i.test(s.name)?'caliber.':'the guns they fit.'))+' A mark here counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts that fit other guns too, and all suppressors and thread adapters, are listed once under Shared parts (links below). Rail attachments and ammo have their own sections.';
+  const g=s.id.startsWith('gun-')&&D.guns.find(x=>'gun-'+x.id.toLowerCase().replace(/_/g,'-')===s.id);
+  $('links').hidden=!(g&&g.shared&&g.shared.length);
+  $('links').innerHTML=g&&g.shared?'Shared parts that fit this gun: '+g.shared.map(([id,n,c])=>`<a href="#${esc(id)}">${esc(n)} (${c})</a>`).join(' · '):'';
   $('body').innerHTML=s.groups.map(([g,keys],i)=>{
     const vk=keys.filter(visible),c=counts(keys),o=openState[s.id+'|'+g]??(i<3||!!q||filt!=='all');
     return `<details class="sec" data-g="${esc(g)}" ${o?'open':''}><summary><b>${esc(g)}</b><small>${c.done}/${c.n}${vk.length!==keys.length?` · ${vk.length} shown`:''}</small><span class="bar">${barHTML(c)}</span></summary>${vk.length?vk.map(rowHTML).join(''):'<div class="empty">Nothing here matches.</div>'}</details>`}).join('')||(s.id==='recent'?'<div class="empty">No stat changes have been pushed since the page went live. New ones appear here a minute or two after a push.</div>':'');
@@ -210,8 +244,9 @@ function patch(k){
   for(const d of document.querySelectorAll('details.sec')){const g=cur.groups.find(x=>x[0]===d.dataset.g);if(g&&g[1].includes(k)){const c=counts(g[1]);d.querySelector('summary small').textContent=c.done+'/'+c.n;d.querySelector('summary .bar').innerHTML=barHTML(c)}}
 }
 function renderRecent(){
-  const l=Object.entries(R).filter(([k,r])=>r.at&&(D.items[k]||CH[k])).sort((a,b)=>b[1].at-a[1].at).slice(0,15);
-  $('recent').innerHTML=l.length?l.map(([k,r])=>`<li><b>${esc(r.by)}</b> ${CH[k]?`${esc(CSD[r.status]?CSD[r.status].toLowerCase():'cleared')} the change to ${esc(CH[k].name)}`:`marked ${esc(D.items[k]?.n||k)} as ${esc(SD[r.status]||'cleared')}`}${r.note?` (“${esc(r.note)}”)`:''} · ${esc(fmtDate(r.at))}</li>`).join(''):'<li>No marks yet.</li>';
+  const SN=Object.fromEntries(SECS.map(x=>['claim:'+x.id,x.name]));
+  const l=Object.entries(R).filter(([k,r])=>r.at&&(D.items[k]||CH[k]||SN[k])).sort((a,b)=>b[1].at-a[1].at).slice(0,15);
+  $('recent').innerHTML=l.length?l.map(([k,r])=>`<li><b>${esc(r.by)}</b> ${SN[k]?`${r.note==='claimed'?'claimed':'released'} the ${esc(SN[k])} section`:CH[k]?`${esc(CSD[r.status]?CSD[r.status].toLowerCase():'cleared')} the change to ${esc(CH[k].name)}`:`marked ${esc(D.items[k]?.n||k)} as ${esc(SD[r.status]||'cleared')}`}${r.note&&!SN[k]?` (“${esc(r.note)}”)`:''} · ${esc(fmtDate(r.at))}</li>`).join(''):'<li>No marks yet.</li>';
 }
 function go(){
   const h=location.hash.slice(1);
@@ -267,6 +302,9 @@ $('body').addEventListener('toggle',e=>{if(e.target.matches('details.sec'))openS
 let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{q=e.target.value.trim().toLowerCase();renderBody()},150)});
 $('filt').addEventListener('change',e=>{filt=e.target.value;renderBody()});
 $('menu').addEventListener('click',()=>$('nav').classList.toggle('open'));
+$('nav').addEventListener('click',e=>{const b=e.target.closest('h3 button');if(!b)return;const t=b.dataset.t;shut.has(t)?shut.delete(t):shut.add(t);store.set('dl-review-shut',[...shut].join('|'));renderNav()});
+$('claim').addEventListener('click',e=>{const b=e.target.closest('[data-claim]');if(!b||!cur)return;save('claim:'+cur.id,{status:'',note:b.dataset.claim==='take'?'claimed':''})});
+let wt;$('who').addEventListener('input',()=>{clearTimeout(wt);wt=setTimeout(()=>{if(SECS.length)renderNav()},300)});
 addEventListener('hashchange',()=>{q='';$('q').value='';go();scrollTo(0,0)});
 $('copy').addEventListener('click',async()=>{
   const rows=[['section','item','internal_name','status','note','reviewer','when']];

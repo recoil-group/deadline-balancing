@@ -1087,7 +1087,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kalis_scalar_gen3_10inch_mlok_handguard,"KALIS Scalar Gen III 10""",1.5,2.5,0.16,-3,-3,,,,,,,,,1000
 ,,kalis_scalar_gen3_16inch_mlok_barrel_shroud,"KALIS Scalar Gen III 16""",2,6,0.29,-6,-7,,,,,,,,,1250
 ,vector_charging_handle,,,,,,,,,,,,,,,,
-,,kalis_scalar_std_charging_handle,KALIS Scalar Std.,0,0,0.03,,,,,,,,,,-0.02,0
+,,kalis_scalar_std_charging_handle,KALIS Scalar Std.,0,0,0.03,,,,,,,,,,,0
 ,,kalis_scalar_std_charging_handle_support,KALIS Scalar Std. Charging Handle Support,0,0,0.02,,,,,,,,,,,0
 ,vector_front_cover,,,,,,,,,,,,,,,,
 ,,kalis_scalar_std_front_cover,KALIS Scalar Standard Front,0,0,0.02,,,,,,,,,,,0
@@ -3534,7 +3534,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,MP133,Ladoga MP133,41,33,0,60,70,1,0.6,1,1000,2,,1,-0.124,9000
 ,smg,,,,,,,,,,,,,,,,
 ,,MP5,KF MPi-54,43,38,0,45,55,0,1.05,1,1200,,,1,-0.082,5000
-,,SCALAR,KALIS Scalar Gen II,39,31,0,60,60,0,1.2,1,900,,,1,-0.118,90000
+,,SCALAR,KALIS Scalar Gen II,39,31,0,60,60,0,1.2,1,900,,,1,-0.138,90000
 ,,MK9,AR-9,33,5,0,55,70,0,1.05,1,1200,,,1,-0.109,20000
 ,,UMP,KF UMC-45,57,35,0,80,90,0,1.05,1,900,,,1,-0.179,15000
 ,,AK_9,Kazarov Group PP-19-01,33,2,0,50,50,0,0.9,1,1200,,,1,-0.111,11000

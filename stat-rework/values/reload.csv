@@ -290,7 +290,7 @@ hk_ump_paddle_mag_release,0,0,0,0,0,own E 0
 kalis_scalar_gen3_bolt_catch,0,0,0,0,0,own E 0
 kalis_scalar_std_bolt_catch,0,0,0,0,0,own E 0
 kalis_scalar_std_bolt_catch_block,0,0,0,0,0,own E 0
-kalis_scalar_std_charging_handle,0,-0.02,0,1,2,only choice; own E 1
+kalis_scalar_std_charging_handle,0,0,0,1,0,"only choice; its -0.02 reload moved to the SCALAR base (Tezu 2026-12-20)"
 kalis_scalar_std_charging_handle_support,0,0,0,0,0,own E 0
 kalis_scalar_std_grip_bottom_plate,0,0,0,0,0,own E 0
 sic_sturmer_p226_9x19_15r_mag,0,0,0,0,0,9x19 P226 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)

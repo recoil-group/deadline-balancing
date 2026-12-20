@@ -394,7 +394,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,magtap_rearsight_post200m,Magtap MBUS Gen2 200m,0,0,0,,,,,,,,,,,0
 ,,magtap_rearsight_post600m,Magtap MBUS Gen2 600m,0,0,0,,,,,,,,,,,0
 ,scalarworks_apertures,,,,,,,,,,,,,,,,
-,,vectorworks_peak01_front_post,Vectorworks PEAK/01,1,1,0.005,,,,,,,,,,,0
+,,vectorworks_peak01_front_post,Vectorworks PEAK/01,1,1,0.01,,,,,,,,,,,0
 ,,vectorworks_peak01_rear_aperture,Vectorworks PEAK/01,1,1,0.01,,,,,,,,,,,0
 ,stanag_30r_bottom_plate,,,,,,,,,,,,,,,,
 ,,stanag_30r_plate,STANAG 30R Mag,0,0,0.02,,,,,,,,,,,0
@@ -584,8 +584,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,windsor_armory_railed_ar15_gasblock,Windsor Armory AR-15 Railed,0,0,0.1,0,-1,,,,,,,,,1000
 ,,hart_m4fs_gasblock,Hart M4 Standard,4,2,0.11,0,0,,,,,,,,,0
 ,ar15_front_sight_post,,,,,,,,,,,,,,,,
-,,hart_front_ironsight_post,Hart Standard,0,0,0.005,,,,,,,,,,,0
-,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,0,0,0.005,,,,,,,,,,,200
+,,hart_front_ironsight_post,Hart Standard,0,0,0.01,,,,,,,,,,,0
+,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,0,0,0.01,,,,,,,,,,,200
 ,m4a1_handguard,,,,,,,,,,,,,,,,
 ,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",12,14,0.25,-8,-7,,,,,,,,,750
 ,,freedom_arms_builder_series_gen1_12inch_handguard,"Freedom Arms Builder Series Gen 1 12""",9,13,0.28,-10,-9,,,,,,,,,800

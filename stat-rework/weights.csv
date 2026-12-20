@@ -58,3 +58,6 @@ vectorworks_peak01_rear_aperture,0.01,"iron sight aperture/post 0.01 + 0.01 body
 hart_rear_ironsight_200m,0.01,"iron sight aperture/post 0.01 + 0.01 body (Tezu: always 0.01/0.01)"
 hart_rear_ironsight_600m,0.01,"iron sight aperture/post 0.01 + 0.01 body (Tezu: always 0.01/0.01)"
 virticon_ar15_night_fighter_rear_sight_aperture,0.01,"iron sight aperture/post 0.01 + 0.01 body (Tezu: always 0.01/0.01)"
+vectorworks_peak01_front_post,0.01,"front sight post 0.01 (Tezu: no 0.005 weights)"
+hart_front_ironsight_post,0.01,"front sight post 0.01 (Tezu: no 0.005 weights)"
+virticon_ar15_night_fighter_front_sight_post,0.01,"front sight post 0.01 (Tezu: no 0.005 weights)"

@@ -992,5 +992,86 @@
 				]
 			]
 		}
+	],
+	"PARAGON": [
+		{
+			"name": "IWRM Paragon Mk. I .357MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_mk1_357mag_barrel"
+			]
+		},
+		{
+			"name": "IWRM Paragon Mk. I .44MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_mk1_44mag_barrel"
+			]
+		},
+		{
+			"name": "IWRM Paragon Mk. VII .50AE",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_mk7_50ae_barrel"
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon Mk. XIX .357MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_mk19_357mag_barrel"
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon Mk. XIX .44MAG",
+			"required_attachments": [
+				[
+					"iwrm_vulcan_paragon_mk19_44mag_barrel",
+					"iwrm_vulcan_paragon_mk19_10inch_44mag_barrel"
+				]
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon Mk. XIX .50AE",
+			"required_attachments": [
+				[
+					"iwrm_vulcan_paragon_mk19_50ae_barrel",
+					"iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel",
+					"iwrm_vulcan_paragon_mk19_10inch_50ae_barrel"
+				]
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon L6 .357MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_l6_357mag_barrel"
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon L6 .44MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_l6_44mag_barrel"
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon L6 .50AE",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_l6_50ae_barrel"
+			]
+		},
+				{
+			"name": "Vulcan Dynamics Paragon L5 .357MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_l5_357mag_barrel"
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon L6 .44MAG",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_l5_44mag_barrel"
+			]
+		},
+		{
+			"name": "Vulcan Dynamics Paragon L6 .50AE",
+			"required_attachments": [
+				"iwrm_vulcan_paragon_l5_50ae_barrel"
+			]
+		}
 	]
 }

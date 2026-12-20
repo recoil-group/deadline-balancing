@@ -63,12 +63,12 @@ ips_5.56x45_4inch_barrel_extension,handling,,,,,,generic 4in 5.56 barrel extensi
 ips_7.62x51_1inch_barrel_extension,handling,,,,,,generic 1in 7.62 barrel extension,low,Barrel extension; length at the muzzle costs handling only.,misfiled: muzzle device (barrel extension) filed under barrel
 ips_7.62x51_2inch_barrel_extension,handling,,,,,,generic 2in 7.62 barrel extension,low,Barrel extension; length at the muzzle costs handling only.,misfiled: muzzle device (barrel extension) filed under barrel
 ips_7.62x51_4inch_barrel_extension,handling,,,,,,generic 4in 7.62 barrel extension,low,Barrel extension; length at the muzzle costs handling only.,misfiled: muzzle device (barrel extension) filed under barrel
-iwrm_vulcan_paragon_L5_357mag_barrel,barrel,,,,,,Desert Eagle L5 .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
-iwrm_vulcan_paragon_L5_44mag_barrel,barrel,,,,,,Desert Eagle L5 .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
-iwrm_vulcan_paragon_L5_50ae_barrel,barrel,,,,,,Desert Eagle L5 .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
-iwrm_vulcan_paragon_L6_357mag_barrel,barrel,,,,,,Desert Eagle L6 .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
-iwrm_vulcan_paragon_L6_44mag_barrel,barrel,,,,,,Desert Eagle L6 .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
-iwrm_vulcan_paragon_L6_50ae_barrel,barrel,,,,,,Desert Eagle L6 .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_l5_357mag_barrel,barrel,,,,,,Desert Eagle L5 .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_l5_44mag_barrel,barrel,,,,,,Desert Eagle L5 .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_l5_50ae_barrel,barrel,,,,,,Desert Eagle L5 .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_l6_357mag_barrel,barrel,,,,,,Desert Eagle L6 .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_l6_44mag_barrel,barrel,,,,,,Desert Eagle L6 .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
+iwrm_vulcan_paragon_l6_50ae_barrel,barrel,,,,,,Desert Eagle L6 .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
 iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,barrel,,,,,,Desert Eagle Mk XIX 10in .44 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
 iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,barrel,,,,,,Desert Eagle Mk XIX 10in .50 AE barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,
 iwrm_vulcan_paragon_mk19_357mag_barrel,barrel,,,,,,Desert Eagle Mk XIX 6in .357 Magnum barrel,medium,Blank ergonomics on main (temporary stats); barrel profile,

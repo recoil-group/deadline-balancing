@@ -63,12 +63,12 @@ ips_5.56x45_4inch_barrel_extension,barrel,-4,-2,-3,"Muzzle device: 3/4 handling,
 ips_7.62x51_1inch_barrel_extension,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 ips_7.62x51_2inch_barrel_extension,barrel,-3,-1,-2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 ips_7.62x51_4inch_barrel_extension,barrel,-4,-2,-3,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-iwrm_vulcan_paragon_L5_357mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_L5_44mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_L5_50ae_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_L6_357mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_L6_44mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_L6_50ae_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l5_357mag_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l5_44mag_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l5_50ae_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l6_357mag_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l6_44mag_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l6_50ae_barrel,barrel,,,,Blank E stays blank
 iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,barrel,,,,Blank E stays blank
 iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,barrel,,,,Blank E stays blank
 iwrm_vulcan_paragon_mk19_357mag_barrel,barrel,,,,Blank E stays blank

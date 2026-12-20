@@ -1228,7 +1228,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,iwrm_vulcan_paragon_44mag_8r_mag,Vulcan Paragon .44MAG 8R,0,,0.23,,,8,,,,,,,,500
 ,magazine_50ae_deagle,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_50ae_7r_mag,Vulcan Paragon .50AE 7R,0,,0.27,,,7,,,,,,,,750
-,,custom_paragon_50ae_1r_extension,Custom Paragon 1R,-2,,0.15,,,1,,,,,,,,650
+,,custom_paragon_50ae_1r_mag_extension,Custom Paragon 1R,-2,,0.15,,,1,,,,,,,,650
 ,deagle_magazine_bottom_plate,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_mag_bottom_plate,IWRM & Vulcan Paragon Magazine,0,,0.01,,,,,,,,,,,0
 ,,proclip_paragon_mag_bottom_plate,ProClip Paragon Magazine,0.5,,0.02,,,,,,,,,,,100
@@ -3445,15 +3445,15 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,iwrm_vulcan_paragon_l5_50ae_barrel,IWRM & Vulcan Paragon L5 .50AE,-1,-2,0.15,11,11,,0.13,-0.03,80,,,,,1750
 ,,iwrm_vulcan_paragon_l6_50ae_barrel,IWRM & Vulcan Paragon L6 .50AE,-7,-5,0.24,6,6,,0.11,-0.01,160,,,,,1250
 ,deagle_frame,,,,,,,,,,,,,,,,
-,,iwrm_vulcan_paragon_l6_frame,IWRM & Vulcan Paragon L6,-1,-1,0.4,,,,,,,,,,,
-,,iwrm_vulcan_paragon_l5_frame,IWRM & Vulcan Paragon L5,7,7,0.24,8,8,,,,,,,,,
-,,iwrm_vulcan_paragon_mk1_frame,IWRM & Vulcan Paragon Mk. I ,,,0.45,,,,,,,,,,,
-,,iwrm_vulcan_paragon_mk19_frame,IWRM & Vulcan Paragon Mk. XIX,1,2,0.51,,,,,,,,,,,
+,,iwrm_vulcan_paragon_l6_frame,IWRM & Vulcan Paragon L6,-1,-1,0.4,,,,,,,,,,,1250
+,,iwrm_vulcan_paragon_l5_frame,IWRM & Vulcan Paragon L5,7,7,0.24,8,8,,,,,,,,,1500
+,,iwrm_vulcan_paragon_mk1_frame,IWRM & Vulcan Paragon Mk. I ,,,0.45,,,,,,,,,,,0
+,,iwrm_vulcan_paragon_mk19_frame,IWRM & Vulcan Paragon Mk. XIX,1,2,0.51,,,,,,,,,,,750
 ,deagle_slide,,,,,,,,,,,,,,,,
-,,iwrm_vulcan_paragon_mk19_slide,IWRM & Vulcan Paragon Mk. XIX,,,0.26,,,,,,,,,,,
-,,iwrm_vulcan_paragon_mk1_slide,IWRM & Vulcan Paragon Mk. I ,,,0.18,,,,,,,,,,,
-,,iwrm_vulcan_paragon_mk7_slide,IWRM & Vulcan Paragon Mk. VII,-1,-1,0.2,,,,,,,,,,,
-,,iwrm_vulcan_paragon_l5_slide,IWRM & Vulcan Paragon L5,,,0.16,,,,,,,,,,,
+,,iwrm_vulcan_paragon_mk19_slide,IWRM & Vulcan Paragon Mk. XIX,,,0.26,,,,,,,,,,,100
+,,iwrm_vulcan_paragon_mk1_slide,IWRM & Vulcan Paragon Mk. I ,,,0.18,,,,,,,,,,,0
+,,iwrm_vulcan_paragon_mk7_slide,IWRM & Vulcan Paragon Mk. VII,-1,-1,0.2,,,,,,,,,,,500
+,,iwrm_vulcan_paragon_l5_slide,IWRM & Vulcan Paragon L5,,,0.16,,,,,,,,,,,350
 ,deagle_grip,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_rogue_paragon_rubber_pistol_grip,IWRM & Vulcan Rogue Paragon Rubber,-1,,0.07,-1,-1,,,,,,,,,600
 ,,iwrm_vulcan_paragon_mk7_pistol_grip,IWRM & Vulcan Paragon Mk. VII,0.5,0.5,0.04,,,,,,,,,,,250

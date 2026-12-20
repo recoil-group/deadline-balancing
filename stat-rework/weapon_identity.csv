@@ -28,8 +28,8 @@ AK_762,0,0,0,,,,,,0.5,-2,4,,no identity offset: typical build keeps today's feel
 AK_545,0,0,0,,,,,,0.5,0,0,,no identity offset: typical build keeps today's feel,
 AK_545_Carbine,2,0,-4,,,,,,0.5,0,0,,"short, light carbine on a folding stock: quicker up (+2 handling), less steady (-4 stability)",
 MosinNagant,0,0,0,,,,,,0.5,0,0,,no identity offset: typical build keeps today's feel,
-Remington870,0,0,0,,,,,,0.5,0,0,roosevelt_tampa_shorty,no identity offset: typical build keeps today's feel,
-MP133,0,0,0,,,,,,0.5,0,0,,no identity offset: typical build keeps today's feel,
+Remington870,0,0,10,,,,,,0.5,0,0,roosevelt_tampa_shorty,"Tezu 2026-12-20: +10 stability, long barrels now cost stability",
+MP133,0,0,10,,,,,,0.5,0,0,,"Tezu 2026-12-20: +10 stability, long barrels now cost stability",
 MP5,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
 SCALAR,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
 MK9,0,0,0,,,,,,0,0,11,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)","stock build stability 34 to floor 45: +11 stability, none taken from handling"

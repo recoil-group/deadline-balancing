@@ -1393,14 +1393,14 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,agr_870_protection_cap,AGR 870,12,-13,0.02,8,8,,,,,,,,,100
 ,,agr_870_buffer_tube,AGR-870,0,0,0.1,0,0,,,,,,,,,500
 ,r870_barrel,,,,,,,,,,,,,,,,
-,,r870_325mm_sawn_off,Sawn Off Smoothbore 325mm,9,-2,0.37,4,4,,0.2,-0.1,-7,0.2,,,,1200
-,,r870_325mm_sawn_off_vent_ribs,Sawn Off 325mm Smoothbore With Vent Ribs,10,-2,0.41,4,4,,0.2,-0.1,-7,0.2,,,,1200
+,,r870_325mm_sawn_off,Sawn Off Smoothbore 325mm,9,6,0.37,4,4,,0.2,-0.1,-7,0.2,,,,1200
+,,r870_325mm_sawn_off_vent_ribs,Sawn Off 325mm Smoothbore With Vent Ribs,10,6,0.41,4,4,,0.2,-0.1,-7,0.2,,,,1200
 ,,r870_508mm,Roosevelt 508mm Smoothbore,7,2,0.64,0,0,,0.05,0,168,-0.05,,,,0
-,,r870_660mm_barrel_vent_ribs,Roosevelt 660mm Smoothbore With Vent Ribs,4,6,0.72,-1,-1,,-0.1,0.1,271,-0.2,,,,1500
-,,r870_711mm_barrel_vent_ribs,Roosevelt 711mm Smoothbore With Vent Ribs,3,7,0.8,-2,-2,,-0.15,0.15,300,-0.25,,,,1750
-,,r870_762mm_barrel_vent_ribs,Roosevelt 762mm Smoothbore With Vent Ribs,1,8,0.86,-2.5,-2.5,,-0.2,0.2,327,-0.3,,,,2000
-,,r870_864mm_barrel_vent_ribs,Roosevelt 864mm Smoothbore With Vent Ribs,-3,10,1,-4,-4,,-0.2,0.25,376,-0.3,,,,3500
-,,r870_211mm_sawn_off,Sawn Off Smoothbore 211mm,10,-5,0.29,5,5,,0.3,-0.2,-176,0.3,,,,1000
+,,r870_660mm_barrel_vent_ribs,Roosevelt 660mm Smoothbore With Vent Ribs,4,-2,0.72,-1,-1,,-0.1,0.1,271,-0.2,,,,1500
+,,r870_711mm_barrel_vent_ribs,Roosevelt 711mm Smoothbore With Vent Ribs,3,-3,0.8,-2,-2,,-0.15,0.15,300,-0.25,,,,1750
+,,r870_762mm_barrel_vent_ribs,Roosevelt 762mm Smoothbore With Vent Ribs,1,-4,0.86,-2.5,-2.5,,-0.2,0.2,327,-0.3,,,,2000
+,,r870_864mm_barrel_vent_ribs,Roosevelt 864mm Smoothbore With Vent Ribs,-3,-6,1,-4,-4,,-0.2,0.25,376,-0.3,,,,3500
+,,r870_211mm_sawn_off,Sawn Off Smoothbore 211mm,10,9,0.29,5,5,,0.3,-0.2,-176,0.3,,,,1000
 ,,r870_508mm_fixed_sight,Roosevelt 508mm Smoothbore With Fixed Sight,6,2,0.66,0,0,,0.05,0,168,-0.05,,,,1100
 ,,wesson_slug_610mm_cantilever,Wesson's Slug 610mm w/ cantilever,-5,3,0.72,-2,-1,,-0.5,0.1,390,0.5,,,,2500
 ,r870_barrel_front_sight,,,,,,,,,,,,,,,,
@@ -1758,18 +1758,18 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,iron_claw_tactical_gen2_ak_magwell_system,Iron Claw Tactical Gen2 AK,2,0,0.08,,,,,,,,,,-0.02,1000
 ,mp133_barrel,,,,,,,,,,,,,,,,
 ,,mp_133_510mm_rib_barrel,510mm Rib,3,1,0.66,0,0,,0.05,0,170,-0.05,,,,1000
-,,mp_133_540mm_barrel,540mm,1,2,0.69,-1,-1,,0,0.02,192,-0.1,,,,1100
-,,mp_133_540mm_rib_barrel,540mm Rib,2,2,0.71,-1,-1,,0,0.02,192,-0.1,,,,1100
-,,mp_133_610mm_barrel,610mm,-1,3,0.76,-3,-3,,-0.05,0.05,240,-0.15,,,,1300
-,,mp_133_610mm_rib_barrel,610mm Rib,0,3,0.78,-3,-3,,-0.05,0.05,240,-0.15,,,,1300
-,,mp_133_660mm_barrel,660mm,-2,5,0.81,-4,-4,,-0.1,0.1,271,-0.2,,,,1400
-,,mp_133_660mm_rib_barrel,660mm Rib,-1,5,0.83,-4,-4,,-0.1,0.1,271,-0.2,,,,1400
-,,mp_133_710mm_barrel,710mm,-3,6,0.86,-6,-6,,-0.15,0.15,299,-0.25,,,,1500
-,,mp_133_710mm_rib_barrel,710mm Rib,-2,6,0.88,-6,-6,,-0.15,0.15,299,-0.25,,,,1500
-,,mp_133_750mm_rib_barrel,750mm Rib,-4,7,0.92,-7,-7,,-0.2,0.2,321,-0.3,,,,1600
-,,mp_133_sawn_off_340mm_barrel,Sawn off 340mm,4,-3,0.38,3,3,,0.2,-0.2,11,0.2,,,,1200
+,,mp_133_540mm_barrel,540mm,1,0,0.69,-1,-1,,0,0.02,192,-0.1,,,,1100
+,,mp_133_540mm_rib_barrel,540mm Rib,2,0,0.71,-1,-1,,0,0.02,192,-0.1,,,,1100
+,,mp_133_610mm_barrel,610mm,-1,-1,0.76,-3,-3,,-0.05,0.05,240,-0.15,,,,1300
+,,mp_133_610mm_rib_barrel,610mm Rib,0,-1,0.78,-3,-3,,-0.05,0.05,240,-0.15,,,,1300
+,,mp_133_660mm_barrel,660mm,-2,-3,0.81,-4,-4,,-0.1,0.1,271,-0.2,,,,1400
+,,mp_133_660mm_rib_barrel,660mm Rib,-1,-3,0.83,-4,-4,,-0.1,0.1,271,-0.2,,,,1400
+,,mp_133_710mm_barrel,710mm,-3,-4,0.86,-6,-6,,-0.15,0.15,299,-0.25,,,,1500
+,,mp_133_710mm_rib_barrel,710mm Rib,-2,-4,0.88,-6,-6,,-0.15,0.15,299,-0.25,,,,1500
+,,mp_133_750mm_rib_barrel,750mm Rib,-4,-5,0.92,-7,-7,,-0.2,0.2,321,-0.3,,,,1600
+,,mp_133_sawn_off_340mm_barrel,Sawn off 340mm,4,5,0.38,3,3,,0.2,-0.2,11,0.2,,,,1200
 ,,mp_133_510mm_barrel,510mm,2,1,0.64,0,0,,0.05,0,170,-0.05,,,,0
-,,mp_133_750mm_barrel,750mm,-5,7,0.9,-7,-7,,-0.2,0.2,321,-0.3,,,,1600
+,,mp_133_750mm_barrel,750mm,-5,-5,0.9,-7,-7,,-0.2,0.2,321,-0.3,,,,1600
 ,mp133_barrel_rib_mount,,,,,,,,,,,,,,,,
 ,,etmi_019_rib_mount,ETMI-019,-2,-2,0.05,,,,,,,,,,,500
 ,mp133_bolt,,,,,,,,,,,,,,,,
@@ -3530,8 +3530,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,AK_545_Carbine,Kazarov Group AK 5.45 Carbine,20,0,0,65,70,0,0.4,1,2300,,,1,-0.152,30000
 ,,MosinNagant,Mosin Nagant M91/30 PU,62,44,0,80,90,0,0.2,1,1900,,,1,-0.213,14000
 ,shotgun,,,,,,,,,,,,,,,,
-,,Remington870,Roosevelt M870 Express,43,22,0,90,90,1,0.8,1,1000,2,,1,-0.145,20000
-,,MP133,Ladoga MP133,41,23,0,60,70,1,0.6,1,1000,2,,1,-0.124,9000
+,,Remington870,Roosevelt M870 Express,43,32,0,90,90,1,0.8,1,1000,2,,1,-0.145,20000
+,,MP133,Ladoga MP133,41,33,0,60,70,1,0.6,1,1000,2,,1,-0.124,9000
 ,smg,,,,,,,,,,,,,,,,
 ,,MP5,KF MPi-54,43,38,0,45,55,0,1.05,1,1200,,,1,-0.082,5000
 ,,SCALAR,KALIS Scalar Gen II,39,31,0,60,60,0,1.2,1,900,,,1,-0.118,90000

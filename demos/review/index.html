@@ -174,7 +174,8 @@ function renderClaim(){
     :`<span class="who-has">Handled by <b>${esc(cl.by)}</b> since ${esc(fmtDate(cl.at))}.</span><button class="btn take" data-claim="take">Take over</button>`;
 }
 const keysOf=s=>s.groups.flatMap(g=>g[1]);
-function counts(keys){const c={ok:0,chg:0,dis:0,term:0,n:0};for(const k of keys){const r=R[k];if(r&&ST[r.status])c[r.status]++;if(!r||r.status!=='term')c.n++}c.done=c.ok+c.chg+c.dis;return c}
+const rk=k=>k.startsWith('chg:')&&CH[k]?CH[k].key:k;
+function counts(keys){const c={ok:0,chg:0,dis:0,term:0,n:0};for(const k of keys){const r=R[rk(k)];if(r&&ST[r.status])c[r.status]++;if(!r||r.status!=='term')c.n++}c.done=c.ok+c.chg+c.dis;return c}
 const barHTML=c=>['ok','chg','dis'].map(x=>`<i class="${x}" style="width:${c.n?c[x]/c.n*100:0}%"></i>`).join('');
 
 function renderNav(){
@@ -192,15 +193,15 @@ function renderNav(){
 function chips(s,cmp){return Object.entries(s||{}).filter(([k,v])=>v!==''&&v!=null).map(([k,v])=>{const ch=cmp&&k in cmp&&String(cmp[k])!==String(v);return `<span class="${ch?'diff':''}${k==='ergonomics'?' ergo':''}"><b>${SL[k]||esc(k)}</b>${esc(v)}</span>`}).join('')}
 function statBlock(it){if(!it.s&&!it.o)return'';const now=Object.keys(it.s||{}).length?`<div class="chips"><em>Now</em>${chips(it.s,it.o)}</div>`:'';const old=it.o?`<div class="chips old"><em>Old</em>${chips(it.o,it.s)}</div>`:(it.c==='check'?'':'<div class="chips old"><em>Old</em><span>not in the pre-rework sheet</span></div>');return now+old}
 function fmtDate(t){if(!t)return'';const d=new Date(t);return d.toLocaleDateString(undefined,{month:'short',day:'numeric'})+' '+d.toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})}
-function metaHTML(r,k){if(!r||!r.by)return'';return `<b>${esc(r.by)}</b> · ${esc(((k||'').startsWith('chg:')?CSD:SD)[r.status]||'cleared')} · ${esc(fmtDate(r.at))}`+''}
+function metaHTML(r,k){if(!r||!r.by)return'';return `<b>${esc(r.by)}</b> · ${esc(SD[r.status]||'cleared')} · ${esc(fmtDate(r.at))}`+''}
 function changeRowHTML(k){
-  const e=CH[k],r=R[k]||{};
+  const e=CH[k],ik=e.key,r=R[ik]||{};
   const d=e.diff.map(([f,a,b])=>`<span><b>${SL[f]||esc(f)}</b>${esc(a===''?'none':a)} → ${esc(b===''?'none':b)}</span>`).join('');
   const kind=e.kind==='added'?'New item':e.kind==='removed'?'Removed':'Changed';
-  return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(k)}">
-   <div><div class="nm">${esc(e.name)}</div><div class="id">${kind} · ${esc(e.key)}</div><div class="chips">${d}</div></div>
-   <div class="st" role="group" aria-label="Verdict">${Object.entries(CST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}">${r.status===s?CSD[s]:l}</button>`).join('')}</div>
-   <div class="nt"><textarea rows="1" maxlength="500" aria-label="Note" placeholder="Note (optional)" id="n-${esc(docId(k))}">${esc(r.note||'')}</textarea><div class="meta">${metaHTML(r,k)}</div></div></div>`;
+  return `<div class="row ${ST[r.status]?r.status:''}" data-k="${esc(ik)}">
+   <div><div class="nm">${esc(e.name)}</div><div class="id">${kind} · ${esc(ik)}</div><div class="chips"><em>Diff</em>${d}</div></div>
+   <div class="st" role="group" aria-label="Status">${Object.entries(ST).map(([s,l])=>`<button class="${s}" data-s="${s}" aria-pressed="${r.status===s}" title="${s==='term'?'Remove from review: not in the current game':l}">${s==='term'&&r.status==='term'?'Terminated':l}</button>`).join('')}</div>
+   <div class="nt"><textarea rows="1" maxlength="500" aria-label="Note" placeholder="Note (optional)">${esc(r.note||'')}</textarea><div class="meta">${metaHTML(r)}</div></div></div>`;
 }
 function rowHTML(k){
   if(k.startsWith('chg:'))return changeRowHTML(k);
@@ -213,7 +214,7 @@ function rowHTML(k){
    <div class="nt"><textarea rows="1" maxlength="500" aria-label="Note" placeholder="Note (optional)" id="n-${esc(docId(k))}">${esc(r.note||'')}</textarea><div class="meta">${metaHTML(r)}</div></div></div>`;
 }
 function visible(k){
-  const it=CH[k]?{n:CH[k].name+' '+CH[k].msg+' '+CH[k].author}:(D.items[k]||{}),r=R[k];
+  const it=CH[k]?{n:CH[k].name+' '+CH[k].msg+' '+CH[k].author}:(D.items[k]||{}),r=R[rk(k)];
   if(filt!=='term'&&r&&r.status==='term')return false;
   if(filt==='todo'&&r&&ST[r.status])return false;
   if(filt in ST&&(!r||r.status!==filt))return false;
@@ -223,7 +224,7 @@ function visible(k){
 const openState={};
 function renderBody(){requestAnimationFrame(()=>fitAll());
   const s=cur;$('title').textContent=s.name;
-  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Approve or disapprove each change, with a note if you disagree.':s.id.startsWith('shared-')?(/suppress|thread/i.test(s.name)?'Every '+(/suppress/i.test(s.name)?'suppressor':'thread adapter')+' in the game, grouped by caliber, including ones that only fit one gun.':'Parts that fit more than one gun, listed once here instead of on every gun page, grouped by '+(/muzzle/i.test(s.name)?'caliber.':'the guns they fit.'))+' A mark here counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts that fit other guns too, and all suppressors and thread adapters, are listed once under Shared parts (links below). Rail attachments and ammo have their own sections.';
+  $('hint').textContent=s.id==='recent'?'Every stat change pushed to the repo since this page went live, newest first, grouped by push. The list updates by itself after each push. Each row is the item’s normal review mark, so marking it here is the same as marking it on its gun or shared page.':s.id.startsWith('shared-')?(/suppress|thread/i.test(s.name)?'Every '+(/suppress/i.test(s.name)?'suppressor':'thread adapter')+' in the game, grouped by caliber, including ones that only fit one gun.':'Parts that fit more than one gun, listed once here instead of on every gun page, grouped by '+(/muzzle/i.test(s.name)?'caliber.':'the guns they fit.'))+' A mark here counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='rail'?'Universal attachments that go on picatinny, MLOK or AK dovetail rails. Mark each once; it counts for every gun. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':s.id==='ammo'?'Every ammo load in the balancing sheet, by caliber, with the guns that fire it. Now is the current sheet, Old is the pre-rework sheet; changed values are underlined.':'Parts that mount on this gun directly. Each row shows the current stats (Now) above the pre-rework sheet (Old, with old ergonomics); values that changed are underlined. Terminate takes a part that is not in the current game out of review (pick "Terminated" in the filter to see or restore them). Parts that fit other guns too, and all suppressors and thread adapters, are listed once under Shared parts (links below). Rail attachments and ammo have their own sections.';
   const g=s.id.startsWith('gun-')&&D.guns.find(x=>'gun-'+x.id.toLowerCase().replace(/_/g,'-')===s.id);
   $('links').hidden=!(g&&g.shared&&g.shared.length);
   $('links').innerHTML=g&&g.shared?'Shared parts that fit this gun: '+g.shared.map(([id,n,c])=>`<a href="#${esc(id)}">${esc(n)} (${c})</a>`).join(' · '):'';
@@ -239,9 +240,8 @@ function patch(k){
     el.querySelectorAll('.st button').forEach(b=>{b.setAttribute('aria-pressed',String(r.status===b.dataset.s));if(b.dataset.s==='term'&&!b.classList.contains('armed'))b.textContent=r.status==='term'?'Terminated':'Terminate'});
     const inp=el.querySelector('.nt textarea');if(document.activeElement!==inp){inp.value=r.note||'';fit(inp)}
     el.querySelector('.meta').innerHTML=metaHTML(r,k);
-    if(k.startsWith('chg:'))el.querySelectorAll('.st button').forEach(b=>b.textContent=r.status===b.dataset.s?CSD[b.dataset.s]:CST[b.dataset.s]);
   }
-  for(const d of document.querySelectorAll('details.sec')){const g=cur.groups.find(x=>x[0]===d.dataset.g);if(g&&g[1].includes(k)){const c=counts(g[1]);d.querySelector('summary small').textContent=c.done+'/'+c.n;d.querySelector('summary .bar').innerHTML=barHTML(c)}}
+  for(const d of document.querySelectorAll('details.sec')){const g=cur.groups.find(x=>x[0]===d.dataset.g);if(g&&g[1].some(x=>rk(x)===k)){const c=counts(g[1]);d.querySelector('summary small').textContent=c.done+'/'+c.n;d.querySelector('summary .bar').innerHTML=barHTML(c)}}
 }
 function renderRecent(){
   const SN=Object.fromEntries(SECS.map(x=>['claim:'+x.id,x.name]));

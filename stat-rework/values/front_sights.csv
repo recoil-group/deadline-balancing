@@ -165,13 +165,13 @@ roosevelt_model_700_559mm_.308_barrel,barrel,0,0,0,E 0 stays 0/0
 roosevelt_model_700_610mm_.308_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 roosevelt_model_700_610mm_.308_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 roosevelt_model_700_660mm_.308_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-rsa_sg58_210mm_premium_pistol_barrel,barrel,16,10,13,"Barrel: 60% of 2E to handling, 40% to stability; longer = more front heavy (Tezu 2026-12-20)"
-rsa_sg58_305mm_barrel,barrel,10,6,8,"Barrel: 60% of 2E to handling, 40% to stability; longer = more front heavy (Tezu 2026-12-20)"
-rsa_sg58_330mm_barrel,barrel,6,4,5,"Barrel: 60% of 2E to handling, 40% to stability; longer = more front heavy (Tezu 2026-12-20)"
+rsa_sg58_210mm_premium_pistol_barrel,barrel,19,7,13,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
+rsa_sg58_305mm_barrel,barrel,12,4,8,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
+rsa_sg58_330mm_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
 rsa_sg58_406mm_barrel,barrel,0,0,0,E 0 stays 0/0
 rsa_sg58_406mm_fluted_barrel,barrel,0,0,0,E 0 stays 0/0
-rsa_sg58_457mm_barrel,barrel,-6,-4,-5,"Barrel: 60% of 2E to handling, 40% to stability; longer = more front heavy (Tezu 2026-12-20)"
-rsa_sg58_533mm_barrel,barrel,-12,-8,-10,"Barrel: 60% of 2E to handling, 40% to stability; longer = more front heavy (Tezu 2026-12-20)"
+rsa_sg58_457mm_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
+rsa_sg58_533mm_barrel,barrel,-15,-5,-10,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
 sanxian_qbz95_463mm_barrel,barrel,,,,Blank E stays blank
 sic_sturmer_p226_oem_4.4inch_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
 sic_sturmer_p226_oem_5inch_threaded_9x19_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"

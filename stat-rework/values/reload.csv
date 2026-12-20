@@ -265,7 +265,7 @@ mcs_rev21_gen2_r700_mag_release,0,-0.02,0,1,2,only choice; keeps own value
 r870_shell_carrier,0,0,0,0,0,slot default
 rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat
 rsa_sg58_mag_bottom_plate,0,0,0,0,0,own E 0
-sg58_std_charging_handle,0,-0.02,0,1,2,only choice; own E 1
+sg58_std_charging_handle,0,0,0,1,0,"only choice; its old +1 ergo moved to the SA58 base as +1/+1 (Tezu 2026-12-20)"
 sanxian_qbz95_mag_release,0,0,0,,0,own E 0
 scar47_mag_release,0,0,0,0,0,own E 0
 pmm_scar_16_magwell,2,-0.02,0,2,4,"flared well, something to index on"

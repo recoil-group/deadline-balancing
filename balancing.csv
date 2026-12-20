@@ -2770,8 +2770,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sanxian_qbz95_factory_type2_bird_cage_flash_hider,Sanxian QBZ-95 Factory Type 2 Bird Cage,3,1,0.07,-6,-7,,0,0,45,,,,,300
 ,,sanxian_qbz95_5.8x42mm_suppressor,Sanxian QBZ-95 5.8x42mm,-6,-2,0.24,-8,-12,,-0.05,0.06,100,,,,,2000
 ,50_muzzle_device,,,,,,,,,,,,,,,,
-,,brevon_bers_50_suppressor,Brevon Group BERS 3/4-24,,,0.31,,,,,,,,,,,100
-,,brevon_bers_3_4-24_suppressor_adapter,Brevon Group BERS 50,-7,-6,0.02,-13,-15,,-0.12,0.07,60,,,-0.15,,2900
+,,brevon_bers_50_suppressor,Brevon Group BERS 50,-7,-6,0.31,-13,-15,,-0.12,0.07,60,,,-0.15,,2900
+,,brevon_bers_3_4-24_suppressor_adapter,Brevon Group BERS 3/4-24,,,0.02,,,,,,,,,,,100
 ,sa58_upper_receiver,,,,,,,,,,,,,,,,
 ,,sg58_type1_upper_receiver,RSA SG58 Type 1,0,0,0.5,-2,-2,,,,,,,,,500
 ,,sg58_type1_upper_receiver_with_carry_handle,RSA SG58 Type 1 (w/ Carry Handle Mount),0,0,0.49,0,0,,,,,,,,,0
@@ -3511,7 +3511,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,Glock20,Glock 20,60,50,0.4,40,70,0,1.1,1,1000,,,1,-0.123,10000
 ,,P320,Sic Stürmer P320,72,45,0,25,35,0,1,1,1200,,,1,-0.172,25000
 ,,P226,Sic Stürmer P226,62,40,0,20,25,0,1,1,1200,,,1,-0.164,30000
-,,PARAGON,IWRM & Vulcan Paragon,50,50,0,30,40,0,0.8,1,1300,,,1,-0.091,75000
+,,PARAGON,IWRM & Vulcan Paragon,50,50,0,30,40,0,0.8,1,1300,,,1,-0.091,55000
 ,rifle,,,,,,,,,,,,,,,,
 ,,KF416,KF 416,30,18,0,65,80,0,0.55,1,2450,,,1,-0.023,30000
 ,,AUG_A3,Löwenherz AUG A3,45,28,0,55,65,0,0.5,1,2450,,,1,-0.126,42000

@@ -227,7 +227,7 @@ bd_mp9n_bottom_accessory_rail,handguard,-1,-1,-1,Kept: already even at 2E
 fit_m4_forward_picatinny_rail,handguard,-5,-5,-5,"Mount, riser or rail: weight on top, even split"
 handguard_flip_up_sight,handguard,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 handguard_flip_up_sight_folded,handguard,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-hk_ump_bottom_handguard_rail,handguard,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
+hk_ump_bottom_handguard_rail,handguard,0,0,-0.5,"Set to 0/0 (Tezu 2026-12-20)"
 ihs_aug_a3_sa_cqc_left_rail,handguard,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 ihs_aug_a3_sa_cqc_right_rail,handguard,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 li_jiahao_acp95_top_rail_for_qbz,handguard,8,8,8,"Mount, riser or rail: weight on top, even split"

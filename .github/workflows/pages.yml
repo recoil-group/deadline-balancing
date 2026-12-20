@@ -1,0 +1,52 @@
+name: Deploy GitHub Pages
+
+# Builds the site the same way "Deploy from a branch" did (Jekyll over the repo root), but first regenerates
+# demos/review/data.json and changes.json from the current sheet and git history. Nothing is committed back
+# to main, so each push shows up once. Needs Settings > Pages > Source set to "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository_owner == 'recoil-group'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build review site data
+        run: |
+          python3 -I demos/review/build_items.py . demos/review/data.json
+          python3 -I demos/review/history_changes.py . "$RUNNER_TEMP/changes.json"
+          cp "$RUNNER_TEMP/changes.json" demos/review/changes.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

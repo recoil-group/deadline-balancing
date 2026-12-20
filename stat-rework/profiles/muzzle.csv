@@ -22,7 +22,7 @@ axom_a2_9x19_flashhider,handling,,,,,,A2-style 9mm flash hider (generic),medium,
 bd_mp9_rbs_9x19_suppressor,handling,,,,,,B&T MP9 suppressor,high,Suppressor; muzzle default,
 bd_mp9_rbs_compact_9x19_suppressor,handling,,,,,,B&T MP9 compact suppressor,high,Suppressor; muzzle default,
 bd_mp9_suppressor_mount,handling,,,,,,B&T MP9 suppressor mount,medium,Muzzle mount; muzzle default (V 0),
-bd_umk45_45acp_flanged_suppressor,handling,,,,,,B&T UMP45 suppressor (flanged),high,Suppressor; length and mass at the muzzle cost handling,special: only choice in its slot
+bd_umk45_45acp_flanged_suppressor,handling,,,-5,,,B&T UMP45 suppressor (flanged),high,Suppressor; length and mass at the muzzle cost handling,special: only choice in its slot
 brevon_bers_3_4-24_suppressor_adapter,zero,,,,,,,medium,Suppressor thread adapter with no value (deagle-stats),
 brevon_bers_50_suppressor,handling,,,,,,,medium,Suppressor; muzzle default; blank stats on deagle-stats,
 centrefire_socom556_rc2_suppressor,handling,,,,,,SureFire SOCOM556-RC2,high,Fast-attach 5.56 suppressor; muzzle default,

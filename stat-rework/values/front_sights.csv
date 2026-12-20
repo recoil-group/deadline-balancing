@@ -26,7 +26,7 @@ custom_2inch_ar15_barrel,barrel,9,3,6,"Barrel: 3/4 of 2E to handling, 1/4 to sta
 custom_ak308_7.62x51_415mm_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 diemaco_tri_ad_i_mount,barrel,0,0,0,E 0 stays 0/0
 egs_orthocone_45_piston,barrel,0,0,0,E 0 stays 0/0
-egs_orthocone_suppressor,barrel,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
+egs_orthocone_suppressor,barrel,-3,-5,-5,"Suppressor: 2E split 40/60 handling/stability, whole points; value -4 (Tezu buff 2026-12-20)"
 ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,barrel,-14,0,-7,"Marksman barrel: barrel rule, then 4 points handling to stability"
 ferro_ordnance_mc51_211mm_7.62x51_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 ferro_ordnance_mc51k_145mm_7.62x51_barrel,barrel,30,10,20,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
@@ -483,7 +483,7 @@ axom_a2_9x19_flashhider,muzzle,1,1,1,"Muzzle device: 3/4 handling, 1/4 stability
 bd_mp9_rbs_9x19_suppressor,muzzle,-5,-7,-6,"Suppressor: 2E split 40/60 handling/stability, whole points"
 bd_mp9_rbs_compact_9x19_suppressor,muzzle,-2,-4,-3,"Suppressor: 2E split 40/60 handling/stability, whole points"
 bd_mp9_suppressor_mount,muzzle,0,0,0,E 0 stays 0/0
-bd_umk45_45acp_flanged_suppressor,muzzle,-6,-8,-7,"Suppressor: 2E split 40/60 handling/stability, whole points"
+bd_umk45_45acp_flanged_suppressor,muzzle,-4,-6,-7,"Suppressor: 2E split 40/60 handling/stability, whole points; value -5 (Tezu buff 2026-12-20)"
 brevon_bers_50_suppressor,muzzle,,,,Blank E stays blank
 centrefire_socom556_rc2_suppressor,muzzle,-3,-5,-4,"Suppressor: 2E split 40/60 handling/stability, whole points"
 centrefire_socom556_sfmb_muzzle_brake,muzzle,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"

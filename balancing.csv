@@ -2755,11 +2755,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,45acp_muzzle_device,,,,,,,,,,,,,,,,
 ,,direct_thread_adapter_omega45k,.45ACP Direct thread adapter for Omega 45K suppressor,0,0,0.03,0,0,,0.05,0,5,,,,,200
 ,,45acp_thread_protector,.45ACP Thread Protector,4,2,0.01,0,0,,0,0,,,,,,200
-,,suppressors_inc_osprey45_gen1_45acp_suppressor,Suppressors Inc. Osprey 45 Gen 1 .45ACP,-5,-7,0.19,-8,-12,,-0.15,0.1,150,,,,,1500
-,,suppressors_inc_osprey45_gen1_45acp_suppressor_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP Flipped,-5,-7,0.19,-8,-12,,-0.15,0.1,150,,,,,1500
+,,suppressors_inc_osprey45_gen1_45acp_suppressor,Suppressors Inc. Osprey 45 Gen 1 .45ACP,-5,-7,0.19,-8,-12,,-0.15,0.1,150,,,-0.15,,1500
+,,suppressors_inc_osprey45_gen1_45acp_suppressor_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP Flipped,-5,-7,0.19,-8,-12,,-0.15,0.1,150,,,-0.15,,1500
 ,,egs_orthocone_45_piston,EGS Orthocone Piston,0,0,0.03,0,0,,,,,,,,,400
-,,egs_orthocone_suppressor,EGS Orthocone Suppressor,-4,-6,0.14,-10,-10,,-0.07,0.1,75,,,-0.15,,2600
-,,bd_umk45_45acp_flanged_suppressor,B&D UMK-45 .45ACP Flanged,-6,-8,0.28,-12,-15,,-0.05,0.13,175,,,-0.2,,2500
+,,egs_orthocone_suppressor,EGS Orthocone Suppressor,-3,-5,0.17,-9,-10,,-0.07,0.1,75,,,-0.15,,2600
+,,bd_umk45_45acp_flanged_suppressor,B&D UMK-45 .45ACP Flanged,-4,-6,0.28,-12,-15,,-0.05,0.13,175,,,-0.2,,2500
 ,10mm_muzzle_device,,,,,,,,,,,,,,,,
 ,,10mm_thread_protector,10mm Thread Protector,4,2,0.01,0,0,,0,0,,,,,,200
 ,,krn_10mm_kosch_thread_protector,KRN Precision 10mm Auto KOSCH,4,2,0.01,0,0,,0,0,,,,,,200
@@ -2872,7 +2872,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,virticon_rm35_arcs_mount,Virticon RM35 ARCS,-1,-1,0.03,,,,,,,,,,,200
 ,,acog_rs,Acog Rear Backup Sight,1,1,0.03,,,,,,,,,,,0
 ,adapter_omega45k,,,,,,,,,,,,,,,,
-,,suppressors_inc_omega45k_45acp_suppressor,Suppressors Inc. Omega45K,-3,-5,0.13,-9,-8,,-0.1,0.1,80,,,,,1200
+,,suppressors_inc_omega45k_45acp_suppressor,Suppressors Inc. Omega45K,-3,-5,0.16,-9,-8,,-0.1,0.1,80,,,-0.1,,1200
 ,aimsports_fn_fal_universal_mlok_handguard_upper,,,,,,,,,,,,,,,,
 ,,target_sports_universal_11.3inch_hg_mlok,Target Sports Universal MLOK,0,0,0,0,0,,,,,,,,,0
 ,,target_sports_universal_11.3inch_hg_picatinny,Target Sports Universal Picatinny,0,0,0,0,0,,,,,,,,,0

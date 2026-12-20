@@ -26,7 +26,7 @@ custom_2inch_ar15_barrel,barrel,,,,,,generic (novelty 2in AR barrel),low,Novelty
 custom_ak308_7.62x51_415mm_threaded_barrel,barrel,,,,,,custom threaded AK-308 barrel,medium,Same-length threaded variant; barrel default.,
 diemaco_tri_ad_i_mount,mount,,,,,,Diemaco/Colt Canada TRI-AD gas block rail,high,Clamp-on tri-rail at the front sight base; a mount whose value sits on its picatinny child.,"misfiled: rail mount, mount profile"
 egs_orthocone_45_piston,handling,,,,,,Rugged Suppressors Obsidian 45 piston,medium,Direct-thread suppressor piston for a .45 can; muzzle hardware with no effect beyond handling.,misfiled: muzzle device (suppressor piston) filed under barrel
-egs_orthocone_suppressor,handling,,,,,,unidentified pistol-caliber suppressor,none,"Pistol-caliber suppressor; muzzle mass costs handling, family default.",special: only choice in its slot
+egs_orthocone_suppressor,handling,,,-4,,,unidentified pistol-caliber suppressor,none,"Pistol-caliber suppressor; muzzle mass costs handling, family default.",special: only choice in its slot
 ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,barrel,marksman,,,,,X-Caliber 18in .223 Wylde spiral fluted barrel,medium,"18in .223 Wylde match barrel for SPR/DMR builds; marksman part, poor on CQB.",
 ferro_ordnance_mc51_211mm_7.62x51_barrel,barrel,,,,,,FR Ordnance MC51 8.3in barrel,high,Short MC51 carbine barrel; only choice for its variant; length gives handling.,special: only-choice part for the MC51 variant
 ferro_ordnance_mc51k_145mm_7.62x51_barrel,barrel,,,,,,FR Ordnance MC51K short barrel,high,Very short MC51K barrel; length rule already gives large handling so no compact role.,

@@ -253,18 +253,18 @@ ptr_mp5_hg_right_rail,handguard,0,0,,0,0,No value
 ptr_mp5_trirail_handguard,handguard,4,10,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
 quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,handguard,17,11,,14,14,Same worth as the standard: even split; compact role
 railscales_rsb_vg,handguard,2,6,,4,4,"Grip on a handguard: unchanged, within 0.5 of 1:1"
-rsa_sg58_belgian_style_full_length_handguard,handguard,8,8,,8,8,Standard handguard of its gun: even split
-rsa_sg58_belgian_style_mid_length_handguard,handguard,11,9,,10,10,Shorter/better than standard: 4/5 of the gap to handling
-rsa_sg58_metric_long_quadrail_handguard,handguard,4,10,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-rsa_sg58_metric_mlok_full_length_bottom_handguard,handguard,5,9,,7,7,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+rsa_sg58_belgian_style_full_length_handguard,handguard,4,12,,8,8,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
+rsa_sg58_belgian_style_mid_length_handguard,handguard,9,11,,10,10,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
+rsa_sg58_metric_long_quadrail_handguard,handguard,7,12,,7,7,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
+rsa_sg58_metric_mlok_full_length_bottom_handguard,handguard,7,13,,7,7,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 rsa_sg58_metric_mlok_full_length_top_handguard,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
-rsa_sg58_metric_mlok_mid_length_bottom_handguard,handguard,13.5,10.5,,12,12,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_mid_length_bottom_handguard,handguard,11,12,,12,12,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 rsa_sg58_metric_mlok_mid_length_top_handguard,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
-rsa_sg58_metric_mlok_pistol_length_bottom_handguard,handguard,15,11,,13,13,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+rsa_sg58_metric_mlok_pistol_length_bottom_handguard,handguard,16,10,,13,13,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 rsa_sg58_metric_mlok_pistol_length_top_handguard,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
-rsa_sg58_metric_short_quadrail_handguard,handguard,8,10,,9,9,"Shorter/better than standard: 4/5 of the gap to handling; quad rail, more to hold"
-rsa_sg58_tactical_pistol_v2_handguard,handguard,18,10,,14,14,Shorter/better than standard: 4/5 of the gap to handling
-rsa_sg58_wood_full_length_handguard,handguard,10,8,,9,9,Shorter/better than standard: 4/5 of the gap to handling
+rsa_sg58_metric_short_quadrail_handguard,handguard,10,8,,9,9,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
+rsa_sg58_tactical_pistol_v2_handguard,handguard,18,10,,14,14,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
+rsa_sg58_wood_full_length_handguard,handguard,5,13,,9,9,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 russian_tuning_ak12_megatron_handguard,handguard,5,7,,6,6,Longer/worse than standard: 4/5 of the gap off handling
 sai_ar15_qd_10inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
 sai_ar15_qd_14.5inch_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
@@ -282,7 +282,7 @@ stngr_lvnc_10i,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap 
 target_sports_extended_g3_mmh94_mlok_handguard,handguard,3,5,,4,4,Longer/worse than standard: 4/5 of the gap off handling
 target_sports_universal_11.3inch_hg_mlok,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
 target_sports_universal_11.3inch_hg_picatinny,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
-target_sports_universal_11.3inch_mlok_hg_lower,handguard,7.5,8.5,,8,8,FAL two-part handguard: upper half's stats merged into the lower so the full handguard shows on one part (Tezu 2026-12-20)
+target_sports_universal_11.3inch_mlok_hg_lower,handguard,8,9,,8,8,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 tas_hx5_mp5_picatinny_handguard,handguard,7,9,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 tas_rs47_handguard_side_rails,handguard,1,1,,1,1,Small part: even split in half points
 tas_rs47_lower_handguard,handguard,7,13,,10,10,Longer/worse than standard: 4/5 of the gap off handling

@@ -2813,17 +2813,17 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,fit_far_truegrip_pistol_grip,FIT FAR TrueGrip,2,2,0.1,-6,-5,,,,,,,,,1000
 ,,rsa_sg58_wooden_grip,RSA SG58 Wooden,0,0,0.11,-8,-6,,,,,,,,,750
 ,sa58_handguard,,,,,,,,,,,,,,,,
-,,rsa_sg58_belgian_style_full_length_handguard,RSA SG58 Belgian Style Full Length,8,8,0.3,-16,-17,,0.03,,,,,,,0
-,,rsa_sg58_wood_full_length_handguard,SG58 Wood Full Length,10,8,0.5,-18,-19,,0.03,,,,,,,1000
-,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,11,9,0.21,-13,-14,,0.03,,,,,,,750
-,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",7.5,8.5,0.24,-11,-13,,,,,,,,,2000
-,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,8,10,0.22,-10,-12,,,,,,,,,1000
-,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,4,10,0.32,-13,-15,,,,,,,,,1250
-,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,5,9,0.26,-13,-12,,,,,,,,,2000
+,,rsa_sg58_belgian_style_full_length_handguard,RSA SG58 Belgian Style Full Length,4,12,0.3,-16,-17,,0.03,,,,,,,0
+,,rsa_sg58_wood_full_length_handguard,SG58 Wood Full Length,5,13,0.5,-18,-19,,0.03,,,,,,,1000
+,,rsa_sg58_belgian_style_mid_length_handguard,RSA SG58 Belgian Style Mid Length,9,11,0.21,-13,-14,,0.03,,,,,,,750
+,,target_sports_universal_11.3inch_mlok_hg_lower,"Target Sports Universal MLOK 11.3""",8,9,0.24,-11,-13,,,,,,,,,2000
+,,rsa_sg58_metric_short_quadrail_handguard,RSA Metric Short Quad Rail,10,8,0.22,-10,-12,,,,,,,,,1000
+,,rsa_sg58_metric_long_quadrail_handguard,RSA Metric Long Quad Rail,7,12,0.32,-13,-15,,,,,,,,,1250
+,,rsa_sg58_metric_mlok_full_length_bottom_handguard,RSA SG58 Metric MLOK Full Length,7,13,0.26,-13,-12,,,,,,,,,2000
 ,,rsa_sg58_metric_mlok_full_length_top_handguard,RSA SG58 Metric MLOK Full Length Picatinny,0,0,0,0,0,,,,,,,,,0
-,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,13.5,10.5,0.2,-9,-8,,,,,,,,,1700
+,,rsa_sg58_metric_mlok_mid_length_bottom_handguard,RSA SG58 Metric MLOK Mid Length,11,12,0.2,-9,-8,,,,,,,,,1700
 ,,rsa_sg58_metric_mlok_mid_length_top_handguard,RSA SG58 Metric MLOK Mid Length Picatinny,0,0,0,0,0,,,,,,,,,0
-,,rsa_sg58_metric_mlok_pistol_length_bottom_handguard,RSA SG58 Metric MLOK Pistol Length,15,11,0.14,-5,-5,,,,,,,,,1350
+,,rsa_sg58_metric_mlok_pistol_length_bottom_handguard,RSA SG58 Metric MLOK Pistol Length,16,10,0.14,-5,-5,,,,,,,,,1350
 ,,rsa_sg58_metric_mlok_pistol_length_top_handguard,RSA SG58 Metric MLOK Pistol Length Picatinny,0,0,0,0,0,,,,,,,,,0
 ,,rsa_sg58_tactical_pistol_v2_handguard,RSA SG58 Tactical Pistol V2,18,10,0.15,-8,-9,,0.03,,,,,,,2000
 ,sa58_lower_receiver,,,,,,,,,,,,,,,,

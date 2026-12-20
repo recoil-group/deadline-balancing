@@ -170,8 +170,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,smite_industries_bipod_foregrip_collapsed_legs,Smite Industries Bipod Foregrip Collapsed,-4,2,0.06,-3,-4,,,,,,,,,0
 ,,smite_industries_bipod_foregrip_extended_legs,Smite Industries Bipod Foregrip Extended,-9,3,0.06,-5,-6,,,,,,,,,0
 ,,smite_industries_cobra_tactical_foregrip,Smite Industries Cobra Tactical,6,4,0.06,-4,0,,,,,,,,,500
-,,vectorworks_peak01_fixed_front_ironsight,Vectorworks PEAK/01 Front Fixed Ironsight,0,0,0.015,,,,,,,,,,,750
-,,vectorworks_peak01_fixed_rear_ironsight,Vectorworks PEAK/01 Rear Fixed Ironsight,0,0,0.015,,,,,,,,,,,750
+,,vectorworks_peak01_fixed_front_ironsight,Vectorworks PEAK/01 Front Fixed Ironsight,0,0,0.01,,,,,,,,,,,750
+,,vectorworks_peak01_fixed_rear_ironsight,Vectorworks PEAK/01 Rear Fixed Ironsight,0,0,0.01,,,,,,,,,,,750
 ,,squadsight_orion_3x_gen1_plus_nv_scope,Squadsight Orion 3X Gen1 Plus,-12,-4,0.36,,-3,,,,,,,,,3000
 ,,ecm_gunslinger_mod3_picatinny_foregrip,ECM Gunslinger Mod 3 Picatinny,3,7,0.07,-3,-2,,,,,,,,,300
 ,,ecm_gunslinger_mod3_picatinny_foregrip_flipped,ECM Gunslinger Mod 3 Picatinny Flipped,3,7,0.07,-3,-2,,,,,,,,,300
@@ -197,10 +197,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,talvern_rear_battlesight,Talvern Rear Battlesight,1,1,0.01,,,,,,,,,,,0
 ,,talvern_rear_battlesight_folded,Talvern Rear Battlesight Folded,1,1,0.01,,,,,,,,,,,0
 ,,talvern_battlesight_picatinny_base,Talvern Battlesight Base,0,0,0.01,,,,,,,,,,,400
-,,axtell_defense_rock_lock_rail_mounted_fixed_front_sight,Axtell Defense Rock & Lock Rail Mounted Fixed,0,0,0.015,,,,,,,,,,,700
-,,axtell_defense_rock_lock_a1.5_fixed_rear_sight,Axtell Defense Rock & Lock A1.5 Fixed,0,0,0.015,,,,,,,,,,,700
-,,axtell_defense_fixed_sight_front_post,Axtell Defense Fixed,1,1,0.005,,,,,,,,,,,0
-,,axtell_defense_fixed_sight_rear_aperture,Axtell Defense Fixed,1,1,0.005,,,,,,,,,,,0
+,,axtell_defense_rock_lock_rail_mounted_fixed_front_sight,Axtell Defense Rock & Lock Rail Mounted Fixed,0,0,0.01,,,,,,,,,,,700
+,,axtell_defense_rock_lock_a1.5_fixed_rear_sight,Axtell Defense Rock & Lock A1.5 Fixed,0,0,0.01,,,,,,,,,,,700
+,,axtell_defense_fixed_sight_front_post,Axtell Defense Fixed,1,1,0.01,,,,,,,,,,,0
+,,axtell_defense_fixed_sight_rear_aperture,Axtell Defense Fixed,1,1,0.01,,,,,,,,,,,0
 ,,firm_#40_rear_sight_base,F.I.R.M. #40 Base,0,0,0.01,,,,,,,,,,,400
 ,,firm_#40_rear_sight,F.I.R.M. #40,1,1,0.01,,,,,,,,,,,0
 ,,firm_#40_rear_sight_folded,F.I.R.M. #40 Folded,1,1,0.01,,,,,,,,,,,0
@@ -395,7 +395,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,magtap_rearsight_post600m,Magtap MBUS Gen2 600m,0,0,0,,,,,,,,,,,0
 ,scalarworks_apertures,,,,,,,,,,,,,,,,
 ,,vectorworks_peak01_front_post,Vectorworks PEAK/01,1,1,0.005,,,,,,,,,,,0
-,,vectorworks_peak01_rear_aperture,Vectorworks PEAK/01,1,1,0.005,,,,,,,,,,,0
+,,vectorworks_peak01_rear_aperture,Vectorworks PEAK/01,1,1,0.01,,,,,,,,,,,0
 ,stanag_30r_bottom_plate,,,,,,,,,,,,,,,,
 ,,stanag_30r_plate,STANAG 30R Mag,0,0,0.02,,,,,,,,,,,0
 ,,adapt2_mod3_mag_bottom_plate,ADAPT2 MOD3 30R Mag,0,0,0.02,,,,,,,,,,,0
@@ -2879,9 +2879,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,amrs_picatinny,,,,,,,,,,,,,,,,
 ,,picatinny_section,Air for mounting picatinny attachments,0,0,0,,,,,,,,,,,0
 ,hart_sight,,,,,,,,,,,,,,,,
-,,hart_rear_ironsight_200m,Hart 200m,1,1,0.005,,,,,,,,,,,0
-,,hart_rear_ironsight_600m,Hart 600m,1,1,0.005,,,,,,,,,,,0
-,,virticon_ar15_night_fighter_rear_sight_aperture,Virticon AR-15 Night Fighter,1,1,0.005,,,,,,,,,,,200
+,,hart_rear_ironsight_200m,Hart 200m,1,1,0.01,,,,,,,,,,,0
+,,hart_rear_ironsight_600m,Hart 600m,1,1,0.01,,,,,,,,,,,0
+,,virticon_ar15_night_fighter_rear_sight_aperture,Virticon AR-15 Night Fighter,1,1,0.01,,,,,,,,,,,200
 ,ddw,,,,,,,,,,,,,,,,
 ,,adw_qd,Axtell Defence Wave QD,-9,-3,0.28,-17,-19,,-0.1,0.1,70,,,-0.17,,1200
 ,starsurp_ace_recoil_pad,,,,,,,,,,,,,,,,

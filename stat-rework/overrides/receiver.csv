@@ -1,2 +1,20 @@
-name,vertical_recoil,note
-roosevelt_870_mod_rmp3_receiver,0,"Standard 870 receiver: no recoil change (Tezu 2026-12-19)"
+name,horizontal_recoil,vertical_recoil,note
+roosevelt_870_mod_rmp3_receiver,,0,Standard 870 receiver: no recoil change (Tezu 2026-12-19)
+kalis_scalar_gen1_45acp_upper_receiver,-5,-5,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_early_45acp_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_late_45acp_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_early_10mm_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_late_10mm_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_early_40sv_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_late_40sv_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_early_9x19_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen2_late_9x19_upper_receiver,-6,-4,"Scalar upper recoil set (Tezu 2026-12-20: Gen II -6/-4, Gen I -5/-5)"
+kalis_scalar_gen1_45acp_lower_receiver,-3,-4,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_early_45acp_lower_receiver,-2,-3,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_late_45acp_lower_receiver,-2,-4,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_early_10mm_lower_receiver,3,2,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_late_10mm_lower_receiver,3,1,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_early_40sv_lower_receiver,-14,-11,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_late_40sv_lower_receiver,-14,-12,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_early_9x19_lower_receiver,-13,-14,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)
+kalis_scalar_gen2_late_9x19_lower_receiver,-13,-15,Scalar lower: another -3 H / -4 V recoil (Tezu 2026-12-20)

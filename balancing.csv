@@ -523,7 +523,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,azimuth_t2_caps,,,,,,,,,,,,,,,,
 ,,azimuth_micro_t2_lens_caps,Azimuth Micro T2,1,1,0.01,,,,,,,,,,,0
 ,azimuth_t2_wrap,,,,,,,,,,,,,,,,
-,,azimuth_t2_cordura_fabric_wrap,Azimuth Micro T-2 / H-2 Cordura Fabric Wrap,0,0,0.005,,,,,,,,,,,1000
+,,azimuth_t2_cordura_fabric_wrap,Azimuth Micro T-2 / H-2 Cordura Fabric Wrap,0,0,0,,,,,,,,,,,1000
 ,duty4_footprint,,,,,,,,,,,,,,,,
 ,,azimuth_duty4_sight,Azimuth Duty4,-1,-1,0.14,,,,,,,,,,,1000
 ,,azimuth_ar15_spacer,Azimuth AR-15 Spacer,0,0,0.02,,,,,,,,,,,200
@@ -3079,7 +3079,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,lmt_stock_pad,,,,,,,,,,,,,,,,
 ,,lmt_pad,LMT,0,2,0.02,-1,-1,,,,,,,,,0
 ,emod_stock_pad,,,,,,,,,,,,,,,,
-,,emod_pad,Emod,0,2,0.025,-1,-1,,,,,,,,,0
+,,emod_pad,Emod,0,2,0.02,-1,-1,,,,,,,,,0
 ,xm177_buttpad,,,,,,,,,,,,,,,,
 ,,cf_rubber_buttpad,CF Rubber Buttstock,0,2,0.03,-1,-1,,,,,,,,,0
 ,viper_stock_pad,,,,,,,,,,,,,,,,

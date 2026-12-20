@@ -61,3 +61,5 @@ virticon_ar15_night_fighter_rear_sight_aperture,0.01,"iron sight aperture/post 0
 vectorworks_peak01_front_post,0.01,"front sight post 0.01 (Tezu: no 0.005 weights)"
 hart_front_ironsight_post,0.01,"front sight post 0.01 (Tezu: no 0.005 weights)"
 virticon_ar15_night_fighter_front_sight_post,0.01,"front sight post 0.01 (Tezu: no 0.005 weights)"
+azimuth_t2_cordura_fabric_wrap,0,"cosmetic wrap 0 (Tezu: no 0.005 weights)"
+emod_pad,0.02,"EMod butt pad 0.02 (Tezu: no 0.005 increments)"

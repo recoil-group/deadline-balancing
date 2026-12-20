@@ -509,9 +509,9 @@ rsa_metric_para_buffer_tube_adapter,stock,-3,-3,,-3,-3,"Unchanged, already 1:1"
 rsa_sg58_adjustable_brs_cheek_rest,stock,0,0,,0,0,No value
 rsa_sg58_adjustable_brs_extendable,stock,0,0,,0,0,No value
 rsa_sg58_adjustable_brs_stock_body,stock,0,0,,0,0,No value
-rsa_sg58_adjustable_brs_stock_mount,stock,14,14,,14,14,"1:1: lean kept, h+s = 2E"
+rsa_sg58_adjustable_brs_stock_mount,stock,16,14,,14,14,"1:1 lean kept, then +2 handling (Tezu 2026-12-20)"
 rsa_sg58_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-rsa_sg58_folding_spr_para_stock_body,stock,13,19,,16,16,"1:1: lean kept, h+s = 2E"
+rsa_sg58_folding_spr_para_stock_body,stock,13,20,,16,16,"1:1 lean kept, then +1 stability (Tezu 2026-12-20)"
 rsa_sg58_folding_spr_para_stock_buttpad,stock,0,0,,0,0,No value
 rsa_sg58_folding_spr_para_stock_buttpad_mount,stock,0,0,,0,0,No value
 rsa_sg58_folding_spr_para_stock_cheek_riser,stock,0,0,,0,0,No value

@@ -2850,12 +2850,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,sa58_cheekrest,,,,,,,,,,,,,,,,
 ,,ntc_cr140a_fal_tubular_stock_cheekrest,NTC CR140A FAL Tubular Stock Cheekrest,0,2,0.05,-1,-1,,,,,,,,,800
 ,sa58_barrel,,,,,,,,,,,,,,,,
-,,rsa_sg58_210mm_premium_pistol_barrel,"RSA SG58 8.25"" Premium Pistol",19,7,0.49,9,9,,0.35,-0.09,-158,,,,,1000
-,,rsa_sg58_305mm_barrel,"RSA SG58 12""",12,4,0.67,6,6,,0.15,-0.06,-131,,,,,750
-,,rsa_sg58_330mm_barrel,"RSA SG58 13""",7,3,0.72,4,4,,0.1,-0.04,-81,,,,,500
+,,rsa_sg58_210mm_premium_pistol_barrel,"RSA SG58 8.25"" Premium Pistol",16,10,0.49,9,9,,0.35,-0.09,-158,,,,,1000
+,,rsa_sg58_305mm_barrel,"RSA SG58 12""",10,6,0.67,6,6,,0.15,-0.06,-131,,,,,750
+,,rsa_sg58_330mm_barrel,"RSA SG58 13""",6,4,0.72,4,4,,0.1,-0.04,-81,,,,,500
 ,,rsa_sg58_406mm_barrel,"RSA SG58 16""",0,0,0.93,0,0,,0,0,71,,,,,0
-,,rsa_sg58_457mm_barrel,"RSA SG58 18""",-7,-3,1.03,-4,-5,,-0.15,0.03,143,,,,,750
-,,rsa_sg58_533mm_barrel,"RSA SG58 21""",-15,-5,1.13,-7,-8,,-0.35,0.08,238,,,,,1000
+,,rsa_sg58_457mm_barrel,"RSA SG58 18""",-6,-4,1.03,-4,-5,,-0.15,0.03,143,,,,,750
+,,rsa_sg58_533mm_barrel,"RSA SG58 21""",-12,-8,1.13,-7,-8,,-0.35,0.08,238,,,,,1000
 ,,rsa_sg58_406mm_fluted_barrel,"RSA SG58 16"" Fluted",0,0,0.86,1,1,,0,0,46,,,,,400
 ,sa58_gas_piston,,,,,,,,,,,,,,,,
 ,,rsa_sg58_pistol_gas_piston,RSA SG58 Pistol Length,3,1,0.01,-1,-2,,,,,,,,,100

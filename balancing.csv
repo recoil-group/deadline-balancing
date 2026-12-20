@@ -2784,7 +2784,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sg58_std_charging_handle,RSA SG58,0,0,0.04,,,,,,,,,,-0.02,0
 ,sa58_dust_cover,,,,,,,,,,,,,,,,
 ,,af_far_std_dust_cover,AF FAR Std.,6,2,0.08,0,0,,,,,,,,,0
-,,rsa_extreme_duty_extended_dust_cover,RSA Extreme Duty Extended Rail,3,3,0.22,-3,-2,,,,,,,,,1000
+,,rsa_extreme_duty_extended_dust_cover,RSA Extreme Duty Extended Rail,5,3,0.22,-3,-2,,,,,,,,,1000
 ,sa58_fire_selector,,,,,,,,,,,,,,,,
 ,,sg58_std_fire_selector,RSA SG58,0,0,0.04,,,,,,,,,,,0
 ,sa58_folding_stock,,,,,,,,,,,,,,,,

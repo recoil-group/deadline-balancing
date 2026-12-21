@@ -8,3 +8,6 @@ rsa_sg58_metric_mlok_mid_length_top_handguard,0,0,0,Upper half: stats merged int
 rsa_sg58_metric_mlok_pistol_length_top_handguard,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
 target_sports_universal_11.3inch_hg_mlok,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
 target_sports_universal_11.3inch_hg_picatinny,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
+kalis_scalar_mk3_handguard,-1,-2,,"2 HRec/VRec moved to the top and bottom rails, 1 each (Tezu 2026-12-21)"
+kalis_scalar_mk3_handguard_top_rail,-2,-2,,"1 HRec/VRec moved here from the Mk3 handguard (Tezu 2026-12-21)"
+kalis_scalar_mk3_handguard_bottom_rail,-2,-2,,"1 HRec/VRec moved here from the Mk3 handguard (Tezu 2026-12-21)"

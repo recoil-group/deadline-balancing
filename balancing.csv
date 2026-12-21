@@ -2361,19 +2361,19 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_g3_cocking_support,KG-31 Cocking Support,0,0,0.02,,,,,,,,,,,0
 ,hk_g3_endplate,,,,,,,,,,,,,,,,
 ,,hk_g3_endplate,KG-31 Endplate,0,0,0.1,,,,,,,,,,,0
-,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,19,13,0.14,-7,-11,,,,,,,,,0
+,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,19,5,0.14,-7,-11,,,,,,,,,750
 ,hk_g3_fire_selector,,,,,,,,,,,,,,,,
 ,,hk_g3_fire_selector,KG-31 Fire Selector,0,0,0.02,,,,,,,,,,,0
 ,hk_g3_front_sight_assembly,,,,,,,,,,,,,,,,
 ,,hk_g3_front_sight_assembly,KG-31 Front Sight,0,0,0.03,,,,,,,,,,,0
 ,hk_g3_handguard,,,,,,,,,,,,,,,,
 ,,hk_g3_wide_tropical_handguard,KG-31 Wide Tropical,5,5,0.26,-15,-15,,,,,,,,,0
-,,pro_tactical_g3_rs_handguard,P.R.O Tactical KG-31-RS Railed,2,4,0.29,-13,-15,,,,,,,,,2000
-,,pac_long_ras_g3_modular_rail_handguard,PAC LONG RAS KG-31 Modular Rail,-2.5,4.5,0.31,-15,-16,,,,,,,,,2250
-,,pac_ras_g3_azimuth_99048_30mm_mount,PAC RAS KG-31 Azimuth 99048 30mm,3,3,0.08,1,,,,,,,,,,250
+,,fad_defense_g3_rs_handguard,F.A.D. Defense KG-31-RS Railed,2,4,0.29,-13,-15,,,,,,,,,2000
+,,pac_long_ras_g3_modular_rail_handguard,PAC LONG RAS KG-31 Modular Rail,0,3,0.31,-15,-16,,,,,,,,,2250
+,,pac_ras_g3_azimuth_99048_30mm_mount,PAC RAS KG-31 Azimuth 99048 30mm,1,,0.08,,,,,,,,,,,250
 ,,target_sports_extended_g3_mmh94_mlok_handguard,Target Sports Extended KG-31 MMH94 MLOK,3,5,0.24,-10,-16,,,,,,,,,2500
 ,aimsports_top,,,,,,,,,,,,,,,,
-,,target_sports_mmh94_mlok_top,Target Sports MMH94 MLOK Top,1,1,0.04,,,,,,,,,,,250
+,,target_sports_mmh94_mlok_top,Target Sports MMH94 MLOK Top,1,0.5,0.04,,,,,,,,,,,250
 ,,target_sports_mmh94_picatinny_top,Target Sports MMH94 Picatinny Top,0,0,0.06,-1,-1,,,,,,,,,250
 ,hk_g3_paddle_mag_release,,,,,,,,,,,,,,,,
 ,,hk_g3_paddle_mag_release,KG-31 Paddle,0,0,0.01,,,,,,,,,,,0
@@ -2391,12 +2391,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ferro_ordnance_mc51sd_upper_receiver,Ferro Ordnance Group KG-51SD Upper,1,1,0.55,3,3,,,,,,,,,4000
 ,,ptr_32_7.62x39_upper_receiver,CTR-32 7.62x39 Upper,15,15,0.65,-15,-30,,,,,,,,,10000
 ,hk_upper_receiver_mounts,,,,,,,,,,,,,,,,
-,,addon_hk_upper_receiver_picatinny_rail,Custom Addon Upper Receiver Picatinny,0,-1,0.07,0,0,,,,,,,,,0
+,,addon_hk_upper_receiver_picatinny_rail,Custom Addon Upper Receiver Picatinny,-1,0,0.07,0,0,,,,,,,,,0
 ,hk_g3_stock,,,,,,,,,,,,,,,,
 ,,hk_g3_std_fixed_plastic_stock,KG-31 Standard Fixed Plastic,8,14,0.3,-12,-12,,,,,,,,,0
 ,,haga_defense_hk_g3_acr_stock_adapter,HAGA Defense KG-31 ACR,0,0,0.05,0,0,,,,,,,,,1000
 ,,ptr_hk_g3_milspec_ar15_buffer_tube_adapter,CTR KG-31 Milspec AR-15 Buffer Tube,-2,-2,0.06,0,0,,,,,,,,,1200
-,,spuhr_g3_r410_stock_assembly_adapter,Spuhr KG-31 R-410 Stock Assembly,7,17,0.09,-10,-15,,,,,,,,,1000
+,,spuhr_g3_r410_stock_assembly_adapter,Spuhr KG-31 R-410 Stock Assembly,7,17,0.09,-12,-15,,,,,,,,,1000
 ,hk_psg1_stock_assembly,,,,,,,,,,,,,,,,
 ,,hk_psg1_stock_buttpad,SKG-31 Stock,,,0.07,,,,,,,,,,,0
 ,,hk_psg1_stock_cheek_rest,SKG-31 Stock,,,0.08,,,,,,,,,,,0
@@ -2416,22 +2416,22 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_g3_std_trigger,KG-31 Standard,0,0,0.04,,,,,,,,,,,0
 ,hk_g3_barrel,,,,,,,,,,,,,,,,
 ,,hk_g3_406mm_barrel,CTR 91 406mm 7.62x51,0,0,0.81,0,0,,0,0,70,,,,,0
-,,hk_g3_457mm_barrel,CTR 91 457mm 7.62x51,-4,-2,0.88,-1,-1,,-0.1,0.03,143,,,,,800
-,,hk_msg90a1_threaded_600mm_barrel,MKG90A1 Threaded 600mm 7.62x51,-13,1,1.1,-2,-2,,-0.25,0.11,410,,,,,4800
+,,hk_g3_457mm_barrel,CTR 91 457mm 7.62x51,-2,-3,0.88,-1,-1,,-0.1,0.03,143,,,,,800
+,,hk_msg90a1_threaded_600mm_barrel,MKG90A1 Threaded 600mm 7.62x51,-13,-5,1.1,-2,-2,,-0.25,0.11,410,,,,,4800
 ,,ferro_ordnance_mc51_211mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 211mm 7.62x51,7,3,0.51,9,9,,0.45,-0.09,-331,,,,,3500
-,,ferro_ordnance_mc51k_145mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 145mm 7.62x51,30,10,0.42,10,10,,0.55,-0.15,-561,,,,,1500
+,,ferro_ordnance_mc51k_145mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 145mm 7.62x51,20,5,0.42,10,10,,0.55,-0.15,-561,,,,,1500
 ,,ferro_ordnance_mc51sd_125mm_7.62x51_barrel,Ferro Ordnance Group KG-51SD 125mm 7.62x51,21,7,0.39,13,13,,0.6,-0.17,-652,,,,,2500
 ,,hk_psg1_bull_650mm_barrel,SKG-31 Bull 650mm 7.62x51,-13,1,1.17,-1,-1,,-0.35,0.14,509,,,,,4500
 ,ptr_32_barrel,,,,,,,,,,,,,,,,
-,,ptr_32_7.62x39_457mm_m14x1lh_barrel,CTR-32 457mm 7.62x39,-4,-2,0.81,-2,-2,,-0.1,0.02,-25,,,,,3000
-,,ptr_32_7.62x39_457mm_5-8x24_barrel,CTR-32 457mm 7.62x39 5/8x24 Thread,-6,-2,0.81,-2,-2,,-0.1,0.02,-25,,,,,3250
-,,ptr_32_7.62x39_406mm_m14x1lh_barrel,CTR-32 406mm 7.62x39,0,0,0.74,0,0,,0,0,-59,,,,,2000
-,,ptr_32_7.62x39_406mm_5-8x24_barrel,CTR-32 406mm 7.62x39 5/8x24 Thread,-1,-1,0.74,0,0,,0,0,-59,,,,,2250
+,,ptr_32_7.62x39_457mm_m14x1lh_barrel,CTR-32 457mm 7.62x39,-5,-2,0.81,-2,-2,,-0.1,0.02,-25,,,,,3000
+,,ptr_32_7.62x39_457mm_5-8x24_barrel,CTR-32 457mm 7.62x39 5/8x24 Thread,-4,-2,0.81,-2,-2,,-0.1,0.02,-25,,,,,3250
+,,ptr_32_7.62x39_406mm_m14x1lh_barrel,CTR-32 406mm 7.62x39,-1,0,0.74,0,0,,0,0,-59,,,,,2000
+,,ptr_32_7.62x39_406mm_5-8x24_barrel,CTR-32 406mm 7.62x39 5/8x24 Thread,0,0,0.74,0,0,,0,0,-59,,,,,2250
 ,mc51sd_suppressor,,,,,,,,,,,,,,,,
 ,,ferro_ordnance_mc51sd_suppressor,Ferro Ordnance Group KG-51SD,-5,-7,0.26,-8,-8,,-0.15,0.13,90,,,-0.19,,
 ,hk_g3_rear_sight_assembly_top,,,,,,,,,,,,,,,,
 ,,hk_g3_rear_sight_assembly_top,KG-31 Rear Sight Assembly,0,0,0.01,,,,,,,,,,,0
-,,hk_mp5_g3_rear_sight_rmr_mount,MPi54/KG-31 Rear Sight RMR,-1,-1,0.05,,,,,,,,,,,600
+,,hk_mp5_g3_rear_sight_rmr_mount,MPi54/KG-31 Rear Sight RMR,-1,0,0.05,,,,,,,,,,,600
 ,hk_g3_rear_sight_assembly_base,,,,,,,,,,,,,,,,
 ,,hk_g3_rear_sight_assembly_base,KG-31 Rear Sight Assembly,0,0,0,,,,,,,,,,,0
 ,hk_g3_rear_sight,,,,,,,,,,,,,,,,
@@ -2439,7 +2439,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,hk_10r_mag_bottom_plate,,,,,,,,,,,,,,,,
 ,,hk_g3_us_made_10r_bottom_plate,KG-31 US-Made Magazine,0,0,0.03,,,,,,,,,,,0
 ,hk_psg1_upper_receiver_sides,,,,,,,,,,,,,,,,
-,,hk_psg1_upper_receiver_reinforcements,SKG-31 Receiver Side,0,0,0.08,-1,-1,,,,,,,,,500
+,,hk_psg1_upper_receiver_reinforcements,SKG-31 Receiver Side,0,1,0.08,-1,-1,,,,,,,,,500
 ,hk_psg1_handguard,,,,,,,,,,,,,,,,
 ,,hk_psg1_msg90_handguard,SKG-31/MKG-90,5,11,0.26,-10,-13,,,,,,,,,1000
 ,hk_g3_bolt_assembly,,,,,,,,,,,,,,,,

@@ -65,3 +65,34 @@ azimuth_t2_cordura_fabric_wrap,0,"cosmetic wrap 0 (Tezu: no 0.005 weights)"
 emod_pad,0.02,"EMod butt pad 0.02 (Tezu: no 0.005 increments)"
 egs_orthocone_suppressor,0.17,"+0.03 kg (Tezu 2026-12-20)"
 suppressors_inc_omega45k_45acp_suppressor,0.16,"+0.03 kg (Tezu 2026-12-20)"
+freedom_arms_builder_series_gen1_10inch_handguard,0.26,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+freedom_arms_builder_series_gen1_7inch_handguard,0.18,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_fsp_raf_2_12.25_handguard,0.36,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_2_12.25_handguard,0.39,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_9.5_handguard,0.34,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_10.5_handguard,0.36,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_12.5_handguard,0.4,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_13_fsp_handguard,0.38,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_mk18_fsp_raf_2_9.55_handguard,0.31,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_mk18_raf_2_9.55_handguard,0.34,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_ras_m4a1_handguard,0.27,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk16_mlok_urgi_9.3inch,0.25,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk16_mlok_urgi_10.5inch,0.27,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk4_federal_mlok_10inch,0.29,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_mre_free_float_ras_rifle_12inch_handguard,0.34,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_free_float_ras_rifle_12inch_handguard,0.34,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_free_float_ras_medium_long_10.375inch_handguard,0.31,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_free_float_ras_carbine_7inch_handguard,0.24,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+calsport_lvoa_s_13.5inch_handguard,0.39,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+calsport_lvoa_c_16.25inch_handguard,0.44,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+monstrum_tactical_a_series_free_float_10inch_mlok_handguard,0.25,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+sai_ar15_qd_10inch_handguard,0.3,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+sai_ar15_qd_14.5inch_handguard,0.39,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+stngr_lvnc_10i,0.26,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+novacek_n4_nsr_gen3_handguard_9.15inch,0.21,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp7m_mlok_handguard,0.22,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp9m_mlok_handguard,0.26,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp10m_mlok_handguard,0.29,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp12m_mlok_handguard,0.33,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp15m_mlok_handguard,0.37,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp18m_mlok_handguard,0.43,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length

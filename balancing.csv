@@ -587,66 +587,66 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_front_ironsight_post,Hart Standard,0,0,0.01,,,,,,,,,,,0
 ,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,0,0,0.01,,,,,,,,,,,200
 ,m4a1_handguard,,,,,,,,,,,,,,,,
-,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",12,14,0.25,-8,-7,,,,,,,,,750
+,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",13,12,0.26,-8,-7,,,,,,,,,750
 ,,freedom_arms_builder_series_gen1_12inch_handguard,"Freedom Arms Builder Series Gen 1 12""",9,13,0.28,-10,-9,,,,,,,,,800
-,,freedom_arms_builder_series_gen1_15inch_handguard,"Freedom Arms Builder Series Gen 1 15""",6,12,0.33,-12,-11,,,,,,,,,900
-,,freedom_arms_builder_series_gen1_7inch_handguard,"Freedom Arms Builder Series Gen 1 7""",16,14,0.2,-6,-5,,,,,,,,,700
-,,usgi_m16a1_triangle_handguard,USGI M16A1 Triangle,12,14,0.27,-10,-15,,0.03,,,,,,,600
-,,pac_urx_4_mlok_10.75inch_handguard,"PAC URX 4 MLOK 10.75""",9,13,0.28,-9,-11,,,,,,,,,1150
-,,ad_m4a1_fsp_raf_2_12.25_handguard,AD M4A1 FSP RAF 2 12.25,1,11,0.33,-13,-15,,,,,,,,,1100
-,,ad_m4a1_raf_2_12.25_handguard,AD M4A1 RAF 2 12.25,1,11,0.35,-13,-16,,,,,,,,,1100
-,,ad_m4a1_raf_3_9.5_handguard,AD M4A1 RAF 3 9.5,9,13,0.29,-10,-10,,,,,,,,,1200
-,,ad_m4a1_raf_3_10.5_handguard,AD M4A1 RAF 3 10.5,8,12,0.32,-11,-11,,,,,,,,,1250
-,,ad_m4a1_raf_3_12.5_handguard,AD M4A1 RAF 3 12.5,6,12,0.35,-12,-13,,,,,,,,,1300
-,,ad_m4a1_raf_3_13_fsp_handguard,AD M4A1 RAF 3 13 FSP,6,12,0.34,-12,-12,,,,,,,,,1300
-,,ad_mk18_fsp_raf_2_9.55_handguard,AD MK18 FSP RAF 2 9.55,4,12,0.28,-11,-13,,,,,,,,,1000
-,,ad_mk18_raf_2_9.55_handguard,AD Mk18 RAF 2 9.55,4,12,0.3,-11,-14,,,,,,,,,1000
-,,pac_ras_m4a1_handguard,PAC RAS,6,14,0.23,-7,-13,,0.03,,,,,,,700
-,,vallais_mfh_mk16_mlok_urgi_13.5inch,"Vallais MFH MK16 M-LOK URG-I 13.5""",4,12,0.33,-13,-12,,,,,,,,,1100
-,,vallais_mfh_mk16_mlok_urgi_15inch,"Vallais MFH MK16 M-LOK URG-I 15""",3,11,0.36,-15,-12,,,,,,,,,1200
-,,vallais_mfh_mk16_mlok_urgi_9.3inch,"Vallais MFH MK16 M-LOK URG-I 9.3""",9,13,0.26,-11,-8,,,,,,,,,1000
-,,vallais_mfh_mk16_mlok_urgi_10.5inch,"Vallais MFH MK16 M-LOK URG-I 10.5""",8,12,0.29,-12,-9,,,,,,,,,1050
-,,vallais_mfh_mk4_federal_mlok_10inch,"Vallais MFH MK4 Federal M-LOK 10""",8,12,0.31,-12,-10,,,,,,,,,1100
+,,freedom_arms_builder_series_gen1_15inch_handguard,"Freedom Arms Builder Series Gen 1 15""",6,16,0.33,-12,-11,,,,,,,,,900
+,,freedom_arms_builder_series_gen1_7inch_handguard,"Freedom Arms Builder Series Gen 1 7""",17,10,0.18,-6,-5,,,,,,,,,700
+,,usgi_m16a1_triangle_handguard,USGI M16A1 Triangle,12,14,0.27,-10,-14,,0.03,,,,,,,600
+,,pac_urx_4_mlok_10.75inch_handguard,"PAC URX 4 MLOK 10.75""",9,12,0.28,-9,-11,,,,,,,,,1150
+,,ad_m4a1_fsp_raf_2_12.25_handguard,AD M4A1 FSP RAF 2 12.25,1,13,0.36,-13,-15,,,,,,,,,1100
+,,ad_m4a1_raf_2_12.25_handguard,AD M4A1 RAF 2 12.25,1,13,0.39,-13,-16,,,,,,,,,1100
+,,ad_m4a1_raf_3_9.5_handguard,AD M4A1 RAF 3 9.5,10,12,0.34,-9,-12,,,,,,,,,1200
+,,ad_m4a1_raf_3_10.5_handguard,AD M4A1 RAF 3 10.5,7,13,0.36,-11,-13,,,,,,,,,1250
+,,ad_m4a1_raf_3_12.5_handguard,AD M4A1 RAF 3 12.5,6,13,0.4,-11,-15,,,,,,,,,1300
+,,ad_m4a1_raf_3_13_fsp_handguard,AD M4A1 RAF 3 13 FSP,4,13,0.38,-13,-14,,,,,,,,,1300
+,,ad_mk18_fsp_raf_2_9.55_handguard,AD MK18 FSP RAF 2 9.55,5,12,0.31,-10,-14,,,,,,,,,1000
+,,ad_mk18_raf_2_9.55_handguard,AD Mk18 RAF 2 9.55,4,12,0.34,-11,-15,,,,,,,,,1000
+,,pac_ras_m4a1_handguard,PAC RAS,12,11,0.27,-6,-13,,0.03,,,,,,,700
+,,vallais_mfh_mk16_mlok_urgi_13.5inch,"Vallais MFH MK16 M-LOK URG-I 13.5""",5,14,0.33,-13,-12,,,,,,,,,1100
+,,vallais_mfh_mk16_mlok_urgi_15inch,"Vallais MFH MK16 M-LOK URG-I 15""",3,16,0.36,-14,-12,,,,,,,,,1200
+,,vallais_mfh_mk16_mlok_urgi_9.3inch,"Vallais MFH MK16 M-LOK URG-I 9.3""",10,12,0.25,-10,-8,,,,,,,,,1000
+,,vallais_mfh_mk16_mlok_urgi_10.5inch,"Vallais MFH MK16 M-LOK URG-I 10.5""",8,13,0.27,-12,-9,,,,,,,,,1050
+,,vallais_mfh_mk4_federal_mlok_10inch,"Vallais MFH MK4 Federal M-LOK 10""",7,13,0.29,-12,-10,,,,,,,,,1100
 ,,pac_m5_ras_lower_handguard,"PAC M5 RAS 11.5"" Lower",,,,,,,,,,,,,,0
-,,pac_m5_ras_upper_handguard,"PAC M5 RAS 11.5"" Upper",2,14,0.34,-13,-13,,0.03,,,,,,,1200
-,,pac_mre_free_float_ras_rifle_12inch_handguard,"PAC MRE RAS Free Float 12""",1,13,0.27,-11,-14,,,,,,,,,1400
+,,pac_m5_ras_upper_handguard,"PAC M5 RAS 11.5"" Upper",2,13,0.34,-13,-16,,0.03,,,,,,,1200
+,,pac_mre_free_float_ras_rifle_12inch_handguard,"PAC MRE RAS Free Float 12""",2,14,0.34,-12,-16,,,,,,,,,1400
 ,,pac_mre_standard_front_filler_tube,PAC MRE Standard Front Filler Tube,1,1,0.06,,,,,,,,,,,0
 ,,pac_mre_railed_front_filler_tube,PAC MRE Railed Front Filler Tube,1,1,0.1,,-1,,,,,,,,,500
-,,pac_free_float_ras_rifle_12inch_handguard,"PAC Free Float RAS Rifle 12""",1,13,0.33,-12,-15,,,,,,,,,900
-,,pac_free_float_ras_medium_long_10.375inch_handguard,"PAC Free Float RAS Medium Long 10.375""",4,14,0.28,-9,-14,,,,,,,,,1200
-,,pac_free_float_ras_carbine_7inch_handguard,"PAC Free Float RAS Carbine 7""",7,15,0.21,-6,-12,,,,,,,,,750
-,,calsport_lvoa_s_13.5inch_handguard,"Cal Sport LVOA-S 13.5""",6,12,0.32,-9,-14,,,,,,,,,900
-,,calsport_lvoa_c_16.25inch_handguard,"Cal Sport LVOA-C 16.25""",3,11,0.36,-11,-16,,,,,,,,,950
-,,monstrum_tactical_a_series_free_float_10inch_mlok_handguard,"Monstrum Tactical A Series Free Float 10"" MLOK",8,12,0.27,-8,-12,,,,,,,,,700
-,,monstrum_tactical_a_series_free_float_12inch_mlok_handguard,"Monstrum Tactical A Series Free Float 12"" MLOK",6,12,0.29,-9,-13,,,,,,,,,1000
-,,monstrum_tactical_a_series_free_float_15inch_mlok_handguard,"Monstrum Tactical A Series Free Float 15"" MLOK",1,11,0.34,-11,-17,,,,,,,,,1500
-,,monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,"Monstrum Tactical A Series Free Float 16.5"" MLOK",0,10,0.36,-12,-18,,,,,,,,,1650
-,,quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,"Quix Tacticals AR-15 Ultralight MLOK 4""",17,11,0.13,-2,-5,,,,,,,,,700
-,,mk10_rl_handguard,MK10RL,12,14,0.34,-12,-12,,,,,,,,,1000
-,,magtap_moe_sl_carbine_handguard,Magtap MOE SL Carbine-Length,16,12,0.21,-4,-8,,,,,,,,,500
-,,magtap_moe_sl_mid_handguard,Magtap MOE SL Mid-Length,13,11,0.25,-6,-10,,,,,,,,,550
-,,sai_ar15_qd_10inch_handguard,"SAI AR-15 10"" QD",6,12,0.29,-10,-12,,,,,,,,,1000
-,,sai_ar15_qd_14.5inch_handguard,"SAI AR-15 14.5"" QD",1,11,0.36,-12,-16,,,,,,,,,1200
-,,stngr_lvnc_10i,"STRYKR Lvnc 10""",9,13,0.28,-7,-12,,,,,,,,,950
-,,stngr_hwk_15i,"STRYKR Hkw 15""",4,12,0.34,-10,-15,,,,,,,,,900
-,,hart_a2_std_rifle_plastic_handguard,Hart M16A2 Rifle Length Plastic,11,13,0.29,-11,-16,,0.03,,,,,,,500
-,,pac_urx_6_mlok_13inch_handguard,"PAC URX 6 MLOK 13""",6,12,0.33,-10,-15,,,,,,,,,1500
-,,pac_urx_4_mlok_8.5inch_handguard,"PAC URX 4 MLOK 8.5""",12,14,0.24,-7,-9,,,,,,,,,1100
-,,pac_urx_4_mlok_13inch_handguard,"PAC URX 4 MLOK 13""",6,12,0.32,-11,-13,,,,,,,,,1250
-,,pac_urx_4_mlok_14.5inch_handguard,"PAC URX 4 MLOK 14.5""",4,12,0.35,-12,-14,,,,,,,,,1300
-,,hart_m4_std_carbine_plastic_handguard,Hart M4 Standard Carbine Length Plastic,14,14,0.2,-10,-10,,0.03,,,,,,,0
-,,equinox_ex15_10.5inch_handguard,"Equinox EX // 15 AR-15 10.5""",14,14,0.24,-5,-9,,,,,,,,,800
-,,ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,"Ardian Weapons AR-15 Model 1 M1CURGH 10""",11,13,0.28,-9,-11,,,,,,,,,1500
-,,novacek_n4_nsr_gen3_handguard_9.15inch,"Novacek N4 NSR Gen3 AR-15 9.15""",11,13,0.24,-8,-10,,,,,,,,,1100
-,,northpoint_industries_supp_series_sp7m_mlok_handguard,"Northpoint Industries Suppressor Series SP7M MLOK 7.25""",14,14,0.24,-5,-10,,,,,,,,,1300
-,,northpoint_industries_supp_series_sp9m_mlok_handguard,"Northpoint Industries Suppressor Series SP9M MLOK 9.25""",11,13,0.27,-6,-13,,,,,,,,,1350
-,,northpoint_industries_supp_series_sp10m_mlok_handguard,"Northpoint Industries Suppressor Series SP10M MLOK 10.5""",9,13,0.3,-7,-15,,,,,,,,,1400
-,,northpoint_industries_supp_series_sp12m_mlok_handguard,"Northpoint Industries Suppressor Series SP12M MLOK 12.625""",6,12,0.34,-9,-17,,,,,,,,,1450
-,,northpoint_industries_supp_series_sp15m_mlok_handguard,"Northpoint Industries Suppressor Series SP15M MLOK 15""",3,11,0.38,-11,-18,,,,,,,,,1500
-,,northpoint_industries_supp_series_sp18m_mlok_handguard,"Northpoint Industries Suppressor Series SP18M MLOK 18""",0,10,0.42,-12,-20,,,,,,,,,1600
-,,hart_607_car15_triangle_7inch_handguard,"Hart 607 CAR-15 Triangle 7""",17,15,0.19,-8,-10,,0.03,,,,,,,550
-,,hart_633_doe_handguard,Hart 633 DOE,16,14,0.18,-8,-9,,0.03,,,,,,,600
-,,hart_xm177_handguard_bottom_part,XM177 Carbine,21,13,0.2,-9,-9,,0.03,,,,,,,750
+,,pac_free_float_ras_rifle_12inch_handguard,"PAC Free Float RAS Rifle 12""",2,14,0.34,-12,-16,,,,,,,,,900
+,,pac_free_float_ras_medium_long_10.375inch_handguard,"PAC Free Float RAS Medium Long 10.375""",6,13,0.31,-9,-15,,,,,,,,,1200
+,,pac_free_float_ras_carbine_7inch_handguard,"PAC Free Float RAS Carbine 7""",12,11,0.24,-6,-12,,,,,,,,,750
+,,calsport_lvoa_s_13.5inch_handguard,"Cal Sport LVOA-S 13.5""",6,16,0.39,-10,-15,,,,,,,,,900
+,,calsport_lvoa_c_16.25inch_handguard,"Cal Sport LVOA-C 16.25""",4,17,0.44,-12,-16,,,,,,,,,950
+,,monstrum_tactical_a_series_free_float_10inch_mlok_handguard,"Monstrum Tactical A Series Free Float 10"" MLOK",9,12,0.25,-8,-12,,,,,,,,,700
+,,monstrum_tactical_a_series_free_float_12inch_mlok_handguard,"Monstrum Tactical A Series Free Float 12"" MLOK",8,14,0.29,-9,-13,,,,,,,,,1000
+,,monstrum_tactical_a_series_free_float_15inch_mlok_handguard,"Monstrum Tactical A Series Free Float 15"" MLOK",2,16,0.34,-11,-17,,,,,,,,,1500
+,,monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,"Monstrum Tactical A Series Free Float 16.5"" MLOK",2,16,0.36,-11,-18,,,,,,,,,1650
+,,quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,"Quix Tacticals AR-15 Ultralight MLOK 4""",18,8,0.13,-5,-5,,,,,,,,,700
+,,mk10_rl_handguard,MK10RL,8,14,0.34,-12,-11,,,,,,,,,1000
+,,magtap_moe_sl_carbine_handguard,Magtap MOE SL Carbine-Length,17,10,0.21,-4,-9,,,,,,,,,500
+,,magtap_moe_sl_mid_handguard,Magtap MOE SL Mid-Length,14,12,0.25,-6,-10,,,,,,,,,550
+,,sai_ar15_qd_10inch_handguard,"SAI AR-15 10"" QD",7,12,0.3,-11,-12,,,,,,,,,1000
+,,sai_ar15_qd_14.5inch_handguard,"SAI AR-15 14.5"" QD",1,16,0.39,-13,-16,,,,,,,,,1200
+,,stngr_lvnc_10i,"STRYKR Lvnc 10""",10,13,0.26,-7,-12,,,,,,,,,950
+,,stngr_hwk_15i,"STRYKR Hkw 15""",5,16,0.34,-10,-15,,,,,,,,,900
+,,hart_a2_std_rifle_plastic_handguard,Hart M16A2 Rifle Length Plastic,8,15,0.29,-10,-14,,0.03,,,,,,,500
+,,pac_urx_6_mlok_13inch_handguard,"PAC URX 6 MLOK 13""",7,14,0.33,-9,-15,,,,,,,,,1500
+,,pac_urx_4_mlok_8.5inch_handguard,"PAC URX 4 MLOK 8.5""",13,12,0.24,-7,-9,,,,,,,,,1100
+,,pac_urx_4_mlok_13inch_handguard,"PAC URX 4 MLOK 13""",6,14,0.32,-11,-13,,,,,,,,,1250
+,,pac_urx_4_mlok_14.5inch_handguard,"PAC URX 4 MLOK 14.5""",4,15,0.35,-12,-14,,,,,,,,,1300
+,,hart_m4_std_carbine_plastic_handguard,Hart M4 Standard Carbine Length Plastic,13,10,0.2,-9,-9,,0.03,,,,,,,0
+,,equinox_ex15_10.5inch_handguard,"Equinox EX // 15 AR-15 10.5""",13,13,0.24,-7,-9,,,,,,,,,800
+,,ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,"Ardian Weapons AR-15 Model 1 M1CURGH 10""",8,14,0.28,-9,-12,,,,,,,,,1500
+,,novacek_n4_nsr_gen3_handguard_9.15inch,"Novacek N4 NSR Gen3 AR-15 9.15""",12,12,0.21,-7,-9,,,,,,,,,1100
+,,northpoint_industries_supp_series_sp7m_mlok_handguard,"Northpoint Industries Suppressor Series SP7M MLOK 7.25""",14,11,0.22,-5,-10,,,,,,,,,1300
+,,northpoint_industries_supp_series_sp9m_mlok_handguard,"Northpoint Industries Suppressor Series SP9M MLOK 9.25""",11,12,0.26,-6,-13,,,,,,,,,1350
+,,northpoint_industries_supp_series_sp10m_mlok_handguard,"Northpoint Industries Suppressor Series SP10M MLOK 10.5""",8,13,0.29,-7,-15,,,,,,,,,1400
+,,northpoint_industries_supp_series_sp12m_mlok_handguard,"Northpoint Industries Suppressor Series SP12M MLOK 12.625""",5,14,0.33,-9,-17,,,,,,,,,1450
+,,northpoint_industries_supp_series_sp15m_mlok_handguard,"Northpoint Industries Suppressor Series SP15M MLOK 15""",2,16,0.37,-11,-18,,,,,,,,,1500
+,,northpoint_industries_supp_series_sp18m_mlok_handguard,"Northpoint Industries Suppressor Series SP18M MLOK 18""",0,18,0.43,-11,-20,,,,,,,,,1600
+,,hart_607_car15_triangle_7inch_handguard,"Hart 607 CAR-15 Triangle 7""",16,11,0.19,-9,-10,,0.03,,,,,,,550
+,,hart_633_doe_handguard,Hart 633 DOE,15,11,0.18,-9,-9,,0.03,,,,,,,600
+,,hart_xm177_handguard_bottom_part,XM177 Carbine,16,12,0.2,-9,-9,,0.03,,,,,,,750
 ,,hart_xm177e1_slim_plastic_handguard,XM177E1 Slim Plastic,,,,,,,,,,,,,,0
 ,,hart_xm177e2_slim_plastic_handguard,XM177E2 Slim Plastic,,,,,,,,,,,,,,0
 ,modtac_mounting_coupler,,,,,,,,,,,,,,,,
@@ -1073,15 +1073,15 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,vector_handguard_mount,,,,,,,,,,,,,,,,
 ,,kalis_scalar_mk5_handguard_bottom_rail,KALIS Scalar Mk5 Bottom Rail,0,0,0.05,0,0,,,,,,,,,0
 ,,mlok_spot,Mlok Attach Point,0,0,0,,,,,,,,,,,0
-,,kalis_scalar_mk3_handguard_bottom_rail,KALIS Scalar Mk3 Handguard,0,0,0.07,-1,-1,,,,,,,,,0
-,,kalis_scalar_mk3_handguard_top_rail,KALIS Scalar Mk3 Handguard,0,0,0.07,-1,-1,,,,,,,,,0
+,,kalis_scalar_mk3_handguard_bottom_rail,KALIS Scalar Mk3 Handguard,0,0,0.07,-2,-2,,,,,,,,,0
+,,kalis_scalar_mk3_handguard_top_rail,KALIS Scalar Mk3 Handguard,0,0,0.07,-2,-2,,,,,,,,,0
 ,,kalis_scalar_mk1_handguard_top_rail,KALIS Scalar Mk1 Handguard,0,0,0.04,-1,,,,,,,,,,0
 ,vector_handguard,,,,,,,,,,,,,,,,
 ,,kalis_scalar_mk1_handguard,KALIS Scalar Mk1 Modular,1.5,2.5,0.2,-4,-4,,,,,,,,,1000
 ,,kalis_scalar_mk5_handguard,KALIS Scalar Mk5 MLOK,1.5,2.5,0.15,-2,-4,,,,,,,,,2000
 ,,kalis_scalar_mk11_handguard,"KALIS Scalar Mk11 Round Shroud 11""",2,4,0.24,-2,-6,,,,,,,,,2000
 ,,kalis_scalar_mk9_handguard,"KALIS Scalar Mk9 Round Shroud 9""",3,3,0.19,-1,-5,,,,,,,,,1500
-,,kalis_scalar_mk3_handguard,KALIS Scalar Mk3,3,3,0.14,-3,-4,,,,,,,,,1000
+,,kalis_scalar_mk3_handguard,KALIS Scalar Mk3,3,3,0.14,-1,-2,,,,,,,,,1000
 ,vector_gen3_handguard,,,,,,,,,,,,,,,,
 ,,kalis_scalar_gen3_5.5inch_mlok_handguard,"KALIS Scalar Gen III 5.5""",2,0,0.06,-1,-1,,,,,,,,,0
 ,,kalis_scalar_gen3_10inch_mlok_handguard,"KALIS Scalar Gen III 10""",1.5,2.5,0.16,-3,-3,,,,,,,,,1000
@@ -1227,7 +1227,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,magazine_44mag_deagle,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_44mag_8r_mag,Vulcan Paragon .44MAG 8R,0,,0.23,,,8,,,,,,,,500
 ,magazine_50ae_deagle,,,,,,,,,,,,,,,,
-,,iwrm_vulcan_paragon_50ae_7r_mag,Vulcan Paragon .50AE 7R,0,,0.27,,,7,,,,,,,,750
+,,iwrm_vulcan_paragon_50ae_7r_mag,Vulcan Paragon .50AE 7R,0,,0.27,,,7,,,,,,,,15750
 ,,custom_paragon_50ae_1r_mag_extension,Custom Paragon 1R,-2,,0.15,,,1,,,,,,,,650
 ,deagle_magazine_bottom_plate,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_mag_bottom_plate,IWRM & Vulcan Paragon Magazine,0,,0.01,,,,,,,,,,,0
@@ -2190,15 +2190,15 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,44mag_phoenix_pest_control_9shot_shotshell,.44 Magnum Phoenix Pest Control #9 Shotshell,-6,-6,-0.05,-3,-5,,0.3,0,-200,,0,0,,500
 ,ammo_50_action_express,,,,,,,,,,,,,,,,
 ,,test_50ae,,0,0,0.05,1,1,,0,,0,,,,,0
-,,50ae_underworld_300gr_fmj,.50 AE Underworld 300gr FMJ-FN,0,0,0.05,0,0,,0,0,0,,0,0,,0
-,,50ae_custom_290gr_rip,.50 AE Custom 290gr RIP,1,1,0.03,-1,-1,,0.15,0,50,,0,0,,2500
-,,50ae_vulcan_skull_crusher_325gr_sfp,.50 AE Vulcan Skull Crusher 325gr SFP,-2,-2,0.1,2,4,,-0.1,0,-100,,0,0,,1500
-,,50ae_federal_unison_300gr_sp,.50 AE Federal Unison 300gr SP,-1,-1,0.05,2,5,,0.05,0,-25,,0,0,,1000
-,,50ae_hawthorne_300gr_jhp,.50 AE Hawthorne 300gr XTP JHP,1,1,0.05,-1,-1,,0.05,0,-75,,0,0,,1500
-,,50ae_underworld_300gr_bonded_jhp,.50 AE Underworld 300gr Bonded JHP,-2,-2,0.05,3,6,,0.05,0,0,,0,0,,3500
-,,50ae_vulcan_350gr_jsp,.50 AE Vulcan 350gr JSP,-1,-1,0.14,1,3,,-0.25,0,-150,,0,0,,3000
-,,50ae_imi_300gr_ap_fn,.50 AE IMI 300gr AP-FN,-3,-3,0.05,3,6,,-0.15,0,150,,0,0,,6000
-,,50ae_tii_armory_460gr_wfngc_subsonic,.50 AE Tii Armory 460gr WFNGC Subsonic,3,3,0.34,-1,0,,0.1,0,-300,,0,-0.6,,2000
+,,50ae_underworld_300gr_fmj,.50 AE Underworld 300gr FMJ-FN,0,0,0.05,0,0,,0,0,0,,0,0,,15000
+,,50ae_custom_290gr_rip,.50 AE Custom 290gr RIP,1,1,0.03,-1,-1,,0.15,0,50,,0,0,,17500
+,,50ae_vulcan_skull_crusher_325gr_sfp,.50 AE Vulcan Skull Crusher 325gr SFP,-2,-2,0.1,2,4,,-0.1,0,-100,,0,0,,16500
+,,50ae_federal_unison_300gr_sp,.50 AE Federal Unison 300gr SP,-1,-1,0.05,2,5,,0.05,0,-25,,0,0,,16000
+,,50ae_hawthorne_300gr_jhp,.50 AE Hawthorne 300gr XTP JHP,1,1,0.05,-1,-1,,0.05,0,-75,,0,0,,16500
+,,50ae_underworld_300gr_bonded_jhp,.50 AE Underworld 300gr Bonded JHP,-2,-2,0.05,3,6,,0.05,0,0,,0,0,,18500
+,,50ae_vulcan_350gr_jsp,.50 AE Vulcan 350gr JSP,-1,-1,0.14,1,3,,-0.25,0,-150,,0,0,,18000
+,,50ae_imi_300gr_ap_fn,.50 AE IMI 300gr AP-FN,-3,-3,0.05,3,6,,-0.15,0,150,,0,0,,21000
+,,50ae_tii_armory_460gr_wfngc_subsonic,.50 AE Tii Armory 460gr WFNGC Subsonic,3,3,0.34,-1,0,,0.1,0,-300,,0,-0.6,,17000
 ,ump_upper_receiver,,,,,,,,,,,,,,,,
 ,,hk_ump45_upper_receiver,UMK-45 .45 ACP,0,0,0.39,,,,,,,,,,,
 ,,hk_ump9_upper_receiver,UMK-9 9x19,7,7,0.37,-25,-23,,,,300,,0.25,,,4000
@@ -3511,7 +3511,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,Glock20,Glock 20,60,50,0.4,40,70,0,1.1,1,1000,,,1,-0.123,10000
 ,,P320,Sic Stürmer P320,72,45,0,25,35,0,1,1,1200,,,1,-0.172,25000
 ,,P226,Sic Stürmer P226,62,40,0,20,25,0,1,1,1200,,,1,-0.164,30000
-,,PARAGON,IWRM & Vulcan Paragon,50,45,0,37,47,0,0.8,1,1300,,,1,-0.091,55000
+,,PARAGON,IWRM & Vulcan Paragon,50,45,0,37,47,0,0.8,1,1300,,,1,-0.091,70000
 ,rifle,,,,,,,,,,,,,,,,
 ,,KF416,KF 416,30,18,0,65,80,0,0.55,1,2450,,,1,-0.023,30000
 ,,AUG_A3,Löwenherz AUG A3,45,28,0,55,65,0,0.5,1,2450,,,1,-0.126,42000

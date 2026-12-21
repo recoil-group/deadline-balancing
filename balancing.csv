@@ -587,7 +587,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_front_ironsight_post,Hart Standard,0,0,0.01,,,,,,,,,,,0
 ,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,0,0,0.01,,,,,,,,,,,200
 ,m4a1_handguard,,,,,,,,,,,,,,,,
-,,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",13,12,0.26,-8,-7,,,,,,,,,750
+,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",13,12,0.26,-8,-7,,,,,,,,,750
 ,,freedom_arms_builder_series_gen1_12inch_handguard,"Freedom Arms Builder Series Gen 1 12""",9,13,0.28,-10,-9,,,,,,,,,800
 ,,freedom_arms_builder_series_gen1_15inch_handguard,"Freedom Arms Builder Series Gen 1 15""",6,16,0.33,-12,-11,,,,,,,,,900
 ,,freedom_arms_builder_series_gen1_7inch_handguard,"Freedom Arms Builder Series Gen 1 7""",17,10,0.18,-6,-5,,,,,,,,,700

@@ -3,13 +3,13 @@ name,family,handling,stability,barrel_deviation,old_E,stat_term,why
 5.45_design_aggressor_ak_lower_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 5.45_design_aggressor_ak_upper_handguard,handguard,0,0,,0,0,No value
 6p20_polymer_sb9_upper_piece,handguard,0,0,,0,0,No value
-ad_m4a1_fsp_raf_2_12.25_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
-ad_m4a1_raf_2_12.25_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
-ad_m4a1_raf_3_10.5_handguard,handguard,8,12,,10,10,Longer/worse than standard: 4/5 of the gap off handling
-ad_m4a1_raf_3_12.5_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-ad_m4a1_raf_3_13_fsp_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-ad_m4a1_raf_3_9.5_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
-ad_mk18_fsp_raf_2_9.55_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
+ad_m4a1_fsp_raf_2_12.25_handguard,handguard,1,13,,6,7,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_2_12.25_handguard,handguard,1,13,,6,7,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_10.5_handguard,handguard,7,13,,10,10,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_12.5_handguard,handguard,6,13,,9,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_13_fsp_handguard,handguard,4,13,,9,8.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_m4a1_raf_3_9.5_handguard,handguard,10,12,,11,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+ad_mk18_fsp_raf_2_9.55_handguard,handguard,5,12,,8,8.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 ad_mk18_raf_2_9.55_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 aft_bottom_rail_mount,handguard,3,2,,2.5,2.5,Small part: even split in half points
 aft_mk20_bottom_rail_mount,handguard,5,3,,4,4,Only choice in its slot: even split at 1:1
@@ -19,7 +19,7 @@ aft_side_rail_1,handguard,0,0,,0,0,No value
 aft_side_rail_2,handguard,0,0,,0,0,No value
 ak12_std_lower_handguard,handguard,8,8,,8,8,Standard handguard of its gun: even split
 ak12_std_upper_handguard,handguard,0,0,,0,0,No value
-ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,handguard,11,13,,12,12,Longer/worse than standard: 4/5 of the gap off handling
+ardian_weapons_ar15_model_1_m1curgh_10inch_handguard,handguard,8,14,,12,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 aug_a3_std_side_rail_mount,handguard,0,0,,0,0,No value
 aug_a3sf_left_rail,handguard,0,0,,0,0,No value
 aug_a3sf_right_rail_1,handguard,0,0,,0,0,No value
@@ -33,8 +33,8 @@ bd_mp9_right_lateral_accessory_rail,handguard,0,0,,0,0,No value
 bt_bt21343_3x_nar_mp5sd_handguard,handguard,5,9,,7,7,Longer/worse than standard: 4/5 of the gap off handling
 bt_bt401003_tl99_3x_nar_mp5_handguard,handguard,7,9,,8,8,Longer/worse than standard: 4/5 of the gap off handling
 caf_wasr_10_63_wooden_upper_piece,handguard,0,0,,0,0,No value
-calsport_lvoa_c_16.25inch_handguard,handguard,3,11,,7,7,Longer/worse than standard: 4/5 of the gap off handling
-calsport_lvoa_s_13.5inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
+calsport_lvoa_c_16.25inch_handguard,handguard,4,17,,7,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+calsport_lvoa_s_13.5inch_handguard,handguard,6,16,,9,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 centrefire_628lmf_b_mp5_handguard,handguard,7,9,,8,8,Only choice in its slot: even split at 1:1
 cerberus_arms_aug_cantiliver_forend_handguard,handguard,2.5,1.5,,2,2,Small part: even split in half points
 cgr_abomination,handguard,0.5,0.5,,0.5,0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
@@ -71,13 +71,13 @@ ddg_scar_mrex_mlok_6.5inch_gen1_handguard,handguard,3,3,,3,3,Same worth as the s
 ecm_ecmr_1_slot_mlok_rail_panel,handguard,0,0.5,,0.25,0.25,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ecm_ecmr_3_slot_mlok_rail_panel,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ecm_ecmr_7_slot_mlok_rail_panel,handguard,1.5,1.5,,1.5,1.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-equinox_ex15_10.5inch_handguard,handguard,14,14,,14,14,Same worth as the standard: even split
+equinox_ex15_10.5inch_handguard,handguard,13,13,,14,13,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 equinox_ex_mlok_cover,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 equinox_ex_mlok_cover_flipped,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-freedom_arms_builder_series_gen1_10inch_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
+freedom_arms_builder_series_gen1_10inch_handguard,handguard,13,12,,13,12.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 freedom_arms_builder_series_gen1_12inch_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
-freedom_arms_builder_series_gen1_15inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-freedom_arms_builder_series_gen1_7inch_handguard,handguard,16,14,,15,15,Shorter/better than standard: 4/5 of the gap to handling
+freedom_arms_builder_series_gen1_15inch_handguard,handguard,6,16,,9,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+freedom_arms_builder_series_gen1_7inch_handguard,handguard,17,10,,15,13.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 generic_11_slot_mlok_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 generic_11_slot_mlok_rail_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 generic_11_slot_mlok_rail_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
@@ -94,11 +94,11 @@ generic_9_slot_mlok_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover
 generic_9_slot_mlok_rail_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 generic_9_slot_mlok_rail_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 haga_defense_usc_extended_handguard,handguard,3,3,,3,3,Only choice in its slot: even split at 1:1
-hart_607_car15_triangle_7inch_handguard,handguard,17,15,,16,16,Shorter/better than standard: 4/5 of the gap to handling
-hart_633_doe_handguard,handguard,16,14,,15,15,Shorter/better than standard like the 607 triangle: 4/5 of the gap to handling
-hart_a2_std_rifle_plastic_handguard,handguard,11,13,,12,12,Longer/worse than standard: 4/5 of the gap off handling
-hart_m4_std_carbine_plastic_handguard,handguard,14,14,,14,14,Standard handguard of its gun: even split
-hart_xm177_handguard_bottom_part,handguard,21,13,,17,17,"Shorter/better than standard: 4/5 of the gap to handling; slim, less to hold"
+hart_607_car15_triangle_7inch_handguard,handguard,16,11,,16,13.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+hart_633_doe_handguard,handguard,15,11,,15,13,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+hart_a2_std_rifle_plastic_handguard,handguard,8,15,,12,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+hart_m4_std_carbine_plastic_handguard,handguard,13,10,,14,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+hart_xm177_handguard_bottom_part,handguard,16,12,,17,14,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 hart_xm177e1_slim_plastic_handguard,handguard,0,0,,0,0,No value
 hart_xm177e2_slim_plastic_handguard,handguard,0,0,,0,0,No value
 hilt_defense_scar47_mlok_handguard,handguard,1.5,2.5,,2,2,Longer/worse than standard: 4/5 of the gap off handling
@@ -181,8 +181,8 @@ magtap_ak_zhukov_u_lower_handguard_alt,handguard,17,15,,16,16,Shorter/better tha
 magtap_mlok_1.6_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 magtap_mlok_1.6_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 magtap_mlok_1.6_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-magtap_moe_sl_carbine_handguard,handguard,16,12,,14,14,"Same worth as the standard: even split; slim, less to hold"
-magtap_moe_sl_mid_handguard,handguard,13,11,,12,12,"Longer/worse than standard: 4/5 of the gap off handling; slim, less to hold"
+magtap_moe_sl_carbine_handguard,handguard,17,10,,14,13.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+magtap_moe_sl_mid_handguard,handguard,14,12,,12,13,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 magtap_type_1_1slot_mlok_cover,handguard,0.5,0.5,,0.5,0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 magtap_type_1_3_slot_mlok_cover,handguard,1,1.5,,1.25,1.25,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 magtap_type_1_6slot_mlok_cover,handguard,2,2.5,,2.25,2.25,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
@@ -198,12 +198,12 @@ magtap_xtm_enhanced_panel_2,handguard,0,0,,0,0,No value
 magtap_xtm_enhanced_short_handstop_1,handguard,1,0,,0.5,0.5,"Grip on a handguard: unchanged, within 0.5 of 1:1"
 magtap_xtm_enhanced_short_handstop_2,handguard,0,0,,0,0,No value
 mcs_rev21_gen2_15inch_r700_mlok_handguard,handguard,4,10,,7,7,"Chassis forend, marksman: kept, already 1:1 within 0.5"
-mk10_rl_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
+mk10_rl_handguard,handguard,8,14,,13,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 mlok_spot,handguard,0,0,,0,0,No value
-monstrum_tactical_a_series_free_float_10inch_mlok_handguard,handguard,8,12,,10,10,Longer/worse than standard: 4/5 of the gap off handling
-monstrum_tactical_a_series_free_float_12inch_mlok_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-monstrum_tactical_a_series_free_float_15inch_mlok_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
-monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,handguard,0,10,,5,5,Longer/worse than standard: 4/5 of the gap off handling
+monstrum_tactical_a_series_free_float_10inch_mlok_handguard,handguard,9,12,,10,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+monstrum_tactical_a_series_free_float_12inch_mlok_handguard,handguard,8,14,,9,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+monstrum_tactical_a_series_free_float_15inch_mlok_handguard,handguard,2,16,,6,9,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+monstrum_tactical_a_series_free_float_16.5inch_mlok_handguard,handguard,2,16,,5,9,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 northeast_industries_416_mlok_13.5inch_handguard,handguard,6,8,,7,7,Longer/worse than standard: 4/5 of the gap off handling
 northeast_industries_416_mlok_9inch_handguard,handguard,11,9,,10,10,Shorter/better than standard: 4/5 of the gap to handling
 northeast_industries_ak74_extended_gen1_handguard,handguard,2,12,,7,7,Longer/worse than standard: 4/5 of the gap off handling
@@ -216,42 +216,42 @@ northeast_industries_alpha_ak_series_6inch_mlok_upper_handguard,handguard,0,0,,0
 northpoint_industries_fang_quad_rail_handguard,handguard,2,4,,3,3,"Same worth as the standard: even split; quad rail, more to hold"
 northpoint_industries_fang_socom_extended_mlok_handguard,handguard,5,3,,4,4,Shorter/better than standard: 4/5 of the gap to handling
 northpoint_industries_mp5_mlok_handguard,handguard,9,9,,9,9,Same worth as the standard: even split
-northpoint_industries_supp_series_sp10m_mlok_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
-northpoint_industries_supp_series_sp12m_mlok_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-northpoint_industries_supp_series_sp15m_mlok_handguard,handguard,3,11,,7,7,Longer/worse than standard: 4/5 of the gap off handling
-northpoint_industries_supp_series_sp18m_mlok_handguard,handguard,0,10,,5,5,Longer/worse than standard: 4/5 of the gap off handling
-northpoint_industries_supp_series_sp7m_mlok_handguard,handguard,14,14,,14,14,Same worth as the standard: even split
-northpoint_industries_supp_series_sp9m_mlok_handguard,handguard,11,13,,12,12,Longer/worse than standard: 4/5 of the gap off handling
-novacek_n4_nsr_gen3_handguard_9.15inch,handguard,11,13,,12,12,Longer/worse than standard: 4/5 of the gap off handling
+northpoint_industries_supp_series_sp10m_mlok_handguard,handguard,8,13,,11,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp12m_mlok_handguard,handguard,5,14,,9,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp15m_mlok_handguard,handguard,2,16,,7,9,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp18m_mlok_handguard,handguard,0,18,,5,9,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp7m_mlok_handguard,handguard,14,11,,14,12.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+northpoint_industries_supp_series_sp9m_mlok_handguard,handguard,11,12,,12,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+novacek_n4_nsr_gen3_handguard_9.15inch,handguard,12,12,,12,12,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_11rib_railpanel,handguard,1.5,2,,1.75,1.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_2rib_railpanel,handguard,0.5,0.5,,0.5,0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_4rib_railpanel,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_5rib_railpanel,handguard,1,1,,1,1,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_6rib_railpanel,handguard,1,1.5,,1.25,1.25,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_9rib_railpanel,handguard,1.5,1.5,,1.5,1.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-pac_free_float_ras_carbine_7inch_handguard,handguard,7,15,,11,11,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-pac_free_float_ras_medium_long_10.375inch_handguard,handguard,4,14,,9,9,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-pac_free_float_ras_rifle_12inch_handguard,handguard,1,13,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
+pac_free_float_ras_carbine_7inch_handguard,handguard,12,11,,11,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_free_float_ras_medium_long_10.375inch_handguard,handguard,6,13,,9,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_free_float_ras_rifle_12inch_handguard,handguard,2,14,,7,8,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_long_ras_g3_modular_rail_handguard,handguard,-2.5,4.5,,1,1,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
 pac_m5_ras_lower_handguard,handguard,0,0,,0,0,No value
-pac_m5_ras_upper_handguard,handguard,2,14,,8,8,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
+pac_m5_ras_upper_handguard,handguard,2,13,,8,7.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_mlok_3inch_5_slot_rail_section_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_mlok_3inch_5_slot_rail_section_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 pac_mlok_3inch_5_slot_rail_section_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-pac_mre_free_float_ras_rifle_12inch_handguard,handguard,1,13,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-pac_ras_m4a1_handguard,handguard,6,14,,10,10,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-pac_urx_4_mlok_10.75inch_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
-pac_urx_4_mlok_13inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-pac_urx_4_mlok_14.5inch_handguard,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
-pac_urx_4_mlok_8.5inch_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
-pac_urx_6_mlok_13inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
+pac_mre_free_float_ras_rifle_12inch_handguard,handguard,2,14,,7,8,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_ras_m4a1_handguard,handguard,12,11,,10,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_urx_4_mlok_10.75inch_handguard,handguard,9,12,,11,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_urx_4_mlok_13inch_handguard,handguard,6,14,,9,10,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_urx_4_mlok_14.5inch_handguard,handguard,4,15,,8,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_urx_4_mlok_8.5inch_handguard,handguard,13,12,,13,12.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+pac_urx_6_mlok_13inch_handguard,handguard,7,14,,9,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pmm_scar_mlok_xl_rail_extension_mre_xl,handguard,1.5,2.5,,2,2,Longer/worse than standard: 4/5 of the gap off handling
 pro_tactical_g3_rs_handguard,handguard,2,4,,3,3,Longer/worse than standard: 4/5 of the gap off handling
 ptr_mp5_hg_bottom_rail,handguard,0,0,,0,0,No value
 ptr_mp5_hg_left_rail,handguard,0,0,,0,0,No value
 ptr_mp5_hg_right_rail,handguard,0,0,,0,0,No value
 ptr_mp5_trirail_handguard,handguard,4,10,,7,7,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
-quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,handguard,17,11,,14,14,Same worth as the standard: even split; compact role
+quix_tacticals_ar15_4inch_ultralight_mlok_freefloat_hg,handguard,18,8,,14,13,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 railscales_rsb_vg,handguard,2,6,,4,4,"Grip on a handguard: unchanged, within 0.5 of 1:1"
 rsa_sg58_belgian_style_full_length_handguard,handguard,4,12,,8,8,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 rsa_sg58_belgian_style_mid_length_handguard,handguard,9,11,,10,10,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
@@ -266,8 +266,8 @@ rsa_sg58_metric_short_quadrail_handguard,handguard,10,8,,9,9,"FAL handguards per
 rsa_sg58_tactical_pistol_v2_handguard,handguard,18,10,,14,14,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 rsa_sg58_wood_full_length_handguard,handguard,5,13,,9,9,"FAL handguards per series: stability up / handling down with length, strength slightly toward longer (Tezu 2026-12-20)"
 russian_tuning_ak12_megatron_handguard,handguard,5,7,,6,6,Longer/worse than standard: 4/5 of the gap off handling
-sai_ar15_qd_10inch_handguard,handguard,6,12,,9,9,Longer/worse than standard: 4/5 of the gap off handling
-sai_ar15_qd_14.5inch_handguard,handguard,1,11,,6,6,Longer/worse than standard: 4/5 of the gap off handling
+sai_ar15_qd_10inch_handguard,handguard,7,12,,9,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+sai_ar15_qd_14.5inch_handguard,handguard,1,16,,6,8.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 sanxian_model_213_knife_sleeve_stock,stock,-17,5,,-6,-6,"Shoulder stock on a pistol like the GLR-17: stability its job, the rest off handling"
 sc_irregulars_omm_3_slot_board_front,handguard,0,0,,0,0,No value
 sc_irregulars_omm_3_slot_board_rear,handguard,0,0,,0,0,No value
@@ -277,8 +277,8 @@ sc_irregulars_omm_6_slot_board_front,handguard,0,0,,0,0,No value
 sc_irregulars_omm_6_slot_board_rear,handguard,0,0,,0,0,No value
 sc_irregulars_omm_8_slot_board_front,handguard,0,0,,0,0,No value
 sc_irregulars_omm_8_slot_board_rear,handguard,0,0,,0,0,No value
-stngr_hwk_15i,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
-stngr_lvnc_10i,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
+stngr_hwk_15i,handguard,5,16,,8,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+stngr_lvnc_10i,handguard,10,13,,11,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 target_sports_extended_g3_mmh94_mlok_handguard,handguard,3,5,,4,4,Longer/worse than standard: 4/5 of the gap off handling
 target_sports_universal_11.3inch_hg_mlok,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
 target_sports_universal_11.3inch_hg_picatinny,handguard,0,0,,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
@@ -300,11 +300,11 @@ vallais_3_hole_grip_compat_rail,handguard,0,0,,0,0,No value
 vallais_3_hole_misc_rail,handguard,0,0,,0,0,No value
 vallais_amr_kf416_10.5inch_handguard,handguard,5,7,,6,6,Longer/worse than standard: 4/5 of the gap off handling
 vallais_amr_kf416_14.5inch_handguard,handguard,2,6,,4,4,Longer/worse than standard: 4/5 of the gap off handling
-vallais_mfh_mk16_mlok_urgi_10.5inch,handguard,8,12,,10,10,Longer/worse than standard: 4/5 of the gap off handling
-vallais_mfh_mk16_mlok_urgi_13.5inch,handguard,4,12,,8,8,Longer/worse than standard: 4/5 of the gap off handling
-vallais_mfh_mk16_mlok_urgi_15inch,handguard,3,11,,7,7,Longer/worse than standard: 4/5 of the gap off handling
-vallais_mfh_mk16_mlok_urgi_9.3inch,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
-vallais_mfh_mk4_federal_mlok_10inch,handguard,8,12,,10,10,Longer/worse than standard: 4/5 of the gap off handling
+vallais_mfh_mk16_mlok_urgi_10.5inch,handguard,8,13,,10,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk16_mlok_urgi_13.5inch,handguard,5,14,,8,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk16_mlok_urgi_15inch,handguard,3,16,,7,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk16_mlok_urgi_9.3inch,handguard,10,12,,11,11,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
+vallais_mfh_mk4_federal_mlok_10inch,handguard,7,13,,10,10,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 veles_b_10l_sport_lower_handguard,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_10l_sport_lower_handguard_alt,handguard,9,13,,11,11,Longer/worse than standard: 4/5 of the gap off handling
 veles_b_10m_lower_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling

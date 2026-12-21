@@ -74,6 +74,7 @@ stupid_camera,optic_scope,,,,,,Fujifilm X-T20 mirrorless camera,high,Joke item: 
 truglo_glock_tfx_fs,handling,,,,,,TruGlo TFX Glock front sight,high,Tritium/fiber front sight; handling,misfiled: iron sight;special: not in any set and reaches no weapon; currently unused
 um_3_wilson,mount,,,,,,UM Tactical UM3 pistol sight mount,high,"Rail-clamp mount putting an optic over a pistol slide; mount, handling only","misfiled: mount, not a compact sight;special: not in any set and reaches no weapon; currently unused"
 veles_dl_2_gen2_sport_handguard_extension,even,,,,,,Zenitco DL-2 Gen2 Sport lower handguard extension,medium,"Handguard extension; even default, V=0 so no h/s",misfiled: handguard part
+veles_dl_1_sport_handguard_extension,even,,,,,,,medium,"Sport 1 lower handguard extension for the B-31L; even default, V=0 so no h/s",
 veles_dl_leader_handguard_extension,even,,,,,,Zenitco Leader lower handguard extension,medium,"Handguard extension; even default, V=0 so no h/s, recoil carries its effect",misfiled: handguard part
 veles_leader_insert_rail_handguard_extension,even,,,,,,Zenitco Leader upper insert rail,medium,Optional rail insert on handguard; rail panels and handguard parts are even,misfiled: handguard rail panel
 veles_pt_1_klassika_adjust_part,zero,,,,,,Zenit PT-1 Klassika stock adjustable assembly,medium,Stock adjuster that only hosts the buttpad and cheekpad; value sits on children,misfiled: stock sub-assembly (host for buttpad/cheek riser) not misc

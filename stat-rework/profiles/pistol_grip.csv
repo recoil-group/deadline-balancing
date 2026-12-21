@@ -3,6 +3,7 @@ add_ivory_lanyard_grip,even,,,,,,Tokarev TT ivory-style grips with lanyard loop,
 agr_870_pistol_grip,even,,,,,,FAB Defense AGR-870 pistol grip kit,high,Pistol grip with buffer-tube adapter; the stock or cap on its child decides stability.,"special: child r870_agr holds the protection cap (stockless, E 14); the cap should take stockless, not this grip"
 ak12_gen1_pistol_grip,even,,,,,,Kalashnikov AK-12 (early) pistol grip,high,Factory AK-12 grip; set default.,
 ak12_gen2_pistol_grip,even,,,,,,Kalashnikov AK-12 (2023) pistol grip,high,Factory AK-12 grip; only choice in its slot.,special: only-choice part
+bufgun_a2_rogue_ak_pistol_grip,even,,,,4,8,,medium,"A2-style contoured AK grip; hand-set, leans to stability",
 axtell_defense_pistol_grip_with_trigger_guard,even,,,,,,Daniel Defense pistol grip with integral trigger guard,high,Rubber-overmolded grip with guard; nicer at both.,
 behemoth_tacticals_featureless_grip,even,,,,,,Juggernaut Tactical-style featureless (fin) grip,medium,"State-compliance fin grip; worse thumb wrap, E 0, no role.",
 ecm_gunslinger_mod3_ar15_pistol_grip,even,,,,,,BCM Gunfighter Mod 3 grip,high,"Steeper modern grip; angle helps short stances and precision alike, no role.",

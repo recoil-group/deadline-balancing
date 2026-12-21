@@ -133,6 +133,7 @@ kazarov_pp-19-01_vityaz_front_trunnion,even,,,,,,Kalashnikov PP-19-01 Vityaz fro
 kazarov_pp-19-01_vityaz_lower_receiver,even,,,,,,Kalashnikov PP-19-01 Vityaz receiver,high,"Only-choice receiver, no value; even",
 kazarov_pp-19-01_vityaz_sn_picatinny_dust_cover,even,,,,,,Kalashnikov PP-19-01 Vityaz-SN railed dust cover,high,Railed Vityaz-SN dust cover; even,
 kazarov_pp-19-01_vityaz_std_dust_cover,even,,,,,,Kalashnikov PP-19-01 Vityaz dust cover,high,Stock Vityaz dust cover; even,
+kazarov_saiga_9_lower_receiver,even,,,,,,,high,"Semi-only lower; value compensates for losing auto, matched to the UMK 0-1 Navy; even",
 kf_416_dust_cover,zero,,,,,,HK416 ejection port dust cover,high,Ejection port cover is cosmetic; no effect on either stat.,special: old +1 E has no basis; no set/weapons listed
 kf_416a5_lower_receiver,even,,,,,,HK416A5 lower receiver,high,Ambi-control lower; nothing favours a stat.,
 kf_416a5_upper_receiver,even,,,,,,HK416A5 upper receiver,high,Standard rifle upper variant; no stat-specific reason; even,
@@ -241,3 +242,4 @@ whitner_defense_edc_x9_light_rail_receiver,even,,,,,,Wilson Combat EDC X9 frame 
 whitner_defense_edc_x9_slide,even,,,,,,Wilson Combat EDC X9 slide,high,"Default pistol slide with value 0; receiver, nothing favours a stat.",
 zvetech_kosch_slide_backplate,zero,,,,,,ZEV Technologies Glock slide back plate,high,"Cosmetic slide backplate, no effect.",
 zvetech_z17_cryo_rmr_cut_kosch_slide,even,,,,,,ZEV Technologies Z17 slide (RMR cut),high,"Aftermarket lightened optic-cut slide; nicer overall, even.",
+cag_mk3_slim_ak_chassis_rear_dust_cover,even,,,,1,1,,medium,Small removable rear section; the rest of the cover is on the upper handguard,

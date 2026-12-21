@@ -79,3 +79,5 @@ veles_rk6_angled,grip_angled,,,,,,Zenitco RK-6 on B-25 angled mount,high,Very sh
 veles_rl_1_handstop,grip_angled,,,,,,Zenitco RK-series handstop (RL-1),medium,AK rail handstop: indexes the support hand to drive onto target,special: only choice on its rail
 viking_tactical_uvg_grip,grip_vertical,,,,,,Viking Tactics UVG,high,Vertical grip; stability lean,
 xtm_full_handstop,grip_angled,,,,,,Magpul XTM Hand Stop Kit (full),high,Handstop; handling lean,
+firm_#23_quick_detach_pistol_grip_mount,mount,,,,0,-1,,medium,Mount for the A2 grip used as a foregrip; matched to the Rk foregrip mount,
+hart_a2_foregrip_version_pistol_grip,even,,,,6,6,,high,Same stats as the A2 pistol grip,

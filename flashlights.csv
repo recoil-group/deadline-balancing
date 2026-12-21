@@ -10,12 +10,12 @@ id,name,ir_compatible,ir_angle,ir_brightness,ir_flare_distance,ir_flare_strength
 8,wepmod_plhv2_light_head,false,45,0.15,,,true,55,4,0.8,0.15,40,5
 9,centrefire_km1_e_ir_scout_light_head,true,45,0.15,0.6,0.15,true,45,3,0.7,0.15,30,4
 10,veles_klesch_2p_lcu,false,,,,,true,60,2,0.5,0.2,30,5
-11,insight_technology_an_peq_2a_tpial,true,40,0.7,0.6,0.15,false,,,,,,
+11,percept_technology_an_peq_2a_tpial,true,40,0.7,0.6,0.15,false,,,,,,
 12,l3harrison_atpial_an_peq_15,true,40,0.45,0.6,0.15,false,,,,,,
 13,veles_perst_3_classic_gen4_green,true,50,0.3,0.6,0.15,false,,,,,,
 14,las_tac_2,false,,,,,true,50,2.5,0.6,0.15,30,3
 15,be_meyers_mawl_c1+,true,35,0.35,0.8,0.2,false,60,2,1,1,30,5
-16,insight_technology_wmx200_fixed_mount_tactical_illuminator,true,65,0.25,0.6,0.15,true,50,3,0.7,0.15,40,5
+16,percept_technology_wmx200_fixed_mount_tactical_illuminator,true,65,0.25,0.6,0.15,true,50,3,0.7,0.15,40,5
 17,l3harrison_mipim_an_peq_16b,true,40,0.5,0.6,0.15,true,40,0,0.4,0.2,30,1
 18,holosun_ls321g,true,40,0.5,0.6,0.15,false,,,,,,
 19,sightmark_lopro_combo,true,60,0.3,0.6,0.15,true,60,2,1,1,30,5
@@ -26,3 +26,6 @@ id,name,ir_compatible,ir_angle,ir_brightness,ir_flare_distance,ir_flare_strength
 24,sig_sauer_foxtrot1_flashlight,false,,,,,true,60,3,0.7,0.19,20,4
 25,holotec_eolad_2vi_socom_sighting_system,true,30,0.6,0.8,0.15,false,,,,,,
 26,centrefire_r300u_b_flashlight,false,,,,,true,50,3.5,0.8,0.19,30,3
+27,steinbach_dlam_a3_n_green_laser,true,40,0.45,0.6,0.15,false,,,,,,
+28,steinbach_dlam_a3_n_red_laser,true,40,0.45,0.6,0.15,false,,,,,,
+29,percept_technology_m3x_tactical_flashlight,false,,,,,true,50,2.5,0.6,0.15,30,3

@@ -30,6 +30,9 @@ pm_laser_ltsu_pm_laser,even,,,,,,PM-Laser LTsU Makarov laser grip,high,Replaceme
 sig_sauer_foxtrot1_flashlight,handling,,,,,,SIG Sauer FOXTROT1,high,Compact rail weapon light; handling only,
 sightmark_lopro_combo,handling,,,,,,Sightmark LoPro light/laser combo,high,Light-laser combo; handling only,
 sightmark_lopro_mini_combo,handling,,,,,,Sightmark LoPro Mini light/laser combo,high,Compact light-laser combo; handling only,
+steinbach_dlam_a3_n_green_laser,handling,,,,0,-1,,medium,Compact visible/IR laser; matched to the AN/PEQ-15,
+steinbach_dlam_a3_n_red_laser,handling,,,,0,-1,,medium,Compact visible/IR laser; matched to the AN/PEQ-15,
+steinbach_ht_laser_mount,zero,,,,,,,medium,Laser mount; no own value,
 tt_virginia_gear_tactical_lam_module_tt33,handling,,,,,,DLP Tactical precision laser module for TT-33 (underbarrel LAM),low,Underbarrel laser module; lasers cost handling only,
 ultrafire_wf501b_flashlight,handling,,,,,,UltraFire WF-501B flashlight,high,Cheap flashlight in a scope-ring mount; handling only,
 veles_klesch_2p_lcu,handling,,,,,,Zenit Klesch-2P flashlight with LCU,high,Weapon light with remote unit; handling only,
@@ -37,3 +40,4 @@ veles_perst_3_classic_gen4_green,handling,,,,,,Zenit Perst-3 laser module,high,W
 wepmod_plhv2_light_head,handling,,,,,,Modlite PLHv2 light head,high,Weapon-light head; handling only,
 whitehouse_rush_qe_g14_high_power_laser_aiming_device,handling,,,,,,Wilcox RAID Xe High Power (G14),medium,Laser/illuminator aiming device; bulk on front costs handling,special: hosts caps and junction children; check whether any V sits on them
 whitehouse_rush_qe_g18_high_power_laser_aiming_device,handling,,,,,,Wilcox RAID Xe High Power (G18),medium,Laser/illuminator aiming device; same unit as G14 variant,"special: pretty name says G14 but id is G18 - pretty name likely a copy-paste error; other: (round 8) pretty_name says G14 on the G18 id, likely copy-paste, should read G18."
+percept_technology_m3x_tactical_flashlight,handling,,,,,,,high,Rail flashlight; no own value,

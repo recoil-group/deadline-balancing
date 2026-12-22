@@ -313,9 +313,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ak_hera_stock,,,,,,,,,,,,,,,,
 ,,hera_arms_cqr_gen1_ak_stock,Eris Arms CQR Gen1 AK,8,12,0.42,-15,-20,,,,,,,,,2000
 ,,hera_arms_cqr_ak_buttpad,Eris Arms CQR Gen1 AK,0,2,0.03,-1,-1,,,,,,,,,0
-,,hera_arms_cqr_ak_15mm_spacer,Eris Arms CQR Gen1 AK 15mm,0,1,0.03,,,,,,,,,,,250
-,,hera_arms_cqr_ak_30mm_spacer,Eris Arms CQR Gen1 AK 30mm,0,2,0.06,,,,,,,,,,,500
-,,hera_arms_cqr_ak_45mm_spacer,Eris Arms CQR Gen1 AK 45mm,0,3,0.09,,,,,,,,,,,750
+,,hera_arms_cqr_ak_15mm_spacer,Eris Arms CQR Gen1 AK 15mm,0,1.5,0.03,,,,,,,,,,,250
+,,hera_arms_cqr_ak_30mm_spacer,Eris Arms CQR Gen1 AK 30mm,0,3,0.06,,,,,,,,,,,500
+,,hera_arms_cqr_ak_45mm_spacer,Eris Arms CQR Gen1 AK 45mm,0,4.5,0.09,,,,,,,,,,,750
 ,zenit_belomo_pkas_sight,,,,,,,,,,,,,,,,
 ,,veles_chelomo_pk_as,Veles ChelOMO PK-AS Red Dot Sight,-3,-1,0.17,,,,,,,,,,,1000
 ,rs_regulate_rail,,,,,,,,,,,,,,,,

@@ -376,9 +376,9 @@ hart_a2_buffer,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
 hart_buffer_tube,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
 hart_m4ss_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
 hera_arms_ccs_stock,stock,15,15,,15,15,"1:1: lean kept, h+s = 2E"
-hera_arms_cqr_ak_15mm_spacer,stock,0,1,,0.5,0.5,"Unchanged, already 1:1 within 0.5"
-hera_arms_cqr_ak_30mm_spacer,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-hera_arms_cqr_ak_45mm_spacer,stock,0,3,,1.5,1.5,"Unchanged, already 1:1 within 0.5"
+hera_arms_cqr_ak_15mm_spacer,stock,0,1.5,,0.5,0.5,Hand-set by Tezu: +1.5 stability per 15mm
+hera_arms_cqr_ak_30mm_spacer,stock,0,3,,1,1,Hand-set by Tezu: +1.5 stability per 15mm
+hera_arms_cqr_ak_45mm_spacer,stock,0,4.5,,1.5,1.5,Hand-set by Tezu: +1.5 stability per 15mm
 hera_arms_cqr_ak_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 hera_arms_cqr_gen1_ak_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"
 hera_arms_cqr_gen1_pistol_grip_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"

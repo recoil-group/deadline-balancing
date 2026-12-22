@@ -3542,7 +3542,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,TestFlash,TestFlash,,,,,,,,,,,,,,5000
 ,,TestSmoke,TestSmoke,,,,,,,,,,,,,,2000
 ,pistol,,,,,,,,,,,,,,,,
-,,Makarov,Pistolet Makarova,75,49,0,25,25,0,1,1,900,,,1,-0.169,2000
+,,Makarov,Pistolet Makarova,75,54,0,25,25,0,1,1,900,,,1,-0.169,2000
 ,,TT33,Tokarev TT-33,77,50,0,40,40,0,0.9,0.98,1300,,,1,-0.172,5000
 ,,EDC_X9,Whitner Defense EDC X9,85,45,0,25,45,0,0.9,1,1200,,,1,-0.206,40000
 ,,KOSCH,KOSCH,71,48,0,25,35,0,1,1,1200,,,1,-0.161,0
@@ -3556,7 +3556,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,AK12,Kazarov Group AK-12,31,16,0,50,55,0,0.4,1,2300,,,1,-0.097,25000
 ,,AK308,Kazarov Group AK-308,17,17,0,80,100,0,0.75,1,2100,,,1,-0.017,65000
 ,,M4A1,AR-15,20,6,0,65,85,0,0.6,1,2450,,,1,-0.094,0
-,,QBZ95,Sanxian QBZ-95,42,53,0,55,55,0,0.4,1,2500,,,1,-0.134,25000
+,,QBZ95,Sanxian QBZ-95,43,53,0,55,55,0,0.4,1,2500,,,1,-0.134,25000
 ,,SA58,RSA SG58,15,23,0,85,105,0,0.75,1,1900,,,1,-0.01,20000
 ,,SCAR47,HILT Defense MK-76,51,24,0,60,70,0,0.65,1,1800,,,1,-0.071,60000
 ,,SCARH,AFT MK-17,8,25,0,75,80,0,0.6,1,1900,,,1,0.056,75000

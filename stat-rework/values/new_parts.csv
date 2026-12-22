@@ -30,7 +30,7 @@ sq_refine_deer_sopmod25_stock_riser,stock,0,1,0.5,PR #81 value
 sq_refine_deer_sopmod50_stock_riser,stock,0,2,1,PR #81 value
 sq_refine_deer_sopmod75_stock_riser,stock,0,3,1.5,PR #81 value
 sopmod_stock_ranger_band,stock,0,0,0,PR #81 value
-white_dove_handstopper_picatinny_foregrip,foregrip,8,6,6.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling same day)
-white_dove_handstopper_mini_picatinny_foregrip,foregrip,8,4,5.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling same day)
-white_dove_handstopper_mlok_foregrip,foregrip,8,6,6.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling same day)
-white_dove_handstopper_mini_mlok_foregrip,foregrip,8,4,5.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling same day)
+white_dove_handstopper_picatinny_foregrip,foregrip,8,5.5,6.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling / -0.5 stability same day)
+white_dove_handstopper_mini_picatinny_foregrip,foregrip,8,3.5,5.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling / -0.5 stability same day)
+white_dove_handstopper_mlok_foregrip,foregrip,8,5.5,6.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling / -0.5 stability same day)
+white_dove_handstopper_mini_mlok_foregrip,foregrip,8,3.5,5.5,Tezu 2026-12-22: White Dove Handstopper (+1 handling / -0.5 stability same day)

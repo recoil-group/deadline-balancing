@@ -495,8 +495,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,holotec_eolad_2_civilian_sighting_system,Holotec EOLAD 2 Civilian Sighting System ,0,0,0.13,,,,,,,,,,,2500
 ,,holotec_eolad_2vi_socom_sighting_system,Holotec EOLAD 2VI SOCOM Sighting System,0,0,0.14,,,,,,,,,,,3250
 ,g33_magnifier_riser,,,,,,,,,,,,,,,,
-,,holotec_magn_7mm_riser_1,HOLOTEC Magnifier 7mm Riser,0,-1,0.01,,,,,,,,,,,50
-,,holotec_magn_7mm_riser_2,HOLOTEC Magnifier 7mm Riser,0,-1,0.01,,,,,,,,,,,50
+,,holotec_magn_7mm_riser_1,HOLOTEC Magnifier 7mm Riser,0,0,0.01,,,,,,,,,,,50
+,,holotec_magn_7mm_riser_2,HOLOTEC Magnifier 7mm Riser,0,0,0.01,,,,,,,,,,,50
 ,,holotec_g33_3x_magnifier,HOLOTEC G33 3X,-1,-1,0.09,,,,,,,,,,,2000
 ,1p90_magnifier,,,,,,,,,,,,,,,,
 ,,volhov_zt310_offset_mount,Volhov JSC Optics ZT-310 Picatinny,0,0,0.02,,,,,,,,,,,100

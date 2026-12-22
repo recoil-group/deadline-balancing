@@ -2591,9 +2591,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,steyr_aug_a3sf_60mm_3x_scope,Löwenherz AUG A3SF 60mm 3x,0,0,0.26,0,-1,,,,,,,,,3000
 ,,steyr_aug_a3sf_60mm_1.5x_scope,Löwenherz AUG A3SF 60mm 1.5x,0,0,0.26,0,-1,,,,,,,,,2000
 ,aug_a3_trigger,,,,,,,,,,,,,,,,
-,,aug_a3_std_trigger,AUG A3 Std.,1,1,0.06,,,,,,,,,,,0
-,,arid_concepts_aug_improved_trigger,Arid Concepts AUG Improved,2,2,0.08,,,,,,,,,,,600
-,,b3nd3rze3_mechanical_advantage_aug_a3_trigger,B3ND3RZE3 Mechanical Advantage AUG A3 3d Printed,3,3,0.1,1,0,,,,,,,,,800
+,,aug_a3_std_trigger,AUG A3 Std.,0,2.5,0.06,,,,,,,,,,,0
+,,arid_concepts_aug_improved_trigger,Arid Concepts AUG Improved,0,5,0.08,,,,,,,,,,,600
+,,b3nd3rze3_mechanical_advantage_aug_a3_trigger,B3ND3RZE3 Mechanical Advantage AUG A3 3d Printed,0,7.5,0.1,1,0,,,,,,,,,800
 ,aug_safety,,,,,,,,,,,,,,,,
 ,,steyr_aug_a3_std_safety,Löwenherz AUG A3 Standard,0,0,0.02,0,0,,,,,,,,,0
 ,,arid_concepts_aug_improved_safety,Arid Concepts AUG Improved,1,0,0.03,0,0,,,,,,,,,300

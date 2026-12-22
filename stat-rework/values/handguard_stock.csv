@@ -64,9 +64,9 @@ ddg_qd_3slot_rail_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: 
 ddg_qd_7slot_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_7slot_rail_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_7slot_rail_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
-ddg_scar_mrex_mk2_mlok_2.2inch_handguard,handguard,5,3,,4,4,Shorter/better than standard: 4/5 of the gap to handling
+ddg_scar_mrex_mk2_mlok_2.2inch_handguard,handguard,6,2,,4,4,PR 84: shift split by length
 ddg_scar_mrex_mk2_mlok_4.25inch_handguard,handguard,3,3,,3,3,Standard handguard of its gun: even split
-ddg_scar_mrex_mk2_mlok_6.5inch_handguard,handguard,1.5,2.5,,2,2,Longer/worse than standard: 4/5 of the gap off handling
+ddg_scar_mrex_mk2_mlok_6.5inch_handguard,handguard,0,4,,2,2,PR 84: shift split by length
 ddg_scar_mrex_mlok_6.5inch_gen1_handguard,handguard,3,3,,3,3,Same worth as the standard: even split
 ecm_ecmr_1_slot_mlok_rail_panel,handguard,0,0.5,,0.25,0.25,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ecm_ecmr_3_slot_mlok_rail_panel,handguard,0.5,1,,0.75,0.75,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"

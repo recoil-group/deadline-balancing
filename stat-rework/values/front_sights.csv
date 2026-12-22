@@ -10,7 +10,7 @@ ak308_std_415mm_barrel,barrel,0,0,0,E 0 stays 0/0
 al_qadissiya_tabuk_sniper_600mm_7.62x39_barrel,barrel,-16,0,-8,"Marksman barrel: back to its split before the 40/60 pass, more stability than ordinary barrels (Tezu 2026-12-22)"
 ardian_9x19_127mm_kosch_scramjet_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 barreltech_scar20_spiral_406mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
-barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-5,-7,-7,"PR 84: total -14 -> -12, still about 40/60"
 bnb_value_line_light_tapered_melonite_ar9_76mm_9x19_barrel,barrel,7,11,9,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 cjam_ak_318mm_7.62x39_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 cjam_ak_368mm_7.62x39_barrel,barrel,-3,-5,-4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
@@ -728,8 +728,8 @@ holotec_exps3_holo_sight,optic,-1,-1,-2,"Set by hand: bulky full-size holo, but 
 holotec_exps3_mount,optic,0,0,0,E 0 stays 0/0
 holotec_g33_3x_magnifier,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holotec_helx_mini_red_dot,optic,2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_magn_7mm_riser_1,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-holotec_magn_7mm_riser_2,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
+holotec_magn_7mm_riser_1,optic,0,0,-0.5,PR 84: no stability cost
+holotec_magn_7mm_riser_2,optic,0,0,-0.5,PR 84: no stability cost
 holotec_owl_lens_caps,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
 holotec_sts_picatinny_mount,optic,0,0,0,E 0 stays 0/0
 holotec_sts_pivot_mount,optic,0,0,0,E 0 stays 0/0

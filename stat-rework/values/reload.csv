@@ -275,8 +275,8 @@ sig_sauer_p320_9x19_17r_mag,0,0,0,0,0,9x19 P320 magwell: reload 1% per round vs 
 sig_sauer_p320_9x19_21r_mag,-2,0.032,0,-2,-5.2,9x19 P320 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 sig_sauer_p320_9x19_30r_mag,-8,0.104,0,-8,-18.4,9x19 P320 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 sig_sauer_p320_mag_bottom_plate,0,0,0,0,0,slot default
-sig_sauer_p320_mag_long_sleeve,1.5,0,1.5,1.5,3,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged"
-sig_sauer_p320_mag_short_sleeve,1,0,1,1,2,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged"
+sig_sauer_p320_mag_long_sleeve,3,0,0,1.5,3,PR 84: handling only
+sig_sauer_p320_mag_short_sleeve,2,0,0,1,2,PR 84: handling only
 sig_sauer_p320_x_mag_funnel,0,-0.02,0,1,2,pistol funnel: no support-hand hold
 adapt2_mod3_mag_bottom_plate,0,0,0,0,0,own E 0
 stanag_30r_plate,0,0,0,0,0,slot default

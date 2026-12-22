@@ -246,7 +246,7 @@ pac_urx_4_mlok_14.5inch_handguard,handguard,4,15,,8,9.5,AntonALog67 PR 79 (2026-
 pac_urx_4_mlok_8.5inch_handguard,handguard,13,12,,13,12.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_urx_6_mlok_13inch_handguard,handguard,7,14,,9,10.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pmm_scar_mlok_xl_rail_extension_mre_xl,handguard,1.5,2.5,,2,2,Longer/worse than standard: 4/5 of the gap off handling
-pro_tactical_g3_rs_handguard,handguard,2,4,,3,3,Longer/worse than standard: 4/5 of the gap off handling
+fad_defense_g3_rs_handguard,handguard,2,4,,3,3,Longer/worse than standard: 4/5 of the gap off handling
 ptr_mp5_hg_bottom_rail,handguard,0,0,,0,0,No value
 ptr_mp5_hg_left_rail,handguard,0,0,,0,0,No value
 ptr_mp5_hg_right_rail,handguard,0,0,,0,0,No value
@@ -446,8 +446,8 @@ kf_416c_type_1_buttstock,stock,26,16,,21,21,"1:1: lean kept, h+s = 2E"
 kf_416c_type_2_buttstock,stock,27,17,,22,22,"1:1: lean kept, h+s = 2E"
 kf_416d_endplate,stock,0,0,,0,0,No value
 leopard_atg_model_15_fixed_a2_ar15_stock,stock,8,14,,11,11,"1:1: lean kept, h+s = 2E"
-lmt_pad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-lmt_sopmod,stock,18,18,,18,18,"1:1: lean kept, h+s = 2E"
+smt_sopmod_stock_oem_buttpad,stock,,,,,,PR #81: always attached; stats moved into the stock
+smt_sopmod_ar15_stock,stock,18,20,,18,18,PR #81: carries the always-attached buttpad (+2 stability)
 lowenherz_aug_a3_austrian_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
 lowenherz_aug_a3_nato_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
 lowenherz_aug_a3_para_9x19_stock,stock,43,37,,40,40,"1:1: lean kept, h+s = 2E"
@@ -493,7 +493,7 @@ precision_intercontinental_at_aics_gen2_stock_hinge,stock,0,0,,0,0,No value
 precision_intercontinental_at_aics_gen2_stock_hinge_body,stock,0,0,,0,0,No value
 precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_standard_stock,stock,9,29,,19,19,"1:1: lean kept, h+s = 2E"
 precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_thumbhole_stock,stock,11,29,,20,20,"1:1: lean kept, h+s = 2E"
-pro_tactical_uas_akn_p,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
+fad_defense_uas_akn_p,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
 prs_adjustable_piece,stock,0,0,,0,0,No value
 prs_gen3_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 ptr_hk_g3_milspec_ar15_buffer_tube_adapter,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
@@ -560,12 +560,12 @@ weapon_dynamics_ak_to_m4_gen2_stock_adapter,stock,0,0,,0,0,No value
 whtnls_xm177_car,stock,19,13,,16,16,"1:1: lean kept, h+s = 2E"
 r870_speedfeed_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 r870_magtap_moe_handguard,foregrip,8,8,,8,8,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
-pro_tactical_pr870_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
+fad_defense_pr870_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 mp133_beechwood_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 mp133_plastic_handguard,foregrip,5,5,,6,5,"Pump forend: 1 above the beechwood (4/4, +3% fire_rate) on handling and stability (Tezu 2026-12-19)"
 roosevelt_870_mod_rmp3_receiver,receiver,1,1,,1,1,"Tezu 2026-12-19: standard 870 receiver (0/0) plus the integral dovetail rail, +1/+1 like the AK side rails (Kazarov RMP-3/RMP-5/74M-P)"
 sg58_std_grip,pistol_grip,1,1,,1,1,"FAL grip roles (Tezu 2026-12-20): Standard is the all-rounder"
 rsa_sg58_m249_saw_style_pistol_grip,pistol_grip,5,1,,3,3,"FAL grip roles (Tezu 2026-12-20): SAW has the most handling"
 protac_ergonomic_ag_far_pistol_grip,pistol_grip,0,4,,1,2,"FAL grip roles (Tezu 2026-12-20): Ergonomic AG-FAR has the most stability"
-fit_far_truegrip_pistol_grip,pistol_grip,0,3,,2,1.5,"FAL grip roles (Tezu 2026-12-20): FIT TrueGrip: stability and recoil just under Ergonomic/Wooden"
+dexgrip_far_truegrip_pistol_grip,pistol_grip,0,3,,2,1.5,"FAL grip roles (Tezu 2026-12-20): FIT TrueGrip: stability and recoil just under Ergonomic/Wooden"
 rsa_sg58_wooden_grip,pistol_grip,0,0,,0,0,"FAL grip roles (Tezu 2026-12-20): Wooden has the most recoil control"

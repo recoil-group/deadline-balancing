@@ -32,7 +32,7 @@ PARTS = {  # name: (fire_rate, action, reason)
     # values/handguard_stock.csv; fire_rate is set by hand.
     # Remington 870 pump forends (default: SpeedFeed, old ergo 4, no fire_rate)
     "r870_magtap_moe_handguard": (-0.03, "pump", "Tezu: -3%, the highest-ergo forend pays in pump speed"),
-    "pro_tactical_pr870_handguard": (0.06, "pump", "Tezu: largest pump bonus, +6%"),
+    "fad_defense_pr870_handguard": (0.06, "pump", "Tezu: largest pump bonus, +6%"),
     # MP-133 pump forends (default: beechwood, old ergo 4; plastic 6 gets no fire_rate)
     "mp133_beechwood_handguard": (0.03, "pump", "Tezu: +3% on the wood forend instead of the plastic"),
     # Mosin bolts (default: Mosin Default with its own handle) and bolt handles (on the infantry bolt)

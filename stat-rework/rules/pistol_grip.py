@@ -42,7 +42,7 @@ KIND = {
     "magtap_moa_k2_ar15_pistol_grip": "cqb",
     "magtap_moa_k2_scar_pistol_grip": "cqb",
     "mcs_premier_avp_grip": "cqb",
-    "fit_deluxe_ar15_truegrip": "support",
+    "dexgrip_deluxe_ar15_truegrip": "support",
     "kf_ar15_battlegrip_beavertail": "support",
     "axtell_defense_pistol_grip_with_trigger_guard": "support",
     "equinox_ex15_orion_pistol_grip": "support",
@@ -55,7 +55,7 @@ KIND = {
     "veles_rk3_ak_pistol_grip": "support",
     # pistols, SMGs, others
     "khorovod_pm_pistol_grip": "cqb",
-    "pro_tactical_pm_g_pistol_grip": "support",
+    "fad_defense_pm_g_pistol_grip": "support",
     "protac_ergonomic_ag_far_pistol_grip": "support",
     "razor_arms_g02": "cqb",
     "sic_sturmer_p226_std_two_piece_magwell_grip": "magwell",

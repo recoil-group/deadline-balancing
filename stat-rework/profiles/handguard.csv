@@ -79,7 +79,7 @@ ecm_ecmr_7_slot_mlok_rail_panel,even,,,,,,unidentified M-LOK rail panel,none,"M-
 equinox_ex15_10.5inch_handguard,even,,,,,,unidentified,none,Mid-length M-LOK free-float rail; family default even,
 equinox_ex_mlok_cover,even,,,,,,unidentified M-LOK cover,none,"M-LOK cover panel; grip texture, even by family default.",
 equinox_ex_mlok_cover_flipped,even,,,,,,unidentified M-LOK cover,none,"M-LOK cover panel; grip texture, even by family default.",
-fit_m4_forward_picatinny_rail,mount,,,,,,gas-block forward Picatinny rail for M4,low,Forward rail on gas block; bulk on handling,misfiled: mount
+dexgrip_m4_forward_picatinny_rail,mount,,,,,,gas-block forward Picatinny rail for M4,low,Forward rail on gas block; bulk on handling,misfiled: mount
 freedom_arms_builder_series_gen1_10inch_handguard,even,,,,,,2A Armament Builder Series 10in,high,General-purpose free-float rail; even,
 freedom_arms_builder_series_gen1_12inch_handguard,even,,,,,,2A Armament Builder Series 12in,high,General-purpose free-float rail; even,
 freedom_arms_builder_series_gen1_15inch_handguard,even,,,,,,2A Armament Builder Series 15in,high,Full-length free-float rail; 15in tier sits below the 16-18in outliers; even,
@@ -261,7 +261,7 @@ pac_urx_4_mlok_14.5inch_handguard,even,,,,,,Knight's Armament URX 4 14.5in,high,
 pac_urx_4_mlok_8.5inch_handguard,even,,,,,,Knight's Armament URX 4 8in,high,General-purpose free-float rail; even,
 pac_urx_6_mlok_13inch_handguard,even,,,,,,Knight's Armament URX 6 13in,high,General-purpose free-float rail; even,
 pmm_scar_mlok_xl_rail_extension_mre_xl,even,,,,,,Parker Mountain Machine SCAR 16/17 MRE HD XL (4in M-LOK),high,Light 4in low-profile rail extension; mid length in the SCAR set,
-pro_tactical_g3_rs_handguard,even,,,,,,standard-length railed G3 handguard,low,Standard-length railed G3 handguard; even,
+fad_defense_g3_rs_handguard,even,,,,,,standard-length railed G3 handguard,low,Standard-length railed G3 handguard; even,
 ptr_mp5_hg_bottom_rail,zero,,,,,,PTR 9 / MP5 handguard bottom rail,medium,Bolt-on rail section with zero ergonomics; no effect,
 ptr_mp5_hg_left_rail,zero,,,,,,PTR 9 / MP5 handguard side rail,medium,Bolt-on rail section with zero ergonomics; no effect,
 ptr_mp5_hg_right_rail,zero,,,,,,PTR 9 / MP5 handguard side rail,medium,Bolt-on rail section with zero ergonomics; no effect,

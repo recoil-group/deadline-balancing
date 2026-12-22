@@ -80,7 +80,7 @@ FOLDED_BIPODS = {"harrison_hbr_base", "lowenherz_aug_hbar_folding_bipod"}
 FORENDS = {
     "r870_speedfeed_handguard": "default",
     "r870_magtap_moe_handguard": "slim",
-    "pro_tactical_pr870_handguard": "heavy",
+    "fad_defense_pr870_handguard": "heavy",
     "mp133_plastic_handguard": "slim",
     "mp133_beechwood_handguard": "heavy",
 }

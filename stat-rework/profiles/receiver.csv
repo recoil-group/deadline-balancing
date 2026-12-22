@@ -12,7 +12,7 @@ ak12_gen1_lower_receiver,even,,,,,,Kalashnikov AK-12 early (6P70) receiver,high,
 ak12_gen2_lower_receiver,even,,,,,,Kalashnikov AK-12 2018/2020 (6P70M) receiver,high,"Refined production AK-12 receiver, general improvement; nicer at both, even",
 ak308_gen1_lower_receiver,even,,,,,,Kalashnikov AK-308 early receiver,medium,"Base AK-308 receiver, no value; even",
 ak308_gen2_lower_receiver,even,,,,,,Kalashnikov AK-308 later receiver,medium,"Later AK-308 receiver, general improvement; nicer at both, even",
-akademia_bastion_dust_cover,even,,,,,,Akademia Bastion AK dust cover,high,"Railed AK dust cover; receiver part, even",
+akadence_bastion_dog_leg_ak_dust_cover,even,,,,,,Akademia Bastion AK dust cover,high,"Railed AK dust cover; receiver part, even",
 ardian_weapons_ar15_model_1_m1curgh_upper_receiver,even,,,,,,Radian Weapons Model 1 complete upper (with handguard),medium,Premium billet AR upper; nicer at both; even,
 ardian_weapons_ax556_adac15_lower_receiver,even,,,,,,Radian Weapons AX556 ambidextrous lower,medium,"Fully ambi lower; controls are child slots here, receiver even.",reload: real lower has integral ambi bolt catch/mag release; reload sits on child slots so no change unless those are locked
 ashguns_p226_elite_drd_cut_9x19_slide,even,,,,,,SIG Sauer P226 Elite slide with aftermarket optic cut,medium,Elite slide milled for an optic; even.,
@@ -182,7 +182,7 @@ novacek_n4_gen3_ar15_lower_receiver_ar9,even,,,,,,Noveske Gen 3 lower receiver,h
 precision_intercontinental_at_aics_gen2_frame_keymod_assembly,even,,,,,,Accuracy International AT/AICS 2.0 forend side panel (KeyMod),medium,"Chassis forend accessory cover, tiny value; rail-cover style even",
 precision_intercontinental_at_aics_gen2_frame_rail_assembly,even,,,,,,Accuracy International AT/AICS 2.0 forend Picatinny rail section,medium,"Chassis forend rail section, tiny value; rail-cover style even",
 precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_frame,even,,,,,,Accuracy International AT AICS 2.0 folding chassis,high,"AICS 2.0 chassis body: its buttstocks are separate parts with the precision profile, so the body itself is even like other chassis (lead)",misfiled: really a stock (integral precision buttstock); other: V=25 is very large even for a chassis
-pro_tactical_ak74_pdc_dust_cover,even,,,,,,unidentified (railed AK-74 dust cover),low,"Railed AK dust cover; receiver part, even like the rest of the set",special: railed covers act as optic mounts and have lower V than stock covers; kept even so choosing a rail does not cost stability
+fad_defense_ak74_pdc_dust_cover,even,,,,,,unidentified (railed AK-74 dust cover),low,"Railed AK dust cover; receiver part, even like the rest of the set",special: railed covers act as optic mounts and have lower V than stock covers; kept even so choosing a rail does not cost stability
 ptr_32_7.62x39_upper_receiver,even,,,,,,PTR-32 (G3-pattern 7.62x39) receiver,high,Caliber-conversion receiver; nothing about it favours handling or stability.,special: V=15 is very large for a receiver; check it is balancing for caliber not ergonomics
 ptr_32_sef_metal_trigger_housing,even,,,,,,PTR-32 SEF metal trigger housing,high,Standard SEF metal G3-pattern housing; no stat favoured.,
 r870_serbu_shorty_receiver,even,compact,,,,,Serbu Super-Shorty 870 receiver,high,Ultra-compact AOW pump conversion built purely for CQB; clearly a poor marksman base; compact,

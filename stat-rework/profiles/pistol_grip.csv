@@ -1,15 +1,15 @@
 name,profile,role,role_strength,value,handling,stability,counterpart,confidence,why,flags
 add_ivory_lanyard_grip,even,,,,,,Tokarev TT ivory-style grips with lanyard loop,low,Decorative TT grip panels; comfort only.,
 agr_870_pistol_grip,even,,,,,,FAB Defense AGR-870 pistol grip kit,high,Pistol grip with buffer-tube adapter; the stock or cap on its child decides stability.,"special: child r870_agr holds the protection cap (stockless, E 14); the cap should take stockless, not this grip"
-ak12_gen1_pistol_grip,even,,,,,,Kalashnikov AK-12 (early) pistol grip,high,Factory AK-12 grip; set default.,
+kazarov_ak12_gen1_pistol_grip,even,,,,,,Kalashnikov AK-12 (early) pistol grip,high,Factory AK-12 grip; set default.,
 ak12_gen2_pistol_grip,even,,,,,,Kalashnikov AK-12 (2023) pistol grip,high,Factory AK-12 grip; only choice in its slot.,special: only-choice part
 bufgun_a2_rogue_ak_pistol_grip,even,,,,4,8,,medium,"A2-style contoured AK grip; hand-set, leans to stability",
 axtell_defense_pistol_grip_with_trigger_guard,even,,,,,,Daniel Defense pistol grip with integral trigger guard,high,Rubber-overmolded grip with guard; nicer at both.,
 behemoth_tacticals_featureless_grip,even,,,,,,Juggernaut Tactical-style featureless (fin) grip,medium,"State-compliance fin grip; worse thumb wrap, E 0, no role.",
 ecm_gunslinger_mod3_ar15_pistol_grip,even,,,,,,BCM Gunfighter Mod 3 grip,high,"Steeper modern grip; angle helps short stances and precision alike, no role.",
 equinox_ex15_orion_pistol_grip,even,,,,,,AeroKnox Orion aluminium AR grip,medium,"Light aluminium designer grip; no clear role, round-6 support typing was by weight.",
-fit_deluxe_ar15_truegrip,even,,,,,,Ergo Deluxe Tactical SureGrip,medium,Rubber palm-swell grip; nicer at both.,"special: hosts the palm shelf child, which carries the supported-hold value"
-fit_far_truegrip_pistol_grip,even,,,,,,Ergo Grip FAL/SA58 pistol grip,medium,Rubber aftermarket grip; nicer at both (as the AR-15 TrueGrip),
+dexgrip_deluxe_ar15_truegrip,even,,,,,,Ergo Deluxe Tactical SureGrip,medium,Rubber palm-swell grip; nicer at both.,"special: hosts the palm shelf child, which carries the supported-hold value"
+dexgrip_far_truegrip_pistol_grip,even,,,,,,Ergo Grip FAL/SA58 pistol grip,medium,Rubber aftermarket grip; nicer at both (as the AR-15 TrueGrip),
 gral_s_pistol_grip,even,,,,,,Naroh Arms GRAL-S AR grip,medium,Ordinary aftermarket AR grip.,
 hart_a1_chopped_pistol_grip,even,compact,strong,,,,"Colt A1 pistol grip, shortened (chopped)",medium,"Cut-down A1 for short carbines/pistols; quick and light, poor hand fill for steady fire. Round 8: the compact grip came out less handy than the plain A1 it is cut from; strong compact makes it the handier, less steady choice.",
 hart_a1_pistol_grip,even,,,,,,Colt A1 pistol grip,high,Classic early AR grip; era order kept below A2.,
@@ -43,7 +43,7 @@ pmm_scar_modified_grip_rogue,even,,,,,,Parker Mountain Machine-style modified SC
 precision_intercontinental_at_aics_gen2_standard_backstrap,even,,,,,,Accuracy International AICS 2.0 folding chassis standard backstrap,high,"Default backstrap of the AICS grip; comfort only, no form difference.",
 precision_intercontinental_at_aics_gen2_thumbhole_backstrap,even,marksman,,,,,Accuracy International AICS 2.0 thumbhole backstrap,medium,"Thumbhole hold for a set-up bolt-gun chassis; built for steady precision fire, slow to operate.",special: competes only with the standard backstrap on the Remington700
 precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_pistol_grip_assembly,even,,,,,,Accuracy International AICS 2.0 folding chassis (Rem 700 SA) grip section,high,"Grip section of the AICS chassis; only choice, so a role would do nothing.",special: only-choice part; hosts hinge body and backstrap slots
-pro_tactical_pm_g_pistol_grip,even,,,,,,FAB Defense PM-G Makarov grip,high,Ergonomic one-piece Makarov grip; comfort only.,
+fad_defense_pm_g_pistol_grip,even,,,,,,FAB Defense PM-G Makarov grip,high,Ergonomic one-piece Makarov grip; comfort only.,
 protac_ergonomic_ag_far_pistol_grip,even,,,,,,FAB Defense AG-FAL ergonomic grip,high,"Ergonomic FAL grip; comfort, not form.",
 pww_ecm_gunslinger_mod3_scar_pistol_grip,even,,,,,,BCM Gunfighter Mod 3 (SCAR fit),medium,SCAR-fit Gunfighter; no role.,
 r870_earthquake_raptor_pistol_grip,stockless,,,,,,Shockwave Raptor birdshead grip,high,"pistol grip fitted in place of the stock (stockless 870): handier than every 870 stock, clearly unsteady (lead)",misfiled: stock (stockless option in r870_stock slot);special: stockless option

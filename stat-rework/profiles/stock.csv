@@ -119,8 +119,8 @@ kf_416c_type_2_buttstock,stock_compact,,,,,,HK416C collapsible stock (variant),m
 kf_416d_endplate,zero,,,,,,HK416D receiver end plate,high,Receiver end plate host; no effect.,
 kfp_mpi54_ar_buffer_adapter,even,,,,,,,medium,AR buffer tube adapter like the G3 one: small penalty for length (PR 75),
 leopard_atg_model_15_fixed_a2_ar15_stock,stock_fixed,,,,,,UTG Model 4/15 fixed A2 stock,high,A2-style fixed rifle stock.,special: sits in the castlenut slot with an integral tube
-lmt_pad,buttpad,,,,,,LMT stock butt pad,high,Butt pad; shoulder contact only,
-lmt_sopmod,stock_adjustable,,,,,,LMT SOPMOD stock,high,Collapsible carbine stock with battery tubes and cheek weld,
+smt_sopmod_stock_oem_buttpad,buttpad,,,,,,LMT stock butt pad,high,Butt pad; shoulder contact only,
+smt_sopmod_ar15_stock,stock_adjustable,,,,,,LMT SOPMOD stock,high,Collapsible carbine stock with battery tubes and cheek weld,
 lowenherz_aug_a3_austrian_stock,even,,,,,,Steyr AUG A3 stock (Steyr-magazine housing),high,"Whole bullpup housing (stock, grip, trigger group, magwell); treated like a receiver","special: whole gun body; any lean shifts the entire AUG, stock_fixed would be the alternative if the lead wants AUG bodies treated as stocks"
 lowenherz_aug_a3_nato_stock,even,,,,,,Steyr AUG A3 NATO stock (STANAG housing),high,Whole bullpup housing differing only by STANAG magwell; even like a receiver,special: whole gun body and set default; same treatment as the Austrian housing
 lowenherz_aug_a3_para_9x19_stock,even,compact,,,,,Steyr AUG Para 9x19 conversion,high,9mm SMG conversion housing built for close range; whole body with compact role,special: whole gun body with its own barrel and carrier; role carries the SMG character instead of a weight lean
@@ -166,7 +166,7 @@ precision_intercontinental_at_aics_gen2_stock_hinge,zero,,,,,,Accuracy Internati
 precision_intercontinental_at_aics_gen2_stock_hinge_body,zero,,,,,,Accuracy International AT AICS 2.0 folding hinge body,high,Folding chassis hinge host; value sits on the stock.,special: only-choice host
 precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_standard_stock,stock_precision,,,,,,Accuracy International AT AICS 2.0 folding chassis standard stock,high,Sniper chassis stock with adjustable cheek and LOP; precision type.,
 precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_thumbhole_stock,stock_precision,,,,,,Accuracy International AT AICS 2.0 folding chassis thumbhole stock,medium,AICS thumbhole buttstock: the precision stock type carries the trade; no extra role (lead),special: proposal lists the AT AICS thumbhole as a marksman candidate; drop the role if the type trade is deemed enough
-pro_tactical_uas_akn_p,stock_adjustable,,,,,,FAB Defense UAS-AKP folding buttstock with cheekpiece,medium,Folding collapsible AK stock with adjustable cheek; ordinary adjustable.,
+fad_defense_uas_akn_p,stock_adjustable,,,,,,FAB Defense UAS-AKP folding buttstock with cheekpiece,medium,Folding collapsible AK stock with adjustable cheek; ordinary adjustable.,
 prs_adjustable_piece,zero,,,,,,Magpul PRS Gen3 adjustment module,high,Host for the PRS buttpad; no own value,
 prs_gen3_buttpad,buttpad,,,,,,Magpul PRS Gen3 buttpad,high,Shoulder pad; stability only,
 ptr_hk_g3_milspec_ar15_buffer_tube_adapter,even,,,,,,PTR G3 mil-spec AR-15 buffer tube adapter,high,Adapter whose small penalty is extra length and joints; no reason to lean,

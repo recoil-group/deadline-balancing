@@ -142,7 +142,7 @@ holotec_xps2z_zombie_stopper_holo_sight,optic_compact,,,,,,EOTech XPS2-Z Zombie 
 holotec_xps3_holo_sight,optic_compact,,,,,,EOTech XPS3,high,Holographic sight; compact optic,
 ihs_aug_a3_sa_cqc_handguard,even,,,,,,Steyr AUG A3 SA CQC rail handguard,medium,Railed AUG forend replacing the folding grip; handguard default even,misfiled: really handguard;special: only choice
 ihs_aug_a3_sa_cqc_top_rail,even,,,,,,unidentified (AUG A3 CQC top rail with forend),low,Top rail with attached handguard; handguard default even,misfiled: handguard (top rail with forend)
-insight_technology_an_paq_4a_carry_handle_mount,mount,,,,,,Insight Technology AN/PAQ-4 carry handle mount,high,Carry-handle laser mount; mount handling only,
+percept_technology_an_paq_4a_carry_handle_mount,mount,,,,,,Insight Technology AN/PAQ-4 carry handle mount,high,Carry-handle laser mount; mount handling only,
 kalis_scalar_gen2_late_folding_stock_mount,stock_compact,,,,,,KRISS Vector Gen II folding stock adapter,high,"Carries the Gen II Late folding stock's value since PR 71 moved it here; slim folding SMG stock, handling first",misfiled: stock family (stock host/container)
 kalis_scalar_gen3_folding_stock_mount,stock_compact,,,,,,KRISS Vector Gen III folding stock adapter,high,"Carries the Gen III folding stock's value since PR 71 moved it here; light folding SMG stock, handling first",misfiled: stock family (stock host/container); special: only-choice part
 kazarov_74m_p_dovetail_mount,mount,,,,,,Kalashnikov AK-74M side dovetail rail,medium,Receiver side dovetail rail hosting dovetail mounts; mount handling only,special: positive value on a bare dovetail rail; it hosts all dovetail mounts
@@ -201,8 +201,8 @@ precision_intercontinental_at_aics_gen2_frame_mount,mount,,,,,,Accuracy Internat
 pri_ar15_std_carry_handle_mount,mount,,,,,,PRI flat-top carry handle with rail,medium,Detachable carry handle with irons and top rail; mount handling only,
 priceli_narod_okp_7_dovetail,optic_compact,,,,,,Pilad OKP-7 dovetail reflex sight,high,1x reflex collimator sight; compact optic handling only,
 priceli_narod_okp_7_picatinny,optic_compact,,,,,,Axion OKP-7 reflex (picatinny),high,Compact Russian reflex sight; compact optic,
-pro_tactical_upr_16_4_bottom,mount,,,,,,unidentified (clamp-on picatinny rail for plastic M4 handguard),low,Clamp-on rail adapter for plastic handguard; bulk costs handling only,"misfiled: rail adapter/mount rather than handguard; other: recoil 2/2 on a rail clamp looks odd; other: (round 8) Recoil 2/2 (and CosmoTac MARSV2 bottom 1/5) on a clamp-on rail, while the identical top versions carry none."
-pro_tactical_upr_16_4_top,mount,,,,,,unidentified (clamp-on picatinny rail for plastic M4 handguard),low,Clamp-on rail adapter for plastic handguard; bulk costs handling only,misfiled: rail adapter/mount rather than handguard
+fad_defense_upr_16_4_bottom,mount,,,,,,unidentified (clamp-on picatinny rail for plastic M4 handguard),low,Clamp-on rail adapter for plastic handguard; bulk costs handling only,"misfiled: rail adapter/mount rather than handguard; other: recoil 2/2 on a rail clamp looks odd; other: (round 8) Recoil 2/2 (and CosmoTac MARSV2 bottom 1/5) on a clamp-on rail, while the identical top versions carry none."
+fad_defense_upr_16_4_top,mount,,,,,,unidentified (clamp-on picatinny rail for plastic M4 handguard),low,Clamp-on rail adapter for plastic handguard; bulk costs handling only,misfiled: rail adapter/mount rather than handguard
 pu_3.5x_scope,optic_scope,,,,,,Soviet PU 3.5x scope,high,Classic 3.5x scope on a side mount; magnified so it pays the small stability tax.,
 pu_scope_mount,mount,,,,,,Mosin PU 3.5x scope side mount,high,Side ring mount for PU scope; mount,
 pup_light_25mm_flashlight_mount,mount,,,,,,unidentified (AUG 25mm flashlight ring mount),low,Flashlight ring mount; mount handling only,special: only-choice part
@@ -219,7 +219,7 @@ rs_regulate_akr_1913_railed_0moa_mount,mount,,,,,,RS Regulate AKR 1913 0 MOA upp
 rs_regulate_akrk_mini_picatinny_mount,mount,,,,,,RS Regulate AKRK mini picatinny upper,high,AK side-rail mount top; mount default,
 rs_regulate_bm_1_akm_spec_.59_accessory_mount,mount,,,,,,RS Regulate BM-1 barrel accessory mount,high,Barrel-clamp picatinny section for accessories; mount handling only,special: only-choice part
 rsa_sg58_rear_sight_picatinny_mount,mount,,,,,,DSA SA58 rear sight Picatinny mount,high,Rear-sight-position rail adapter on the FAL/SA58; mount.,
-sag_bit_low_profile_dovetail_mount,mount,,,,,,SAG (Sureshot Armament Group) Bit low-profile AK side mount,high,Low-profile dovetail picatinny mount; bulk costs handling only,
+cag_bit_low_profile_dovetail_mount,mount,,,,,,SAG (Sureshot Armament Group) Bit low-profile AK side mount,high,Low-profile dovetail picatinny mount; bulk costs handling only,
 sag_bit_rail,mount,,,,,,SAG low-profile AK dovetail rail,low,Low-profile dovetail optic rail for AK; mount; no values set.,special: orphan row with no set; category and class empty
 sanxian_qbz95_yma95_3x_scope,optic_compact,,,,,,QBZ-95 YMA-95 3x carry-handle scope,medium,Small fixed 3x issue sight; low power fits compact profile (3x and under treated as compact).,special: only-choice on QBZ95; if the lead prefers all magnified optics as optic_scope move it with its eye cup
 sc_irregulars_cap_front,zero,,,,,,unidentified,none,"Cosmetic cap, no effect",

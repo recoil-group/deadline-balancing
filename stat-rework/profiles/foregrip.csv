@@ -47,8 +47,8 @@ okb_crazy_romanian_picatinny_full_grip,grip_vertical,,,,-2,5,Romanian AK (WASR/P
 okb_crazy_romanian_picatinny_half_grip,even,,,,,,Romanian AK vertical forward grip (cut down),medium,Shortened vertical grip; stability lean Round 8: half-length vertical.,
 overlord_halo_mlok_handstop,grip_angled,,,,,,M-LOK handstop (HALO-style),low,Handstop shape; handling lean,
 pac_vpg,grip_vertical,,,,,,vertical polymer grip (generic),low,Full vertical grip; stability lean,
-pro_tactical_pr870_handguard,even,,,,,,railed tactical forend for Remington 870,medium,Railed pump forend; even,cycling: fire_rate -2% already set
-pro_tactical_tactical_lightweight_vertical_grip,grip_vertical,,,,,,lightweight vertical grip (generic),low,Vertical grip; stability lean,
+fad_defense_pr870_handguard,even,,,,,,railed tactical forend for Remington 870,medium,Railed pump forend; even,cycling: fire_rate -2% already set
+fad_defense_tactical_lightweight_vertical_grip,grip_vertical,,,,,,lightweight vertical grip (generic),low,Vertical grip; stability lean,
 pts_validus_shift_tactical_grip,grip_vertical,,,,,,PTS Enhanced/Shift vertical grip,medium,Vertical grip; stability lean,
 r870_magtap_moe_handguard,even,,,,,,Magpul MOE M-LOK forend for Remington 870,high,Contoured polymer pump forend; even,cycling: fire_rate +3% already set
 r870_shorty_std_bolt,zero,,,,,,Remington 870 bolt assembly,high,Internal bolt with no stat value; container for shell extractor,misfiled: receiver/bolt (not a foregrip); special: only choice; hosts r870_shell_extractor

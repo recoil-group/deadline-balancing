@@ -50,7 +50,7 @@ HEAT_SHIELDS = {
 
 MISFILED = {
     # rail sections, panels and top rails on handguards
-    "pro_tactical_upr_16_4_bottom": "handguard", "pro_tactical_upr_16_4_top": "handguard",
+    "fad_defense_upr_16_4_bottom": "handguard", "fad_defense_upr_16_4_top": "handguard",
     "cosmotac_marsv2_bottom": "handguard", "cosmotac_marsv2_top": "handguard",
     "calsport_handguard_long_accessory_rail_bottom": "handguard",
     "calsport_handguard_long_accessory_rail_side": "handguard",

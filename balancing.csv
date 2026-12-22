@@ -3428,7 +3428,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,goforce_sic_p_series_drive_ledge_takedown_lever,GoForce SIC P-Series Drive Ledge,0,0,0.03,-1,-1,,,,,,,,,500
 ,p226_grip,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p226_std_two_piece_grip,Sic Stürmer P226 Standard Two-Piece,0,0,0.04,0,0,,,,,,,,,0
-,,sic_sturmer_p226_std_two_piece_magwell_grip,Sic Stürmer P226 Standard Two-Piece Magwell,0,0,0.06,0,1,,,,,,,,-0.02,250
+,,sic_sturmer_p226_std_two_piece_magwell_grip,Sic Stürmer P226 Standard Two-Piece Magwell,0,1,0.06,0,1,,,,,,,,-0.02,250
 ,,rogue_p226_smooth_hardwood_grip,Rogue P226 Smooth Hardwood,0,0,0.07,0,-1,,,,,,,,,750
 ,p226_trigger,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p_series_oem_trigger,Sic Stürmer P-Series OEM,0,0,0.02,0,0,,,,,,,,,0
@@ -3445,7 +3445,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ravaryn_arms_sic_p_series_skeletonized_hammer,Ravaryn Arms SIC P-Series Skeletonized,0,0,0.02,0,-1,,,,,,,,,600
 ,p226_mag_release,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p_series_oem_mag_release,Sic Stürmer P-Series OEM,0,0,0.01,,,,,,,,,,,0
-,,ravaryn_arms_sic_p_series_extended_mag_release,Ravaryn Arms SIC P-Series Extended ,0,0,0.02,,,,,,,,,,-0.02,650
+,,ravaryn_arms_sic_p_series_extended_mag_release,Ravaryn Arms SIC P-Series Extended ,0,0.5,0.02,,,,,,,,,,-0.02,650
 ,p226_magazine,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p226_9x19_15r_mag,Sic Stürmer P226 9x19 15R,0,0,0.23,,,15,,,,,,,,0
 ,,sic_sturmer_p226_mag_bottom_plate,Sic Stürmer P226 Mag,0,0,0.02,,,,,,,,,,,0

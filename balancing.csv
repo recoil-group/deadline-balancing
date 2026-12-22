@@ -1633,7 +1633,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_akm_mag_release,Kazarov AKM,0,0,0.01,,,,,,,,,,,0
 ,ak_trigger,,,,,,,,,,,,,,,,
 ,,kazarov_akm_trigger,Kazarov AKM,0,0,0.02,,,,,,,,,,,0
-,,eld_defense_akt_el_trigger,ELD Defense AKT-EL,0,3,0.03,0,-1,,-0.02,,,,,,,600
+,,eld_defense_akt_el_trigger,ELD Defense AKT-EL,0,3,0.03,0,0,,-0.02,,,,,,,600
 ,ak_trigger_guard,,,,,,,,,,,,,,,,
 ,,kazarov_akm_trigger_guard,Kazarov AKM,0,0,0.02,,,,,,,,,,,0
 ,akm_front_trunnion,,,,,,,,,,,,,,,,

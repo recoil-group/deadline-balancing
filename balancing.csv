@@ -1,4 +1,4 @@
-﻿0.25.4,Mon Dec 21 16:53:03 2026,,,,,,,,,,,,,,,,
+﻿0.25.4,Tue Dec 22 14:55:06 2026,,,,,,,,,,,,,,,,
 id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_recoil,magazine_capacity,barrel_deviation,bullet_damage,bullet_velocity,buck_barrel_deviation,fire_rate,muzzle_loudness,reload_time,price
 ,picatinny,,,,,,,,,,,,,,,,
 ,,paramount_arms_slx_1x_microprism_acss_g2_scope,Paramount Arms SLx 1x MicroPrism ACSS-G2,-1,-1,0.08,,,,,,,,,,,1300
@@ -1598,6 +1598,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ak12_gen1_buffer_tube,Kazarov Group AK-12 Gen 1,-1,-1,0.11,0,-1,,,,,,,,,500
 ,,tas_aksfsa_ak74m/ak100_buffer_tube,TAS AKSFSA AK74M/AK100 Buffer Tube,0,0,0.12,0,0,,,,,,,,,750
 ,,magtap_zhukov_s_hinge_part,Magtap ZHUKOV-S Hinge Part,0,0,0.07,,,,,,,,,,,600
+,,cag_ak_folding_buffer_tube_adapter,CAG AK Folding Buffer Tube,0,0,0.12,0,0,,,,,,,,,800
 ,ak_cleaning_rod,,,,,,,,,,,,,,,,
 ,,kazarov_ak_cleaning_rod,Kazarov AK-74,0,0,0.02,,-1,,0.02,,,,,,,0
 ,,kazarov_ak_short_cleaning_rod,Kazarov AK-105,0,0,0.01,,-1,,0.01,,,,,,,50
@@ -1632,6 +1633,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_akm_mag_release,Kazarov AKM,0,0,0.01,,,,,,,,,,,0
 ,ak_trigger,,,,,,,,,,,,,,,,
 ,,kazarov_akm_trigger,Kazarov AKM,0,0,0.02,,,,,,,,,,,0
+,,eld_defense_akt_el_trigger,ELD Defense AKT-EL,0,3,0.03,0,-1,,-0.02,,,,,,,600
 ,ak_trigger_guard,,,,,,,,,,,,,,,,
 ,,kazarov_akm_trigger_guard,Kazarov AKM,0,0,0.02,,,,,,,,,,,0
 ,akm_front_trunnion,,,,,,,,,,,,,,,,
@@ -1646,6 +1648,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,fireline_ak_enhanced_safety_fire_selector,FireLine AK Enhanced Safety,2,1,0.03,,,,,,,,,,,900
 ,,rf_defense_akm_sf_a_fire_selector,RF Defense AKM SF-A,1,0,0.02,,,,,,,,,,,400
 ,,rf_defense_akm_sf_a_handle,RF Defense AKM SF-A Handle,1,1,0.01,,,,,,,,,,,500
+,,crabs_customs_mk6_enhanced_safety_fire_selector,Crabs Customs Mk VI Enhanced Safety,2,0,0.02,,,,,,,,,,,800
 ,ak_carbine_lower,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_lower_receiver,Kazarov AKS-74U,1,1,0.32,2,2,,,,,,,,,0
 ,aks74u_barrel,,,,,,,,,,,,,,,,
@@ -1726,6 +1729,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,us_pine_ak_pistol_grip,US Pine AK,6,6,0.08,-3,-5,,,,,,,,,900
 ,,magtap_moa_k2_ak_pistol_grip,Magtap MOA-K2 AK,7,7,0.1,-4,-3,,,,,,,,,800
 ,,bufgun_a2_rogue_ak_pistol_grip,Bufgun A2 Rogue AK,4,8,0.08,-4,-4,,,,,,,,,500
+,,cag_ak_sl_pistol_grip,CAG AK SL,6,5,0.05,-3,-4,,,,,,,,,800
 ,ak_handguard_retainer,,,,,,,,,,,,,,,,
 ,,kazarov_ak_handguard_retainer,Kazarov AK-74,0,1,0.01,,,,,,,,,,,0
 ,ak_carbine_hanguard_retainer,,,,,,,,,,,,,,,,

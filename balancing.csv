@@ -3364,8 +3364,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sig_sauer_p320_9x19_21r_mag,Sic Stürmer P320 9x19 21R,-2,0,0.28,,,21,,,,,,,0.032,2000
 ,,sig_sauer_p320_9x19_30r_mag,Sic Stürmer P320 9x19 30R,-8,0,0.4,,,30,,,,,,,0.104,4000
 ,sig_sauer_p320_mag_sleeve,,,,,,,,,,,,,,,,
-,,sig_sauer_p320_mag_short_sleeve,Sic Stürmer P320 Short,1,1,0.06,,,,,,,,,,,500
-,,sig_sauer_p320_mag_long_sleeve,Sic Stürmer P320 Long,1.5,1.5,0.08,,,,,,,,,,,1000
+,,sig_sauer_p320_mag_short_sleeve,Sic Stürmer P320 Short,2,0,0.06,,,,,,,,,,,500
+,,sig_sauer_p320_mag_long_sleeve,Sic Stürmer P320 Long,3,0,0.08,,,,,,,,,,,1000
 ,sig_sauer_p320_barrel,,,,,,,,,,,,,,,,
 ,,sig_sauer_p320_compact_3.9inch_9x19_barrel,"Sic Stürmer Compact-Size 3.9"" 9x19",3,5,0.09,3,3,,0.1,-0.02,-70,,,,,1000
 ,,sig_sauer_p320_compact_4.6inch_threaded_9x19_barrel,"Sic Stürmer Compact-Size 4.6"" Threaded 9x19",0.5,1.5,0.11,1,1,,0.05,0,-50,,,,,3000

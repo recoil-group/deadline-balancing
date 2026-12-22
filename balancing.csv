@@ -114,7 +114,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,azimuth_qrp1_30mm_mount_w_spacer,Azimuth QRP 30mm w 39mm Spacer,0,0,0.09,,,,,,,,,,,400
 ,,whitehouse_duty_30mm_mount,Whitehouse Duty 30mm,0,0,0.06,,,,,,,,,,,600
 ,,azimuth_qrp2_modular_base_mount,Azimuth QRP2 Modular Base,0,0,0.03,,,,,,,,,,,300
-,,rk_b25_angled_mount,Rk B25 angled,-1,0,0.03,0,0,,,,,,,,,500
+,,rk_b25_angled_mount,Rk B25 angled,0,0,0.03,0,0,,,,,,,,,500
 ,,rk_foregrip_mount,Rk foregrip,0,0,0.03,0,0,,,,,,,,,200
 ,,rk_short_foregrip_mount,Rk short foregrip,0,-0.5,0.02,0,0,,,,,,,,,200
 ,,firm_#23_quick_detach_pistol_grip_mount,F.I.R.M. #23 QD Pistol Grip,0,-1,0.04,0,0,,,,,,,,,400

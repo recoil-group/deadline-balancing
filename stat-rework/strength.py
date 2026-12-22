@@ -2,8 +2,10 @@
 
     strength = 0.6 h + 0.4 s + 0.5 (% reload saved)
                - 20 weight - 0.8 horizontal_recoil - 0.6 vertical_recoil
-               - 10 barrel_deviation + 10 bullet_damage + 0.005 bullet_velocity
-               + 10 fire_rate - 5 muzzle_loudness
+               - 10 barrel_deviation + 15 bullet_damage + 0.005 bullet_velocity
+               - 5 muzzle_loudness
+
+The same formula as the strength column of changes/template.xlsx. Fire rate has no term.
 
 The first three terms are the stat term. A part is in line when its stat term equals its old
 ergonomics E. An even part is h = s = E; moving 2 handling to stability buys 3 stability.
@@ -16,9 +18,8 @@ OTHER_TERMS = {
     "horizontal_recoil": -0.8,
     "vertical_recoil": -0.6,
     "barrel_deviation": -10.0,
-    "bullet_damage": 10.0,
+    "bullet_damage": 15.0,
     "bullet_velocity": 0.005,
-    "fire_rate": 10.0,
     "muzzle_loudness": -5.0,
 }
 

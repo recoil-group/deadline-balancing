@@ -529,7 +529,7 @@ units (`strength.py`):
 ```text
 strength = 0.6·h + 0.4·s + 0.5·(% reload saved)
            − 20·weight − 0.8·h_recoil − 0.6·v_recoil − 10·barrel_deviation
-           + 10·bullet_damage + 0.005·bullet_velocity + 10·fire_rate − 5·muzzle_loudness
+           + 15·bullet_damage + 0.005·bullet_velocity − 5·muzzle_loudness
 ```
 
 The first three terms are the **stat term**. A part is in line when its stat term equals its old
@@ -548,14 +548,14 @@ the standard. The two versions differ by 0.1 × (h − s) per part, under 0.5 fo
 six. The split rules in sections 15 and 17 and the values in `values/` were built at 0.5/0.5 and
 still divide a 2 E total; they were not regenerated. A leaning part is re-split when its family is
 next reviewed, and until then `check_strength.py` lists it as "split at the old 0.5/0.5 weights".
-The change sheets still differ from this formula in two terms: bullet damage at 15 and no fire
-rate term. That is not settled.
+Bullet damage counts 15 and fire rate has no term, as in the change sheets, so the template's
+strength column and `strength.py` are the same formula.
 
 **Stated special cases** (the formula "can be deviated from in special cases"):
 
 - **Stockless options**: section 17. Their stat term sits well below E on purpose.
 - **Cycling parts** (`cycling.py`): pump forends and Mosin bolts carry part of their value as
-  `fire_rate`, priced at 1.5 E per % on pumps and 3 E per % on bolts rather than the formula's 0.1.
+  `fire_rate`, priced at 1.5 E per % on pumps and 3 E per % on bolts. The formula itself has no fire rate term.
 - **E dropped to 0 on purpose**: 32 standard controls, containers and sub-parts (dust covers,
   trunnions, retainers, slide covers, default controls, barrel nuts, and bayonet grips and slings
   whose +1 is in the blade) and 5 standard magazines hold 0 in all three stats although their old
@@ -567,3 +567,23 @@ rate term. That is not settled.
 - **Known anomalies**: a profile's `value` replaces E where the old number was wrong (round 8),
   for example the Archangel stock (4 for 1) and some bayonets, sights and spacers.
 - **Weapon rows** are calibrated (section 8), not priced.
+
+## 19. Owner decisions (22 December 2026)
+
+- **Weights.** Handling 0.6, stability 0.4, bullet damage 15, no fire rate term (section 18).
+- **Budget after a hand pass.** The budget of section 18 is the default and what
+  `check_strength.py` measures. A hand-set part may sit off it when its source row says why: a
+  role in its slot, a drawback paid back, a deliberate buff. A part more than 1 off with no reason
+  is a question for whoever reviewed it; no tool brings it back. The owner left this one to the
+  maintainers' judgement.
+- **Barrels split 40/60 handling/stability.** Done on every gun on 22 December (section 17); the
+  owner confirmed 40/60 as the direction.
+- **Stockless options follow guidance, not a fixed rule.** They give very good handling, near
+  the best stock but never the best option, and they are light. They cost a lot of stability and
+  a lot of recoil. The numbers can differ by gun; section 17's "handiest real stock − 5,
+  stability −20" is the starting point.
+- **Small penalties depend on the part.** A penalty of 1 to 3 old ergonomics is handling only on
+  some kinds of part and both stats on others. Decide per kind of part.
+- **Stability floor.** Left alone for now: the 45 floor of section 17 is neither enforced nor
+  dropped.
+- **Mirror twins match.** An `_alt` part carries the same stats as its twin.

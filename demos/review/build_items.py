@@ -2,6 +2,22 @@ import csv,json,collections,re,sys
 D=sys.argv[1]; OUT=sys.argv[2]
 def rd(p): return list(csv.reader(open(f'{D}/{p}',encoding='utf-8-sig')))
 idx={r['name']:r for r in csv.DictReader(open(f'{D}/stat-rework/data/items_index.csv',encoding='utf-8-sig'))}
+# renamed items keep their old name in items_index/tree.json/source_balancing: look them up by old name too
+REN={}
+try:
+    for r in csv.DictReader(open(f'{D}/renames.csv',encoding='utf-8-sig')):
+        if r.get('old_name') and r.get('new_name'): REN.setdefault(r['new_name'],[]).append(r['old_name'])
+except FileNotFoundError: pass
+def aka(n):
+    seen=[n]; q=[n]
+    while q:
+        for o in REN.get(q.pop(),[]):
+            if o not in seen: seen.append(o); q.append(o)
+    return seen
+def lookup(d,n,dflt=None):
+    for a in aka(n):
+        if a in d: return d[a]
+    return dflt
 rows=rd('balancing.csv'); H=rows[1]; ver=rows[0][0]
 def names_of(p): return {r[1] for r in rd(p)[2:] if len(r)>1 and r[1]}
 LASER=names_of('lasers.csv'); LIGHT=names_of('flashlights.csv'); BIPOD=names_of('bipods.csv'); OPTIC=names_of('optics.csv')
@@ -18,7 +34,7 @@ for r in OLDR[2:]:
     if r[2]: OLD.setdefault(r[2],dict(zip(OH,r)))
 OSTATS=['ergonomics','weight','horizontal_recoil','vertical_recoil','magazine_capacity','barrel_deviation','bullet_damage','bullet_velocity','fire_rate','muzzle_loudness','price']
 def oldof(n):
-    o=OLD.get(n)
+    o=lookup(OLD,n)
     return {k:o[k] for k in OSTATS if o.get(k)} if o else None
 
 WTYPE={'pistol':'Pistols','rifle':'Rifles','shotgun':'Shotguns','smg':'SMGs','launcher':'Launchers','turret':'Other'}
@@ -56,11 +72,11 @@ for w,wd in T['weapons'].items():
         for m in ok:
             for mm in TA.get(m,{}).get('map',[]): q.append((mm['class'],tuple(mm.get('mount_type') or ())))
 for c,r in items:
-    if r['name'] in natI: nat[c]|=natI[r['name']]
+    if lookup(natI,r['name']): nat[c]|=lookup(natI,r['name'])
 
 cfam=collections.defaultdict(collections.Counter)
 for c,r in items:
-    i=idx.get(r['name'])
+    i=lookup(idx,r['name'])
     if i and i['family'] and i['family']!='weapon': cfam[c][i['family']]+=1
 MAN=[(r'^(mk9_|ar9_|magazine_9x19_ar9|hart_)','MK9'),(r'^fristadt_arms_oracle','MK9 M4A1'),
  (r'^(deagle_|magazine_(50ae|44mag|357mag)_deagle|ammo_(357_mag|44_mag|50_action_express)|50_muzzle_device)','PARAGON'),
@@ -72,13 +88,18 @@ MAN=[(r'^(mk9_|ar9_|magazine_9x19_ar9|hart_)','MK9'),(r'^fristadt_arms_oracle','
 EXTRA={'TMP':{'ammo_9x19'},'Glock20':{'ammo_10mm','10mm_muzzle_device'}}
 GUESS=set()
 def wfor(c,n=None):
-    ws=set(natI[n]) if n in natI else set(nat.get(c,set()))
+    ws=set(lookup(natI,n)) if lookup(natI,n) else set(nat.get(c,set()))
     for p,w in MAN:
         if re.search(p,c or ''): ws|=set(w.split()); GUESS.add(c)
     for w,cs in EXTRA.items():
         if c in cs: ws.add(w)
     if c and c.startswith('glock_') and not c.startswith(('glock_17','glock_mag')) and 'KOSCH' in ws: ws.add('Glock20'); GUESS.add(c)
     return ws
+# parts missing from items_index: clear name words beat the class majority / loose class-name guess
+def fam_strong(n):
+    for k,f in [('mag_release','mag_control'),('recoil_spring','internals'),('slide_spring','internals'),('upper_receiver','receiver'),('lower_receiver','receiver'),
+      ('foregrip','foregrip'),('ironsight','iron_sight'),('front_sight','iron_sight'),('rear_sight','iron_sight'),('drd_mount','optic')]:
+        if k in n: return f
 def fam_guess(c,name,cat):
     s=(c or '')+' '+name
     for k,f in [('ammo_','ammo'),('magazine','magazine'),('_mag','magazine'),('extension','magazine'),('barrel','barrel'),('suppressor','muzzle'),('muzzle','muzzle'),
@@ -100,8 +121,8 @@ for c,r in items:
     if c in DROPC: continue
     raw=wfor(c,n)
     if raw and raw<=DROPW: continue  # parts that only fit a dropped weapon
-    i=idx.get(n,{})
-    fam=i.get('family') or (cfam[c].most_common(1)[0][0] if cfam.get(c) else fam_guess(c,n,''))
+    i=lookup(idx,n,{})
+    fam=i.get('family') or fam_strong(n) or (cfam[c].most_common(1)[0][0] if cfam.get(c) else fam_guess(c,n,''))
     cat=i.get('category','')
     ws=sorted(raw&set(weap))
     it={'k':n,'n':r['pretty_name'] or n,'c':c,'cat':cat,'s':{k:r[k] for k in STATS if r.get(k)},'o':oldof(n)}

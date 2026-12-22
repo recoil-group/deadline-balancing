@@ -14,7 +14,7 @@ barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 
 bnb_value_line_light_tapered_melonite_ar9_76mm_9x19_barrel,barrel,13,5,9,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 cjam_ak_318mm_7.62x39_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 cjam_ak_368mm_7.62x39_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,barrel,-22,-2,-12,"Marksman barrel: barrel rule, then 4 points handling to stability"
+cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,barrel,-10,-14,-12,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
 cmmg_mk9_127mm_9x19_barrel,barrel,10,4,7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 cmmg_mk9_216mm_9x19_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 cmmg_mk9_229mm_9x19_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"

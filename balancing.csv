@@ -807,7 +807,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ardian_weapons_ar15_enhanced_bcg,Ardian Weapons AR-15 Enhanced BCG,0,0,0.13,-1,-1,,,,,,,,,1000
 ,,talvern_m7a1_pdw_ar15_bcg,Talvern M7A1 PDW AR-15 BCG,1,1,0.11,0,1,,,,,,,,,300
 ,m4a1_5.56x45_barrel,,,,,,,,,,,,,,,,
-,,cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,"CmmG 24"" Fluted AR-15 Rifle Length Gastube 5.56x45",-22,-2,0.97,-16,-16,,-0.32,0.3,262,,-0.06,,,5000
+,,cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,"CmmG 24"" Fluted AR-15 Rifle Length Gastube 5.56x45",-10,-14,0.97,-16,-16,,-0.32,0.3,262,,-0.06,,,5000
 ,,whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,"Whitnalls A1 Government 20"" Rifle Length Gastube 5.56x45",-7,-11,0.84,-10,-10,,-0.1,0.21,90,,-0.06,,,1600
 ,,whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,"Whitnalls HBAR 20"" Rifle Length Gastube 5.56x45",-8,-12,0.94,-12,-12,,-0.12,0.21,100,,-0.06,,,2000
 ,,ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,"Ex-Call Custom 18"" Spiral 6 Groove Mid Length Gastube .223 Wylde",-6,-8,0.72,-9,-9,,-0.08,0.15,70,,-0.03,,,1800

@@ -13,7 +13,7 @@ P320,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (co
 P226,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
 PARAGON,0,0,0,,,50,-0.091,45,,,,,"stability 50 -> 45 (AbsolvedOfGuilt 4276fc6: Lying); recoil 30/40 -> 37/47 (AbsolvedOfGuilt 4276fc6: Lying), price 75000 -> 70000 (AbsolvedOfGuilt a1f57ca: revert deagle price decrease), both in data/source_balancing.csv; not in the tree dump: copied from its old ergonomics (50) for handling, reload_time -0.091 (the base factor giving the 1.10x playback of 50 reload points, with no parts), stability 50; not calibrated",
 KF416,0,0,0,,,,,,0.5,0,0,,no identity offset: typical build keeps today's feel,
-AUG_A3,1,0.022,4,,,,,,0.5,0,0,,bullpup: magazine sits behind the grip and is slower to index (+2.2% reload time); mass at the shoulder steadies the hold (+4 stability); compact (+1 handling),
+AUG_A3,-9,0.022,19,,,,,,0.5,0,0,,"bullpup: magazine sits behind the grip and is slower to index (+2.2% reload time); mass at the shoulder steadies the hold (+4 stability); compact (+1 handling); -10 handling, +15 stability (Tezu 2026-12-22)",
 AK12,0,0,0,,,,,,0.5,-4,7,rpk16;kazarov_group_rpk16,no identity offset: typical build keeps today's feel,"stock build stability 38 to floor 45: +7 stability, half taken from handling (-4)"
 AK308,-2,0,3,,,,,,1,-4,4,,"battle rifle: mass steadies the hold (+3 stability), slower onto target (-2 handling)","stock build stability 41 to floor 45: +4 stability, all taken from handling (-4)"
 M4A1,0,0,0,,,,,,0.5,0,0,,no identity offset: typical build keeps today's feel,

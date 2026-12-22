@@ -10,7 +10,7 @@ ak308_std_415mm_barrel,barrel,0,0,0,E 0 stays 0/0
 al_qadissiya_tabuk_sniper_600mm_7.62x39_barrel,barrel,-16,0,-8,"Marksman barrel: back to its split before the 40/60 pass, more stability than ordinary barrels (Tezu 2026-12-22)"
 ardian_9x19_127mm_kosch_scramjet_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 barreltech_scar20_spiral_406mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
-barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-5,-7,-7,"PR 84: total -14 -> -12, still about 40/60"
 bnb_value_line_light_tapered_melonite_ar9_76mm_9x19_barrel,barrel,7,11,9,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 cjam_ak_318mm_7.62x39_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 cjam_ak_368mm_7.62x39_barrel,barrel,-3,-5,-4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
@@ -284,9 +284,9 @@ t97.ca_qbz95_fire_selector,internals,1,0,0.5,"Control: 3/4 handling, 1/4 stabili
 af_far_long_carry_handle,iron_sight,4,2,3,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 aft_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 aft_front_sight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-aft_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+aft_rear_sight,iron_sight,0,0,0,"Body only: the aperture it holds counts as the iron and carries the 1/1"
 aft_rear_sight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-aft_rear_sight_rifle_aperture,iron_sight,0,0,0,E 0 stays 0/0
+aft_rear_sight_rifle_aperture,iron_sight,1,1,1,"Counts as the iron for the raised AFT rear sight: 1/1 moved from the body"
 ak12_std_415mm_barrel,iron_sight,0,0,0,E 0 stays 0/0
 archient_technologies_elysium_addon_module,iron_sight,-8,-8,-8,"Mount, riser or rail: weight on top, even split"
 axtell_defense_fixed_sight_front_post,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
@@ -305,8 +305,8 @@ equinox_ex15_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handlin
 equinox_ex15_rear_sight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 fab_tech_usgi_rear_buis_aperture,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 fab_tech_usgi_rear_buis_aperture_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-firm_#40_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-firm_#40_rear_sight_aperture,iron_sight,0,0,0,E 0 stays 0/0
+firm_#40_rear_sight,iron_sight,0,0,0,"Body only: the aperture it holds counts as the iron and carries the 1/1"
+firm_#40_rear_sight_aperture,iron_sight,1,1,1,"Counts as the iron for the raised F.I.R.M. #40 rear sight: 1/1 moved from the body"
 firm_#40_rear_sight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 fnb_precision_far_crosshair_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 fnb_precision_far_duplex_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
@@ -316,9 +316,9 @@ harmony_fast_micro_mount,iron_sight,0,0,0,E 0 stays 0/0
 hart_633_doe_ironsight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hart_633_doe_ironsight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hart_ca2r,iron_sight,0,0,0,E 0 stays 0/0
-hart_front_ironsight_post,iron_sight,0,0,0,E 0 stays 0/0
+hart_front_ironsight_post,iron_sight,1,1,1,"Counts as the iron on the Hart M4 gas block: 1/1 moved from the block"
 hart_m4a1_carry_handle,iron_sight,4,2,3,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-hart_m4fs_gasblock,iron_sight,4,2,3,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+hart_m4fs_gasblock,iron_sight,4,2,3,"Tezu 2026-12-22: gas block kept at 4/2; its front posts also carry 1/1"
 hart_rear_ironsight_200m,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hk_g3_rear_drum_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hk_ump_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
@@ -415,7 +415,7 @@ tristar_compact_carry_handle,iron_sight,6,2,4,"Iron sight: sight picture, 3/4 ha
 truglo_glock_tfx_rs,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 vectorworks_peak01_front_post,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 vectorworks_peak01_rear_aperture,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-virticon_ar15_night_fighter_front_sight_post,iron_sight,0,0,0,E 0 stays 0/0
+virticon_ar15_night_fighter_front_sight_post,iron_sight,1,1,1,"Counts as the iron on the Hart M4 gas block: 1/1 moved from the block"
 virticon_ar15_night_fighter_rear_sight_aperture,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 virticon_glock_supp_height_rear_sights_wh_sf,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 vism_pro_fs,iron_sight,1,1,2,"Iron sight: sight picture, 3/4 handling, 1/4 stability; round-8 value 1"
@@ -455,7 +455,7 @@ paramount_arms_slx_1.53inch_straight_spacer_alt,misc,0,0,0,E 0 stays 0/0
 paramount_arms_slx_1x_microprism_acss_g2_scope_alt,misc,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 scout_scopes_ak_drop_on_rail,misc,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 si_ak_drop_on_rail,misc,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
-sno_vulkan_rpg_7_rear_sight_zeroing_rail,misc,1,1,1,"Default 3/4 handling, 1/4 stability"
+sno_vulkan_rpg_7_rear_sight_zeroing_rail,misc,0,0,0,"Sight base: the rear sight on it counts as the iron and has its own 1/1"
 sno_vulkan_rpg_7_rear_sight_zeroing_rail_folded,misc,1,1,1,"Default 3/4 handling, 1/4 stability"
 stupid_camera,misc,-15,-5,-10,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 truglo_glock_tfx_fs,misc,1,1,1,"Default 3/4 handling, 1/4 stability"
@@ -675,7 +675,7 @@ cosmotac_marsv2_bottom,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even
 cosmotac_marsv2_top,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 cosmotac_mpr45_offset_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 cosmotac_vism_micro_green_dot_red_laser_vdgrlb,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-custom_bayonet_mount+_front_sight_mount,optic,1,1,1,"Mount, riser or rail: weight on top, even split"
+custom_bayonet_mount+_front_sight_mount,optic,0,0,0,"Sight mount: the 33mm front sight on it counts as the iron and has its own 1/1"
 dynamic_development_group_scar_fs_replacement_rail,optic,0,0,0,E 0 stays 0/0
 eaw_paragon_drd_mount,optic,0,0,0,E 0 stays 0/0
 elcan_c79a2,optic,-4,-1,-2.5,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
@@ -711,7 +711,7 @@ holostar_aero_front_cover_folded,optic,1,1,1,"Unmagnified optic: like irons, 3/4
 holostar_aero_low_mount,optic,0,0,0,E 0 stays 0/0
 holostar_aero_rear_cover,optic,1,0,0.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_rear_cover_folded,optic,1,1,1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holostar_aero_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holostar_aero_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_std_mount,optic,0,0,0,E 0 stays 0/0
 holostar_hx508t_gr_x2_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_hx508t_rd_x2_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
@@ -727,9 +727,9 @@ holotec_exps2_mount,optic,0,0,0,E 0 stays 0/0
 holotec_exps3_holo_sight,optic,-1,-1,-2,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 holotec_exps3_mount,optic,0,0,0,E 0 stays 0/0
 holotec_g33_3x_magnifier,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_helx_mini_red_dot,optic,2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_magn_7mm_riser_1,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-holotec_magn_7mm_riser_2,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
+holotec_helx_mini_red_dot,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holotec_magn_7mm_riser_1,optic,0,0,-0.5,PR 84: no stability cost
+holotec_magn_7mm_riser_2,optic,0,0,-0.5,PR 84: no stability cost
 holotec_owl_lens_caps,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
 holotec_sts_picatinny_mount,optic,0,0,0,E 0 stays 0/0
 holotec_sts_pivot_mount,optic,0,0,0,E 0 stays 0/0
@@ -835,14 +835,14 @@ sig_sauer_romeo4t_1/3_cowitness_mount,optic,0,0,0,E 0 stays 0/0
 sig_sauer_romeo_cowitness_qd_mount,optic,0,0,0,E 0 stays 0/0
 squadsight_orion_3x_gen1_plus_nv_scope,optic,-12,-4,-8,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 squadsight_orion_eye_cup,optic,3,1,2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-standalone_front_sight_mount,optic,1,1,1,"Mount, riser or rail: weight on top, even split"
+standalone_front_sight_mount,optic,0,0,0,"Sight mount: the 33mm front sight on it counts as the iron and has its own 1/1"
 stellartac_saturn_4x_green_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 stellartac_saturn_4x_red_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 stellartac_saturn_scope_mount,optic,,,,Blank E stays blank
 steyr_aug_a3_xs_bottom_accessory_rail,optic,0,0,0,E 0 stays 0/0
 steyr_aug_a3sf_60mm_1.5x_scope,optic,0,0,0,E 0 stays 0/0
 steyr_aug_a3sf_60mm_3x_scope,optic,0,0,0,E 0 stays 0/0
-strauss_cq_deltapoint_pro_rear_ironsight,optic,1,0,0.5,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+strauss_cq_deltapoint_pro_rear_ironsight,optic,1,1,1,"Counts as an iron sight: 1 handling, 1 stability (Tezu)"
 strauss_deltapoint_pro_ar,optic,0,0,0,E 0 stays 0/0
 strauss_deltapoint_pro_ar_dloc,optic,0,0,0,E 0 stays 0/0
 strauss_deltapoint_pro_cross_slot,optic,0,0,0,E 0 stays 0/0

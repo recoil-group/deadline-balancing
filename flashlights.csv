@@ -20,9 +20,9 @@ id,name,ir_compatible,ir_angle,ir_brightness,ir_flare_distance,ir_flare_strength
 18,holosun_ls321g,true,40,0.5,0.6,0.15,false,,,,,,
 19,sightmark_lopro_combo,true,60,0.3,0.6,0.15,true,60,2,1,1,30,5
 20,sightmark_lopro_mini_combo,false,,,,,true,50,2,1,0.8,20,5
-21,holotec_ogl_tactical_laser_module,true,60,0.4,0.6,0.15,false,,,,,,
-22,whitehouse_raid_xe_g18_high_power_laser_aiming_device,true,45,0.6,0.6,0.15,false,,,,,,
-23,whitehouse_raid_xe_g14_high_power_laser_aiming_device,true,45,0.6,0.6,0.15,false,,,,,,
+21,holotec_owl_tactical_laser_module,true,60,0.4,0.6,0.15,false,,,,,,
+22,whitehouse_rush_qe_g18_high_power_laser_aiming_device,true,45,0.6,0.6,0.15,false,,,,,,
+23,whitehouse_rush_qe_g14_high_power_laser_aiming_device,true,45,0.6,0.6,0.15,false,,,,,,
 24,sig_sauer_foxtrot1_flashlight,false,,,,,true,60,3,0.7,0.19,20,4
 25,holotec_eolad_2vi_socom_sighting_system,true,30,0.6,0.8,0.15,false,,,,,,
 26,centrefire_r300u_b_flashlight,false,,,,,true,50,3.5,0.8,0.19,30,3

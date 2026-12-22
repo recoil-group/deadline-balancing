@@ -738,19 +738,19 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kalis_scalar_gen3_grip_core,KALIS Scalar Gen3 Grip Core,2,2,0.03,,,,,,,,,,,200
 ,,kalis_scalar_gen3_open_grip_core,KALIS Scalar Gen3 Open Grip Core,1,1,0.02,,,,,,,,,,,0
 ,ar15_trigger,,,,,,,,,,,,,,,,
-,,hart_m4a1_std_trigger,M4 Standard,2,2,0.04,0,0,,0,,,,,,,0
-,,fort_worth_manufacturing_trigger,Fort Worth Manufacturing Triggers drop-in,3,3,0.03,-1,0,,-0.02,,,,0.03,,,300
-,,tsa_custom_trigger,TSA custom,3.5,3.5,0.04,0,-1,,-0.02,,,,0.03,,,400
-,,rise_blitz_trigger,Ascend Armament Blitz,4,4,0.05,0,-1,,-0.04,,,,0.05,,,1000
-,,lockwood_trigger,Lockwood drop-in,2.5,2.5,0.02,0,-1,,-0.06,,,,0.03,,,400
-,,ardian_weapons_ar15_flat_vertex_fb_trigger,Ardian Weapons AR-15 Flat Vertex-FB,3,3,0.06,-1,-1,,-0.04,,,,0,,,750
+,,hart_m4a1_std_trigger,M4 Standard,0,0,0.03,0,0,,0,,,,,,,0
+,,fort_worth_manufacturing_trigger,Fort Worth Manufacturing Triggers drop-in,0,3,0.03,-1,0,,-0.02,,,,0.03,,,300
+,,tsa_custom_trigger,TSA custom,0,3.5,0.04,0,-1,,-0.02,,,,0.03,,,400
+,,rise_blitz_trigger,Ascend Armament Blitz,0,4,0.05,0,-1,,-0.04,,,,0.05,,,1000
+,,lockwood_trigger,Lockwood drop-in,0,2.5,0.02,0,-1,,-0.06,,,,0.03,,,400
+,,ardian_weapons_ar15_flat_vertex_fb_trigger,Ardian Weapons AR-15 Flat Vertex-FB,0,4,0.07,-1,-1,,-0.04,,,,0.03,,,750
 ,scr_trigger,,,,,,,,,,,,,,,,
 ,,strikon_scr_ar15_trigger,STRIKON SCR Rifle,0,0,0.06,-2,-2,,,,,,,,,250
 ,,strikon_scr_ar15_frt_trigger,STRIKON SCR Rifle Forced-Reset,2,2,0.06,0,0,,0.15,,,,,,,2250
 ,ar15_trigger_guard,,,,,,,,,,,,,,,,
-,,magtap_enhanced_ar15_mag1186_polymer_trigger_guard,Magtap Enhanced AR-15 MAG1186 Polymer,2,2,0.02,,,,,,,,,,,200
+,,magtap_enhanced_ar15_mag1186_polymer_trigger_guard,Magtap Enhanced AR-15 MAG1186 Polymer,2.5,2,0.02,,,,,,,,,,,200
 ,,talvern_enhanced_ar15_trigger_guard,Talvern Enhanced AR-15,2.5,2.5,0.04,,,,,,,,,,,200
-,,hart_m4a1_trigger_guard,Hart M4 standard,2,2,0.02,,,,,,,,,,,0
+,,hart_m4a1_trigger_guard,Hart M4 standard,1,1,0.02,,,,,,,,,,,0
 ,,smite_industries_polyflex_ar15_trigger_guard,Smite Industries PolyFlex AR-15,3,3,0.08,,,,,,,,,,,400
 ,m4a1_upper_receiver,,,,,,,,,,,,,,,,
 ,,hart_m4a1_std_upper_receiver,Hart M4 Standard,0,0,0.2,0,0,,,,,,,,,0
@@ -768,8 +768,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,axtell_defense_mk18_upper_receiver,Axtell Defense MK18,6,0,0.23,0,-1,,0.15,,-100,,,,,2500
 ,m4a1_bolt_catch,,,,,,,,,,,,,,,,
 ,,m4a1_std_bolt_catch,Hart M4 Standard,0,0,0.01,,,,,,,,,,,0
-,,ardian_weapons_ar15_extended_bolt_catch,Ardian Weapons AR-15 Extended,0,0,0.03,,,,,,,,,,-0.015,300
-,,magtap_ar15_bar_lever,Magtap AR-15 B.A.R. Lever,0,0,0.05,,-1,,,,,,,,-0.015,500
+,,ardian_weapons_ar15_extended_bolt_catch,Ardian Weapons AR-15 Extended,1,0,0.03,,,,,,,,,,-0.015,300
+,,magtap_ar15_bar_lever,Magtap AR-15 B.A.R. Lever,1,0,0.06,,-1,,,,,,,,-0.015,500
 ,m4a1_dust_cover,,,,,,,,,,,,,,,,
 ,,m4a1_std_dust_cover,Hart M4 Standard,0,0,0.04,,,,,,,,,,,0
 ,m4a1_fire_selector,,,,,,,,,,,,,,,,
@@ -780,39 +780,39 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_m4a1_std_lower_receiver,Hart M4A1,0,0,0.3,,,,,,,,,,,0
 ,,strikon_scr_rifle_lower_receiver,STRIKON SCR Rifle,6,6,0.26,-6,12,,,,,,,,,3000
 ,,ardian_weapons_ax556_adac15_lower_receiver,Ardian Weapons AX556 ADAC-15,6,6,0.42,-2,-3,,,,,,,,,4000
-,,novacek_n4_gen3_ar15_lower_receiver,Novacek N4 Gen3 AR-15,3,3,0.35,-2,-1,,,,,,,,-0.03,2000
+,,novacek_n4_gen3_ar15_lower_receiver,Novacek N4 Gen3 AR-15,3,3,0.35,-1,-1,,,,,,,,-0.03,2000
 ,,equinox_ex15_lower_receiver,Equinox EX // 15 AR-15,3,3,0.25,-1,0,,,,,,,,,1500
 ,,axtell_defense_m4_carbine_lower_receiver,Axtell Defense M4 Carbine,3,3,0.33,,,,,,,,,,,1000
 ,m4a1_mag_release,,,,,,,,,,,,,,,,
 ,,m4a1_std_mag_release,Hart M4A1,0,0,0.01,,,,,,,,,,,0
 ,,ardian_weapons_adac15_mag_release,Ardian Weapons ADAC15 Mag Release,0,0,0.02,,,,,,,,,,-0.02,200
 ,m4a1_mag_well,,,,,,,,,,,,,,,,
-,,tactispec_rhino_r23_tactical_magwell,Tactispec Rhino R-23 Tactical,3,0,0.13,,,,,,,,,,-0.03,750
+,,tactispec_rhino_r23_tactical_magwell,Tactispec Rhino R-23 Tactical,3,1,0.13,,,,,,,,,,-0.03,750
 ,,cosmotac_blastar_vkarmw_magwell,CosmoTac BlastAR VKARMW,1,0,0.07,-1,-1,,,,,,,,-0.01,500
 ,,hpf_concepts_rcm_ar15_milspec_magwell,HPF Concepts RCM AR-15 Milspec,2,0,0.05,,,,,,,,,,-0.02,250
 ,m4a1_bolt,,,,,,,,,,,,,,,,
 ,,m4a1_556_bolt,Hart M4 Standard,0,0,0.1,0,0,,,,,,,,,0
-,,strikon_scr_rifle_bcg,STRIKON SCR Rifle BCG,3,3,0.07,2,5,,,,,,,,,750
-,,ews_bufferless_system_ar15_bcg,EWS Bufferless System AR-15 BCG,4,4,0.08,4,4,,,,,,,,,500
-,,ardian_weapons_ar15_enhanced_bcg,Ardian Weapons AR-15 Enhanced BCG,2,2,0.16,0,0,,,,,,,,,1000
+,,strikon_scr_rifle_bcg,STRIKON SCR Rifle BCG,2,2,0.07,2,5,,,,,,,,,750
+,,ews_bufferless_system_ar15_bcg,EWS Bufferless System AR-15 BCG,3,4,0.08,4,4,,,,,,,,,500
+,,ardian_weapons_ar15_enhanced_bcg,Ardian Weapons AR-15 Enhanced BCG,0,0,0.13,-1,-1,,,,,,,,,1000
 ,,talvern_m7a1_pdw_ar15_bcg,Talvern M7A1 PDW AR-15 BCG,1,1,0.11,0,1,,,,,,,,,300
 ,m4a1_5.56x45_barrel,,,,,,,,,,,,,,,,
 ,,cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,"CmmG 24"" Fluted AR-15 Rifle Length Gastube 5.56x45",-22,-2,0.97,-16,-16,,-0.32,0.3,262,,-0.06,,,5000
-,,whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,"Whitnalls A1 Government 20"" Rifle Length Gastube 5.56x45",-13,-5,0.84,-10,-10,,-0.24,0.21,179,,-0.06,,,1600
-,,whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,"Whitnalls HBAR 20"" Rifle Length Gastube 5.56x45",-19,-1,0.94,-12,-12,,-0.22,0.21,191,,-0.06,,,2000
-,,ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,"Ex-Call Custom 18"" Spiral 6 Groove Mid Length Gastube .223 Wylde",-14,0,0.72,-9,-9,,-0.13,0.15,131,,-0.03,,,1800
-,,whtnls_m4a1_5.56x45_406mm_govt_m_barrel,"Whitnalls Government 16"" Mid Length Gastube 5.56x45",-6,-2,0.68,-7,-7,,-0.05,0.08,108,,-0.03,,,1100
-,,whtnls_m4a1_5.56x45_406mm_socom_c_barrel,"Whitnalls Socom 16"" Carbine Length Gastube 5.56x45",-4,-2,0.71,-6,-6,,-0.07,0.1,78,,,,,1200
-,,fristadt_arms_5.56x45_406mm_oracle_barrel,"Fristadt Arms Oracle 16"" 5.56x45",-7,-3,0.72,-7,-8,,-0.06,0.09,80,,-0.03,,,1600
-,,hart_m4a1_5.56x45_368mm_socom_c_barrel,"Hart Socom 14.5"" Carbine Length Gastube 5.56x45",-1,-1,0.65,-5,-5,,-0.02,0.04,45,,,,,800
+,,whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,"Whitnalls A1 Government 20"" Rifle Length Gastube 5.56x45",-7,-11,0.84,-10,-10,,-0.1,0.21,90,,-0.06,,,1600
+,,whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,"Whitnalls HBAR 20"" Rifle Length Gastube 5.56x45",-8,-12,0.94,-12,-12,,-0.12,0.21,100,,-0.06,,,2000
+,,ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,"Ex-Call Custom 18"" Spiral 6 Groove Mid Length Gastube .223 Wylde",-6,-8,0.72,-9,-9,,-0.08,0.15,70,,-0.03,,,1800
+,,whtnls_m4a1_5.56x45_406mm_govt_m_barrel,"Whitnalls Government 16"" Mid Length Gastube 5.56x45",-3,-5,0.68,-7,-7,,-0.04,0.08,52,,-0.03,,,1100
+,,whtnls_m4a1_5.56x45_406mm_socom_c_barrel,"Whitnalls Socom 16"" Carbine Length Gastube 5.56x45",-2,-4,0.71,-6,-6,,-0.05,0.1,60,,,,,1200
+,,fristadt_arms_5.56x45_406mm_oracle_barrel,"Fristadt Arms Oracle 16"" 5.56x45",-4,-6,0.64,-5,-6,,-0.02,0.09,35,,-0.03,,,1600
+,,hart_m4a1_5.56x45_368mm_socom_c_barrel,"Hart Socom 14.5"" Carbine Length Gastube 5.56x45",-1,0,0.65,-5,-5,,-0.02,0.04,45,,,,,800
 ,,hart_m4a1_5.56x45_368mm_govt_c_barrel,"Hart Government 14.5"" Carbine Length Gastube 5.56x45",0,0,0.61,-4,-4,,0,0.02,33,,,,,0
-,,pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,"PAC KS-1 (L403A1) Heavy Dimpled 13.7"" Mid Length Gastube 5.56x45",1,1,0.61,-4,-4,,0.04,0.01,37,,-0.03,,,2000
-,,hart_m4a1_5.56x45_317mm_govt_c_barrel,"Hart Government 12.5"" Carbine Length Gastube 5.56x45",1,1,0.54,-3,-3,,0.09,-0.02,-34,,,,,1200
-,,primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,"PrimaBarrels Modern Series Government 11.5"" Carbine Length Gastube 5.56x45",3,1,0.5,-2,-3,,0.13,-0.05,-72,,,,,1100
-,,hart_m4a1_5.56x45_267mm_govt_c_barrel,"Hart Government 10.5"" Carbine Length Gastube 5.56x45",4,2,0.47,-2,-1,,0.17,-0.08,-113,,,,,1200
-,,hart_m4a1_5.56x45_190mm_govt_p_barrel,"Hart Government 7.5"" Pistol Length Gastube 5.56x45",6,2,0.35,-1,0,,0.3,-0.13,-266,,0.03,,,1300
-,,quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,"Quix Tacticals AR-15 Nitride 5"" Custom Length Gastube 5.56x45",7,3,0.24,0,1,,0.4,-0.18,-450,,0.063,,,1400
-,,custom_2inch_ar15_barrel,"Custom 2"" AR-15 5.56x45",9,3,0.12,5,5,,5,-0.4,-866,,0.125,,,2000
+,,pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,"PAC KS-1 (L403A1) Heavy Dimpled 13.7"" Mid Length Gastube 5.56x45",1,0,0.61,-4,-4,,0.01,0.01,37,,-0.03,,,2000
+,,hart_m4a1_5.56x45_317mm_govt_c_barrel,"Hart Government 12.5"" Carbine Length Gastube 5.56x45",3,1,0.54,-3,-3,,0.12,-0.02,-25,,,,,1200
+,,primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,"PrimaBarrels Modern Series Government 11.5"" Carbine Length Gastube 5.56x45",4,1,0.5,-2,-3,,0.2,-0.05,-60,,,,,1100
+,,hart_m4a1_5.56x45_267mm_govt_c_barrel,"Hart Government 10.5"" Carbine Length Gastube 5.56x45",6,2,0.47,-2,-1,,0.3,-0.08,-110,,,,,1200
+,,hart_m4a1_5.56x45_190mm_govt_p_barrel,"Hart Government 7.5"" Pistol Length Gastube 5.56x45",9,3,0.35,-1,0,,0.6,-0.13,-280,,0.03,,,1300
+,,quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,"Quix Tacticals AR-15 Nitride 5"" Custom Length Gastube 5.56x45",12,4,0.24,0,1,,1.2,-0.18,-450,,0.063,,,1400
+,,custom_2inch_ar15_barrel,"Custom 2"" AR-15 5.56x45",15,5,0.12,5,5,,5,-0.4,-866,,0.125,,,2000
 ,fristadt_arms_oracle_suppressor,,,,,,,,,,,,,,,,
 ,,fristadt_arms_46cal_oracle_suppressor,Fristadt Arms Oracle .46 Cal,-2,-4,0.15,-13,-15,,-0.09,0.11,60,,,-0.17,,2500
 ,m4_gasblock_mount,,,,,,,,,,,,,,,,

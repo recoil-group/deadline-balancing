@@ -1,4 +1,16 @@
-name,horizontal_recoil,vertical_recoil,note
-hk_ump9_200mm_trilug_threaded_barrel,2,3,"Old ergo -2 moved to recoil: +1 HRec, +2 VRec; h/s 0/0 (Tezu 2026-12-20)"
-hdts_ump45_200mm_threaded_barrel,2,2,"Old ergo -2 moved to recoil: +1 HRec, +2 VRec; h/s 0/0 (Tezu 2026-12-20)"
-omega_ump45_200mm_trilug_barrel,1,-1,"Old ergo -1 moved to recoil: +0.5 HRec rounded up to +1, +1 VRec; h/s 0/0 (Tezu 2026-12-20)"
+name,horizontal_recoil,vertical_recoil,barrel_deviation,bullet_velocity,note
+hk_ump9_200mm_trilug_threaded_barrel,2,3,,,"Old ergo -2 moved to recoil: +1 HRec, +2 VRec; h/s 0/0 (Tezu 2026-12-20)"
+hdts_ump45_200mm_threaded_barrel,2,2,,,"Old ergo -2 moved to recoil: +1 HRec, +2 VRec; h/s 0/0 (Tezu 2026-12-20)"
+omega_ump45_200mm_trilug_barrel,1,-1,,,"Old ergo -1 moved to recoil: +0.5 HRec rounded up to +1, +1 VRec; h/s 0/0 (Tezu 2026-12-20)"
+whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,,,-0.1,90,AntonALog67 PR 82 (Tezu 2026-12-22)
+whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,,,-0.12,100,AntonALog67 PR 82 (Tezu 2026-12-22)
+ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,,,-0.08,70,AntonALog67 PR 82 (Tezu 2026-12-22)
+whtnls_m4a1_5.56x45_406mm_govt_m_barrel,,,-0.04,52,AntonALog67 PR 82 (Tezu 2026-12-22)
+whtnls_m4a1_5.56x45_406mm_socom_c_barrel,,,-0.05,60,AntonALog67 PR 82 (Tezu 2026-12-22)
+fristadt_arms_5.56x45_406mm_oracle_barrel,-5,-6,-0.02,35,AntonALog67 PR 82 (Tezu 2026-12-22)
+pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,,,0.01,,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_5.56x45_317mm_govt_c_barrel,,,0.12,-25,AntonALog67 PR 82 (Tezu 2026-12-22)
+primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,,,0.2,-60,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_5.56x45_267mm_govt_c_barrel,,,0.3,-110,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_5.56x45_190mm_govt_p_barrel,,,0.6,-280,AntonALog67 PR 82 (Tezu 2026-12-22)
+quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,,,1.2,,AntonALog67 PR 82 (Tezu 2026-12-22)

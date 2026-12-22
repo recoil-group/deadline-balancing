@@ -73,14 +73,14 @@ dragoon_systems_l5awm_gen2_bottom_plate,0,0,0,0,0,own E 0
 dragoon_systems_l7awm_bottom_plate,0,-0.02,0,1,2,own E 1
 magtap_223_mag_assist_l7awm,0,-0.02,0,1,2,pull loop
 m4a1_std_mag_release_scar,0,0,0,0,0,own E 0
-ardian_weapons_ar15_extended_bolt_catch,0,-0.015,0,1,1.5,empty reloads only
+ardian_weapons_ar15_extended_bolt_catch,1,-0.015,0,1,1.5,empty reloads only
 m4a1_std_bolt_catch,0,0,0,0,0,own E 0
-magtap_ar15_bar_lever,0,-0.015,0,1,1.5,empty reloads only
+magtap_ar15_bar_lever,1,-0.015,0,1,1.5,empty reloads only
 ardian_weapons_adac15_mag_release,0,-0.02,0,1,2,only choice; keeps own value
 m4a1_std_mag_release,0,0,0,0,0,own E 0
 cosmotac_blastar_vkarmw_magwell,1,-0.01,0,1,2,magwell grip to hold; keeps its recoil bonus
 hpf_concepts_rcm_ar15_milspec_magwell,2,-0.02,0,2,4,"flared well, something to index on"
-tactispec_rhino_r23_tactical_magwell,3,-0.03,0,3,6,"big flared well, also a support-hand hold"
+tactispec_rhino_r23_tactical_magwell,3,-0.03,1,3,6,"big flared well, also a support-hand hold"
 glock20_10mm_15r,0,0,0,0,0,slot default
 kosch_10mm_15r_magazine,0,0,0,0,0,10mm KOSCH / SCALAR 10mm magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 dragoon_systems_lsx_2rnd_extension,-3,0,0,-2,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"

@@ -22,26 +22,26 @@ cmmg_mk9_406mm_9x19_c_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4
 cmmg_mk9_406mm_9x19_m_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 cmmg_mk9_406mm_9x19_r_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 cnc_warrior_m14x1lh_to_5_8x24rh_muzzle_thread_adapter,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-custom_2inch_ar15_barrel,barrel,9,3,6,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+custom_2inch_ar15_barrel,barrel,15,5,6,AntonALog67 PR 82 (Tezu 2026-12-22)
 custom_ak308_7.62x51_415mm_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 diemaco_tri_ad_i_mount,barrel,0,0,0,E 0 stays 0/0
 egs_orthocone_45_piston,barrel,0,0,0,E 0 stays 0/0
 egs_orthocone_suppressor,barrel,-3,-5,-5,"Suppressor: 2E split 40/60 handling/stability, whole points; value -4 (Tezu buff 2026-12-20)"
-ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,barrel,-14,0,-7,"Marksman barrel: barrel rule, then 4 points handling to stability"
+ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,barrel,-6,-8,-7,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
 ferro_ordnance_mc51_211mm_7.62x51_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 ferro_ordnance_mc51k_145mm_7.62x51_barrel,barrel,30,10,20,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 ferro_ordnance_mc51sd_125mm_7.62x51_barrel,barrel,21,7,14,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 fireline_bayonet_thread_adapter_for_ak12,barrel,0,0,0,E 0 stays 0/0
-fristadt_arms_5.56x45_406mm_oracle_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+fristadt_arms_5.56x45_406mm_oracle_barrel,barrel,-4,-6,-5,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
 fristadt_arms_9x19_406mm_oracle_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 gt_24_1/2,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 hahn_precision_works_pm_9x18_110mm_threaded_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 hart_633_doe_178mm_9x19_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-hart_m4a1_5.56x45_190mm_govt_p_barrel,barrel,6,2,4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-hart_m4a1_5.56x45_267mm_govt_c_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,1,1,1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+hart_m4a1_5.56x45_190mm_govt_p_barrel,barrel,9,3,4,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_5.56x45_267mm_govt_c_barrel,barrel,6,2,3,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,3,1,1,AntonALog67 PR 82 (Tezu 2026-12-22)
 hart_m4a1_5.56x45_368mm_govt_c_barrel,barrel,0,0,0,E 0 stays 0/0
-hart_m4a1_5.56x45_368mm_socom_c_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+hart_m4a1_5.56x45_368mm_socom_c_barrel,barrel,-1,0,-1,AntonALog67 PR 82 (Tezu 2026-12-22)
 hart_m4a1_front_side_sling_swivel,barrel,3,1,2,"Default 3/4 handling, 1/4 stability"
 hdts_ump45_200mm_threaded_barrel,barrel,0,0,-2,"0/0; old ergo -2 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
 hi_dog_hdd_tactical_scarh_267mm_7.62x51_barrel,barrel,18,6,12,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
@@ -136,14 +136,14 @@ mp_133_750mm_rib_barrel,barrel,-4,-5,-9.5,"Barrel: handling as before; stability
 mp_133_sawn_off_340mm_barrel,barrel,4,5,4,"Barrel: handling as before; stability +1 (set default) - 0.6 per inch vs the 510mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 odin_works_tiduro_modular_compensator,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 omega_ump45_200mm_trilug_barrel,barrel,0,0,-1,"0/0; old ergo -1 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
-pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,1,1,1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,1,0,1,AntonALog67 PR 82 (Tezu 2026-12-22)
 pcm_mpi54n_9x19_225mm_barrel,barrel,-1,0,-0.5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,4,1,2,AntonALog67 PR 82 (Tezu 2026-12-22)
 ptr_32_7.62x39_406mm_5-8x24_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 ptr_32_7.62x39_406mm_m14x1lh_barrel,barrel,0,0,0,E 0 stays 0/0
 ptr_32_7.62x39_457mm_5-8x24_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 ptr_32_7.62x39_457mm_m14x1lh_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,barrel,12,4,5,AntonALog67 PR 82 (Tezu 2026-12-22)
 r870_211mm_sawn_off,barrel,10,9,5,"Barrel: handling as before; stability +2 (set default) - 0.6 per inch vs the 508mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 r870_325mm_sawn_off,barrel,9,6,6,"Barrel: handling as before; stability +2 (set default) - 0.6 per inch vs the 508mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 r870_325mm_sawn_off_vent_ribs,barrel,10,6,6.5,"Barrel: handling as before; stability +2 (set default) - 0.6 per inch vs the 508mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
@@ -205,10 +205,10 @@ val_bor_p229_4.4inch_threaded_9x19_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to 
 wesson_slug_610mm_cantilever,barrel,-5,3,-1,"Marksman barrel: barrel rule, then 4 points handling to stability"
 whitner_defense_edc_x9_102mm_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
 whitner_defense_edc_x9_127mm_threaded_9x19_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,barrel,-13,-5,-9,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-whtnls_m4a1_5.56x45_406mm_govt_m_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-whtnls_m4a1_5.56x45_406mm_socom_c_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,barrel,-19,-1,-10,"Marksman barrel: barrel rule, then 4 points handling to stability"
+whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,barrel,-7,-11,-9,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
+whtnls_m4a1_5.56x45_406mm_govt_m_barrel,barrel,-3,-5,-4,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
+whtnls_m4a1_5.56x45_406mm_socom_c_barrel,barrel,-2,-4,-3,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
+whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,barrel,-8,-12,-10,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
 buck_knives_m9_phrobis_iii_bayonet_blade,bayonet,-3,-1,-3,"Bayonet: front mass, 3/4 handling, 1/4 stability; round-8 value -2"
 goliath_tactical_aug_bayonet_lug,bayonet,-1,-1,-1,"Bayonet: front mass, 3/4 handling, 1/4 stability"
 izhevsk_akm_type1_bayonet_blade,bayonet,-3,-1,-4,"Bayonet: front mass, 3/4 handling, 1/4 stability; round-8 value -2"

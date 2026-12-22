@@ -1,0 +1,13 @@
+name,family,handling,stability,old_E,why
+hart_m4a1_std_trigger,internals,0,0,2,AntonALog67 PR 82 (Tezu 2026-12-22)
+fort_worth_manufacturing_trigger,internals,0,3,3,AntonALog67 PR 82 (Tezu 2026-12-22)
+tsa_custom_trigger,internals,0,3.5,3.5,AntonALog67 PR 82 (Tezu 2026-12-22)
+rise_blitz_trigger,internals,0,4,4,AntonALog67 PR 82 (Tezu 2026-12-22)
+lockwood_trigger,internals,0,2.5,2.5,AntonALog67 PR 82 (Tezu 2026-12-22)
+ardian_weapons_ar15_flat_vertex_fb_trigger,internals,0,4,3,AntonALog67 PR 82 (Tezu 2026-12-22)
+magtap_enhanced_ar15_mag1186_polymer_trigger_guard,internals,2.5,2,2,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_trigger_guard,internals,1,1,2,AntonALog67 PR 82 (Tezu 2026-12-22)
+strikon_scr_rifle_bcg,internals,2,2,3,AntonALog67 PR 82 (Tezu 2026-12-22)
+ews_bufferless_system_ar15_bcg,internals,3,4,4,AntonALog67 PR 82 (Tezu 2026-12-22)
+ardian_weapons_ar15_enhanced_bcg,internals,0,0,2,AntonALog67 PR 82 (Tezu 2026-12-22)
+talvern_enhanced_ar15_trigger_guard,internals,2.5,2.5,2.5,"Unchanged; pinned so rounding keeps it above the Magtap (PR 82)"

@@ -212,9 +212,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,axtell_defense_fixed_sight_front_post,Axtell Defense Fixed,1,1,0.01,,,,,,,,,,,0
 ,,axtell_defense_fixed_sight_rear_aperture,Axtell Defense Fixed,1,1,0.01,,,,,,,,,,,0
 ,,firm_#40_rear_sight_base,F.I.R.M. #40 Base,0,0,0.01,,,,,,,,,,,400
-,,firm_#40_rear_sight,F.I.R.M. #40,1,1,0.01,,,,,,,,,,,0
+,,firm_#40_rear_sight,F.I.R.M. #40,0,0,0.01,,,,,,,,,,,0
 ,,firm_#40_rear_sight_folded,F.I.R.M. #40 Folded,1,1,0.01,,,,,,,,,,,0
-,,firm_#40_rear_sight_aperture,F.I.R.M. #40,0,0,0,,,,,,,,,,,0
+,,firm_#40_rear_sight_aperture,F.I.R.M. #40,1,1,0,,,,,,,,,,,0
 ,,dams_mangonel_front_sight,DAMS Mangonel,1,1,0.01,,,,,,,,,,,0
 ,,dams_mangonel_rear_sight,DAMS Mangonel,1,1,0.01,,,,,,,,,,,0
 ,,dams_mangonel_rear_sight_folded,DAMS Mangonel Folded,1,1,0.01,,,,,,,,,,,0
@@ -596,10 +596,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,jp_enterprises_5b_gasblock,JP Enterprises 5B,-1,-1,0.08,-2,-2,,,,,,,,,750
 ,,axtell_defense_mk12_low_profile_gasblock,Axtell Defense MK12 Low Profile,0,0,0.06,-1,-1,,,,,,,,,1200
 ,,windsor_armory_railed_ar15_gasblock,Windsor Armory AR-15 Railed,0,0,0.1,0,-1,,,,,,,,,1000
-,,hart_m4fs_gasblock,Hart M4 Standard,4,2,0.11,0,0,,,,,,,,,0
+,,hart_m4fs_gasblock,Hart M4 Standard,3,1,0.11,0,0,,,,,,,,,0
 ,ar15_front_sight_post,,,,,,,,,,,,,,,,
-,,hart_front_ironsight_post,Hart Standard,0,0,0.01,,,,,,,,,,,0
-,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,0,0,0.01,,,,,,,,,,,200
+,,hart_front_ironsight_post,Hart Standard,1,1,0.01,,,,,,,,,,,0
+,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,1,1,0.01,,,,,,,,,,,200
 ,m4a1_handguard,,,,,,,,,,,,,,,,
 ,,freedom_arms_builder_series_gen1_10inch_handguard,"Freedom Arms Builder Series Gen 1 10""",13,12,0.26,-8,-7,,,,,,,,,750
 ,,freedom_arms_builder_series_gen1_12inch_handguard,"Freedom Arms Builder Series Gen 1 12""",9,13,0.28,-10,-9,,,,,,,,,800
@@ -876,10 +876,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_633_doe_ironsight,Hart 633 DOE,1,1,0.01,,,,,,,,,,,0
 ,,hart_633_doe_ironsight_folded,Hart 633 DOE Folded,1,1,0.01,,,,,,,,,,,0
 ,fn_rear_sight,,,,,,,,,,,,,,,,
-,,aft_rear_sight,AFT Standard,1,1,0.01,,,,,,,,,,,0
+,,aft_rear_sight,AFT Standard,0,0,0.01,,,,,,,,,,,0
 ,,aft_rear_sight_folded,AFT Standard Folded,1,1,0.01,,,,,,,,,,,0
 ,fn_scar_rear_sight_apertures,,,,,,,,,,,,,,,,
-,,aft_rear_sight_rifle_aperture,AFT Rifle Aperture,0,0,0,,,,,,,,,,,0
+,,aft_rear_sight_rifle_aperture,AFT Rifle Aperture,1,1,0,,,,,,,,,,,0
 ,fn_scar_h_gasblock,,,,,,,,,,,,,,,,
 ,,aft_mk20_gas_block,AFT Mk20,3,3,0.15,2,2,,-0.05,,100,,,,,1000
 ,,aft_mk_17_gasblock,AFT MK-17 Standard,0,0,0.12,0,0,,,,,,,,,0
@@ -2310,8 +2310,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kf_416_a5_bayonet_mount,KF416A5,0,0,0.02,,,,,,,,,,,0
 ,,m27_bayonet_mount,M27,0,0,0.02,,,,,,,,,,,500
 ,kf_416_sight_mount,,,,,,,,,,,,,,,,
-,,standalone_front_sight_mount,Standalone,1,1,0.02,,,,,,,,,,,0
-,,custom_bayonet_mount+_front_sight_mount,Custom (Bayonet + Front Sight),1,1,0.03,,,,,,,,,,,500
+,,standalone_front_sight_mount,Standalone,0,0,0.02,,,,,,,,,,,0
+,,custom_bayonet_mount+_front_sight_mount,Custom (Bayonet + Front Sight),0,0,0.03,,,,,,,,,,,500
 ,kf_416_barrel_nut,,,,,,,,,,,,,,,,
 ,,kf_416_barrel_nut,KF416,0,0,0.05,,,,,,,,,,,0
 ,,kf_416_a5_barrel_nut,KF416A5,0,0,0.05,,,,,,,,,,,0
@@ -3337,7 +3337,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sno_vulkan_rpg_7_front_sight,SNO Vulkan RPG-7,1,1,0.05,,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_front_sight_folded,SNO Vulkan RPG-7 Folded,1,1,0.05,,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_sight,SNO Vulkan RPG-7,1,1,0.03,,,,,,,,,,,0
-,,sno_vulkan_rpg_7_rear_sight_zeroing_rail,SNO Vulkan RPG-7 Rear Sight,1,1,0.03,,,,,,,,,,,0
+,,sno_vulkan_rpg_7_rear_sight_zeroing_rail,SNO Vulkan RPG-7 Rear Sight,0,0,0.03,,,,,,,,,,,0
 ,,sno_vulkan_rpg_7_rear_sight_zeroing_rail_folded,SNO Vulkan RPG-7 Rear Sight Folded,1,1,0.03,,,,,,,,,,,0
 ,psrl,,,,,,,,,,,,,,,,
 ,,launchtron_psrl_2_tube,LaunchTron USA PSRL-2,,,3,,,,,,,,,,,0

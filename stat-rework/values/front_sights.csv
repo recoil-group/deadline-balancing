@@ -823,8 +823,8 @@ sic_sturmer_scipio5_gen2_elite_sight,optic,-2,-1,-1.5,"Unmagnified optic: like i
 sic_sturmer_scipio5_gen2_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 sic_sturmer_scipio5_low_mount,optic,0,0,0,E 0 stays 0/0
 sic_sturmer_scipio5_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-sic_sturmer_scipio5x_gen2_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-sic_sturmer_scipio5xdr_gen2_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+sic_sturmer_scipio5x_gen2_sight,optic,-2,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+sic_sturmer_scipio5xdr_gen2_sight,optic,-2,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 sig_sauer_bravo4_4x30,optic,-4,-1,-2.5,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 sig_sauer_qd_1.41_cowitness_romeo3_riser,optic,0,0,0,E 0 stays 0/0
 sig_sauer_romeo3,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"

@@ -530,8 +530,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sic_sturmer_scipio5_sight,Sic Stürmer Scipio5 1x20,-2,-1,0.06,,,,,,,,,,,700
 ,,sic_sturmer_scipio5_gen2_sight,Sic Stürmer Scipio5 Gen2 1x20,-2,-1,0.06,,,,,,,,,,,800
 ,,sic_sturmer_scipio5_gen2_elite_sight,Sic Stürmer Scipio5 Gen2 Elite 1x20,-2,-1,0.06,,,,,,,,,,,1000
-,,sic_sturmer_scipio5x_gen2_sight,Sic Stürmer Scipio5X Gen2 1x20,-1,-1,0.08,,,,,,,,,,,1100
-,,sic_sturmer_scipio5xdr_gen2_sight,Sic Stürmer Scipio5XDR Gen2 1x20,-1,-1,0.08,,,,,,,,,,,1300
+,,sic_sturmer_scipio5x_gen2_sight,Sic Stürmer Scipio5X Gen2 1x20,-2,-1,0.08,,,,,,,,,,,1100
+,,sic_sturmer_scipio5xdr_gen2_sight,Sic Stürmer Scipio5XDR Gen2 1x20,-2,-1,0.08,,,,,,,,,,,1300
 ,azimuth_t2_caps,,,,,,,,,,,,,,,,
 ,,azimuth_micro_t2_lens_caps,Azimuth Micro T2,1,1,0.01,,,,,,,,,,,0
 ,azimuth_t2_wrap,,,,,,,,,,,,,,,,

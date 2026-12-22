@@ -308,6 +308,8 @@ def write_outputs(ctx, out, log):
             v = out[d["name"]]
             for c in NEW_COLUMNS[4:]:
                 r[c] = fmt(v[c], c) if c in NEW_STATS else v[c]
+            if r["reload_time"] == "0":  # the sheet leaves it blank (1b4fff7)
+                r["reload_time"] = ""
         rows.append(r)
     with open(OUTPUT, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, lineterminator="\r\n")

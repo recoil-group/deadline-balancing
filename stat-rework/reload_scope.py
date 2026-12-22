@@ -76,7 +76,7 @@ EXT_BASE = {
     "nexa_tactical_p226_4r_mag_extension": 15,
     "9x19_kriss_magex2_vector": 17,
     "custom_hart_smg_9x19_50r_extension": 32,
-    "custom_paragon_50ae_1r_extension": 7,
+    "custom_paragon_50ae_1r_mag_extension": 7,
     "custom_paragon_357_44mag_2r_extension": 8,
 }
 # magazines whose set has no default (or no set at all): the standard they are judged against

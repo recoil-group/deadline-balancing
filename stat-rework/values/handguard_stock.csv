@@ -54,9 +54,9 @@ cgr_punisher_flipped,handguard,0.5,0.5,,0.5,0.5,"Rail panel/cover/section: half 
 chillset_scar_rail_extension,handguard,0,2,,1,1,Longer/worse than standard: 4/5 of the gap off handling
 cugir_pm_md63_wooden_bottom_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
 cugir_pm_md63_wooden_bottom_handguard_alt,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
-cugir_pm_md63_wooden_sharkfin_bottom_handguard,handguard,18,16,,17,17,Shorter/better than standard: 4/5 of the gap to handling
+cugir_pm_md63_wooden_sharkfin_bottom_handguard,handguard,14,16,,17,15,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 18/16)
 cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,handguard,18,16,,17,17,Shorter/better than standard: 4/5 of the gap to handling
-cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,handguard,18,16,,17,17,Shorter/better than standard: 4/5 of the gap to handling
+cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,handguard,14,16,,17,15,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 18/16)
 cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,handguard,18,16,,17,17,Shorter/better than standard: 4/5 of the gap to handling
 ddg_qd_3slot_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_3slot_rail_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
@@ -139,18 +139,18 @@ kazarov_ak74_polymer_6p20_sb9_upper_handguard,handguard,0,0,,0,0,No value
 kazarov_ak74_wooden_6p20_sb6_lower_handguard,handguard,15,15,,15,15,Same worth as the standard: even split
 kazarov_ak74_wooden_6p20_sb6_lower_handguard_alt,handguard,15,15,,15,15,Same worth as the standard: even split
 kazarov_ak74_wooden_6p20_sb6_upper_handguard,handguard,0,0,,0,0,No value
-kazarov_ak_handguard_retainer,handguard,0,0,,1,0,Container/retainer: value sits elsewhere
+kazarov_ak_handguard_retainer,handguard,0,1,,1,0.5,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 0/0)
 kazarov_akm_6p1_sb1_2_gastube,handguard,0,0,,0,0,No value
 kazarov_akm_gastube_retainer,handguard,0,0,,0,0,No value
 kazarov_akm_wooden_6p1_sb6_1_lower_handguard,handguard,15,15,,15,15,Standard handguard of its gun: even split
 kazarov_akm_wooden_6p1_sb6_1_lower_handguard_alt,handguard,15,15,,15,15,Same worth as the standard: even split
 kazarov_akm_wooden_6p1_sb6_1_upper_handguard,handguard,0,0,,0,0,No value
 kazarov_aks74u_6p26_sb1_2_gastube,handguard,0,0,,0,0,No value
-kazarov_aks74u_handguard_retainer,handguard,0,0,,1,0,Container/retainer: value sits elsewhere
+kazarov_aks74u_handguard_retainer,handguard,0,1,,1,0.5,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 0/0)
 kazarov_aks74u_wooden_6p26_sb6_lower_handguard,handguard,16,16,,16,16,Standard handguard of its gun: even split
 kazarov_aks74u_wooden_6p26_sb6_upper_handguard,handguard,0,0,,0,0,No value
 kazarov_group_ak12_std_handguard_side_rail,handguard,0,0,,0,0,No value
-kazarov_group_rpk16_handguard,handguard,0,6,,3,3,Longer/worse than standard: 4/5 of the gap off handling
+kazarov_group_rpk16_handguard,handguard,0,7,,3,3.5,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 0/6)
 kazarov_pp-19-01_vityaz_gastube,handguard,0,0,,0,0,No value
 kf_416_11.5i_qd_mlok_handguard,handguard,11,9,,10,10,Shorter/better than standard: 4/5 of the gap to handling
 kf_416_12.5i_qd_mlok_handguard,handguard,10,8,,9,9,Shorter/better than standard: 4/5 of the gap to handling
@@ -232,7 +232,7 @@ pac_9rib_railpanel,handguard,1.5,1.5,,1.5,1.5,"Rail panel/cover/section: half po
 pac_free_float_ras_carbine_7inch_handguard,handguard,12,11,,11,11.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_free_float_ras_medium_long_10.375inch_handguard,handguard,6,13,,9,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_free_float_ras_rifle_12inch_handguard,handguard,2,14,,7,8,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
-pac_long_ras_g3_modular_rail_handguard,handguard,-2.5,4.5,,1,1,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
+pac_long_ras_g3_modular_rail_handguard,handguard,0,3,,1,1.5,AbsolvedOfGuilt 8a0cc53: g3 stats review (was -2.5/4.5)
 pac_m5_ras_lower_handguard,handguard,0,0,,0,0,No value
 pac_m5_ras_upper_handguard,handguard,2,13,,8,7.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 pac_mlok_3inch_5_slot_rail_section_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
@@ -290,7 +290,7 @@ tas_rs47_lower_handguard_alt,handguard,7,13,,10,10,Longer/worse than standard: 4
 tas_rs47_upper_handguard,handguard,0,0,,0,0,No value
 tdiarms_ak_akm_l_lower_handguard,handguard,10,14,,12,12,Longer/worse than standard: 4/5 of the gap off handling
 tdiarms_ak_akm_l_lower_handguard_alt,handguard,10,14,,12,12,Longer/worse than standard: 4/5 of the gap off handling
-tdiarms_ak_x47_rail_system,handguard,-1,13,,6,6,"Longer/worse than standard: 4/5 of the gap off handling; quad rail, more to hold"
+tdiarms_ak_x47_rail_system,handguard,3,14,,6,8.5,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was -1/13)
 tt_c_optic_rail,handguard,0,0,,0,0,No value
 ultimak_m1_b_gastube,handguard,0,0,,0,0,No value
 usgi_m16a1_triangle_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling

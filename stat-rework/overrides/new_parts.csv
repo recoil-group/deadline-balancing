@@ -1,8 +1,70 @@
-name,horizontal_recoil,vertical_recoil,price,note
-smt_sopmod_ar15_stock,-6,-14,,PR #81: buttpad recoil moved into the stock
-iwrm_vulcan_paragon_mk19_50ae_barrel,,,21500,PR #81: .50 AE conversion price
-iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,,,22500,PR #81: .50 AE conversion price
-iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,,,22000,PR #81: .50 AE conversion price
-iwrm_vulcan_paragon_mk7_50ae_barrel,,,20750,PR #81: .50 AE conversion price
-iwrm_vulcan_paragon_l5_50ae_barrel,,,21750,PR #81: .50 AE conversion price
-iwrm_vulcan_paragon_l6_50ae_barrel,,,21250,PR #81: .50 AE conversion price
+name,horizontal_recoil,vertical_recoil,barrel_deviation,bullet_damage,bullet_velocity,fire_rate,muzzle_loudness,price,note
+smt_sopmod_ar15_stock,-6,-14,,,,,,,PR #81: buttpad recoil moved into the stock
+iwrm_vulcan_paragon_mk19_50ae_barrel,7,7,,0,,,,21500,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,8,8,,,,,,22500,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,6,6,,,,,,22000,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk7_50ae_barrel,8,8,,0,,,,20750,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_l5_50ae_barrel,11,11,0.23,,,,,21750,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending); AbsolvedOfGuilt 3c3d02d: L5 barrel accuracy nerf"
+iwrm_vulcan_paragon_l6_50ae_barrel,6,6,,,,,,21250,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_50ae_7r_mag,,,,,,,,15750,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, magazine 15k of it"
+custom_paragon_50ae_1r_mag_extension,,,,,,,,650,AbsolvedOfGuilt 3c7692f: the great deagleenning
+custom_paragon_357_44mag_2r_mag_extension,,,,,,,,500,AbsolvedOfGuilt 3c7692f: the great deagleenning
+50ae_underworld_300gr_fmj,,,,,,,,15000,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_custom_290gr_rip,,,,,,,,17500,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_vulcan_skull_crusher_325gr_sfp,,,,,,,,16500,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_federal_unison_300gr_sp,,,,,,,,16000,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_hawthorne_300gr_jhp,,,,,,,,16500,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_underworld_300gr_bonded_jhp,,,,,,,,18500,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_vulcan_350gr_jsp,,,,,,,,18000,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_imi_300gr_ap_fn,,,,,,,,21000,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+50ae_tii_armory_460gr_wfngc_subsonic,,,,,,,,17000,"AbsolvedOfGuilt a1f57ca: .50 AE conversion costs 50k credits in total, ammo 15k of it"
+brevon_bers_50_suppressor,-13,-15,-0.12,0.07,60,,-0.15,2900,AbsolvedOfGuilt 785e811: fix + deagle price reduction
+brevon_bers_3_4-24_suppressor_adapter,,,,,,,,100,AbsolvedOfGuilt 785e811: fix + deagle price reduction
+iwrm_vulcan_paragon_mk1_357mag_barrel,0,0,0,0,,,,0,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk19_357mag_barrel,0,0,,0,0,,,750,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_l5_357mag_barrel,4,4,0.13,,,,,1000,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending); AbsolvedOfGuilt 3c3d02d: L5 barrel accuracy nerf"
+iwrm_vulcan_paragon_l6_357mag_barrel,-2,-2,,,,,,500,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk1_44mag_barrel,5,5,,0,,,,500,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk19_44mag_barrel,5,5,,0,,,,1250,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,3,3,,,,,,1750,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_l5_44mag_barrel,5,5,0.18,,,,,1500,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending); AbsolvedOfGuilt 3c3d02d: L5 barrel accuracy nerf"
+iwrm_vulcan_paragon_l6_44mag_barrel,3,2,,,,,,1000,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
+iwrm_vulcan_paragon_l6_frame,,,,,,,,1250,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_l5_frame,8,8,,,,,,1500,AbsolvedOfGuilt 3c7692f: the great deagleenning; AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_mk1_frame,,,,,,,,0,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_mk19_frame,,,,,,,,750,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_mk19_slide,,,,,,,,100,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_mk1_slide,,,,,,,,0,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_mk7_slide,,,,,,,,500,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_paragon_l5_slide,,,,,,,,350,AbsolvedOfGuilt 1c3ec38: final round of deagle fixes
+iwrm_vulcan_rogue_paragon_rubber_pistol_grip,-1,-1,,,,,,600,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk7_pistol_grip,,,,,,,,250,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk19_pistol_grip,,-1,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_safety_base,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk1_safety,,-1,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk19_safety,,,,,,,,500,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk7_safety,,,,,,,,350,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk19_slide_release,,,,,,,,250,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_mk1_slide_release,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_trigger,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_trigger_bar,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_hammer,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_hammer_housing,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_modified_hammer_housing,7,7,,,,-0.25,,3500,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_44_50ae_bolt,,,,,,,,300,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_357mag_bolt,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_bolt_piston,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_bolt_guide_pin,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_firing_pin,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_firing_pin_retainer,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_piston,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_slide_spring,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_barrel_retainer,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_mag_release,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+eaw_paragon_drd_mount,,,,,,,,500,AbsolvedOfGuilt 3c7692f: the great deagleenning
+zs_sights_paragon_r3x_orange_rear_sight,,,,,,,,200,AbsolvedOfGuilt 3c7692f: the great deagleenning
+zs_sights_paragon_r3x_orange_front_sight,,,,,,,,200,AbsolvedOfGuilt 3c7692f: the great deagleenning
+zs_sights_paragon_r3x_green_rear_sight,,,,,,,,200,AbsolvedOfGuilt 3c7692f: the great deagleenning
+zs_sights_paragon_r3x_green_front_sight,,,,,,,,200,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_rear_sight,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_oem_front_sight,,,,,,,,0,AbsolvedOfGuilt 3c7692f: the great deagleenning

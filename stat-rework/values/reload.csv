@@ -1,5 +1,5 @@
 name,handling,reload_time,stability,old_E_relative,new_total,why
-iwrm_vulcan_paragon_mk19_slide_release,0,0,0,,0,own E blank
+iwrm_vulcan_paragon_mk19_slide_release,0.5,0,0,,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was 0/0/0)
 iwrm_vulcan_paragon_mk1_slide_release,0,0,0,,0,own E blank
 iwrm_vulcan_paragon_oem_mag_release,0,0,0,,0,own E blank
 tss_custom_ak_bolt_on_oversize_gen3_charging_handle,1,-0.02,0,1.5,3,"oversize knob, compact"
@@ -225,10 +225,10 @@ kalis_kosch_45acp_17r_magex2,-8,0.136,0,-8,-21.6,.45 ACP KOSCH .45 ACP magwell: 
 kalis_kosch_9x19_23r_magex2,-10,0.184,0,-10,-28.4,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 kosch_default_large_mag_plate,0,0,0,0,0,own E 0
 kosch_default_small_mag_plate,0,0,0,0,0,own E 0
-custom_paragon_357_44mag_2r_mag_extension,-2.5,0.016,0,-2.5,-4.1,.357 / .44 / .50 AE Paragon magwells: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-custom_paragon_50ae_1r_extension,-3,0.008,0,-3,-3.8,.357 / .44 / .50 AE Paragon magwells: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
+custom_paragon_357_44mag_2r_mag_extension,-2,0,0,-2.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was -2.5/0.016/0)
+custom_paragon_50ae_1r_mag_extension,-2,0,0,-3,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was -3/0.008/0); before: .357 / .44 / .50 AE Paragon magwells: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 iwrm_vulcan_paragon_mag_bottom_plate,0,0,0,0,0,own E 0
-proclip_paragon_mag_bottom_plate,0,-0.01,0,0.5,1,"own E 0.5: small reload gain, like the other plates"
+proclip_paragon_mag_bottom_plate,0.5,0,0,0.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was 0/-0.01/0)
 iwrm_vulcan_paragon_357mag_9r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_44mag_8r_mag,0,0,0,0,0,"standard part, same as default"
 iwrm_vulcan_paragon_50ae_7r_mag,0,0,0,0,0,"standard part, same as default"
@@ -245,12 +245,12 @@ lowenherz_tmp_mp9_oem_charging_handle,0,0,0,0,0,own E 0
 bd_mp9n_oem_mag_release,0,-0.01,0,0.5,1,old E +0.5
 lowenherz_tmp_mp9_oem_mag_release,0,0,0,0,0,own E 0
 bd_mp9_oem_mag_bottom_plate,0,0,0,0,0,own E 0
-sic_sturmer_p226_std_two_piece_magwell_grip,0,-0.02,0,1,2,pistol funnel: no support-hand hold
-ravaryn_arms_sic_p_series_extended_mag_release,0,-0.02,0,1,2,extended release
+sic_sturmer_p226_std_two_piece_magwell_grip,0,-0.02,1,1,,AbsolvedOfGuilt 0f14c4a: small p226 tweaks (was 0/-0.02/0)
+ravaryn_arms_sic_p_series_extended_mag_release,0,-0.02,0.5,1,,AbsolvedOfGuilt 0f14c4a: small p226 tweaks (was 0/-0.02/0)
 sic_sturmer_p_series_oem_mag_release,0,0,0,0,0,own E 0
 nexa_tactical_p226_4r_mag_extension,-2,0.032,0,-2,-5.2,9x19 P226 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 sic_sturmer_p226_mag_bottom_plate,0,0,0,0,0,slot default
-fireline_+2r_ext_pm_mag_plate,-2,0.016,0,-2,-3.6,9x18 Makarov magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
+fireline_+2r_ext_pm_mag_plate,-2,0.01,0,-2,,AbsolvedOfGuilt 1b4fff7: remove irrelevant zeros in the reload_time column (was -2/0.016/0)
 izhevsk_pm_mag_bottomplate,0,0,0,0,0,own E 0
 equinox_plus_5_pmag_mag_extension,-2,0.04,0,-2,-6,5.56 AR-15 well extension: reload 0.8% per added round; handling = old ergo 1:1 (raw)
 magtap_pmag_ak74/akm_bottom_plate,0,0,0,0,0,own E 0
@@ -281,7 +281,7 @@ sig_sauer_p320_x_mag_funnel,0,-0.02,0,1,2,pistol funnel: no support-hand hold
 adapt2_mod3_mag_bottom_plate,0,0,0,0,0,own E 0
 stanag_30r_plate,0,0,0,0,0,slot default
 steyr_aug_austrian_mag_bottom_plate,0,0,0,0,0,own E 0
-allpistolsprings_tt33_+1r_mag_extension,-1,0.008,0,-1,-1.8,7.62x25 TT-33 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
+allpistolsprings_tt33_+1r_mag_extension,-1,0.01,0,-1,,AbsolvedOfGuilt 1b4fff7: remove irrelevant zeros in the reload_time column (was -1/0.008/0)
 tt33_std_mag_btmplt,0,0,0,0,0,own E 0
 tt33_mag_release,0,0,0,0,0,own E 0
 hk_ump_bolt_catch,0,0,0,0,0,own E 0

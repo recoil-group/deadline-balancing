@@ -1242,7 +1242,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,iwrm_vulcan_paragon_44mag_8r_mag,Vulcan Paragon .44MAG 8R,0,0.24,,,8,,,,,,,500
 ,magazine_50ae_deagle,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_50ae_7r_mag,Vulcan Paragon .50AE 7R,0,0.28,,,7,,,,,,,750
-,,custom_paragon_50ae_1r_extension,Custom Paragon 1R,-3,0.15,,,1,,,,,,,1000
+,,custom_paragon_50ae_1r_mag_extension,Custom Paragon 1R,-3,0.15,,,1,,,,,,,1000
 ,deagle_magazine_bottom_plate,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_mag_bottom_plate,IWRM & Vulcan Paragon Magazine,0,0.01,,,,,,,,,,0
 ,,proclip_paragon_mag_bottom_plate,ProClip Paragon Magazine,0.5,0.02,,,,,,,,,,100
@@ -2399,7 +2399,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,hk_g3_wide_tropical_handguard,KG-31 Wide Tropical,5,0.26,-15,-15,,,,,,,,0
 ,,fad_defense_g3_rs_handguard,F.A.D. Defense KG-31-RS Railed,3,0.29,-13,-15,,,,,,,,2000
 ,,pac_long_ras_g3_modular_rail_handguard,PAC LONG RAS KG-31 Modular Rail,1,0.31,-15,-16,,,,,,,,2250
-,,pac_ras_g3_azimuth_99048_30mm_mount,PAC RAS KG-31 Azimuth 99048 30mm,3,0.08,1,,,,,,,,,250
+,,pac_ras_g3_azimuth_99048_30mm_mount,PAC RAS KG-31 Azimuth 99048 30mm,3,0.08,,,,,,,,,,250
 ,,target_sports_extended_g3_mmh94_mlok_handguard,Target Sports Extended KG-31 MMH94 MLOK,4,0.24,-10,-16,,,,,,,,2500
 ,aimsports_top,,,,,,,,,,,,,,
 ,,target_sports_mmh94_mlok_top,Target Sports MMH94 MLOK Top,1,0.04,,,,,,,,,,250
@@ -2803,8 +2803,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,sanxian_qbz95_factory_type2_bird_cage_flash_hider,Sanxian QBZ-95 Factory Type 2 Bird Cage,2,0.07,-6,-7,,0,0,45,,,,300
 ,,sanxian_qbz95_5.8x42mm_suppressor,Sanxian QBZ-95 5.8x42mm,-4,0.24,-8,-12,,-0.05,0.06,100,,,,2000
 ,50_muzzle_device,,,,,,,,,,,,,,
-,,brevon_bers_50_suppressor,Brevon Group BERS 3/4-24,,,,,,,,,,,,
-,,brevon_bers_3_4-24_suppressor_adapter,Brevon Group BERS 50,,,,,,,,,,,,
+,,brevon_bers_50_suppressor,Brevon Group BERS 50,,,,,,,,,,,,
+,,brevon_bers_3_4-24_suppressor_adapter,Brevon Group BERS 3/4-24,,,,,,,,,,,,
 ,sa58_upper_receiver,,,,,,,,,,,,,,
 ,,sg58_type1_upper_receiver,RSA SG58 Type 1,0,0.5,-2,-2,,,,,,,,500
 ,,sg58_type1_upper_receiver_with_carry_handle,RSA SG58 Type 1 (w/ Carry Handle Mount),0,0.49,0,0,,,,,,,,0
@@ -3549,7 +3549,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,Glock20,Glock 20,60,0.4,40,70,0,1.1,1,1000,,,1,10000
 ,,P320,Sic Stürmer P320,70,0,25,35,0,1,1,1200,,,1,25000
 ,,P226,Sic Stürmer P226,63,0,20,25,0,1,1,1200,,,1,30000
-,,PARAGON,IWRM & Vulcan Paragon,50,0,30,40,0,0.8,1,1300,,,1,75000
+,,PARAGON,IWRM & Vulcan Paragon,50,0,37,47,0,0.8,1,1300,,,1,70000
 ,rifle,,,,,,,,,,,,,,
 ,,KF416,KF 416,25,0,65,80,0,0.55,1,2450,,,1,30000
 ,,AUG_A3,Löwenherz AUG A3,40,0,55,65,0,0.5,1,2450,,,1,42000

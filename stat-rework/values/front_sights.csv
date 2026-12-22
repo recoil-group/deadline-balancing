@@ -47,7 +47,7 @@ hdts_ump45_200mm_threaded_barrel,barrel,0,0,-2,"0/0; old ergo -2 moved to recoil
 hi_dog_hdd_tactical_scarh_267mm_7.62x51_barrel,barrel,10,14,12,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hilt_defense_scar47_394mm_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_g3_406mm_barrel,barrel,0,0,0,E 0 stays 0/0
-hk_g3_457mm_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+hk_g3_457mm_barrel,barrel,-2,-3,-3,AbsolvedOfGuilt 8a0cc53: g3 stats review (was -4/-2)
 hk_mp5_9x19_225mm_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_mp5sd_9x19_146mm_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hk_msg90a1_threaded_600mm_barrel,barrel,-7,-11,-6,"total -18 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
@@ -65,7 +65,7 @@ ips_7.62x51_2inch_barrel_extension,barrel,-3,-1,-2,"Muzzle device: 3/4 handling,
 ips_7.62x51_4inch_barrel_extension,barrel,-4,-2,-3,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 iwrm_vulcan_paragon_l5_357mag_barrel,barrel,2,4,,"total 6 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_l5_44mag_barrel,barrel,0.5,1.5,,"total 2 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
-iwrm_vulcan_paragon_l5_50ae_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l5_50ae_barrel,barrel,-1,-2,,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
 iwrm_vulcan_paragon_l6_357mag_barrel,barrel,-1,-2,,"total -3 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_l6_44mag_barrel,barrel,-4,-5,,"total -9 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_l6_50ae_barrel,barrel,-5,-7,,"total -12 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
@@ -75,7 +75,7 @@ iwrm_vulcan_paragon_mk19_357mag_barrel,barrel,2,3,,"total 5 split 40/60 handling
 iwrm_vulcan_paragon_mk19_44mag_barrel,barrel,-0.5,-1.5,,"total -2 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_mk19_50ae_barrel,barrel,-4,-6,,"total -10 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,barrel,-4,-6,,"total -10 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
-iwrm_vulcan_paragon_mk1_357mag_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_mk1_357mag_barrel,barrel,0,0,,"AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
 iwrm_vulcan_paragon_mk1_44mag_barrel,barrel,-2,-4,,"total -6 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_mk7_50ae_barrel,barrel,-3,-5,,"total -8 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 izhevsk_pm_9x18_94mm_barrel,barrel,0,0,0,E 0 stays 0/0
@@ -139,7 +139,7 @@ omega_ump45_200mm_trilug_barrel,barrel,0,0,-1,"0/0; old ergo -1 moved to recoil 
 pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,0.5,0.5,1,"total 1 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 pcm_mpi54n_9x19_225mm_barrel,barrel,-0.5,-0.5,-0.5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,2,3,2,"total 5 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
-ptr_32_7.62x39_406mm_5-8x24_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+ptr_32_7.62x39_406mm_5-8x24_barrel,barrel,0,0,-1,AbsolvedOfGuilt 8a0cc53: g3 stats review (was -1/-1)
 ptr_32_7.62x39_406mm_m14x1lh_barrel,barrel,-0.5,-0.5,0,"total -1 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 ptr_32_7.62x39_457mm_5-8x24_barrel,barrel,-2,-4,-4,"total -6 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 ptr_32_7.62x39_457mm_m14x1lh_barrel,barrel,-3,-4,-3,"total -7 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
@@ -219,8 +219,8 @@ sanxian_model_213_knife_alt,bayonet,-3,-1,-2,"Bayonet: front mass, 3/4 handling,
 aug_a3_std_foregrip_folded,foregrip,12,2,7,"Folded grip: handier, and less steady than the deployed grip (1/3)"
 harrison_hbr_base,foregrip,-6,-2,-4,"Default 3/4 handling, 1/4 stability"
 lowenherz_aug_hbar_folding_bipod,foregrip,-4,-2,-3,"Default 3/4 handling, 1/4 stability"
-acp95_side_rail,handguard,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-addon_hk_upper_receiver_picatinny_rail,handguard,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
+acp95_side_rail,handguard,0,0,-0.5,"AbsolvedOfGuilt e908835: qbz-95 pass (review site: ""should be free"") (was 0/-1)"
+addon_hk_upper_receiver_picatinny_rail,handguard,-1,0,-0.5,AbsolvedOfGuilt 8a0cc53: g3 stats review (was 0/-1)
 aquila_defensio_aug_a3_mlok_top_rail,handguard,2,2,2,"Mount, riser or rail: weight on top, even split"
 aquila_defension_m1_aug_receiver_rail,handguard,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 bd_mp9n_bottom_accessory_rail,handguard,-1,-1,-1,Kept: already even at 2E
@@ -253,9 +253,9 @@ bd_mp9n_oem_fire_selector,internals,1,0,0.5,"Control: 3/4 handling, 1/4 stabilit
 dynamic_development_group_talon_ambi_scar_45_90_safety_selector,internals,2,1,1.5,"Control: 3/4 handling, 1/4 stability"
 fireline_ak_enhanced_safety_fire_selector,internals,2,1,1.5,"Control: 3/4 handling, 1/4 stability"
 ivan_bolt_handle,internals,3,1,5,"Control: 3/4 handling, 1/4 stability; 3 E is its +1% fire rate"
-iwrm_vulcan_paragon_mk19_safety,internals,,,,Blank E stays blank
+iwrm_vulcan_paragon_mk19_safety,internals,0.5,,,AbsolvedOfGuilt 3c7692f: the great deagleenning
 iwrm_vulcan_paragon_mk1_safety,internals,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk7_safety,internals,,,,Blank E stays blank
+iwrm_vulcan_paragon_mk7_safety,internals,,1,,AbsolvedOfGuilt 3c7692f: the great deagleenning
 kalis_scalar_gen1_front_fire_selector,internals,1,1,1,"Control: 3/4 handling, 1/4 stability"
 kalis_scalar_gen1_rear_fire_selector,internals,1,1,1,"Control: 3/4 handling, 1/4 stability"
 kalis_scalar_gen2_3_front_fire_selector,internals,1,1,1,"Control: 3/4 handling, 1/4 stability"
@@ -325,8 +325,8 @@ hk_ump_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/
 hk_ump_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hughnitions_company_extra_high_front_sight,iron_sight,1,1,2,"Iron sight: sight picture, 3/4 handling, 1/4 stability; round-8 value 1"
 hughnitions_company_extra_high_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-iwrm_vulcan_paragon_oem_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-iwrm_vulcan_paragon_oem_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+iwrm_vulcan_paragon_oem_front_sight,iron_sight,1,0,1,AbsolvedOfGuilt 89f5631: deagle weights part two (was 1/1)
+iwrm_vulcan_paragon_oem_rear_sight,iron_sight,1,0,1,AbsolvedOfGuilt 89f5631: deagle weights part two (was 1/1)
 izhevsk_pm_std_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_ak74_6p1_sb2_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_ak74_front_sight_block,iron_sight,0,0,0,E 0 stays 0/0
@@ -425,10 +425,10 @@ vism_pro_rs,iron_sight,0,0,2,E 0 stays 0/0; round-8 value 0
 whitner_defense_1911_tab_rear_battlesight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 whitner_defense_edc_x9_snagfree_front_sight_green,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 whitner_defense_edc_x9_snagfree_front_sight_red,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-zs_sights_paragon_r3x_green_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-zs_sights_paragon_r3x_green_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-zs_sights_paragon_r3x_orange_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-zs_sights_paragon_r3x_orange_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+zs_sights_paragon_r3x_green_front_sight,iron_sight,1,0,1,AbsolvedOfGuilt 89f5631: deagle weights part two (was 1/1)
+zs_sights_paragon_r3x_green_rear_sight,iron_sight,1,0,1,AbsolvedOfGuilt 89f5631: deagle weights part two (was 1/1)
+zs_sights_paragon_r3x_orange_front_sight,iron_sight,1,0,1,AbsolvedOfGuilt 89f5631: deagle weights part two (was 1/1)
+zs_sights_paragon_r3x_orange_rear_sight,iron_sight,1,0,1,AbsolvedOfGuilt 89f5631: deagle weights part two (was 1/1)
 acog_fs,misc,1,1,1,"Default 3/4 handling, 1/4 stability"
 acog_rs,misc,1,1,1,"Default 3/4 handling, 1/4 stability"
 akm_rear_sight_6p1_sb2_1,misc,1,1,1,"Default 3/4 handling, 1/4 stability"
@@ -485,7 +485,7 @@ bd_mp9_rbs_9x19_suppressor,muzzle,-5,-7,-6,"Suppressor: 2E split 40/60 handling/
 bd_mp9_rbs_compact_9x19_suppressor,muzzle,-2,-4,-3,"Suppressor: 2E split 40/60 handling/stability, whole points"
 bd_mp9_suppressor_mount,muzzle,0,0,0,E 0 stays 0/0
 bd_umk45_45acp_flanged_suppressor,muzzle,-4,-6,-7,"Suppressor: 2E split 40/60 handling/stability, whole points; value -5 (Tezu buff 2026-12-20)"
-brevon_bers_50_suppressor,muzzle,,,,Blank E stays blank
+brevon_bers_50_suppressor,muzzle,-7,-6,,AbsolvedOfGuilt 785e811: fix + deagle price reduction
 centrefire_socom556_rc2_suppressor,muzzle,-3,-5,-4,"Suppressor: 2E split 40/60 handling/stability, whole points"
 centrefire_socom556_sfmb_muzzle_brake,muzzle,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 centrefire_socom762_sfmb_muzzle_brake,muzzle,-3,-1,-2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
@@ -705,7 +705,7 @@ hetzel_z24_fero_4x24,optic,-3,-1,-2,"Magnified scope: about 3/4 handling, 1/4 st
 hetzel_zf_6x42_eye_cup,optic,6,3,4.5,"Scope cup or cover: follows its scope, about 3/4 handling, 1/4 stability"
 hetzel_zf_6x42_psg1_scope,optic,-7,-3,-5,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 hg_shortrail_ghost_ring_rear_sight,optic,-1,0,-1,"Ghost ring rear sight on a short rail: mount -1 handling, no stability cost; counts as an iron (not_magnified), so the irons slot bonus nets it 0/+1 (Tezu 2026-12-19)"
-hk_mp5_g3_rear_sight_rmr_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
+hk_mp5_g3_rear_sight_rmr_mount,optic,-1,0,-1,AbsolvedOfGuilt 8a0cc53: g3 stats review (was -1/-1)
 holostar_aero_front_cover,optic,1,0,0.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_front_cover_folded,optic,1,1,1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_low_mount,optic,0,0,0,E 0 stays 0/0
@@ -781,7 +781,7 @@ optech_amp_1r_kosch_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, 
 optech_asm_1_mount,optic,0,0,-3,"Saddle mount: handling and stability neutral, its 0.1 weight is the cost (Tezu 2026-12-19)"
 optech_kosch_semi_auto_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 pac_azimuth_micro_nvg_high_rise_picatinny_mount,optic,0,0,0,E 0 stays 0/0
-pac_ras_g3_azimuth_99048_30mm_mount,optic,3,3,3,"Mount, riser or rail: weight on top, even split"
+pac_ras_g3_azimuth_99048_30mm_mount,optic,1,0,3,AbsolvedOfGuilt 8a0cc53: g3 stats review (was 3/3)
 paramount_arms_slx_1.1inch_mount,optic,0,0,0,E 0 stays 0/0
 paramount_arms_slx_1.53inch_straight_spacer,optic,0,0,0,E 0 stays 0/0
 paramount_arms_slx_1x_microprism_acss_g2_scope,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
@@ -810,7 +810,7 @@ rs_regulate_bm_1_akm_spec_.59_accessory_mount,optic,0,0,0,E 0 stays 0/0
 rsa_sg58_rear_sight_picatinny_mount,optic,0,1,0.5,"Mount, riser or rail: weight on top, even split"
 cag_bit_low_profile_dovetail_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 sag_bit_rail,optic,,,,Blank E stays blank
-sanxian_qbz95_yma95_3x_scope,optic,-6,-2,-4,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+sanxian_qbz95_yma95_3x_scope,optic,-3,-2,-4,AbsolvedOfGuilt e908835: qbz-95 pass (was -6/-2)
 sc_irregulars_omm_micro_mount,optic,0,0,0,E 0 stays 0/0
 sc_irregulars_omm_pic_mount,optic,0,0,0,E 0 stays 0/0
 scipio4t_folded_lens_caps,optic,3,1,2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
@@ -981,3 +981,4 @@ wepmod_plhv2_light_head,tactical,0,0,0,E 0 stays 0/0
 whitehouse_rush_qe_g14_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0
 whitehouse_rush_qe_g18_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0
 aug_a3sf_top_rail_2,optic,1,1,0,"Built-in front and rear irons on the AUG A3SF top rail: counts as an iron, +1 handling and stability (Tezu)"
+target_sports_mmh94_mlok_top,optic,1,0.5,1,AbsolvedOfGuilt 8a0cc53: g3 stats review

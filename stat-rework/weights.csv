@@ -114,3 +114,33 @@ veles_b_31l_sport_rail_mount,0.14,"Sport L/LV weights swapped: LV + DL-2 is the 
 veles_b_31lv_sport_rail_mount,0.15,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"
 veles_dl_1_sport_handguard_extension,0.05,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"
 veles_dl_2_gen2_sport_handguard_extension,0.06,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"
+iwrm_vulcan_paragon_357mag_9r_mag,0.2,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_44mag_8r_mag,0.23,AbsolvedOfGuilt 3c7692f: the great deagleenning
+iwrm_vulcan_paragon_50ae_7r_mag,0.27,AbsolvedOfGuilt 3c7692f: the great deagleenning
+brevon_bers_50_suppressor,0.31,AbsolvedOfGuilt fee5c7b: 50 caliber suppressor weight
+brevon_bers_3_4-24_suppressor_adapter,0.02,AbsolvedOfGuilt fee5c7b: 50 caliber suppressor weight
+iwrm_vulcan_paragon_mk1_357mag_barrel,0.22,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_357mag_barrel,0.32,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l5_357mag_barrel,0.25,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l6_357mag_barrel,0.21,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk1_44mag_barrel,0.2,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_44mag_barrel,0.29,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,0.41,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l5_44mag_barrel,0.18,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l6_44mag_barrel,0.21,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_50ae_barrel,0.29,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,0.4,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,0.39,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk7_50ae_barrel,0.31,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l5_50ae_barrel,0.15,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l6_50ae_barrel,0.24,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l6_frame,0.4,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l5_frame,0.24,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk1_frame,0.45,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_frame,0.51,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk19_slide,0.26,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk1_slide,0.18,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_mk7_slide,0.2,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_l5_slide,0.16,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_44_50ae_bolt,0.06,AbsolvedOfGuilt 89f5631: deagle weights part two
+iwrm_vulcan_paragon_357mag_bolt,0.05,AbsolvedOfGuilt 89f5631: deagle weights part two

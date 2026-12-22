@@ -13,7 +13,7 @@ bd_mp9_oem_mag_bottom_plate,zero,,,,,,B&T MP9 magazine floorplate,high,"Magazine
 bd_mp9n_oem_mag_release,reload_only,,,,0.5,,B&T MP9-N mag release,medium,Mag release; reload part with half its old ergonomics as handling (E0.5 keeps 0.5),
 cosmotac_blastar_vkarmw_magwell,reload_only,,,,0.5,,VISM Blast AR magwell funnel,medium,Clamp-on AR magwell funnel; reload only,"other: (round 8) Recoil -1/-1 on a plain clamp-on funnel, while the Rhino R-23 (a real magwell grip) has none, FANG magwells also carry -1 to -2 recoil. Check intent."
 custom_paragon_357_44mag_2r_mag_extension,magazine,,,,,,Desert Eagle .357/.44 +2 base pad,medium,Capacity extension (8+2 on the .44); magazine rule,
-custom_paragon_50ae_1r_extension,magazine,,,,,,Desert Eagle .50 AE +1 base pad,medium,Capacity extension (7+1); magazine rule,
+custom_paragon_50ae_1r_mag_extension,magazine,,,,,,Desert Eagle .50 AE +1 base pad,medium,Capacity extension (7+1); magazine rule,
 dante_freelance_hart_smg_10r_mag_extension,magazine,,,,,,Taylor Freelance Colt 9mm +10 base pad,high,Capacity extension on the Colt 32R; magazine rule,special: no set and no weapons; appears unreachable
 dante_freelance_kosch_40sv_10r_carbine_magex,magazine,,,,,,unidentified (.40 Glock-pattern +10 basepad extension),low,Capacity extension for the .40 mag; magazine rule,
 dante_freelance_kosch_40sv_10r_pistol_magex,magazine,,,,,,unidentified (.40 Glock-pattern +10 basepad extension),low,Capacity extension for the .40 mag; magazine rule,

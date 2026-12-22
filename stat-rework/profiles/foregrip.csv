@@ -81,3 +81,7 @@ viking_tactical_uvg_grip,grip_vertical,,,,,,Viking Tactics UVG,high,Vertical gri
 xtm_full_handstop,grip_angled,,,,,,Magpul XTM Hand Stop Kit (full),high,Handstop; handling lean,
 firm_#23_quick_detach_pistol_grip_mount,mount,,,,0,-1,,medium,Mount for the A2 grip used as a foregrip; matched to the Rk foregrip mount,
 hart_a2_foregrip_version_pistol_grip,even,,,,6,6,,high,Same stats as the A2 pistol grip,
+white_dove_handstopper_picatinny_foregrip,grip_angled,,,,,,White Dove Handstopper,medium,Handstop; handling lean,
+white_dove_handstopper_mini_picatinny_foregrip,grip_angled,,,,,,White Dove Handstopper,medium,Handstop; handling lean,
+white_dove_handstopper_mlok_foregrip,grip_angled,,,,,,White Dove Handstopper,medium,Handstop; handling lean,
+white_dove_handstopper_mini_mlok_foregrip,grip_angled,,,,,,White Dove Handstopper,medium,Handstop; handling lean,

@@ -727,7 +727,7 @@ holotec_exps2_mount,optic,0,0,0,E 0 stays 0/0
 holotec_exps3_holo_sight,optic,-1,-1,-2,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 holotec_exps3_mount,optic,0,0,0,E 0 stays 0/0
 holotec_g33_3x_magnifier,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_helx_mini_red_dot,optic,2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holotec_helx_mini_red_dot,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holotec_magn_7mm_riser_1,optic,0,0,-0.5,PR 84: no stability cost
 holotec_magn_7mm_riser_2,optic,0,0,-0.5,PR 84: no stability cost
 holotec_owl_lens_caps,optic,1,1,1,"Default 3/4 handling, 1/4 stability"

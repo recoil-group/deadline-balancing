@@ -31,17 +31,17 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,elcan_c79a2,RECAN C79A2 3.4x,-2,-3,0.33,,-3,,,,,,,,,3000
 ,,elcan_specter_os4x_sfov4,RECAN Specter OS4X Fixed-Magn. SFOV4,-3,-3,0.24,,-2,,,,,,,,,3000
 ,,elcan_specterdr_1_4x_dfov14_t1,RECAN SpecterDR 1-4x DFOV14-T1,-3,-4,0.28,,-2,,,,,,,,,4000
-,,holotec_553_holo_sight,HOLOTEC 553,-2,-1,0.18,,,,,,,,,,,1400
-,,holotec_552_holo_sight,HOLOTEC 552,-2,-1,0.17,,,,,,,,,,,1300
+,,holotec_553_holo_sight,HOLOTEC 553,-1,-1,0.18,,,,,,,,,,,1400
+,,holotec_552_holo_sight,HOLOTEC 552,-1,-1,0.17,,,,,,,,,,,1300
 ,,holotec_512_holo_sight,HOLOTEC 512,-1,-1,0.17,,,,,,,,,,,1100
-,,holotec_exps3_holo_sight,HOLOTEC EXPS3,-3,-1,0.12,,,,,,,,,,,1700
-,,holotec_exps2_holo_sight,HOLOTEC EXPS2,-2,-1,0.12,,,,,,,,,,,1500
+,,holotec_exps3_holo_sight,HOLOTEC EXPS3,-1,-1,0.12,,,,,,,,,,,1700
+,,holotec_exps2_holo_sight,HOLOTEC EXPS2,-1,-1,0.12,,,,,,,,,,,1500
 ,,holotec_sts_picatinny_mount,HOLOTEC G23/33 STS,0,0,0.04,,,,,,,,,,,200
-,,holotec_xps3_holo_sight,HOLOTEC XPS3,-3,-1,0.14,,,,,,,,,,,1800
-,,holotec_xps2_holo_sight,HOLOTEC XPS2,-2,-1,0.14,,,,,,,,,,,1600
-,,holotec_xps2_green_holo_sight,HOLOTEC XPS2 Green,-2,-1,0.14,,,,,,,,,,,1700
-,,holotec_xps2z_zombie_stopper_holo_sight,HOLOTEC XPS2-Z Zombie Stopper,-2,-1,0.14,,,,,,,,,,,2000
-,,holotec_exps2_green_holo_sight,HOLOTEC EXPS2 Green,-2,-1,0.12,,,,,,,,,,,1600
+,,holotec_xps3_holo_sight,HOLOTEC XPS3,-1,-1,0.14,,,,,,,,,,,1800
+,,holotec_xps2_holo_sight,HOLOTEC XPS2,-1,-1,0.14,,,,,,,,,,,1600
+,,holotec_xps2_green_holo_sight,HOLOTEC XPS2 Green,-1,-1,0.14,,,,,,,,,,,1700
+,,holotec_xps2z_zombie_stopper_holo_sight,HOLOTEC XPS2-Z Zombie Stopper,-1,-1,0.14,,,,,,,,,,,2000
+,,holotec_exps2_green_holo_sight,HOLOTEC EXPS2 Green,-1,-1,0.12,,,,,,,,,,,1600
 ,,holotec_exps2_mount,HOLOTEC EXPS2,0,0,0.03,,,,,,,,,,,300
 ,,holotec_exps3_mount,HOLOTEC EXPS3,0,0,0.03,,,,,,,,,,,300
 ,,holotec_exps2_hood,HOLOTEC EXPS2 Hood,0,0,0,,,,,,,,,,,0

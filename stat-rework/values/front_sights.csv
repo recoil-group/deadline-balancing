@@ -718,12 +718,12 @@ holostar_hx510c_gr_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 han
 holostar_hx510c_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holosun_hs401g5,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holotec_512_holo_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_552_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_553_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_exps2_green_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_exps2_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holotec_552_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
+holotec_553_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
+holotec_exps2_green_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
+holotec_exps2_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 holotec_exps2_mount,optic,0,0,0,E 0 stays 0/0
-holotec_exps3_holo_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holotec_exps3_holo_sight,optic,-1,-1,-2,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 holotec_exps3_mount,optic,0,0,0,E 0 stays 0/0
 holotec_g33_3x_magnifier,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holotec_helx_mini_red_dot,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
@@ -733,10 +733,10 @@ holotec_owl_lens_caps,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
 holotec_sts_picatinny_mount,optic,0,0,0,E 0 stays 0/0
 holotec_sts_pivot_mount,optic,0,0,0,E 0 stays 0/0
 holotec_vudu_1_6x24,optic,-6,-6,-6,"Magnified scope: even split, magnification shows sway"
-holotec_xps2_green_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_xps2_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_xps2z_zombie_stopper_holo_sight,optic,-2,-1,-1.5,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_xps3_holo_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holotec_xps2_green_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
+holotec_xps2_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
+holotec_xps2z_zombie_stopper_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
+holotec_xps3_holo_sight,optic,-1,-1,-2,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 percept_technology_an_paq_4a_carry_handle_mount,optic,0,0,0,E 0 stays 0/0
 kazarov_74m_p_dovetail_mount,optic,1,1,1,"Mount, riser or rail: weight on top, even split"
 kazarov_rmp3_dovetail_mount,optic,1,1,1,"Mount, riser or rail: weight on top, even split"

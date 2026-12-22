@@ -995,31 +995,31 @@
 	],
 	"PARAGON": [
 		{
-			"name": "IWRM Paragon Mk. I .357MAG",
+			"name": "Paragon Mk. I .357MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_mk1_357mag_barrel"
 			]
 		},
 		{
-			"name": "IWRM Paragon Mk. I .44MAG",
+			"name": "Paragon Mk. I .44MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_mk1_44mag_barrel"
 			]
 		},
 		{
-			"name": "IWRM Paragon Mk. VII .50AE",
+			"name": "Paragon Mk. VII .50AE",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_mk7_50ae_barrel"
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon Mk. XIX .357MAG",
+			"name": "Paragon Mk. XIX .357MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_mk19_357mag_barrel"
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon Mk. XIX .44MAG",
+			"name": "Paragon Mk. XIX .44MAG",
 			"required_attachments": [
 				[
 					"iwrm_vulcan_paragon_mk19_44mag_barrel",
@@ -1028,7 +1028,7 @@
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon Mk. XIX .50AE",
+			"name": "Paragon Mk. XIX .50AE",
 			"required_attachments": [
 				[
 					"iwrm_vulcan_paragon_mk19_50ae_barrel",
@@ -1038,37 +1038,37 @@
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon L6 .357MAG",
+			"name": "Paragon L6 .357MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_l6_357mag_barrel"
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon L6 .44MAG",
+			"name": "Paragon L6 .44MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_l6_44mag_barrel"
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon L6 .50AE",
+			"name": "Paragon L6 .50AE",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_l6_50ae_barrel"
 			]
 		},
 				{
-			"name": "Vulcan D. Paragon L5 .357MAG",
+			"name": "Paragon L5 .357MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_l5_357mag_barrel"
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon L6 .44MAG",
+			"name": "Paragon L6 .44MAG",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_l5_44mag_barrel"
 			]
 		},
 		{
-			"name": "Vulcan D. Paragon L6 .50AE",
+			"name": "Paragon L6 .50AE",
 			"required_attachments": [
 				"iwrm_vulcan_paragon_l5_50ae_barrel"
 			]

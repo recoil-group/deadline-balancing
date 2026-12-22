@@ -3006,7 +3006,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,scipio4t_lens_caps,Sic Stürmer Scipio4T Lens,1,1,0.02,,,,,,,,,,,0
 ,,scipio4t_folded_lens_caps,Sic Stürmer Scipio4T Folded Lens,3,1,0.02,,,,,,,,,,,0
 ,holostar_aero_reflex,,,,,,,,,,,,,,,,
-,,holostar_aero_reflex,Holostar Aero Reflex,-3,-1,0.07,,,,,,,,,,,800
+,,holostar_aero_reflex,Holostar Aero Reflex,-2,-1,0.07,,,,,,,,,,,800
 ,holostar_aero_mount,,,,,,,,,,,,,,,,
 ,,holostar_aero_low_mount,Holostar Aero Low Mount,0,0,0.02,,,,,,,,,,,100
 ,,holostar_aero_std_mount,Holostar Aero Standard Mount,0,0,0.03,,,,,,,,,,,150
@@ -3016,8 +3016,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,holostar_aero_rear_cover,Holostar Aero Rear Cover,1,0,0.01,,,,,,,,,,,100
 ,,holostar_aero_rear_cover_folded,Holostar Aero Rear Cover Folded,1,1,0.01,,,,,,,,,,,100
 ,holostar_hx508t_reflex,,,,,,,,,,,,,,,,
-,,holostar_hx508t_rd_x2_reflex,Holostar HX508T-RD X2 Reflex,-3,-1,0.04,,,,,,,,,,,500
-,,holostar_hx508t_gr_x2_reflex,Holostar HX508T-GR X2 Reflex,-3,-1,0.04,,,,,,,,,,,500
+,,holostar_hx508t_rd_x2_reflex,Holostar HX508T-RD X2 Reflex,-2,-1,0.04,,,,,,,,,,,500
+,,holostar_hx508t_gr_x2_reflex,Holostar HX508T-GR X2 Reflex,-2,-1,0.04,,,,,,,,,,,500
 ,saiqd,,,,,,,,,,,,,,,,
 ,,sai_jailbrake_handguard_extension,SAI JailBrake Extension,-1,-1,0.14,-1,-4,,,0,0,,,,,800
 ,sling_mount,,,,,,,,,,,,,,,,

@@ -10,9 +10,10 @@ optional role in `profiles/<family>.csv`, and `profiles.py` computes the two sta
 describe the earlier split (family rules with weight-in-set leans, then a ×2 lean pass) and are
 kept as history; where they say how handling and stability are split, section 15 now decides.
 
-**Since rebalance 2, handling and stability count the same**, and reload parts, handguards, stocks
-and the stockless options take final values from `values/` (section 17). **One strength formula**
-(section 18, `strength.py`) is the measure of every part: h + s + % reload saved = 2 × old E.
+Reload parts, handguards, stocks and the stockless options take final values from `values/`
+(section 17). **One strength formula** (section 18, `strength.py`) is the measure of every part:
+0.6 h + 0.4 s + 0.5 × % reload saved = old E. Handling counted the same as stability until
+22 December 2026; it now counts 0.6 against 0.4.
 
 ## 1. What the three stats own
 
@@ -516,22 +517,35 @@ calibrates, and gives each firearm whose stock build sits below 45 the missing s
 rifles and shotguns, 0 on SMGs and pistols), with a one-line `floor_note`. Reference builds rise by
 the same amount. TMP and PARAGON keep fixed rows.
 
-## 18. One strength formula (rebalance 2)
+## 18. One strength formula
 
-Agreed with the owner on 18 December 2026, in old ergonomics units (`strength.py`):
+Agreed with the owner on 18 December 2026 and reweighted on 22 December 2026, in old ergonomics
+units (`strength.py`):
 
 ```text
-strength = 0.5·h + 0.5·s + 0.5·(% reload saved)
+strength = 0.6·h + 0.4·s + 0.5·(% reload saved)
            − 20·weight − 0.8·h_recoil − 0.6·v_recoil − 10·barrel_deviation
            + 10·bullet_damage + 0.005·bullet_velocity + 10·fire_rate − 5·muzzle_loudness
 ```
 
 The first three terms are the **stat term**. A part is in line when its stat term equals its old
 ergonomics E from `data/source_balancing.csv` (the pre-split sheet; never the current values):
-h + s + % reload saved = 2 E, negative E included, blank E left blank. Magazines are measured
+0.6 h + 0.4 s + 0.5 × % reload saved = E, negative E included, blank E left blank. An even part is
+still h = s = E. Leaning a part trades 2 handling for 3 stability, so the two no longer add up to
+a fixed total. Magazines are measured
 against the slot's default magazine and controls against a plain part (`old_E_relative` in
 `values/`). The review sheets show `stat_term` next to `old_ergo`, and `check_strength.py` lists,
 per family, every part more than 0.5 away with the special case it falls under.
+
+**Handling 0.6, stability 0.4 (22 December 2026).** The first version counted both at 0.5, so a
+part's handling and stability added up to 2 E however it leaned. The balancers' change sheets
+(`changes/template.xlsx`) had scored parts at 0.6/0.4 since 19 December, and the owner made that
+the standard. The two versions differ by 0.1 × (h − s) per part, under 0.5 for about five parts in
+six. The split rules in sections 15 and 17 and the values in `values/` were built at 0.5/0.5 and
+still divide a 2 E total; they were not regenerated. A leaning part is re-split when its family is
+next reviewed, and until then `check_strength.py` lists it as "split at the old 0.5/0.5 weights".
+The change sheets still differ from this formula in two terms: bullet damage at 15 and no fire
+rate term. That is not settled.
 
 **Stated special cases** (the formula "can be deviated from in special cases"):
 

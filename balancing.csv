@@ -481,8 +481,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_rl_1_handstop,Veles RL-1,7,5,0.04,-1,-1,,,,,,,,,400
 ,pmag_m3_bottom_plate,,,,,,,,,,,,,,,,
 ,,magtap_std_m3_bottom_plate,Magtap Standard M3,0,0,0.02,,,,,,,,,,,0
-,,magtap_ranger_m3_bottom_plate,Magtap Ranger M3,0,0,0.05,,,,,,,,,,-0.02,200
-,,magtap_ranger_ak74/akm_bottom_plate,Magtap Ranger AK74/AKM,0,0,0.05,,,,,,,,,,-0.02,200
+,,magtap_ranger_m3_bottom_plate,Magtap Ranger M3,0,0,0.05,,,,,,,,,,-0.06,200
+,,magtap_ranger_ak74/akm_bottom_plate,Magtap Ranger AK74/AKM,0,0,0.05,,,,,,,,,,-0.06,200
 ,,magtap_pmag_ak74/akm_bottom_plate,Magtap PMAG AK74/AKM,0,0,0.02,,,,,,,,,,,0
 ,,equinox_plus_5_pmag_mag_extension,Equinox PLUS // 5 PMAG Extension,-2,0,0.08,,,5,,,,,,,0.04,400
 ,kazarov_ak74_bottomplate,,,,,,,,,,,,,,,,

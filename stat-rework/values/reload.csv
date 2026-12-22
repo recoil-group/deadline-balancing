@@ -254,8 +254,8 @@ fireline_+2r_ext_pm_mag_plate,-2,0.01,0,-2,,AbsolvedOfGuilt 1b4fff7: remove irre
 izhevsk_pm_mag_bottomplate,0,0,0,0,0,own E 0
 equinox_plus_5_pmag_mag_extension,-2,0.04,0,-2,-6,5.56 AR-15 well extension: reload 0.8% per added round; handling = old ergo 1:1 (raw)
 magtap_pmag_ak74/akm_bottom_plate,0,0,0,0,0,own E 0
-magtap_ranger_ak74/akm_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch
-magtap_ranger_m3_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch
+magtap_ranger_ak74/akm_bottom_plate,0,-0.06,0,1,2,pull tab: faster draw from pouch: -6% like the mag assists (Tezu 2026-12-22)
+magtap_ranger_m3_bottom_plate,0,-0.06,0,1,2,pull tab: faster draw from pouch: -6% like the mag assists (Tezu 2026-12-22)
 magtap_std_m3_bottom_plate,0,0,0,0,0,own E 0
 kazarov_pp-19-01_mag_bottom_plate,0,0,0,0,0,own E 0
 kazarov_pp-19-01_vityaz_mag_release,0,0,0,0,0,own E 0

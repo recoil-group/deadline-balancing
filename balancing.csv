@@ -1193,7 +1193,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,magazine_9x19_ar9,,,,,,,,,,,,,,,,
 ,,hart_32rd,Hart 9x19 32rnd,0,0,0.39,,,32,,,,,,,,0
 ,,evermag_hart_ar9_20r_mag,EVERMAG Hart AR-9 20Rnd,6,0,0.27,,,20,,,,,,,-0.06,400
-,,evermag_hart_ar9_10r_mag,EVERMAG Hart AR-9 10Rnd,8,0,0.13,,,10,,,,,,,-0.12,200
+,,evermag_hart_ar9_10r_mag,EVERMAG Hart AR-9 10Rnd,10,0,0.13,,,10,,,,,,,-0.12,200
 ,,custom_hart_smg_9x19_50r_mag,Custom Hart SMG 9x19 50rnd Magazine,-12,0,0.77,,,50,,,,,,,0.15,5000
 ,hart_smg_extension,,,,,,,,,,,,,,,,
 ,,dante_freelance_hart_smg_10r_mag_extension,Dante Freelance Hart SMG 10R Mag Extension,-6,0,0.12,,,10,,,,,,,0.08,1000
@@ -1287,7 +1287,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_mp5_std_mag_plate,MPi-54 Std. Curved Mag,0,0,0.02,,,,,,,,,,,0
 ,magazine_9x19_pp19,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_vityaz_9x19_30r_mag,Kazarov PP-19-01 Vityaz 9x19 30R,0,0,0.34,,,30,,,,,,,,0
-,,kazarov_saiga_9_9x19_pinned_10r_mag,Kazarov Saiga-9 9x19 Pinned 10R,9,0,0.15,,,10,,,,,,,-0.2,200
+,,kazarov_saiga_9_9x19_pinned_10r_mag,Kazarov Saiga-9 9x19 Pinned 10R,11,0,0.15,,,10,,,,,,,-0.2,200
 ,,kalashnikov_usa_kp9_9x19_50r_drum_mag,Kazarov USA KP9 9x19 50R Drum,-6,0,0.85,,,50,,,,,,,0.16,3000
 ,pp19_bottom_plate,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_mag_bottom_plate,Kazarov PP-19-01,0,0,0.02,,,,,,,,,,,0

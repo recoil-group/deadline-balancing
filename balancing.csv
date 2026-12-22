@@ -1593,7 +1593,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ak_folding_stock,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_6p26_sb5_skeletonized_stock,Kazarov AKS-74U 6P26 Sb.5 Folding Skeletonized,17,11,0.19,-8,-10,,,,,,,,,0
 ,,kazarov_ak74m_polymer_6p34_sb15,Kazarov AK-74M Polymer 6P34 Sb.15 Folding,12,18,0.22,-8,-11,,,,,,,,,600
-,,kazarov_pp-19-01_vityaz_folding_stock,Kazarov PP-19-01 Vityaz Folding,12,18,0.2,-7,-10,,,,,,,,,300
+,,kazarov_pp-19-01_vityaz_folding_stock,Kazarov PP-19-01 Vityaz Folding,18,12,0.2,-7,-10,,,,,,,,,300
 ,,veles_ak74m/ak100_pt_lock,Veles AK74M/AK100 PT Lock,0,0,0.02,,,,,,,,,,,700
 ,,ak12_gen1_buffer_tube,Kazarov Group AK-12 Gen 1,-1,-1,0.11,0,-1,,,,,,,,,500
 ,,tas_aksfsa_ak74m/ak100_buffer_tube,TAS AKSFSA AK74M/AK100 Buffer Tube,0,0,0.12,0,0,,,,,,,,,750

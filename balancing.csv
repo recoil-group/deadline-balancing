@@ -1704,8 +1704,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_b_31_leader_rail_mount,"Veles ""Leader"" Rail Mount",1,1,0.13,-2,-1,,,,,,,,,1600
 ,,6p20_polymer_sb9_upper_piece,AK74 Std. Polymer 6P20 Sb.9 Upper Piece,0,0,0.03,0,-1,,,,,,,,,300
 ,,veles_b_32_klassika_rail_mount,"Veles B-32 Klassika Extra Long ""Space Blaster"" Rail Mount",-3,-3,0.23,-3,-4,,,,,,,,,2000
-,,veles_b_31lv_sport_rail_mount,"Veles B-31LV ""Sport"" Rail Mount",1,1,0.14,-2,-3,,,,,,,,,1200
-,,veles_b_31l_sport_rail_mount,"Veles B-31L ""Sport"" Rail Mount",1,1,0.15,-2,-3,,,,,,,,,1100
+,,veles_b_31lv_sport_rail_mount,"Veles B-31LV ""Sport"" Rail Mount",1,1,0.15,-2,-3,,,,,,,,,1200
+,,veles_b_31l_sport_rail_mount,"Veles B-31L ""Sport"" Rail Mount",1,1,0.14,-2,-3,,,,,,,,,1100
 ,,veles_b_18_klassika_dust_cover_mount,"Veles B-18 ""Klassika"" Dust Cover Mount",0,0,0.06,,,,,,,,,,,750
 ,,northeast_industries_alpha_ak_series_6inch_mlok_upper_handguard,Northeast Industries ALPHA AK Series 6 Inch MLOK Upper,0,0,0.04,-2,0,,,,,,,,,800
 ,,northeast_industries_alpha_ak_series_10inch_mlok_upper_handguard,Northeast Industries ALPHA AK Series 10 Inch MLOK Upper,0,0,0.07,-2,-1,,,,,,,,,800
@@ -1780,8 +1780,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_b_10l_sport_lower_handguard_alt,"Veles B-10L ""Sport"" Lower",9,13,0.09,-7,-6,,,,,,,,,1100
 ,,tas_rs47_lower_handguard_alt,TAS RS47 Lower,7,13,0.14,-7,-7,,,,,,,,,750
 ,zenitco_rail_extension,,,,,,,,,,,,,,,,
-,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0.05,0,-1,,,,,,,,,600
-,,veles_dl_1_sport_handguard_extension,"Veles DL-1 ""Sport"" Handguard",0,0,0.06,0,-1,,,,,,,,,500
+,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0.06,0,-1,,,,,,,,,600
+,,veles_dl_1_sport_handguard_extension,"Veles DL-1 ""Sport"" Handguard",0,0,0.05,0,-1,,,,,,,,,500
 ,ak_magwell,,,,,,,,,,,,,,,,
 ,,iron_claw_tactical_gen2_ak_magwell_system,Iron Claw Tactical Gen2 AK,2,0,0.08,,,,,,,,,,-0.02,1000
 ,mp133_barrel,,,,,,,,,,,,,,,,

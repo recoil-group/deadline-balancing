@@ -811,10 +811,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ardian_weapons_ar15_enhanced_bcg,Ardian Weapons AR-15 Enhanced BCG,0,0,0.13,-1,-1,,,,,,,,,1000
 ,,talvern_m7a1_pdw_ar15_bcg,Talvern M7A1 PDW AR-15 BCG,1,1,0.11,0,1,,,,,,,,,300
 ,m4a1_5.56x45_barrel,,,,,,,,,,,,,,,,
-,,cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,"CmmG 24"" Fluted AR-15 Rifle Length Gastube 5.56x45",-10,-14,0.97,-16,-16,,-0.32,0.3,262,,-0.06,,,5000
+,,cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,"CmmG 24"" Fluted AR-15 Rifle Length Gastube 5.56x45",-12,-12,0.97,-16,-16,,-0.32,0.3,262,,-0.06,,,5000
 ,,whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,"Whitnalls A1 Government 20"" Rifle Length Gastube 5.56x45",-7,-11,0.84,-10,-10,,-0.1,0.21,90,,-0.06,,,1600
-,,whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,"Whitnalls HBAR 20"" Rifle Length Gastube 5.56x45",-8,-12,0.94,-12,-12,,-0.12,0.21,100,,-0.06,,,2000
-,,ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,"Ex-Call Custom 18"" Spiral 6 Groove Mid Length Gastube .223 Wylde",-6,-8,0.72,-9,-9,,-0.08,0.15,70,,-0.03,,,1800
+,,whtnls_m4a1_5.56x45_508mm_hbar_r_barrel,"Whitnalls HBAR 20"" Rifle Length Gastube 5.56x45",-10,-10,0.94,-12,-12,,-0.12,0.21,100,,-0.06,,,2000
+,,ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,"Ex-Call Custom 18"" Spiral 6 Groove Mid Length Gastube .223 Wylde",-7,-7,0.72,-9,-9,,-0.08,0.15,70,,-0.03,,,1800
 ,,whtnls_m4a1_5.56x45_406mm_govt_m_barrel,"Whitnalls Government 16"" Mid Length Gastube 5.56x45",-3,-5,0.68,-7,-7,,-0.04,0.08,52,,-0.03,,,1100
 ,,whtnls_m4a1_5.56x45_406mm_socom_c_barrel,"Whitnalls Socom 16"" Carbine Length Gastube 5.56x45",-2,-4,0.71,-6,-6,,-0.05,0.1,60,,,,,1200
 ,,fristadt_arms_5.56x45_406mm_oracle_barrel,"Fristadt Arms Oracle 16"" 5.56x45",-4,-6,0.64,-5,-6,,-0.02,0.09,35,,-0.03,,,1600
@@ -1518,7 +1518,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,archient_technologies_elysium_laser_module,Archient Technologies Elysium Laser,-2,-2,0.15,-1,-3,,,,,,,,,1000
 ,ak12_barrel,,,,,,,,,,,,,,,,
 ,,ak12_std_415mm_barrel,AK-12 415mm 5.45x39,0,0,1,0,0,,0,0,43,,,,,0
-,,kazarov_group_std_rpk16_559mm_barrel,Kazarov Group RPK-16 559mm 5.45x39,-6,-10,1.18,-5,-4,,-0.1,0.1,185,,,,,1000
+,,kazarov_group_std_rpk16_559mm_barrel,Kazarov Group RPK-16 559mm 5.45x39,-16,0,1.18,-5,-4,,-0.1,0.1,185,,,,,1000
 ,,kazarov_group_ak12k_314mm_barrel,Kazarov Group AK-12K 314mm 5.45x39,4,6,0.81,3,2,,0.1,-0.05,-90,,,,,1500
 ,ak12_bolt,,,,,,,,,,,,,,,,
 ,,ak12_std_5.45x39_bolt,AK-12 5.45x39,0,0,0.33,,,,,,,,,,,0
@@ -1614,7 +1614,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_akm_415mm_7.62x39_barrel,Kazarov AKM 415mm 7.62x39,-5,-7,0.55,-7,-8,,0,,43,,,,,0
 ,,cjam_ak_318mm_7.62x39_barrel,CJAM AK 318mm 7.62x39,-0.5,-1.5,0.36,-2,-3,,0.16,-0.1,-151,,,,,2500
 ,,cjam_ak_368mm_7.62x39_barrel,CJAM AK 368mm 7.62x39,-3,-5,0.41,-4,-5,,0.1,-0.07,-54,,,,,2000
-,,al_qadissiya_tabuk_sniper_600mm_7.62x39_barrel,Al-Qadissiya Tabuk Sniper 600mm 7.62x39,-6,-10,0.96,-9,-10,,-0.3,0.02,120,,,,,1000
+,,al_qadissiya_tabuk_sniper_600mm_7.62x39_barrel,Al-Qadissiya Tabuk Sniper 600mm 7.62x39,-16,0,0.96,-9,-10,,-0.3,0.02,120,,,,,1000
 ,akm_gasblock,,,,,,,,,,,,,,,,
 ,,kazarov_akm_gasblock,Kazarov AKM,0,0,0.06,,,,,,,,,,,0
 ,,cjam_ak_gbc13_gasblock,CJAM AK GBC13,1,1,0.1,,,,,,,,,,,500
@@ -2446,7 +2446,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,hk_g3_barrel,,,,,,,,,,,,,,,,
 ,,hk_g3_406mm_barrel,CTR 91 406mm 7.62x51,0,0,0.81,0,0,,0,0,70,,,,,0
 ,,hk_g3_457mm_barrel,CTR 91 457mm 7.62x51,-2,-3,0.88,-1,-1,,-0.1,0.03,143,,,,,800
-,,hk_msg90a1_threaded_600mm_barrel,MKG90A1 Threaded 600mm 7.62x51,-7,-11,1.1,-2,-2,,-0.25,0.11,410,,,,,4800
+,,hk_msg90a1_threaded_600mm_barrel,MKG90A1 Threaded 600mm 7.62x51,-13,-5,1.1,-2,-2,,-0.25,0.11,410,,,,,4800
 ,,ferro_ordnance_mc51_211mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 211mm 7.62x51,4,6,0.51,9,9,,0.45,-0.09,-331,,,,,3500
 ,,ferro_ordnance_mc51k_145mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 145mm 7.62x51,10,15,0.42,10,10,,0.55,-0.15,-561,,,,,1500
 ,,ferro_ordnance_mc51sd_125mm_7.62x51_barrel,Ferro Ordnance Group KG-51SD 125mm 7.62x51,11,17,0.39,13,13,,0.6,-0.17,-652,,,,,2500
@@ -2495,7 +2495,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,steyr_aug_407mm_barrel,Löwenherz AUG A3 5.56x45 407mm,0,0,0.65,-1,-1,,-0.06,0.1,79,,,,,0
 ,,steyr_aug_457mm_barrel,Löwenherz AUG A3 5.56x45 457mm,-1.5,-2.5,0.72,-3,-3,,-0.15,0.15,131,,,,,750
 ,,steyr_aug_508mm_barrel,Löwenherz AUG A3 5.56x45 508mm,-3,-5,0.8,-5,-5,,-0.24,0.21,179,,,,,1000
-,,lowenherz_aug_hbar_620mm_heavy_barrel,Löwenherz AUG HBAR 620mm,-6,-10,1.02,-10,-10,,-0.12,0.21,269,,,,,2000
+,,lowenherz_aug_hbar_620mm_heavy_barrel,Löwenherz AUG HBAR 620mm,-16,0,1.02,-10,-10,,-0.12,0.21,269,,,,,2000
 ,,steyr_aug_nato_350mm_barrel,Löwenherz AUG A3 NATO 5.56x45 350mm,1.5,2.5,0.57,0,0,,0.08,0.01,10,,,,,2100
 ,,steyr_aug_nato_407mm_barrel,Löwenherz AUG A3 NATO 5.56x45 407mm,0,0,0.65,-1,-1,,-0.01,0.1,79,,,,,1500
 ,,steyr_aug_nato_457mm_barrel,Löwenherz AUG A3 NATO 5.56x45 457mm,-1.5,-2.5,0.72,-3,-3,,-0.1,0.15,131,,,,,2250

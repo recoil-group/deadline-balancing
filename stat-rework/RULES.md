@@ -494,7 +494,9 @@ rounded. Their rules:
   stats.
 - **Barrels** (Tezu, 22 December 2026): h + s = 2 E (or the hand-set total) split 40/60
   handling/stability, long and short, whole points, half points when the total is 4 or less. Not
-  shotgun barrels (stability per inch), nor the Mk20, PSG-1 and R700 heavy barrels. This replaces
+  shotgun barrels (stability per inch). Marksman barrels cost less stability: AR-15 24in, HBAR 20in
+  and .223 Wylde 18in split evenly; Mk20, PSG-1, MSG90, R700 heavy, Tabuk, RPK-16 and AUG HBAR keep
+  their earlier handling-heavy splits. This replaces
   the barrel split in the next item.
 - **Front-end parts** (`values/front_sights.csv`): h + s = 2 E in whole points. Barrels, muzzle
   devices, bayonets and suppressor shields 3/4 handling, 1/4 stability, and marksman barrels then

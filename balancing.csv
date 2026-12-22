@@ -987,9 +987,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,northpoint_industries_fang_socom_extended_mlok_handguard,Northpoint Industries FANG SOCOM Extended MLOK,5,3,0.26,-2,-1,,,,,,,,,1600
 ,,northpoint_industries_fang_quad_rail_handguard,Northpoint Industries FANG Quad Rail Extension,2,4,0.3,-2,-4,,,,,,,,,1500
 ,,chillset_scar_rail_extension,Chillset FANG Rail Extension,0,2,0.2,-2,-2,,,,,,,,,1300
-,,ddg_scar_mrex_mk2_mlok_2.2inch_handguard,"DDG FANG MREX MkII MLOK 2.2""",5,3,0.19,-1,0,,,,,,,,,1250
+,,ddg_scar_mrex_mk2_mlok_2.2inch_handguard,"DDG FANG MREX MkII MLOK 2.2""",6,2,0.19,-1,0,,,,,,,,,1250
 ,,ddg_scar_mrex_mk2_mlok_4.25inch_handguard,"DDG FANG MREX MkII MLOK 4.25""",3,3,0.23,-2,-2,,,,,,,,,1750
-,,ddg_scar_mrex_mk2_mlok_6.5inch_handguard,"DDG FANG MREX MkII MLOK 6.5""",1.5,2.5,0.27,-4,-2,,,,,,,,,2000
+,,ddg_scar_mrex_mk2_mlok_6.5inch_handguard,"DDG FANG MREX MkII MLOK 6.5""",0,4,0.27,-4,-2,,,,,,,,,2000
 ,fn_scar_gas_selector,,,,,,,,,,,,,,,,
 ,,edinburg_engineering_scarburator_gen3,Edinburg Engineering FANGburator Gen3,0,0,0.04,0,-2,,,,,,,,,400
 ,,aft_oem_gas_selector,AFT OEM,0,0,0.02,0,0,,,,,,,,,0

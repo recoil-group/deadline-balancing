@@ -52,7 +52,10 @@ nav a{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 20px;color
 nav a:hover{background:var(--soft)}
 nav a.cur{border-left-color:var(--red);background:var(--soft);font-weight:700}
 nav a small{color:var(--mute);font-variant-numeric:tabular-nums}
-nav a.done small{color:var(--ok);font-weight:700}
+nav a.done,nav a.done small{color:var(--ok);font-weight:700}
+nav a.done>span:first-child::after{content:" ✓"}
+nav .grp.done h3 button{color:var(--ok)}
+nav .grp.done h3 small{font-weight:700}
 main{padding:18px 24px 60px}
 .top{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:10px}
 h2{font-size:clamp(26px,3.4vw,38px);line-height:1.05;margin:0;font-stretch:112%;font-weight:800}
@@ -196,7 +199,7 @@ function renderNav(){
   const me=$('who').value.trim().toLowerCase();
   $('nav').innerHTML=['Changes',...TYPES,'Shared parts','Rail attachments','Ammo'].filter(t=>by[t]).map(t=>{
     const gc=counts([...new Set(by[t].filter(x=>!x.dyn).flatMap(keysOf))]);
-    return `<div class="grp ${shut.has(t)?'shut':''}"><h3><button type="button" data-t="${esc(t)}" aria-expanded="${!shut.has(t)}">${t==='Rail attachments'?'MLOK / Picatinny attachments':t==='Changes'?'Activity':t}<small>${gc.done}/${gc.n}</small></button></h3><div class="items">`+by[t].map(s=>{const c=counts(keysOf(s)),cl=claimOf(s.id);return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n&&!s.dyn?'done':''} ${cl&&cl.by.toLowerCase()===me?'mine':''}"><span>${esc(s.name)}</span><small>${s.dyn?keysOf(s).length:c.done+'/'+c.n}</small>${cl?`<span class="cl">Claimed by ${esc(cl.by)}</span>`:''}</a>`}).join('')+'</div></div>'}).join('');
+    return `<div class="grp ${shut.has(t)?'shut':''} ${t!=='Changes'&&gc.done===gc.n?'done':''}"><h3><button type="button" data-t="${esc(t)}" aria-expanded="${!shut.has(t)}">${t==='Rail attachments'?'MLOK / Picatinny attachments':t==='Changes'?'Activity':t}<small>${gc.done}/${gc.n}</small></button></h3><div class="items">`+by[t].map(s=>{const c=counts(keysOf(s)),cl=claimOf(s.id);return `<a href="#${s.id}" data-id="${s.id}" class="${s.id===cur?.id?'cur':''} ${c.done===c.n&&!s.dyn?'done':''} ${cl&&cl.by.toLowerCase()===me?'mine':''}"><span>${esc(s.name)}</span><small>${s.dyn?keysOf(s).length:c.done+'/'+c.n}</small>${cl?`<span class="cl">Claimed by ${esc(cl.by)}</span>`:''}</a>`}).join('')+'</div></div>'}).join('');
   renderClaim();
   const all=[...new Set(SECS.filter(x=>x.id!=='recent'&&!x.dyn).flatMap(keysOf))],c=counts(all);
   $('pct').textContent=(c.n?Math.floor(c.done/c.n*100):100)+'%';

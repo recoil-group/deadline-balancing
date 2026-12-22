@@ -1,4 +1,4 @@
-﻿0.25.4,Tue Dec 22 14:55:06 2026,,,,,,,,,,,,,,,,
+﻿0.25.4,Tue Dec 22 15:20:21 2026,,,,,,,,,,,,,,,,
 id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_recoil,magazine_capacity,barrel_deviation,bullet_damage,bullet_velocity,buck_barrel_deviation,fire_rate,muzzle_loudness,reload_time,price
 ,picatinny,,,,,,,,,,,,,,,,
 ,,paramount_arms_slx_1x_microprism_acss_g2_scope,Paramount Arms SLx 1x MicroPrism ACSS-G2,-1,-1,0.08,,,,,,,,,,,1300
@@ -762,10 +762,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,strikon_scr_ar15_trigger,STRIKON SCR Rifle,0,0,0.06,-2,-2,,,,,,,,,250
 ,,strikon_scr_ar15_frt_trigger,STRIKON SCR Rifle Forced-Reset,2,2,0.06,0,0,,0.15,,,,,,,2250
 ,ar15_trigger_guard,,,,,,,,,,,,,,,,
-,,magtap_enhanced_ar15_mag1186_polymer_trigger_guard,Magtap Enhanced AR-15 MAG1186 Polymer,2.5,2,0.02,,,,,,,,,,,200
-,,talvern_enhanced_ar15_trigger_guard,Talvern Enhanced AR-15,2.5,2.5,0.04,,,,,,,,,,,200
-,,hart_m4a1_trigger_guard,Hart M4 standard,1,1,0.02,,,,,,,,,,,0
-,,smite_industries_polyflex_ar15_trigger_guard,Smite Industries PolyFlex AR-15,3,3,0.08,,,,,,,,,,,400
+,,magtap_enhanced_ar15_mag1186_polymer_trigger_guard,Magtap Enhanced AR-15 MAG1186 Polymer,2.5,1.5,0.02,,,,,,,,,,,200
+,,talvern_enhanced_ar15_trigger_guard,Talvern Enhanced AR-15,2,3,0.03,,,,,,,,,,,200
+,,hart_m4a1_trigger_guard,Hart M4 standard,1,1,0.01,,,,,,,,,,,0
+,,smite_industries_polyflex_ar15_trigger_guard,Smite Industries PolyFlex AR-15,3,3,0.04,,,,,,,,,,,400
 ,m4a1_upper_receiver,,,,,,,,,,,,,,,,
 ,,hart_m4a1_std_upper_receiver,Hart M4 Standard,0,0,0.2,0,0,,,,,,,,,0
 ,,equinox_ex15_upper_receiver,Equinox EX // 15 AR-15,0,0,0.13,0,-1,,,,,,,,,1000
@@ -1285,6 +1285,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,cartesia_productions_mp5_50r_9x19_drum,Cartesia Productions MPi-54 9x19 50R Drum,-6,0,0.83,,,50,,,,,,,0.16,3000
 ,mp5_magazine_bottom_plate,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_mag_plate,MPi-54 Std. Curved Mag,0,0,0.02,,,,,,,,,,,0
+,9mm_mag_assist,,,,,,,,,,,,,,,,
+,,magtap_9mm_mag_assist,Magtap 9mm,0,0,0.02,,,,,,,,,,-0.02,200
 ,magazine_9x19_pp19,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_vityaz_9x19_30r_mag,Kazarov PP-19-01 Vityaz 9x19 30R,0,0,0.34,,,30,,,,,,,,0
 ,,kazarov_saiga_9_9x19_pinned_10r_mag,Kazarov Saiga-9 9x19 Pinned 10R,11,0,0.15,,,10,,,,,,,-0.2,200

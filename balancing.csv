@@ -2947,7 +2947,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,squadsight_orion_eye_cup,Squadsight Orion Front Cup,3,1,0.04,,,,,,,,,,,
 ,leupold_deltapoint_pro_attachment,,,,,,,,,,,,,,,,
 ,,deltapoint_attachment,Strauss DeltaPoint Cap,0,0,0.01,,,,,,,,,,,0
-,,strauss_cq_deltapoint_pro_rear_ironsight,Strauss CQ DeltaPoint Pro Rear,1,0,0.02,,,,,,,,,,,200
+,,strauss_cq_deltapoint_pro_rear_ironsight,Strauss CQ DeltaPoint Pro Rear,1,1,0.02,,,,,,,,,,,200
 ,lrs_1_suppressor,,,,,,,,,,,,,,,,
 ,,ss_lrs1_suppressor,Spike's Tactical Lrs-1,-4,-6,0.33,-12,-22,,-0.15,0.1,80,,,-0.18,,1200
 ,pjs_cqc_handguard,,,,,,,,,,,,,,,,

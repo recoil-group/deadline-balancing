@@ -842,7 +842,7 @@ stellartac_saturn_scope_mount,optic,,,,Blank E stays blank
 steyr_aug_a3_xs_bottom_accessory_rail,optic,0,0,0,E 0 stays 0/0
 steyr_aug_a3sf_60mm_1.5x_scope,optic,0,0,0,E 0 stays 0/0
 steyr_aug_a3sf_60mm_3x_scope,optic,0,0,0,E 0 stays 0/0
-strauss_cq_deltapoint_pro_rear_ironsight,optic,1,0,0.5,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+strauss_cq_deltapoint_pro_rear_ironsight,optic,1,1,1,"Counts as an iron sight: 1 handling, 1 stability (Tezu)"
 strauss_deltapoint_pro_ar,optic,0,0,0,E 0 stays 0/0
 strauss_deltapoint_pro_ar_dloc,optic,0,0,0,E 0 stays 0/0
 strauss_deltapoint_pro_cross_slot,optic,0,0,0,E 0 stays 0/0

@@ -909,7 +909,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,dynamic_development_group_talon_ambi_scar_45_90_safety_selector,Dynamic Development Group Talon Ambi FANG 45/90,2,1,0.02,,,,,,,,,,,300
 ,fn_scar_h_barrel,,,,,,,,,,,,,,,,
 ,,aft_mk20_508mm_barrel,AFT Mk20 508mm,-10,2,1.01,-2,-2,,-0.3,0.09,308,,,,,1500
-,,barreltech_scar20_spiral_508mm_threaded_barrel,"Barreltech AFT 20 Spiral 20"" Threaded",-6,-8,0.94,-4,-2,,-0.15,0.07,358,,,,,2000
+,,barreltech_scar20_spiral_508mm_threaded_barrel,"Barreltech AFT 20 Spiral 20"" Threaded",-5,-7,0.94,-4,-2,,-0.15,0.07,358,,,,,2000
 ,,aft_mk_17_508mm_barrel,AFT MK-17 508mm,-4,-6,0.96,-3,-3,,-0.1,0.06,208,,,,,1500
 ,,barreltech_scar20_spiral_406mm_threaded_barrel,"Barreltech AFT 20 Spiral 16"" Threaded",-0.5,-1.5,0.79,-1,1,,-0.05,0.01,171,,,,,1500
 ,,aft_mk_17_406mm_barrel,AFT MK-17 406mm,0,0,0.81,0,0,,0,0,70,,,,,0

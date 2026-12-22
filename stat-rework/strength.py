@@ -1,14 +1,16 @@
-"""The one definition of a part's strength, in old ergonomics units (rebalance 2, RULES.md section 18).
+"""The one definition of a part's strength, in old ergonomics units (RULES.md section 18).
 
-    strength = 0.5 h + 0.5 s + 0.5 (% reload saved)
+    strength = 0.6 h + 0.4 s + 0.5 (% reload saved)
                - 20 weight - 0.8 horizontal_recoil - 0.6 vertical_recoil
                - 10 barrel_deviation + 10 bullet_damage + 0.005 bullet_velocity
                + 10 fire_rate - 5 muzzle_loudness
 
 The first three terms are the stat term. A part is in line when its stat term equals its old
-ergonomics E, so h + s + % reload saved = 2 E.
+ergonomics E. An even part is h = s = E; moving 2 handling to stability buys 3 stability.
 """
 
+HANDLING = 0.6
+STABILITY = 0.4
 OTHER_TERMS = {
     "weight": -20.0,
     "horizontal_recoil": -0.8,
@@ -34,7 +36,7 @@ def pct_saved(reload_time):
 
 
 def stat_term(h, reload_time, s):
-    return 0.5 * _f(h) + 0.5 * _f(s) + 0.5 * pct_saved(reload_time)
+    return HANDLING * _f(h) + STABILITY * _f(s) + 0.5 * pct_saved(reload_time)
 
 
 def other_terms(cols):

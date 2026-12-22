@@ -6,7 +6,8 @@
 The comparison is against old E from data/source_balancing.csv, or a values/ row's `old_E_relative`
 where it has one (magazines against the slot's default, controls against a plain part). Weapon rows
 and blank E are left out. `reason` names the stated special case a part falls under (RULES.md
-section 18); a part without one is off the rule.
+section 18); a part without one is off the rule. A part that was in line at the 0.5/0.5 weights used
+until 22 December 2026 and has not been re-split since is listed as such, not as off the rule.
 """
 
 import csv
@@ -24,6 +25,7 @@ import strength  # noqa: E402
 from generate import generate, load_values  # noqa: E402
 
 TOLERANCE = 0.5
+OLD_SPLIT = "split at the old 0.5/0.5 weights, not re-split yet"
 RELOAD_EXCEPTIONS = {  # values/reload.csv parts set off the rule on purpose
     "custom_hart_smg_9x19_50r_extension": "magazine anomaly: old E -45, priced like the 95R drum",
     "9x19_glock_stick_31r_vector": "magazine anomaly: old E +16, set like the Glock 31R",
@@ -96,7 +98,11 @@ def main(fams):
         term = strength.stat_term(v.get("handling"), v.get("reload_time"), v.get("stability"))
         if abs(term - e) > TOLERANCE + 1e-9:
             p = profiles.profile_of(it)
-            by_fam[fam].append((n, e, term, v, base is not None, reason(it, v, fixed, p, e)))
+            why = reason(it, v, fixed, p, e)
+            h, rt, s = (v.get(k) or 0.0 for k in ("handling", "reload_time", "stability"))
+            if not why and abs(0.5 * (h + s) + 0.5 * strength.pct_saved(rt) - e) <= TOLERANCE + 1e-9:
+                why = OLD_SPLIT
+            by_fam[fam].append((n, e, term, v, base is not None, why))
 
     total_off = total_bare = 0
     for fam in sorted(checked):

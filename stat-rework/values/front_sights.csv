@@ -1,56 +1,56 @@
 name,family,handling,stability,old_E,why
 aft_mk20_508mm_barrel,barrel,-10,2,-4,"Marksman barrel: barrel rule, then 4 points handling to stability"
-aft_mk_16_254mm_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+aft_mk_16_254mm_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 aft_mk_16_355mm_barrel,barrel,0,0,0,E 0 stays 0/0
-aft_mk_16_457mm_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-aft_mk_17_330mm_barrel,barrel,9,3,6,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+aft_mk_16_457mm_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+aft_mk_17_330mm_barrel,barrel,5,7,6,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 aft_mk_17_406mm_barrel,barrel,0,0,0,E 0 stays 0/0
-aft_mk_17_508mm_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+aft_mk_17_508mm_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 ak308_std_415mm_barrel,barrel,0,0,0,E 0 stays 0/0
-al_qadissiya_tabuk_sniper_600mm_7.62x39_barrel,barrel,-16,0,-8,"Marksman barrel: barrel rule, then 4 points handling to stability"
-ardian_9x19_127mm_kosch_scramjet_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-barreltech_scar20_spiral_406mm_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-bnb_value_line_light_tapered_melonite_ar9_76mm_9x19_barrel,barrel,13,5,9,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cjam_ak_318mm_7.62x39_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cjam_ak_368mm_7.62x39_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+al_qadissiya_tabuk_sniper_600mm_7.62x39_barrel,barrel,-6,-10,-8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+ardian_9x19_127mm_kosch_scramjet_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+barreltech_scar20_spiral_406mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+barreltech_scar20_spiral_508mm_threaded_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+bnb_value_line_light_tapered_melonite_ar9_76mm_9x19_barrel,barrel,7,11,9,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cjam_ak_318mm_7.62x39_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cjam_ak_368mm_7.62x39_barrel,barrel,-3,-5,-4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 cmmg_ar_15_5.56x45_610mm_fluted_r_barrel,barrel,-10,-14,-12,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
-cmmg_mk9_127mm_9x19_barrel,barrel,10,4,7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cmmg_mk9_216mm_9x19_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cmmg_mk9_229mm_9x19_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cmmg_mk9_406mm_9x19_c_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cmmg_mk9_406mm_9x19_m_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-cmmg_mk9_406mm_9x19_r_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+cmmg_mk9_127mm_9x19_barrel,barrel,6,8,7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cmmg_mk9_216mm_9x19_barrel,barrel,2,4,3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cmmg_mk9_229mm_9x19_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cmmg_mk9_406mm_9x19_c_barrel,barrel,-2,-4,-3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cmmg_mk9_406mm_9x19_m_barrel,barrel,-3,-5,-4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+cmmg_mk9_406mm_9x19_r_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 cnc_warrior_m14x1lh_to_5_8x24rh_muzzle_thread_adapter,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-custom_2inch_ar15_barrel,barrel,15,5,6,AntonALog67 PR 82 (Tezu 2026-12-22)
-custom_ak308_7.62x51_415mm_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+custom_2inch_ar15_barrel,barrel,8,12,6,"total 20 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+custom_ak308_7.62x51_415mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 diemaco_tri_ad_i_mount,barrel,0,0,0,E 0 stays 0/0
 egs_orthocone_45_piston,barrel,0,0,0,E 0 stays 0/0
 egs_orthocone_suppressor,barrel,-3,-5,-5,"Suppressor: 2E split 40/60 handling/stability, whole points; value -4 (Tezu buff 2026-12-20)"
 ex_call_ar_15_.223wylde_457mm_spiral_6groove_m_barrel,barrel,-6,-8,-7,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
-ferro_ordnance_mc51_211mm_7.62x51_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-ferro_ordnance_mc51k_145mm_7.62x51_barrel,barrel,30,10,20,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-ferro_ordnance_mc51sd_125mm_7.62x51_barrel,barrel,21,7,14,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+ferro_ordnance_mc51_211mm_7.62x51_barrel,barrel,4,6,5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+ferro_ordnance_mc51k_145mm_7.62x51_barrel,barrel,10,15,20,"total 25 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+ferro_ordnance_mc51sd_125mm_7.62x51_barrel,barrel,11,17,14,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 fireline_bayonet_thread_adapter_for_ak12,barrel,0,0,0,E 0 stays 0/0
 fristadt_arms_5.56x45_406mm_oracle_barrel,barrel,-4,-6,-5,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
-fristadt_arms_9x19_406mm_oracle_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+fristadt_arms_9x19_406mm_oracle_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 gt_24_1/2,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-hahn_precision_works_pm_9x18_110mm_threaded_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-hart_633_doe_178mm_9x19_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-hart_m4a1_5.56x45_190mm_govt_p_barrel,barrel,9,3,4,AntonALog67 PR 82 (Tezu 2026-12-22)
-hart_m4a1_5.56x45_267mm_govt_c_barrel,barrel,6,2,3,AntonALog67 PR 82 (Tezu 2026-12-22)
-hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,3,1,1,AntonALog67 PR 82 (Tezu 2026-12-22)
+hahn_precision_works_pm_9x18_110mm_threaded_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+hart_633_doe_178mm_9x19_barrel,barrel,4,6,5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+hart_m4a1_5.56x45_190mm_govt_p_barrel,barrel,5,7,4,"total 12 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+hart_m4a1_5.56x45_267mm_govt_c_barrel,barrel,3,5,3,"total 8 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,1.5,2.5,1,"total 4 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hart_m4a1_5.56x45_368mm_govt_c_barrel,barrel,0,0,0,E 0 stays 0/0
-hart_m4a1_5.56x45_368mm_socom_c_barrel,barrel,-1,0,-1,AntonALog67 PR 82 (Tezu 2026-12-22)
+hart_m4a1_5.56x45_368mm_socom_c_barrel,barrel,-0.5,-0.5,-1,"total -1 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hart_m4a1_front_side_sling_swivel,barrel,3,1,2,"Default 3/4 handling, 1/4 stability"
 hdts_ump45_200mm_threaded_barrel,barrel,0,0,-2,"0/0; old ergo -2 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
-hi_dog_hdd_tactical_scarh_267mm_7.62x51_barrel,barrel,18,6,12,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+hi_dog_hdd_tactical_scarh_267mm_7.62x51_barrel,barrel,10,14,12,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hilt_defense_scar47_394mm_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_g3_406mm_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_g3_457mm_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
 hk_mp5_9x19_225mm_barrel,barrel,0,0,0,E 0 stays 0/0
-hk_mp5sd_9x19_146mm_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-hk_msg90a1_threaded_600mm_barrel,barrel,-13,1,-6,"Marksman barrel: barrel rule, then 4 points handling to stability"
+hk_mp5sd_9x19_146mm_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+hk_msg90a1_threaded_600mm_barrel,barrel,-7,-11,-6,"total -18 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hk_psg1_bull_650mm_barrel,barrel,-13,1,-5,"Marksman barrel: barrel rule, then 4 points handling to stability; round-8 value -6"
 hk_ump45_200mm_flanged_barrel,barrel,0,0,0,E 0 stays 0/0
 hk_ump9_200mm_flanged_barrel,barrel,0,0,0,E 0 stays 0/0
@@ -63,64 +63,64 @@ ips_5.56x45_4inch_barrel_extension,barrel,-4,-2,-3,"Muzzle device: 3/4 handling,
 ips_7.62x51_1inch_barrel_extension,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 ips_7.62x51_2inch_barrel_extension,barrel,-3,-1,-2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 ips_7.62x51_4inch_barrel_extension,barrel,-4,-2,-3,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-iwrm_vulcan_paragon_l5_357mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_l5_44mag_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l5_357mag_barrel,barrel,2,4,,"total 6 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_l5_44mag_barrel,barrel,0.5,1.5,,"total 2 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_l5_50ae_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_l6_357mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_l6_44mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_l6_50ae_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk19_357mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk19_44mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk19_50ae_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_l6_357mag_barrel,barrel,-1,-2,,"total -3 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_l6_44mag_barrel,barrel,-4,-5,,"total -9 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_l6_50ae_barrel,barrel,-5,-7,,"total -12 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk19_10inch_44mag_barrel,barrel,-3,-5,,"total -8 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,barrel,-4,-7,,"total -11 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk19_357mag_barrel,barrel,2,3,,"total 5 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk19_44mag_barrel,barrel,-0.5,-1.5,,"total -2 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk19_50ae_barrel,barrel,-4,-6,,"total -10 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,barrel,-4,-6,,"total -10 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 iwrm_vulcan_paragon_mk1_357mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk1_44mag_barrel,barrel,,,,Blank E stays blank
-iwrm_vulcan_paragon_mk7_50ae_barrel,barrel,,,,Blank E stays blank
+iwrm_vulcan_paragon_mk1_44mag_barrel,barrel,-2,-4,,"total -6 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+iwrm_vulcan_paragon_mk7_50ae_barrel,barrel,-3,-5,,"total -8 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 izhevsk_pm_9x18_94mm_barrel,barrel,0,0,0,E 0 stays 0/0
 kalis_scalar_140mm_10mm_threaded_barrel,barrel,0,0,0,E 0 stays 0/0
 kalis_scalar_140mm_40sv_threaded_barrel,barrel,0,0,0,E 0 stays 0/0
 kalis_scalar_140mm_45acp_threaded_barrel,barrel,0,0,0,E 0 stays 0/0
 kalis_scalar_140mm_9x19_threaded_barrel,barrel,0,0,0,E 0 stays 0/0
-kalis_scalar_165mm_10mm_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_165mm_40sv_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_165mm_45acp_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_165mm_9x19_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_406mm_10mm_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_406mm_40sv_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_406mm_45acp_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kalis_scalar_406mm_9x19_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kazarov_ak105_314mm_5.45x39_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kazarov_ak74_415mm_5.45x39_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kazarov_akm_415mm_7.62x39_barrel,barrel,-9,-3,-6,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kazarov_aks74u_210mm_5.45x39_barrel,barrel,12,4,8,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+kalis_scalar_165mm_10mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_165mm_40sv_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_165mm_45acp_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_165mm_9x19_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_406mm_10mm_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_406mm_40sv_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_406mm_45acp_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kalis_scalar_406mm_9x19_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kazarov_ak105_314mm_5.45x39_barrel,barrel,2,4,3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kazarov_ak74_415mm_5.45x39_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kazarov_akm_415mm_7.62x39_barrel,barrel,-5,-7,-6,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kazarov_aks74u_210mm_5.45x39_barrel,barrel,6,10,8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 kazarov_pp-19-01_238mm_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
-kazarov_saiga_9_345mm_9x19_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_416a5_11i_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_416a5_12.5i_barrel,barrel,1,1,1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+kazarov_saiga_9_345mm_9x19_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_416a5_11i_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_416a5_12.5i_barrel,barrel,0.5,1.5,1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 kf_416a5_14.5i_barrel,barrel,0,0,0,E 0 stays 0/0
-kf_416a5_16.5i_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_416a5_20i_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_416c_9.0i_barrel,barrel,6,2,4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_416d_10.4i_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+kf_416a5_16.5i_barrel,barrel,-2,-4,-3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_416a5_20i_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_416c_9.0i_barrel,barrel,3,5,4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_416d_10.4i_barrel,barrel,2,4,3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 kf_416d_14.5i_barrel,barrel,0,0,0,E 0 stays 0/0
-kf_416d_16.5i_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_416d_20i_barrel,barrel,-10,-4,-7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kf_spi54l_9x19_421mm_barrel,barrel,-9,-3,-6,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+kf_416d_16.5i_barrel,barrel,-2,-4,-3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_416d_20i_barrel,barrel,-6,-8,-7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kf_spi54l_9x19_421mm_barrel,barrel,-5,-7,-6,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 kosch_10mm_114mm_barrel,barrel,0,0,0,E 0 stays 0/0
 kosch_9x19_114mm_barrel,barrel,0,0,0,E 0 stays 0/0
-krb_9x19_406mm_kosch_match_grade_polygonal_threaded_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-krn_10mm_117mm_kosch_match_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-krn_10mm_132mm_kosch_match_threaded_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-lowenherz_aug_hbar_620mm_heavy_barrel,barrel,-16,0,-8,"Marksman barrel: barrel rule, then 4 points handling to stability"
-lowenherz_spp_sdf_432mm_9x19_barrel,barrel,-12,-4,-8,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+krb_9x19_406mm_kosch_match_grade_polygonal_threaded_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+krn_10mm_117mm_kosch_match_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+krn_10mm_132mm_kosch_match_threaded_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+lowenherz_aug_hbar_620mm_heavy_barrel,barrel,-6,-10,-8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+lowenherz_spp_sdf_432mm_9x19_barrel,barrel,-6,-10,-8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 lowenherz_tmp_mp9_130mm_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
-mosin_514mm_barrel,barrel,10,4,7,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-mosin_730mm_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+mosin_514mm_barrel,barrel,6,8,7,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+mosin_730mm_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 mosin_bramit_7.62x54r_suppressor,barrel,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
-mosin_sawn_off_200mm_barrel,barrel,37,13,25,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-mosin_sawn_off_220mm_barrel,barrel,33,11,22,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+mosin_sawn_off_200mm_barrel,barrel,20,30,25,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+mosin_sawn_off_220mm_barrel,barrel,18,26,22,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 mp_133_510mm_barrel,barrel,2,1,1.5,"Barrel: handling as before (3/4 of 2E); stability +1 (set default) + 0.6 per inch vs the 510mm default, cap 10 (Tezu 2026-12-19: longer = steadier, less handy); MP-133 handling matched to the R870 drop-off with length (Tezu 2026-12-19)"
 mp_133_510mm_rib_barrel,barrel,3,1,2,"Barrel: handling as before (3/4 of 2E); stability +1 (set default) + 0.6 per inch vs the 510mm default, cap 10 (Tezu 2026-12-19: longer = steadier, less handy); MP-133 handling matched to the R870 drop-off with length (Tezu 2026-12-19)"
 mp_133_540mm_barrel,barrel,1,0,0,"Barrel: handling as before; stability +1 (set default) - 0.6 per inch vs the 510mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
@@ -136,14 +136,14 @@ mp_133_750mm_rib_barrel,barrel,-4,-5,-9.5,"Barrel: handling as before; stability
 mp_133_sawn_off_340mm_barrel,barrel,4,5,4,"Barrel: handling as before; stability +1 (set default) - 0.6 per inch vs the 510mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 odin_works_tiduro_modular_compensator,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 omega_ump45_200mm_trilug_barrel,barrel,0,0,-1,"0/0; old ergo -1 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
-pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,1,0,1,AntonALog67 PR 82 (Tezu 2026-12-22)
-pcm_mpi54n_9x19_225mm_barrel,barrel,-1,0,-0.5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,4,1,2,AntonALog67 PR 82 (Tezu 2026-12-22)
+pac_ks1_5.56x45_348mm_heavy_dimpled_m_barrel,barrel,0.5,0.5,1,"total 1 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+pcm_mpi54n_9x19_225mm_barrel,barrel,-0.5,-0.5,-0.5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+primabarrels_ar15_modern_series_5.56x45_292mm_govt_c_barrel,barrel,2,3,2,"total 5 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 ptr_32_7.62x39_406mm_5-8x24_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-ptr_32_7.62x39_406mm_m14x1lh_barrel,barrel,0,0,0,E 0 stays 0/0
-ptr_32_7.62x39_457mm_5-8x24_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-ptr_32_7.62x39_457mm_m14x1lh_barrel,barrel,-4,-2,-3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,barrel,12,4,5,AntonALog67 PR 82 (Tezu 2026-12-22)
+ptr_32_7.62x39_406mm_m14x1lh_barrel,barrel,-0.5,-0.5,0,"total -1 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+ptr_32_7.62x39_457mm_5-8x24_barrel,barrel,-2,-4,-4,"total -6 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+ptr_32_7.62x39_457mm_m14x1lh_barrel,barrel,-3,-4,-3,"total -7 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+quix_tacticals_ar15_127mm_5.56_nitride_barrel_custom_gastube,barrel,6,10,5,"total 16 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 r870_211mm_sawn_off,barrel,10,9,5,"Barrel: handling as before; stability +2 (set default) - 0.6 per inch vs the 508mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 r870_325mm_sawn_off,barrel,9,6,6,"Barrel: handling as before; stability +2 (set default) - 0.6 per inch vs the 508mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
 r870_325mm_sawn_off_vent_ribs,barrel,10,6,6.5,"Barrel: handling as before; stability +2 (set default) - 0.6 per inch vs the 508mm default, cap 8 (Tezu 2026-12-20: longer = less stable; weapon base +10 stability)"
@@ -157,54 +157,54 @@ rat_worx_aug_5.56x45_supp_adapter,barrel,0,0,0,E 0 stays 0/0
 resiliant_suppressors_obsidian_9_body,barrel,-3,-5,-4,"Suppressor: 2E split 40/60 handling/stability, whole points"
 resiliant_suppressors_obsidian_9_extension,barrel,-2,-4,-3,"Suppressor: 2E split 40/60 handling/stability, whole points"
 rhodesian_halbek_muzzle_device,barrel,-4,-2,-3,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-roosevelt_model_700_419mm_.308_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-roosevelt_model_700_419mm_.308_threaded_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+roosevelt_model_700_419mm_.308_barrel,barrel,2,4,3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+roosevelt_model_700_419mm_.308_threaded_barrel,barrel,2,4,3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 roosevelt_model_700_508mm_.308_heavy_barrel,barrel,-3,5,1,"Marksman barrel: barrel rule, then 4 points handling to stability"
 roosevelt_model_700_508mm_.308_heavy_threaded_barrel,barrel,-3,5,1,"Marksman barrel: barrel rule, then 4 points handling to stability"
 roosevelt_model_700_559mm_.308_barrel,barrel,0,0,0,E 0 stays 0/0
 roosevelt_model_700_610mm_.308_barrel,barrel,-0.5,-1.5,-1,"Longer than the 559mm default: 2E split 40/60 handling/stability, half points (Tezu 2026-12-22)"
 roosevelt_model_700_610mm_.308_threaded_barrel,barrel,-0.5,-1.5,-1,"Longer than the 559mm default: 2E split 40/60 handling/stability, half points (Tezu 2026-12-22)"
 roosevelt_model_700_660mm_.308_barrel,barrel,-1.5,-2.5,-2,"Longer than the 559mm default: 2E split 40/60 handling/stability, half points (Tezu 2026-12-22)"
-rsa_sg58_210mm_premium_pistol_barrel,barrel,19,7,13,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
-rsa_sg58_305mm_barrel,barrel,12,4,8,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
-rsa_sg58_330mm_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
+rsa_sg58_210mm_premium_pistol_barrel,barrel,10,16,13,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+rsa_sg58_305mm_barrel,barrel,6,10,8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+rsa_sg58_330mm_barrel,barrel,4,6,5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 rsa_sg58_406mm_barrel,barrel,0,0,0,E 0 stays 0/0
 rsa_sg58_406mm_fluted_barrel,barrel,0,0,0,E 0 stays 0/0
-rsa_sg58_457mm_barrel,barrel,-7,-3,-5,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
-rsa_sg58_533mm_barrel,barrel,-15,-5,-10,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
+rsa_sg58_457mm_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+rsa_sg58_533mm_barrel,barrel,-8,-12,-10,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 sanxian_qbz95_463mm_barrel,barrel,,,,Blank E stays blank
 sic_sturmer_p226_oem_4.4inch_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
-sic_sturmer_p226_oem_5inch_threaded_9x19_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-sic_sturmer_p229_oem_3.9inch_9x19_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-sic_sturmer_p229_oem_4.4inch_threaded_9x19_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-sig_sauer_p320_compact_3.9inch_9x19_barrel,barrel,6,2,4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-sig_sauer_p320_compact_4.6inch_threaded_9x19_barrel,barrel,1,1,1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+sic_sturmer_p226_oem_5inch_threaded_9x19_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+sic_sturmer_p229_oem_3.9inch_9x19_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+sic_sturmer_p229_oem_4.4inch_threaded_9x19_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+sig_sauer_p320_compact_3.9inch_9x19_barrel,barrel,3,5,4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+sig_sauer_p320_compact_4.6inch_threaded_9x19_barrel,barrel,0.5,1.5,1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 sig_sauer_p320_full_4.7inch_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
-sig_sauer_p320_full_5.5inch_threaded_9x19_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+sig_sauer_p320_full_5.5inch_threaded_9x19_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 spiderweb_bpr_suppressor_system_srm_6,barrel,-2,-4,-3,"Suppressor: 2E split 40/60 handling/stability, whole points"
-steyr_aug_350mm_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+steyr_aug_350mm_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 steyr_aug_407mm_barrel,barrel,0,0,0,E 0 stays 0/0
-steyr_aug_457mm_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-steyr_aug_508mm_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-steyr_aug_nato_350mm_barrel,barrel,3,1,2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+steyr_aug_457mm_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+steyr_aug_508mm_barrel,barrel,-3,-5,-4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+steyr_aug_nato_350mm_barrel,barrel,1.5,2.5,2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 steyr_aug_nato_407mm_barrel,barrel,0,0,0,E 0 stays 0/0
-steyr_aug_nato_457mm_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-steyr_aug_nato_508mm_barrel,barrel,-6,-2,-4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-steyr_aug_para_9x19_325mm_threaded_barrel,barrel,6,2,4,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-steyr_aug_para_9x19_420mm_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-suppressors_inc_p226_5inch_threaded_9x19_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+steyr_aug_nato_457mm_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+steyr_aug_nato_508mm_barrel,barrel,-3,-5,-4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+steyr_aug_para_9x19_325mm_threaded_barrel,barrel,3,5,4,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+steyr_aug_para_9x19_420mm_barrel,barrel,2,4,3,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+suppressors_inc_p226_5inch_threaded_9x19_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 suppressors_inc_qd_asr_mount,barrel,0,0,0,E 0 stays 0/0
 target_sports_mt026_mount,barrel,0,0,0,E 0 stays 0/0
 tt33_116mm_barrel,barrel,0,0,0,E 0 stays 0/0
-tt33_124mm_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+tt33_124mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 tubewerx_m15x1rh_to_5_8x24_thread_adapter,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 uk_vz59_546mm_straight_profile_barrel,barrel,5,7,6,"Marksman barrel: barrel rule, then 4 points handling to stability"
-vai_9x19_114mm_kosch_match_grade_fluted_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-vai_9x19_127mm_kosch_match_grade_fluted_threaded_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-val_bor_p229_4.4inch_threaded_9x19_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+vai_9x19_114mm_kosch_match_grade_fluted_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+vai_9x19_127mm_kosch_match_grade_fluted_threaded_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+val_bor_p229_4.4inch_threaded_9x19_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 wesson_slug_610mm_cantilever,barrel,-5,3,-1,"Marksman barrel: barrel rule, then 4 points handling to stability"
 whitner_defense_edc_x9_102mm_9x19_barrel,barrel,0,0,0,E 0 stays 0/0
-whitner_defense_edc_x9_127mm_threaded_9x19_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+whitner_defense_edc_x9_127mm_threaded_9x19_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 whtnls_a1_m4a1_5.56x45_508mm_govt_r_barrel,barrel,-7,-11,-9,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
 whtnls_m4a1_5.56x45_406mm_govt_m_barrel,barrel,-3,-5,-4,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
 whtnls_m4a1_5.56x45_406mm_socom_c_barrel,barrel,-2,-4,-3,"Longer than the 14.5in default: 2E split 40/60 handling/stability, whole points (Tezu 2026-12-22)"
@@ -340,8 +340,8 @@ kazarov_aks74u_front_sight_post,iron_sight,1,1,1,"Iron sight: sight picture, 3/4
 kazarov_aks74u_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_aks74u_rear_sight_block,iron_sight,,,,Blank E stays blank
 kazarov_group_ak12_gen1_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-kazarov_group_ak12k_314mm_barrel,iron_sight,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-kazarov_group_std_rpk16_559mm_barrel,iron_sight,-16,0,-8,"Marksman barrel: barrel rule, then 4 points handling to stability"
+kazarov_group_ak12k_314mm_barrel,iron_sight,4,6,5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+kazarov_group_std_rpk16_559mm_barrel,iron_sight,-6,-10,-8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 kazarov_pp-19-01_vityaz_front_sight_block,iron_sight,0,0,0,E 0 stays 0/0
 kazarov_pp-19-01_vityaz_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_pp-19-01_vityaz_rear_sight_block,iron_sight,0,0,0,E 0 stays 0/0

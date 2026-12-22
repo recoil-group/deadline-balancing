@@ -55,9 +55,9 @@ chillset_scar_rail_extension,handguard,0,2,,1,1,Longer/worse than standard: 4/5 
 cugir_pm_md63_wooden_bottom_handguard,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
 cugir_pm_md63_wooden_bottom_handguard_alt,handguard,12,14,,13,13,Longer/worse than standard: 4/5 of the gap off handling
 cugir_pm_md63_wooden_sharkfin_bottom_handguard,handguard,14,16,,17,15,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 18/16)
-cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,handguard,18,16,,17,17,Shorter/better than standard: 4/5 of the gap to handling
+cugir_pm_md63_wooden_sharkfin_bottom_handguard_alt,handguard,14,16,,17,15,Matches its twin (AbsolvedOfGuilt 8b040aa: ak handguards EPIC; was 18/16)
 cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,handguard,14,16,,17,15,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 18/16)
-cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,handguard,18,16,,17,17,Shorter/better than standard: 4/5 of the gap to handling
+cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard_alt,handguard,14,16,,17,15,Matches its twin (AbsolvedOfGuilt 8b040aa: ak handguards EPIC; was 18/16)
 ddg_qd_3slot_rail_bottom,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_3slot_rail_side,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"
 ddg_qd_3slot_rail_top,handguard,-0.5,-0.5,,-0.5,-0.5,"Rail panel/cover/section: half points, h+s = 2E keeps each step distinct"

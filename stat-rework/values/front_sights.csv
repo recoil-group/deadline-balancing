@@ -227,7 +227,7 @@ bd_mp9n_bottom_accessory_rail,handguard,-1,-1,-1,Kept: already even at 2E
 dexgrip_m4_forward_picatinny_rail,handguard,-5,-5,-5,"Mount, riser or rail: weight on top, even split"
 handguard_flip_up_sight,handguard,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 handguard_flip_up_sight_folded,handguard,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-hk_ump_bottom_handguard_rail,handguard,0,0,-0.5,"Set to 0/0 (Tezu 2026-12-20)"
+hk_ump_bottom_handguard_rail,handguard,0,0,-0.5,Set to 0/0 (Tezu 2026-12-20)
 ihs_aug_a3_sa_cqc_left_rail,handguard,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 ihs_aug_a3_sa_cqc_right_rail,handguard,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 li_jiahao_acp95_top_rail_for_qbz,handguard,8,8,8,"Mount, riser or rail: weight on top, even split"
@@ -634,7 +634,7 @@ azimuth_duty4s_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling
 azimuth_duty5_lens_caps,optic,1,1,1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 azimuth_duty5_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 azimuth_ecro_kosch_adapter_plate,optic,0,0,0,E 0 stays 0/0
-azimuth_ecro_p2_reflex_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+azimuth_ecro_p2_reflex_sight,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 azimuth_electronic_g2_red_dot,optic,0,0,0,E 0 stays 0/0
 azimuth_micro_lrp_qd_mount,optic,0,0,0,E 0 stays 0/0
 azimuth_micro_spacer_high_39mm,optic,0,0,0,E 0 stays 0/0
@@ -713,8 +713,8 @@ holostar_aero_rear_cover,optic,1,0,0.5,"Unmagnified optic: like irons, 3/4 handl
 holostar_aero_rear_cover_folded,optic,1,1,1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_aero_std_mount,optic,0,0,0,E 0 stays 0/0
-holostar_hx508t_gr_x2_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holostar_hx508t_rd_x2_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holostar_hx508t_gr_x2_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holostar_hx508t_rd_x2_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_hx510c_gr_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_hx510c_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holosun_hs401g5,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
@@ -727,7 +727,7 @@ holotec_exps2_mount,optic,0,0,0,E 0 stays 0/0
 holotec_exps3_holo_sight,optic,-1,-1,-2,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 holotec_exps3_mount,optic,0,0,0,E 0 stays 0/0
 holotec_g33_3x_magnifier,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holotec_helx_mini_red_dot,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holotec_helx_mini_red_dot,optic,2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holotec_magn_7mm_riser_1,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 holotec_magn_7mm_riser_2,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 holotec_owl_lens_caps,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
@@ -797,9 +797,9 @@ pu_scope_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 pup_light_25mm_flashlight_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 r870_std_rear_sight,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
 resolute_ind_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
-rk_b25_angled_mount,optic,0,0,-1,"RK grip mount: handling and stability cost removed (Tezu 2026-12-22)"
-rk_foregrip_mount,optic,0,0,-0.5,"RK grip mount: stability cost cut (Tezu 2026-12-22)"
-rk_short_foregrip_mount,optic,0,-0.5,-0.5,"RK grip mount: stability cost cut (Tezu 2026-12-22)"
+rk_b25_angled_mount,optic,0,0,-1,RK grip mount: handling and stability cost removed (Tezu 2026-12-22)
+rk_foregrip_mount,optic,0,0,-0.5,RK grip mount: stability cost cut (Tezu 2026-12-22)
+rk_short_foregrip_mount,optic,0,-0.5,-0.5,RK grip mount: stability cost cut (Tezu 2026-12-22)
 rs_regulate_ak_301m_front_biased_lower_mount,optic,0,0,0,E 0 stays 0/0
 rs_regulate_ak_303m_full_length_lower_mount,optic,0,0,0,E 0 stays 0/0
 rs_regulate_akm_30mm_scope_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
@@ -846,10 +846,10 @@ strauss_cq_deltapoint_pro_rear_ironsight,optic,1,0,0.5,"Iron sight: sight pictur
 strauss_deltapoint_pro_ar,optic,0,0,0,E 0 stays 0/0
 strauss_deltapoint_pro_ar_dloc,optic,0,0,0,E 0 stays 0/0
 strauss_deltapoint_pro_cross_slot,optic,0,0,0,E 0 stays 0/0
-strauss_deltapoint_pro_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-strauss_deltapoint_reflex_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+strauss_deltapoint_pro_sight,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+strauss_deltapoint_reflex_sight,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 strauss_mark_4_carry_handle_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
-swampfox_kingslayer_micro_reflex_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+swampfox_kingslayer_micro_reflex_sight,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 swampfox_picatinny_drd_footprint_mount,optic,0,0,0,E 0 stays 0/0
 swampfox_trihawk_3x30_prism_scope,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 taclite_mrac_gen2_mounting_coupler,optic,0,0,0,E 0 stays 0/0
@@ -909,13 +909,13 @@ virticon_compact_acog_3x24_ta50c_red_alt,optic,-4,-2,-3,"Unmagnified optic: like
 virticon_compact_arcs_3x24_ta50c_green,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 virticon_compact_arcs_3x24_ta50c_red,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 virticon_compact_arcs_ac12041_mount,optic,0,0,0,E 0 stays 0/0
-virticon_cro_reflex_sight,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+virticon_cro_reflex_sight,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 virticon_dr33_mount,optic,0,0,0,E 0 stays 0/0
 virticon_dr34_ac12036_mount,optic,0,0,0,E 0 stays 0/0
 virticon_dr34_rmr_adapter,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-virticon_drd_dr01_type2_auto_led_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-virticon_drd_dr05_dual_illuminated_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-virticon_drd_dr06_type2_adj_led_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+virticon_drd_dr01_type2_auto_led_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+virticon_drd_dr05_dual_illuminated_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+virticon_drd_dr06_type2_adj_led_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 virticon_rm35_arcs_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 virticon_rm44_rear_sight_mount,optic,0,0,0,E 0 stays 0/0
 virticon_rmr_ac32066_offset,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
@@ -982,3 +982,4 @@ whitehouse_rush_qe_g14_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0
 whitehouse_rush_qe_g18_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0
 aug_a3sf_top_rail_2,optic,1,1,0,"Built-in front and rear irons on the AUG A3SF top rail: counts as an iron, +1 handling and stability (Tezu)"
 target_sports_mmh94_mlok_top,optic,1,0.5,1,AbsolvedOfGuilt 8a0cc53: g3 stats review
+steinbach_mps_pistol_sight,,-2,-1,,buff pistol optics

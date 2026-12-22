@@ -214,6 +214,8 @@ r870_std_trigger,zero,,,,,,Remington 870 trigger group,high,Only-choice part wit
 ravaryn_arms_sic_p_series_skeletonized_hammer,zero,,,,,,unidentified (aftermarket skeletonized SIG P-series hammer),low,Hidden hammer; its benefit is in recoil; no ergonomics value.,
 resolute_bolt,handling,,,,,,"unidentified (aftermarket Mosin bolt, likely bent-handle conversion)",low,Bolt with integrated handle; operated control so handling like bolt handles,"misfiled: really a bolt handle (integrated, no child handle slot); treat as bolt handle"
 retrospect_cnc_ak_model_a_fire_selector,handling,,,,,,"unidentified (CNC enhanced AK selector, possibly airsoft-derived)",low,"Enhanced AK selector, easier to operate; handling per family default.",
+rf_defense_akm_sf_a_fire_selector,handling,,,,,,,medium,Enhanced AK selector body; handling per family default,
+rf_defense_akm_sf_a_handle,handling,,,,,,,medium,Lever for the SF-A selector; the pair totals the FireLine enhanced safety,
 rise_blitz_trigger,even,,,,,,RISE Armament Blitz single-stage trigger,high,3-3.5 lb speed/performance single-stage trigger with fast reset; not a precision trigger,
 roosevelt_model_700_.308_bolt_face,zero,,,,,,Remington 700 bolt body,high,Container for bolt plug and firing pin; no value,
 roosevelt_model_700_bolt_plug,zero,,,,,,Remington 700 bolt shroud,high,"Hidden only-choice internal, no effect",

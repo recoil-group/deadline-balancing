@@ -225,6 +225,10 @@ sanxian_qbz95_yma95_3x_scope,optic_compact,,,,,,QBZ-95 YMA-95 3x carry-handle sc
 sc_irregulars_cap_front,zero,,,,,,unidentified,none,"Cosmetic cap, no effect",
 sc_irregulars_cap_rear,zero,,,,,,unidentified,none,"Cosmetic cap, no effect",
 sc_irregulars_omm_micro_mount,mount,,,,,,Irregular Defense OMM Micro riser,high,Modular 2.3in riser for T2 footprint; mount default,
+steinbach_mps_pistol_sight,optic_compact,,,,,,,high,Enclosed micro reflex sight; compact optic handling only,
+steinbach_mps_sight_side_panels,zero,,,,,,,medium,Housing panels for the MPS sight; no own value,
+flap_defense_flapyou_t1_mount,mount,,,,,,,medium,T1/T2 riser; mount default,
+flap_defense_flapyou_xl_t1_mount,mount,,,,,,,medium,Taller T1/T2 riser; mount default,
 sc_irregulars_omm_pic_mount,mount,,,,,,Irregular Defense OMM PIC mount,high,Modular elevated riser mount; mount default,
 scipio4t_folded_lens_caps,optic_compact,,,,,,SIG Sauer Romeo4T flip lens caps (open),medium,Cap accessory of a compact red dot; follows its host profile.,special: cosmetic accessory whose value only makes sense alongside the Romeo4T host
 scipio4t_lens_caps,optic_compact,,,,,,SIG Sauer Romeo4T lens caps,medium,Cap accessory of a compact red dot; follows its host profile.,special: cosmetic accessory whose value only makes sense alongside the Romeo4T host
@@ -360,3 +364,4 @@ z24_covers,optic_scope,,,,,,Hensoldt Fero-Z24 lens covers,medium,Cover accessory
 z_rail_side_mount1,mount,,,,,,generic side Picatinny rail section,high,Side rail section; mount.,
 z_rail_side_mount2,mount,,,,,,generic side Picatinny rail section,high,Side rail section; mount.,
 zt_ap_cap,handling,,,,,,unidentified,none,Unidentified cap with a large +5; no basis to deviate from the current handling-only mount rule.,special: orphan row with no set; +5 is large for a cap; lead should check what it is
+veles_b_18_klassika_dust_cover_mount,mount,,,,,,,high,AK dust cover picatinny rail; mount default,

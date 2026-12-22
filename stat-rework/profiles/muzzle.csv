@@ -68,6 +68,9 @@ kazarov_group_6ch60_ak12_suppressor,handling,,,,,,Kalashnikov 6Ch60 AK-12 suppre
 kazarov_group_ak12k_5.45x39_flash_hider,handling,,,,,,Kalashnikov AK-12K flash hider,medium,Short-barrel factory flash hider; muzzle default,special: only choice on AK-12K barrel and hosts the AK-12 muzzle slot
 kazarov_pp-19-01_vityaz_9x19_suppressor,handling,,,,,,Kalashnikov PP-19-01 Vityaz suppressor,high,Factory SMG suppressor; muzzle default,
 kazarov_pp-19-01_vityaz_std_muzzle_brake_compensator,handling,,,,,,Kalashnikov PP-19-01 Vityaz standard muzzle device,high,Factory SMG brake/comp; muzzle default,
+kazarov_saiga_9_9x19_muzzle_brake,handling,,,,,,,high,Factory carbine brake; muzzle default,
+shock_industries_candy_chipper_556_muzzle_brake,handling,,,,-1,-1,,medium,Vertical-focused brake; strength matched to the caliber peers,
+shock_industries_candy_chipper_762_muzzle_brake,handling,,,,-1,-1,,medium,Vertical-focused brake; strength matched to the caliber peers,
 krn_10mm_kosch_thread_protector,handling,,,,,,KRISS Vector 10mm thread protector,medium,Thread cap; tiny bit of muzzle bulk only,
 lantac_dgn762b_asr_muzzle_brake,handling,,,,,,Lantac Dragon DGN762B ASR brake,high,ASR-mount muzzle brake; muzzle default,special: hosts the ASR mount slot
 lantac_dgnak47b_7.62x39_muzzle_brake,handling,,,,,,LANTAC Dragon AK47 brake,high,Aggressive AK brake; handling only,

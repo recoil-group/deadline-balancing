@@ -1,4 +1,4 @@
-﻿0.25.4,Thu Dec 10 21:20:26 2026,,,,,,,,,,,,,,,,
+﻿0.25.4,Mon Dec 21 16:53:03 2026,,,,,,,,,,,,,,,,
 id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_recoil,magazine_capacity,barrel_deviation,bullet_damage,bullet_velocity,buck_barrel_deviation,fire_rate,muzzle_loudness,reload_time,price
 ,picatinny,,,,,,,,,,,,,,,,
 ,,paramount_arms_slx_1x_microprism_acss_g2_scope,Paramount Arms SLx 1x MicroPrism ACSS-G2,-1,-1,0.08,,,,,,,,,,,1300
@@ -50,16 +50,17 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,holotec_553_hood,HOLOTEC 553 Hood,0,0,0,,,,,,,,,,,0
 ,,holostar_hx510c_reflex,HoloStar HX510C,-3,-1,0.08,,,,,,,,,,,1500
 ,,holostar_hx510c_gr_reflex,HoloStar HX510C-GR,-3,-1,0.08,,,,,,,,,,,1700
-,,pro_tactical_tactical_lightweight_vertical_grip,P.R.O Tactical Lightweight Vertical,3,7,0.11,-4,-1,,,,,,,,,400
+,,fad_defense_tactical_lightweight_vertical_grip,F.A.D. Defense Lightweight Vertical,3,7,0.11,-4,-1,,,,,,,,,400
 ,,emberfield_mg_kemper_xl_reflex_sight,EmberField MG Kemper XL Reflex,-10,-4,0.19,,-1,,0.25,,,,,,,2000
 ,,aft_rear_sight_base,AFT Standard,0,0,0.01,,,,,,,,,,,200
 ,,gbrs_group_azimuth_hydra_mount_kit,GBRS Group Hydra Mount Kit For Azimuth,0,0,0.17,,,,,,,,,,,1000
 ,,grip_pod_gps_02_body,Grip Pod Systems GPS-02,0,0,0.15,0,0,,,,,,,,,1100
 ,,holosun_hs401g5,HoloStar HS401G5,-3,-1,0.2,,,,,,,,,,,800
 ,,holosun_ls321g,HoloStar LS321G,-1,-1,0.13,,-1,,,,,,,,,800
-,,insight_technology_an_peq_5_cvl,Percept Technology CVL AN/PEQ-5,-1,-1,0.07,,,,,,,,,,,600
-,,insight_technology_an_peq_2a_tpial,Percept Technology TPIAL AN/PEQ-2A,-1,-1,0.11,,-1,,,,,,,,,750
-,,insight_technology_wmx200_fixed_mount_tactical_illuminator,Percept Technology WMX200 Tactical Illuminator w/ Fixed Non-Rotating Mount,0,0,0.1,,,,,,,,,,,1200
+,,percept_technology_an_peq_5_cvl,Percept Technology CVL AN/PEQ-5,-1,-1,0.07,,,,,,,,,,,600
+,,percept_technology_an_peq_2a_tpial,Percept Technology TPIAL AN/PEQ-2A,-1,-1,0.11,,-1,,,,,,,,,750
+,,percept_technology_wmx200_fixed_mount_tactical_illuminator,Percept Technology WMX200 Tactical Illuminator w/ Fixed Non-Rotating Mount,0,0,0.1,,,,,,,,,,,1200
+,,percept_technology_m3x_tactical_flashlight,Percept Technology M3X Tactical,0,0,0.06,,,,,,,,,,,600
 ,,pac_11rib_railpanel,PAC 11 Rib,1.5,2,0.07,,,,,,,,,,,600
 ,,pac_2rib_railpanel,PAC 2 Rib,0.5,0.5,0.02,,,,,,,,,,,100
 ,,pac_4rib_railpanel,PAC 4 Rib,0.5,1,0.03,,,,,,,,,,,200
@@ -74,6 +75,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,khf_34mm_iea,KHF I-E-A 34mm,-1,-1,0.11,,,,,,,,,,,500
 ,,l3harrison_atpial_an_peq_15,N4 Harrison ATPIAL AN/PEQ-15,0,-1,0.11,,-1,,,,,,,,,1200
 ,,l3harrison_mipim_an_peq_16b,N4 Harrison MIPIM AN/PEQ-16B,0,-1,0.15,,-2,,,,,,,,,2000
+,,steinbach_dlam_a3_n_green_laser,Steinbach DLAM-A3-N Green,0,-1,0.1,,-1,,,,,,,,,1400
+,,steinbach_dlam_a3_n_red_laser,Steinbach DLAM-A3-N Red,0,-1,0.1,,-1,,,,,,,,,1100
+,,steinbach_ht_laser_mount,Steinbach HT Laser Mount,0,0,0.02,,,,,,,,,,,100
 ,,leroux_qd_lt_101,LeRoux QD LT-101,0,0,0.04,,,,,,,,,,,1000
 ,,las_tac_2,LAS/TAC 2,0,0,0.05,,,,,,,,,,,750
 ,,strauss_deltapoint_pro_ar,Strauss DeltaPoint PRO AR,0,0,0.07,,,,,,,,,,,300
@@ -113,6 +117,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,rk_b25_angled_mount,Rk B25 angled,-1,-1,0.03,0,0,,,,,,,,,500
 ,,rk_foregrip_mount,Rk foregrip,0,-1,0.03,0,0,,,,,,,,,200
 ,,rk_short_foregrip_mount,Rk short foregrip,0,-1,0.02,0,0,,,,,,,,,200
+,,firm_#23_quick_detach_pistol_grip_mount,F.I.R.M. #23 QD Pistol Grip,0,-1,0.04,0,0,,,,,,,,,400
+,,hart_a2_foregrip_version_pistol_grip,Hart A2 Foregrip,6,6,0.08,-3,-3,,,,,,,,,300
 ,,virticon_dr33_mount,Virticon DR33 DRD,0,0,0.02,,,,,,,,,,,300
 ,,rtm_pillau_tactical_grip,RTM Pillau Tactical,2,6,0.07,-3,-3,,,,,,,,,300
 ,,vectorworks_leap01_swo100_1.42_mount,"Vectorworks LEAP/01 SWO100 1.42""",0,0,0.04,,,,,,,,,,,500
@@ -149,6 +155,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,um_3_wilson,UM3,-1,-1,0.06,,,,,,,,,,,300
 ,,harmony_fast_lpvo_30mm_mount,Harmony FAST LPVO 30mm,0,0,0.1,,,,,,,,,,,750
 ,,harmony_fast_micro_mount,Harmony Fast Micro,0,0,0.06,,,,,,,,,,,500
+,,flap_defense_flapyou_t1_mount,Flap Defense Flapyou T1,0,0,0.05,,,,,,,,,,,400
+,,flap_defense_flapyou_xl_t1_mount,Flap Defense Flapyou XL T1,0,0,0.06,,,,,,,,,,,450
 ,,harmony_fast_optics_riser,Harmony FAST Optics,0,0,0.04,,,,,,,,,,,500
 ,,atg_ms_qd_foregrip,ATG MS QD,2,6,0.15,-6,-1,,,,,,,,,500
 ,,atg_super_slim_vertical_foregrip,ATG Super Slim Vertical,3,7,0.1,-1,-5,,,,,,,,,300
@@ -259,7 +267,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hera_arms_ccs_stock,Eris Arms CSS,15,15,0.21,-9,-12,,,,,,,,,600
 ,,ak12_gen1_std_stock,Kazarov Group AK-12 Gen 1,16,16,0.22,-12,-7,,,,,,,,,750
 ,,hart_m4ss_stock,Hart M4SS,16,16,0.2,-9,-7,,,,,,,,,0
-,,lmt_sopmod,LMT Sopmod,18,18,0.24,-5,-13,,,,,,,,,700
+,,smt_sopmod_ar15_stock,SMT SOPMOD AR-15,18,20,0.24,-6,-14,,,,,,,,,700
 ,,whtnls_xm177_car,Whitnalls XM177 CAR,19,13,0.14,-6,-11,,,,,,,,,500
 ,,thordsen_frs15_cover_stock,Thordsen FRS-15 Cover,4,6,0.1,0,0,,,,,,,,,600
 ,,magtap_rts_carbine_stock,Magtap RTS Carbine,17,17,0.23,-9,-9,,,,,,,,,900
@@ -274,7 +282,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_akm_spring,Kazarov AKM,0,0,0.03,,,,,,,,,,,0
 ,,kazarov_aks74_spring,Kazarov AKS-74,0,0,0.03,,,,,,,,,,,0
 ,ak_fixed_stock,,,,,,,,,,,,,,,,
-,,pro_tactical_uas_akn_p,P.R.O Tactical UAS AKN P,16,16,0.33,-7,-14,,,,,,,,,700
+,,fad_defense_uas_akn_p,F.A.D. Defense UAS AKN P,16,16,0.33,-7,-14,,,,,,,,,700
 ,,kazarov_ak74_polymer_6p20_sb7,Kazarov AK-74 Polymer 6P20 Sb.7,12,18,0.22,-8,-11,,,,,,,,,600
 ,,kazarov_ak74_wooden_6p20_sb5,Kazarov AK-74 Wooden 6P20 Sb.5,12,18,0.29,-9,-12,,,,,,,,,0
 ,,kazarov_akm_wooden_6p1_sb5,Kazarov AKM Wooden 6P1 Sb.5,12,18,0.29,-9,-12,,,,,,,,,0
@@ -382,12 +390,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,virticon_arcs_ta11d_bac_carry_handle,Virticon ARCS TA11D BAC,-3,-3,0.2,,-2,,,,,,,,,1900
 ,,hart_retro_a1_scope_carry_handle_mount,Hart Retro A1 Scope Carry Handle,-1,-1,0.05,,,,,,,,,,,0
 ,,ultracross_4x20_scope_carry_handle_mount,UltraCROSS 4x20 Scope Carry Handle,-1,-1,0.05,,,,,,,,,,,300
-,,insight_technology_an_paq_4a_carry_handle_mount,Percept Technology AN/PAQ-4A Carry Handle,0,0,0.08,,,,,,,,,,,200
+,,percept_technology_an_paq_4a_carry_handle_mount,Percept Technology AN/PAQ-4A Carry Handle,0,0,0.08,,,,,,,,,,,200
 ,cosmic_tactical_saturn_mount,,,,,,,,,,,,,,,,
 ,,stellartac_saturn_4x_red_scope,StellarTAC SATURN 4x Red Fiber Scope,-3,-3,0.2,,-1,,,,,,,,,1000
 ,,stellartac_saturn_4x_green_scope,StellarTAC SATURN 4x Green Fiber Scope,-3,-3,0.2,,-1,,,,,,,,,1200
 ,insight_tech_anpaq4a,,,,,,,,,,,,,,,,
-,,insight_technology_an_paq_4a_ir_laser,Percept Technology AN/PAQ-4A,-1,-1,0.14,,-2,,,,,,,,,1000
+,,percept_technology_an_paq_4a_ir_laser,Percept Technology AN/PAQ-4A,-1,-1,0.14,,-2,,,,,,,,,1000
 ,magtap_mbus_frontsight_post,,,,,,,,,,,,,,,,
 ,,magtap_mbus_gen2_frontsight_post,Magtap MBUS Gen2 Sight,0,0,0,,,,,,,,,,,0
 ,magtap_mbus_rearsight_post,,,,,,,,,,,,,,,,
@@ -532,6 +540,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,azimuth_duty5_lens_caps,Azimuth DutyM5,1,1,0.01,,,,,,,,,,,0
 ,acro_footprint,,,,,,,,,,,,,,,,
 ,,azimuth_ecro_p2_reflex_sight,Azimuth ECRO P-2 Reflex,-3,-1,0.05,,,,,,,,,,,1200
+,,steinbach_mps_pistol_sight,Steinbach MPS Pistol,-3,-1,0.04,,,,,,,,,,,1100
+,,steinbach_mps_sight_side_panels,Steinbach MPS Side Panels,,,,,,,,,,,,,,0
 ,susat_scope_footprint,,,,,,,,,,,,,,,,
 ,,usi_l12a1_susat_combat_optic,"United Scientific Industries L12A1 ""SUSAT"" Combat Optic",-3,-3,0.25,,-2,,,,,,,,,950
 ,susat_backup_sights,,,,,,,,,,,,,,,,
@@ -714,8 +724,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,behemoth_tacticals_featureless_grip,Behemoth tacticals featureless,0,0,0.05,-6,-2,,,,,,,,,700
 ,,hera_arms_cqr_gen1_pistol_grip_stock,CQR PGS,8,12,0.45,-13,-18,,,,,,,,,2000
 ,,gral_s_pistol_grip,Gral-S,3,3,0.07,-4,-5,,,,,,,,,500
-,,fit_deluxe_ar15_truegrip,FIT Deluxe AR-15 Suregrip,7,7,0.08,-1,0,,,,,,,,,1500
-,,fit_deluxe_truegrip_palm_shelf,FIT Deluxe Suregrip,1,5,0.06,0,0,,,,,,,,,200
+,,dexgrip_deluxe_ar15_truegrip,DexGrip Deluxe AR-15 TrueGrip,7,7,0.08,-1,0,,,,,,,,,1500
+,,dexgrip_deluxe_truegrip_palm_shelf,DexGrip Deluxe TrueGrip,1,5,0.06,0,0,,,,,,,,,200
 ,,pmm_scar_modified_grip_rogue,Everetts Machining FANG Modified Rogue Non-Beavertail,6,6,0.08,-2,-6,,,,,,,,,600
 ,,mcs_premier_avp_grip,MCS Premier AVP,7,11,0.06,0,-1,,,,,,,,,700
 ,,kf_ar15_battlegrip,KF AR-15 Battlegrip,5,5,0.08,-5,-4,,,,,,,,,800
@@ -819,7 +829,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,target_sports_mt026_mount,Target Sports MT026 Tri-Rail,0,0,0.1,,,,,,,,,,,400
 ,,diemaco_tri_ad_i_mount,Diemaco TRI-AD I,0,0,0.06,,,,,,,,,,,600
 ,,hart_m4a1_front_side_sling_swivel,Hart Front Side Sling Swivel,3,1,0.05,,,,,,,,,,,300
-,,fit_m4_forward_picatinny_rail,FIT M4 Forward Picatinny,-5,-5,0.21,-2,-2,,0.05,,,,,,,800
+,,dexgrip_m4_forward_picatinny_rail,DexGrip M4 Forward Picatinny,-5,-5,0.21,-2,-2,,0.05,,,,,,,800
 ,windham_weaponry_mount,,,,,,,,,,,,,,,,
 ,,windsor_armory_sling_swivel,Windsor Armory Sling,1,1,0.03,,,,,,,,,,,100
 ,ar_mag_assists,,,,,,,,,,,,,,,,
@@ -831,10 +841,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ar_bolt,,,,,,,,,,,,,,,,
 ,,ar_bolt,M4 Bolt,,,,,,,,,,,,,,0
 ,ar15_plastic_handguard_bottom_mount,,,,,,,,,,,,,,,,
-,,pro_tactical_upr_16_4_bottom,P.R.O Tactical UPR 16/4 Picatinny Rail,-3,-3,0.06,2,2,,,,,,,,,400
+,,fad_defense_upr_16_4_bottom,F.A.D. Defense UPR 16/4 Picatinny Rail,-3,-3,0.06,2,2,,,,,,,,,400
 ,,cosmotac_marsv2_bottom,CosmoTac MARSV2 Picatinny Rail,-2,-2,0.07,1,5,,,,,,,,,300
 ,ar15_plastic_handguard_top_mount,,,,,,,,,,,,,,,,
-,,pro_tactical_upr_16_4_top,P.R.O Tactical UPR 16/4 Picatinny Rail,-3,-3,0.06,,,,,,,,,,,400
+,,fad_defense_upr_16_4_top,F.A.D. Defense UPR 16/4 Picatinny Rail,-3,-3,0.06,,,,,,,,,,,400
 ,,cosmotac_marsv2_top,CosmoTac MARSV2 Picatinny Rail,-2,-2,0.07,,,,,,,,,,,300
 ,mk9_upper_receiver,,,,,,,,,,,,,,,,
 ,,cmmg_mk9_upper_receiver,CmmG MK9,0,0,0.14,0,0,,,,,,,,,0
@@ -1410,7 +1420,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,r870_handguard,,,,,,,,,,,,,,,,
 ,,r870_speedfeed_handguard,Roosevelt SpeedFeed,4,4,0.14,-5,-5,,,,,,,,,0
 ,,r870_magtap_moe_handguard,Magtap MOE Rem870,8,8,0.17,-2,-2,,,,,,-0.03,,,750
-,,pro_tactical_pr870_handguard,P.R.O Tactical PR870,6,6,0.22,-4,-5,,,,,,0.06,,,600
+,,fad_defense_pr870_handguard,F.A.D. Defense PR870,6,6,0.22,-4,-5,,,,,,0.06,,,600
 ,r870_receiver,,,,,,,,,,,,,,,,
 ,,r870_std_receiver,Standard Roosevelt Model 870,0,0,1.3,0,0,,,,,,,,,0
 ,,r870_serbu_shorty_receiver,Roosevelt Tampa Shorty,11,5,1.1,2,2,,,,,,,,-0.1,1000
@@ -1436,12 +1446,13 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,r870_barrel_rear_sight,,,,,,,,,,,,,,,,
 ,,r870_std_rear_sight,Roosevelt Standard Barrel,1,1,0.02,,,,,,,,,,,0
 ,ak_dust_cover,,,,,,,,,,,,,,,,
-,,pro_tactical_ak74_pdc_dust_cover,PRO Tactical AK74 PDC,4,4,0.17,-3,-3,,,,,,,,,1000
+,,fad_defense_ak74_pdc_dust_cover,F.A.D. Defense AK74 PDC,4,4,0.17,-3,-3,,,,,,,,,1000
 ,,kazarov_ak74m_6p34_01_dust_cover,Kazarov AK-74M 6P34 0-1,7,7,0.11,-3,-4,,,,,,,,,500
 ,,kazarov_ak74_6p1_01_dust_cover,Kazarov AK-74 6P1 0-1,6,6,0.09,-3,-3,,,,,,,,,0
 ,,veles_b_33_ak_dust_cover,Veles B-33 AK,4,4,0.19,-3,-4,,,,,,,,,2000
-,,akademia_bastion_dust_cover,AKademia bastion,3,3,0.21,-4,-5,,,,,,,,,1200
+,,akadence_bastion_dog_leg_ak_dust_cover,Akadence Bastion Dog Leg,3,3,0.21,-4,-5,,,,,,,,,1200
 ,,northeast_industries_alpha_ak_series_railed_top_cover,Northeast Industries ALPHA AK Series Railed Top Cover,5,5,0.24,-4,-3,,,,,,,,,2000
+,,cag_mk3_slim_ak_chassis_rear_dust_cover,CAG MK3 Slim AK Chassis Rear,1,1,0.06,-1,-1,,,,,,,,,500
 ,ak_carbine_dust_cover,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_6p26_sb7_dust_cover,Kazarov AKS-74U 6P26 Sb.7,8,8,0.13,-2,-3,,,,,,,,,0
 ,,fireline_pilgrim_aksu_dust_cover,FireLine Pilgrim AKSU Railed,7,7,0.16,-2,-3,,,,,,,,,1500
@@ -1450,6 +1461,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,si_ak_drop_on_rail,Smite Industries AK,-1,-1,0.06,,,,,,,,,,,1000
 ,,akm_rear_sight_6p1_sb2_1,6P1 Sb.2-1,1,1,0.03,,0,,,,,,,,,0
 ,,kazarov_ak74_6p1_sb2_rear_sight,Kazarov AK-74 6P1 Sb.2,1,1,0.01,,,,,,,,,,,0
+,,cag_mk3_ak_chassis_rear_ironsight,CAG MK3 AK Chassis Rear,1,1,0.01,,,,,,,,,,,200
 ,ak_carbine_rear_sight,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_rear_sight,Kazarov AKS-74U,1,1,0.01,,,,,,,,,,,0
 ,ak_rs_block,,,,,,,,,,,,,,,,
@@ -1472,7 +1484,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,adron_cobra_mount,Adron Cobra,-3,-3,0.23,0,-1,,,,,,,,,750
 ,,npz_usp_1_4x_1p29_tulip,NPZ USP-1 4X (1P29) Tulip,-2,-2,0.34,0,-2,,,,,,,,,1000
 ,,veles_chelomo_pso1,Veles ChelOMO PSO-1 4x24,-3,-3,0.27,0,-1,,,,,,,,,900
-,,sag_bit_low_profile_dovetail_mount,SAG Bit Low Profile Dovetail Mount,-2,-2,0.08,0,-1,,,,,,,,,1200
+,,cag_bit_low_profile_dovetail_mount,CAG Bit Low Profile Dovetail Mount,-2,-2,0.08,0,-1,,,,,,,,,1200
 ,,sag_bit_rail,SAG Bit Low Profile Dovetail Mount,,,,,,,,,,,,,,0
 ,,geiss_zfk_4x25_scope,Geiss ZFK 4x25 Scope,-3,-3,0.27,0,-1,,,,,,,,,1300
 ,,chelomo_pk_a_1x20_dovetail_scope,ChelOMO PK-A 1x20 Scope,-3,-1,0.19,,,,,,,,,,,1000
@@ -1481,6 +1493,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ak_gas_tube,,,,,,,,,,,,,,,,
 ,,kazarov_akm_6p1_sb1_2_gastube,Kazarov AKM 6P1 Sb.1-2,0,0,0.08,,,,,,,,,,,0
 ,,ultimak_m1_b_gastube,UltiMAK M1-B,0,0,0.12,-1,-1,,,,,,,,,800
+,,cag_mk3_slim_ak_chassis_gastube,CAG MK3 Slim AK Chassis,0,0,0.07,,,,,,,,,,,300
 ,,kazarov_ak74_6p20_sb1_2_gastube,Kazarov AK-74 6P20 Sb.1-2,0,0,0.08,,,,,,,,,,,0
 ,ak_carbine_gastube,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_6p26_sb1_2_gastube,Kazarov AKS-74U 6P26 Sb.1-2,0,0,0.05,,,,,,,,,,,0
@@ -1627,6 +1640,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_ak74_fire_selector,Kazarov AK-74,0,0,0.02,,,,,,,,,,,0
 ,,retrospect_cnc_ak_model_a_fire_selector,Retrospect Modified CNC AK Model A,1,1,0.01,,,,,,,,,,,750
 ,,fireline_ak_enhanced_safety_fire_selector,FireLine AK Enhanced Safety,2,1,0.03,,,,,,,,,,,900
+,,rf_defense_akm_sf_a_fire_selector,RF Defense AKM SF-A,1,0,0.02,,,,,,,,,,,400
+,,rf_defense_akm_sf_a_handle,RF Defense AKM SF-A Handle,1,1,0.01,,,,,,,,,,,500
 ,ak_carbine_lower,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_lower_receiver,Kazarov AKS-74U,1,1,0.32,2,2,,,,,,,,,0
 ,aks74u_barrel,,,,,,,,,,,,,,,,
@@ -1681,19 +1696,24 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_b_31_gen1_rail_mount,Veles B-31S Gen 1 Rail Mount,0,0,0.1,-2,-2,,,,,,,,,1000
 ,,veles_b_19_rail_mount,Veles B-19 Rail Mount,0,0,0.08,-1.5,-2,,,,,,,,,750
 ,,veles_b_19n_rail_mount,Veles B-19N Rail Mount,0,0,0.06,-1,-2,,,,,,,,,800
+,,veles_b_22_top_mount,Veles B-22 Top Mount,0,0,0.04,0,-1,,,,,,,,,750
 ,,veles_b_31_leader_rail_mount,"Veles ""Leader"" Rail Mount",1,1,0.13,-3,-1,,,,,,,,,1600
 ,,6p20_polymer_sb9_upper_piece,AK74 Std. Polymer 6P20 Sb.9 Upper Piece,0,0,0.03,0,-1,,,,,,,,,300
 ,,veles_b_32_klassika_rail_mount,"Veles B-32 Klassika Extra Long ""Space Blaster"" Rail Mount",-3,-3,0.23,-3,-4,,,,,,,,,2000
 ,,veles_b_31lv_sport_rail_mount,"Veles B-31LV ""Sport"" Rail Mount",1,1,0.14,-2,-3,,,,,,,,,1200
+,,veles_b_31l_sport_rail_mount,"Veles B-31L ""Sport"" Rail Mount",1,1,0.15,-2,-3,,,,,,,,,1100
+,,veles_b_18_klassika_dust_cover_mount,"Veles B-18 ""Klassika"" Dust Cover Mount",0,0,0.06,,,,,,,,,,,750
 ,,northeast_industries_alpha_ak_series_6inch_mlok_upper_handguard,Northeast Industries ALPHA AK Series 6 Inch MLOK Upper,0,0,0.04,-2,0,,,,,,,,,800
 ,,northeast_industries_alpha_ak_series_10inch_mlok_upper_handguard,Northeast Industries ALPHA AK Series 10 Inch MLOK Upper,0,0,0.07,-2,-1,,,,,,,,,800
+,,cag_mk3_slim_ak_chassis_4_slot_upper_handguard,CAG MK3 Slim AK Chassis 4 Slot Upper,3,3,0.15,-3,-4,,,,,,,,,1600
+,,cag_mk3_slim_ak_chassis_7_slot_upper_handguard,CAG MK3 Slim AK Chassis 7 Slot Upper,3,3,0.2,-3,-5,,,,,,,,,1800
 ,,5.45_design_aggressor_ak_upper_handguard,"5.45 DESIGN ""Aggressor"" AK Upper Handguard",0,0,0.07,-1,-2,,,,,,,,,0
 ,,5.45_design_aggressor_ak_handguard_rails,"5.45 DESIGN ""Aggressor"" AK Handguard",0,0,0.13,-2,-2,,,,,,,,,0
 ,ak_carbine_hanguard_top_cover,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_wooden_6p26_sb6_upper_handguard,Kazarov AKS-74U Wooden 6P26 Sb.6,0,0,0.04,-1,-1,,,,,,,,,0
 ,ak_grip,,,,,,,,,,,,,,,,
 ,,veles_rk3_ak_pistol_grip,Veles RK-3 AK,7,7,0.11,-5,-2,,,,,,,,,1000
-,,ak12_gen1_pistol_grip,AK-12 Gen 1,5,5,0.1,-6,-3,,,,,,,,,800
+,,kazarov_ak12_gen1_pistol_grip,Kazarov Group AK-12 Gen 1,5,5,0.1,-6,-3,,,,,,,,,800
 ,,kazarov_ak74_bakelite_6p4_sb8v,Kazarov AK-74 Bakelite 6p4 Sb.8v,4,4,0.09,-4,-4,,,,,,,,,0
 ,,ss_apex_ak_ar15_adapter,StarSurp APEX AK AR-15 Grip adapter,-1,-1,0.03,,,,,,,,,,,1500
 ,,kazarov_ak74_polymer_6p1_sb8,Kazarov AK-74 Polymer 6p1 Sb.8,4,4,0.07,-4,-4,,,,,,,,,300
@@ -1701,6 +1721,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_pp-19-01_vityaz_pistol_grip,Kazarov PP-19-01 Vityaz Polymer,6,6,0.09,-4,-4,,,,,,,,,300
 ,,us_pine_ak_pistol_grip,US Pine AK,6,6,0.08,-3,-5,,,,,,,,,900
 ,,magtap_moa_k2_ak_pistol_grip,Magtap MOA-K2 AK,7,7,0.1,-4,-3,,,,,,,,,800
+,,bufgun_a2_rogue_ak_pistol_grip,Bufgun A2 Rogue AK,4,8,0.08,-4,-4,,,,,,,,,500
 ,ak_handguard_retainer,,,,,,,,,,,,,,,,
 ,,kazarov_ak_handguard_retainer,Kazarov AK-74,0,0,0.01,,,,,,,,,,,0
 ,ak_carbine_hanguard_retainer,,,,,,,,,,,,,,,,
@@ -1724,6 +1745,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_b_10l_sport_lower_handguard,"Veles B-10L ""Sport"" Lower",9,13,0.09,-7,-6,,,,,,,,,1100
 ,,northeast_industries_alpha_ak_series_6inch_mlok_lower_handguard,Northeast Industries ALPHA AK Series 6 Inch MLOK Lower,10,14,0.15,-8,-4,,,,,,,,,1200
 ,,northeast_industries_alpha_ak_series_10inch_mlok_lower_handguard,Northeast Industries ALPHA AK Series 10 Inch MLOK Lower,5,13,0.21,-11,-7,,,,,,,,,1600
+,,cag_mk3_slim_ak_chassis_4_slot_lower_handguard,CAG MK3 Slim AK Chassis 4 Slot Lower,11,8,0.16,-7,-8,,-0.04,,,,,,,1300
+,,cag_mk3_slim_ak_chassis_7_slot_lower_handguard,CAG MK3 Slim AK Chassis 7 Slot Lower,5,14,0.21,-9,-9,,-0.04,,,,,,,1700
 ,,cugir_pm_md63_wooden_sharkfin_mlok_bottom_handguard,Cugir PM MD63 Wooden Sharkfin MLOK Bottom,18,16,0.15,-9,-8,,,,,,,,,1500
 ,,tas_rs47_lower_handguard,TAS RS47 Lower,7,13,0.14,-7,-7,,,,,,,,,750
 ,zenitco_leader_kit,,,,,,,,,,,,,,,,
@@ -1754,6 +1777,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tas_rs47_lower_handguard_alt,TAS RS47 Lower,7,13,0.14,-7,-7,,,,,,,,,750
 ,zenitco_rail_extension,,,,,,,,,,,,,,,,
 ,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0.05,0,-1,,,,,,,,,600
+,,veles_dl_1_sport_handguard_extension,"Veles DL-1 ""Sport"" Handguard",0,0,0.06,0,-1,,,,,,,,,500
 ,ak_magwell,,,,,,,,,,,,,,,,
 ,,iron_claw_tactical_gen2_ak_magwell_system,Iron Claw Tactical Gen2 AK,2,0,0.08,,,,,,,,,,-0.02,1000
 ,mp133_barrel,,,,,,,,,,,,,,,,
@@ -1880,7 +1904,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,izhevsk_pm_9x18_std_frame,Izhevsk PM 9x18 Standard Frame,0,0,0.2,,,,,,,,,,,0
 ,makarov_pistol_grip,,,,,,,,,,,,,,,,
 ,,izhevsk_pm_bakelite_grip,Izhevsk PM Bakelite,0,0,0.06,0,0,,,,,,,,,0
-,,pro_tactical_pm_g_pistol_grip,P.R.O Tactical PM-G,2,2,0.12,-1,-1,,,,,,,,,1000
+,,fad_defense_pm_g_pistol_grip,F.A.D. Defense PM-G,2,2,0.12,-1,-1,,,,,,,,,1000
 ,,truelock_custom_pm_tactic_kit_pistol_grip,TrueLock Custom PM Tactic Kit,1,1,0.21,-2,-2,,,,,,,,,2000
 ,,khorovod_pm_pistol_grip,Khorovod PM,3,3,0.11,0,0,,,,,,,,,800
 ,,pm_laser_ltsu_pm_laser,PM-Laser LTsU PM Laser,2,2,0.15,0,-2,,,,,,,,,1500
@@ -2617,6 +2641,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_pp-19-01_vityaz_front_trunnion,Kazarov PP-19-01 Vityaz,0,0,0.06,,,,,,,,,,,0
 ,pp19_lower,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_vityaz_lower_receiver,Kazarov PP-19-01 Vityaz,0,0,0.2,,,,,,,,,,,0
+,,kazarov_saiga_9_lower_receiver,Kazarov Saiga-9,4,4,0.18,-2,-2,,,,,,,,,500
 ,pp19_fire_selector,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_vityaz_fire_selector,Kazarov PP-19-01 Vityaz,0,0,0.02,,,,,,,,,,,0
 ,pp19_trigger,,,,,,,,,,,,,,,,
@@ -2679,6 +2704,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,noxtec_5.56x45_qd_flash_hider,Noxtec 5.56x45 QD,3,1,0.07,-10,-13,,0,0,0,,,0,,500
 ,,noxtec_stream_556k_suppressor,Noxtec Stream 556K,0,0,0.23,-14,-15,,-0.08,0.02,30,,,-0.05,,2500
 ,,felix_defense_rumbler_muzzle_brake,Felix Defense Rumbler,-1,-1,0.11,-12,-18,,0,0,0,,,0.06,,1000
+,,shock_industries_candy_chipper_556_muzzle_brake,Shock Industries Candy Chipper 5.56x45,-1,-1,0.09,-5,-27,,0,0,0,,,0.07,,1000
 ,9x19_muzzle_device,,,,,,,,,,,,,,,,
 ,,custom4port,CUSTOM4PORT,-3,-1,0.07,-10,-2,,0,0,10,,,,,500
 ,,fd917,FD917,-6,-10,0.25,-6,-14,,-0.08,0.14,200,,,,,2000
@@ -2687,6 +2713,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,alphadog_alpha9,Alpha Dog Alpha 9 9x19,-5,-7,0.22,-7,-9,,-0.08,0.14,75,,,-0.13,,1000
 ,,kazarov_pp-19-01_vityaz_9x19_suppressor,Kazarov PP-19-01 Vityaz 9x19,-4,-6,0.23,-10,-10,,-0.08,0.13,25,,,-0.2,,1200
 ,,kazarov_pp-19-01_vityaz_std_muzzle_brake_compensator,Kazarov PP-19-01 Vityaz Std.,-1,-1,0.04,-6,-7,,0,0,0,,,0.03,,100
+,,kazarov_saiga_9_9x19_muzzle_brake,Kazarov Saiga-9 9x19,-1,-1,0.05,-7,-7,,0,0,0,,,0.04,,200
 ,,sig_srd9_9x19,SIC SRD 9 9x19mm,-3,-5,0.23,-10,-9,,-0.04,0.12,50,,,-0.15,,1500
 ,,9x19_rotor43_8chamber_pf940_suppressor,Rotor 43 8 Chambered 9x19 PF940,-4,-6,0.24,-9,-11,,-0.05,0.14,100,,,-0.18,,1000
 ,,9x19_naughty_9,Naughty-9,-2,-2,0.18,-8,-8,,-0.02,0.06,25,,,-0.05,,900
@@ -2742,6 +2769,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,suppressors_inc_osprey45_gen1_45acp_suppressor_7.62x51_piston,Suppressors Inc. Osprey 45 Gen 1 .45ACP w/ 7.62x51 Piston,-4,-6,0.21,-9,-14,,-0.08,0.05,100,,,-0.12,,1500
 ,,suppressors_inc_osprey45_gen1_45acp_suppressor_7.62x51_piston_flipped,Suppressors Inc. Osprey 45 Gen 1 .45ACP w/ 7.62x51 Piston Flipped,-4,-6,0.21,-9,-14,,-0.08,0.05,100,,,-0.12,,1500
 ,,lantac_dgn762b_asr_muzzle_brake,PGTac DGN762B-ASR,-1,-1,0.09,-15,-12,,0,0,0,,,0.05,,1000
+,,shock_industries_candy_chipper_762_muzzle_brake,Shock Industries Candy Chipper 7.62x51,-1,-1,0.11,-5,-26,,0,0,0,,,0.08,,1000
 ,,ips_7.62x51_1inch_barrel_extension,"IPS 1"" 7.62x51",-1,-1,0.05,0,-1,,0.05,0,20,,,0,,500
 ,,ips_7.62x51_2inch_barrel_extension,"IPS 2"" 7.62x51",-3,-1,0.09,0,-2,,0.1,0,40,,,-0.01,,750
 ,,ips_7.62x51_4inch_barrel_extension,"IPS 4"" 7.62x51",-4,-2,0.17,0,-4,,0.2,0,80,,,-0.02,,1000
@@ -2811,7 +2839,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sg58_std_grip,RSA SG58 Standard,1,1,0.08,-5,-5,,,,,,,,,0
 ,,rsa_sg58_m249_saw_style_pistol_grip,RSA SG58 SAW Style,5,1,0.1,-5,-4,,,,,,,,,1500
 ,,protac_ergonomic_ag_far_pistol_grip,PRO Tactical Ergonomic AG-FAR,0,4,0.1,-6,-5,,,,,,,,,750
-,,fit_far_truegrip_pistol_grip,FIT FAR TrueGrip,0,3,0.1,-7,-5,,,,,,,,,1000
+,,dexgrip_far_truegrip_pistol_grip,DexGrip FAR TrueGrip,0,3,0.1,-7,-5,,,,,,,,,1000
 ,,rsa_sg58_wooden_grip,RSA SG58 Wooden,0,0,0.11,-8,-6,,,,,,,,,750
 ,sa58_handguard,,,,,,,,,,,,,,,,
 ,,rsa_sg58_belgian_style_full_length_handguard,RSA SG58 Belgian Style Full Length,4,12,0.3,-16,-17,,0.03,,,,,,,0
@@ -3078,7 +3106,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,slk_butt_pad,,,,,,,,,,,,,,,,
 ,,magtap_moa_sl_k_carbine_stock_buttpad,Magtap MOA SL-K,0,2,0.02,-1,-1,,,,,,,,,0
 ,lmt_stock_pad,,,,,,,,,,,,,,,,
-,,lmt_pad,LMT,0,2,0.02,-1,-1,,,,,,,,,0
+,,smt_sopmod_stock_oem_buttpad,SMT SOPMOD OEM,,,0.02,,,,,,,,,,,0
+,,sq_refine_deer_sopmod25_stock_riser,SQ Refine DEER SOPMOD .25,0,1,0.03,,,,,,,,,,,100
+,,sq_refine_deer_sopmod50_stock_riser,SQ Refine DEER SOPMOD .50,0,2,0.04,,,,,,,,,,,150
+,,sq_refine_deer_sopmod75_stock_riser,SQ Refine DEER SOPMOD .75,0,3,0.05,,,,,,,,,,,200
+,,sopmod_stock_ranger_band,SOPMOD Ranger Band,0,0,0,,,,,,,,,,,50
+,,cordura_sopmod_stock_wrap,Cordura SOPMOD Wrap,,,,,,,,,,,,,,0
 ,emod_stock_pad,,,,,,,,,,,,,,,,
 ,,emod_pad,Emod,0,2,0.02,-1,-1,,,,,,,,,0
 ,xm177_buttpad,,,,,,,,,,,,,,,,
@@ -3439,12 +3472,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,iwrm_vulcan_paragon_l5_44mag_barrel,IWRM & Vulcan Paragon L5 .44MAG,2,0,0.18,5,5,,0.18,-0.03,100,,,,,1500
 ,,iwrm_vulcan_paragon_l6_44mag_barrel,IWRM & Vulcan Paragon L6 .44MAG,-5,-4,0.21,3,2,,0.06,-0.01,180,,,,,1000
 ,deagle_50ae_barrel,,,,,,,,,,,,,,,,
-,,iwrm_vulcan_paragon_mk19_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE,-5,-5,0.29,7,7,,0.1,0,180,,,,,1500
-,,iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE Early Threaded,-5,-5,0.4,8,8,,0.09,0.01,190,,,,,2500
-,,iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX 10 Inch .50Ae,-5,-6,0.39,6,6,,0.06,0.05,400,,,,,2000
-,,iwrm_vulcan_paragon_mk7_50ae_barrel,IWRM & Vulcan Paragon Mk. VII .50AE,-4,-4,0.31,8,8,,0.09,0,180,,,,,750
-,,iwrm_vulcan_paragon_l5_50ae_barrel,IWRM & Vulcan Paragon L5 .50AE,-1,-2,0.15,11,11,,0.23,-0.03,80,,,,,1750
-,,iwrm_vulcan_paragon_l6_50ae_barrel,IWRM & Vulcan Paragon L6 .50AE,-7,-5,0.24,6,6,,0.11,-0.01,160,,,,,1250
+,,iwrm_vulcan_paragon_mk19_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE,-5,-5,0.29,7,7,,0.1,0,180,,,,,21500
+,,iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE Early Threaded,-5,-5,0.4,8,8,,0.09,0.01,190,,,,,22500
+,,iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX 10 Inch .50Ae,-5,-6,0.39,6,6,,0.06,0.05,400,,,,,22000
+,,iwrm_vulcan_paragon_mk7_50ae_barrel,IWRM & Vulcan Paragon Mk. VII .50AE,-4,-4,0.31,8,8,,0.09,0,180,,,,,20750
+,,iwrm_vulcan_paragon_l5_50ae_barrel,IWRM & Vulcan Paragon L5 .50AE,-1,-2,0.15,11,11,,0.23,-0.03,80,,,,,21750
+,,iwrm_vulcan_paragon_l6_50ae_barrel,IWRM & Vulcan Paragon L6 .50AE,-7,-5,0.24,6,6,,0.11,-0.01,160,,,,,21250
 ,deagle_frame,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_l6_frame,IWRM & Vulcan Paragon L6,-1,-1,0.4,,,,,,,,,,,1250
 ,,iwrm_vulcan_paragon_l5_frame,IWRM & Vulcan Paragon L5,7,7,0.24,8,8,,,,,,,,,1500

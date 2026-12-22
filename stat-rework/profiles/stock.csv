@@ -232,3 +232,8 @@ viper_rubber_pad,buttpad,,,,,,unidentified (rubber butt pad),low,Shoulder pad; s
 vyctor_emod_stock,stock_adjustable,,,,,,VLTOR EMOD stock,high,Collapsible carbine stock with enlarged cheek weld,
 weapon_dynamics_ak_to_m4_gen2_stock_adapter,zero,,,,,,AK to M4 Gen2 buffer tube adapter (brand unidentified),medium,AR stock adapter host; value sits on the AR stock.,
 whtnls_xm177_car,stock_compact,,,,,,Colt XM177 two-position CAR stock,high,Early minimal aluminum two-position carbine stock,
+sq_refine_deer_sopmod25_stock_riser,cheek_riser,,,,0,1,,high,Cheek riser; values from the buffer stock sheet,
+sq_refine_deer_sopmod50_stock_riser,cheek_riser,,,,0,2,,high,Cheek riser; values from the buffer stock sheet,
+sq_refine_deer_sopmod75_stock_riser,cheek_riser,,,,0,3,,high,Cheek riser; values from the buffer stock sheet,
+sopmod_stock_ranger_band,zero,,,,,,,medium,Cosmetic band; no own value,
+cordura_sopmod_stock_wrap,zero,,,,,,,medium,Always-attached wrap; no own value,

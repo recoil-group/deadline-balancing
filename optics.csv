@@ -175,3 +175,5 @@ id,name,aim_fov,brightness_default,brightness_nv,eye_relief_sensitivity,is_black
 173,vectorworks_peak01_fixed_rear_ironsight,not_magnified, , , ,false,false
 174,aug_a3sf_top_rail_1,not_magnified, , , ,false,false
 175,r870_std_front_sight,not_magnified, , , ,false,false
+176,steinbach_mps_pistol_sight,not_magnified,10,0.2, ,false,false
+177,cag_mk3_ak_chassis_rear_ironsight,not_magnified, , , ,false,false

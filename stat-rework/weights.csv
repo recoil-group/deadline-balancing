@@ -106,6 +106,7 @@ glock20_front_sight,0.01,"PF940 front irons 0.01 to match the rears (Tezu, 2026-
 virticon_glock_supp_height_front_sights_wh_sf,0.01,"PF940 front irons 0.01 to match the rears (Tezu, 2026-12-22)"
 hughnitions_company_extra_high_front_sight,0.01,"PF940 front irons 0.01 to match the rears (Tezu, 2026-12-22)"
 hart_m4a1_std_trigger,0.03,AntonALog67 PR 82 (Tezu 2026-12-22)
+kf_416_trigger,0.03,same as M4 Standard trigger (Tezu 2026-12-22)
 ardian_weapons_ar15_flat_vertex_fb_trigger,0.07,AntonALog67 PR 82 (Tezu 2026-12-22)
 magtap_ar15_bar_lever,0.06,AntonALog67 PR 82 (Tezu 2026-12-22)
 ardian_weapons_ar15_enhanced_bcg,0.13,AntonALog67 PR 82 (Tezu 2026-12-22)

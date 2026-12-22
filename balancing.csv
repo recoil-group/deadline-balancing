@@ -2374,7 +2374,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kf_416a5_ambi_mag_release,KF416A5 Ambi,1,0,0.02,,,,,,,,,,-0.02,200
 ,,kf_416_forward_assist,KF416,0,0,0.01,,,,,,,,,,,0
 ,kf_416_trigger,,,,,,,,,,,,,,,,
-,,kf_416_trigger,KF416,3,3,0.04,,,,,,,,,,,0
+,,kf_416_trigger,KF416,0,3,0.03,,,,,,,,,,,0
 ,kf_416_trigger_guard,,,,,,,,,,,,,,,,
 ,,kf_416d_trigger_guard,KF416D,2,2,0.02,,,,,,,,,,,0
 ,,kf_416a5_trigger_guard,KF416A5 Enlarged,3,3,0.03,,,,,,,,,,,200

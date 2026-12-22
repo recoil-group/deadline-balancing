@@ -2926,7 +2926,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,starsurp_ace_recoil_pad,,,,,,,,,,,,,,,,
 ,,starsurp_starsurp_apex_0.5_recoil_pad,StarSurp APEX M4 SOCOM Gen4,0,4,0.03,-1,-1,,,,,,,,,0
 ,rsa_sa58_mag_plate,,,,,,,,,,,,,,,,
-,,rsa_sg58_enhanced_bumper_magazine_bottom_plate,RSA FAR SG58 Enhanced Bumper Magazine,0,0,0.03,,,,,,,,,,-0.02,500
+,,rsa_sg58_enhanced_bumper_magazine_bottom_plate,RSA FAR SG58 Enhanced Bumper Magazine,0,0,0.03,,,,,,,,,,-0.06,500
 ,,rsa_sg58_mag_bottom_plate,RSA FAR SG58 Magazine,0,0,0.01,,,,,,,,,,,0
 ,fn_fal_halbek,,,,,,,,,,,,,,,,
 ,,rhodesian_halbek_muzzle_device,Rhodesian Reproduction Halbek,-4,-2,0.07,10,-22,,0.05,0,0,,,0.06,,1200

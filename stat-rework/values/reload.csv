@@ -263,7 +263,7 @@ kazarov_pp-19-01_vityaz_magwell,0,0,0,0,0,own E 0
 scrubs_outdoors_roosevelt_700_.308_magwell,0,0,0,0,0,own E 0
 mcs_rev21_gen2_r700_mag_release,0,-0.02,0,1,2,only choice; keeps own value
 r870_shell_carrier,0,0,0,0,0,slot default
-rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat
+rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.06,0,1,2,bumper plate: easier to grab and seat
 rsa_sg58_mag_bottom_plate,0,0,0,0,0,own E 0
 sg58_std_charging_handle,0,0,0,1,0,"only choice; its old +1 ergo moved to the SA58 base as +1/+1 (Tezu 2026-12-20)"
 sanxian_qbz95_mag_release,0,0,0,,0,own E 0

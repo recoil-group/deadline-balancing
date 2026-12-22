@@ -162,9 +162,9 @@ roosevelt_model_700_419mm_.308_threaded_barrel,barrel,4,2,3,"Barrel: 3/4 of 2E t
 roosevelt_model_700_508mm_.308_heavy_barrel,barrel,-3,5,1,"Marksman barrel: barrel rule, then 4 points handling to stability"
 roosevelt_model_700_508mm_.308_heavy_threaded_barrel,barrel,-3,5,1,"Marksman barrel: barrel rule, then 4 points handling to stability"
 roosevelt_model_700_559mm_.308_barrel,barrel,0,0,0,E 0 stays 0/0
-roosevelt_model_700_610mm_.308_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-roosevelt_model_700_610mm_.308_threaded_barrel,barrel,-1,-1,-1,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
-roosevelt_model_700_660mm_.308_barrel,barrel,-3,-1,-2,"Barrel: 3/4 of 2E to handling, 1/4 to stability"
+roosevelt_model_700_610mm_.308_barrel,barrel,-0.5,-1.5,-1,"Longer than the 559mm default: 2E split 40/60 handling/stability, half points (Tezu 2026-12-22)"
+roosevelt_model_700_610mm_.308_threaded_barrel,barrel,-0.5,-1.5,-1,"Longer than the 559mm default: 2E split 40/60 handling/stability, half points (Tezu 2026-12-22)"
+roosevelt_model_700_660mm_.308_barrel,barrel,-1.5,-2.5,-2,"Longer than the 559mm default: 2E split 40/60 handling/stability, half points (Tezu 2026-12-22)"
 rsa_sg58_210mm_premium_pistol_barrel,barrel,19,7,13,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
 rsa_sg58_305mm_barrel,barrel,12,4,8,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"
 rsa_sg58_330mm_barrel,barrel,7,3,5,"Barrel: 3/4 of 2E to handling, 1/4 to stability (Tezu 2026-12-20, back from 60/40)"

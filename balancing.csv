@@ -1831,7 +1831,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,qingyuan_defense_qbz95_long_bow_picatinny_carry_handle,Qingyuan Defense QBZ-95 Long Bow Picatinny Carry Handle,10,10,0.2,-2,-1,,,,,,,,,2000
 ,,qingyuan_defense_qbz95_long_bow_mlok_carry_handle,Qingyuan Defense QBZ-95 Long Bow MLOK Carry Handle,11,11,0.19,-2,,,,,,,,,,2000
 ,qbz_carryhandle_optic,,,,,,,,,,,,,,,,
-,,sanxian_qbz95_yma95_3x_scope,Sanxian YMA-95 QBZ-95 3X,-6,-2,0.12,,,,,,,,,,,800
+,,sanxian_qbz95_yma95_3x_scope,Sanxian YMA-95 QBZ-95 3X,-3,-2,0.12,,,,,,,,,,,800
 ,,yma95_eye_cup,YMA-95 Scope,3,1,0.03,,,,,,,,,,,
 ,sanxian_qbz95_fire_selector,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_fire_selector,Sanxian QBZ-95,,,0.02,,,,,,,,,,,0
@@ -1842,7 +1842,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sanxian_qbz95_gasblock,Sanxian QBZ-95,,,0.1,,,,,,,,,,,
 ,sanxian_qbz95_handguard_trigger_housing,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_handguard_trigger_housing,Sanxian QBZ-95 Handguard,,,0.3,,,,,,,,,,,0
-,,t97.ca_qbz95_handguard_trigger_housing,T97.ca QBZ-95 Handguard,3,3,0.42,-3,-1,,,,,,,,,3000
+,,t97.ca_qbz95_handguard_trigger_housing,T97.ca QBZ-95 Handguard,2,2,0.42,-3,-1,,,,,,,,,3000
 ,sanxian_qbz95_mag_release,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_mag_release,Sanxian QBZ-95,,,0.02,,,,,,,,,,,
 ,sanxian_qbz95_rear_ironsight_base,,,,,,,,,,,,,,,,
@@ -1850,7 +1850,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,sanxian_qbz95_barrel,,,,,,,,,,,,,,,,
 ,,sanxian_qbz95_463mm_barrel,Sanxian QBZ-95 463mm 5.8x42mm,,,0.7,,,,,,,,,,,0
 ,acp95_mount_side_rails,,,,,,,,,,,,,,,,
-,,acp95_side_rail,ACP95 Side Rail,0,-1,0.03,0,0,,,,,,,,,0
+,,acp95_side_rail,ACP95 Side Rail,0,0,0.03,0,0,,,,,,,,,0
 ,tt33_barrel,,,,,,,,,,,,,,,,
 ,,tt33_116mm_barrel,TT33 116mm,0,0,0.16,-5,-5,,0,0,0,,,,,0
 ,,tt33_124mm_threaded_barrel,TT33 124mm Threaded,-1,-1,0.17,-2,-4,,0.02,,30,,,,,2000
@@ -3552,7 +3552,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,AK12,Kazarov Group AK-12,31,16,0,50,55,0,0.4,1,2300,,,1,-0.097,25000
 ,,AK308,Kazarov Group AK-308,17,17,0,80,100,0,0.75,1,2100,,,1,-0.017,65000
 ,,M4A1,AR-15,20,6,0,65,85,0,0.6,1,2450,,,1,-0.094,0
-,,QBZ95,Sanxian QBZ-95,52,33,0,55,55,0,0.4,1,2500,,,1,-0.134,25000
+,,QBZ95,Sanxian QBZ-95,42,53,0,55,55,0,0.4,1,2500,,,1,-0.134,25000
 ,,SA58,RSA SG58,15,23,0,85,105,0,0.75,1,1900,,,1,-0.01,20000
 ,,SCAR47,HILT Defense MK-76,51,24,0,60,70,0,0.65,1,1800,,,1,-0.071,60000
 ,,SCARH,AFT MK-17,8,25,0,75,80,0,0.6,1,1900,,,1,0.056,75000

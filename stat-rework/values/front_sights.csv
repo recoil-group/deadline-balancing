@@ -311,6 +311,7 @@ firm_#40_rear_sight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 hand
 fnb_precision_far_crosshair_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 fnb_precision_far_duplex_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 glock17_gen4_sf_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
+glock17_gen5_sf_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 harmony_fast_micro_mount,iron_sight,0,0,0,E 0 stays 0/0
 hart_633_doe_ironsight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hart_633_doe_ironsight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"

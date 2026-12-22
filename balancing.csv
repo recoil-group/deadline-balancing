@@ -1985,13 +1985,14 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kosch_default_front_sight,KOSCH Default Front Sight,1,1,0.01,,,,,,,,,,,0
 ,glock_rear_sight,,,,,,,,,,,,,,,,
 ,,virticon_rm44_rear_sight_mount,Virticon RM44 DRD Rear,0,0,0.03,,,,,,,,,,,500
-,,truglo_glock_tfx_rs,Truglo TFX,1,1,0.03,,,,,,,,,,,500
-,,glock20_lf_rear_sight,PF940 20 Factory Large Frame,1,1,0.02,,,,,,,,,,,0
-,,virticon_glock_supp_height_rear_sights_wh_sf,Virticon Suppressor / Optic Height White Outline Std. Frame,1,1,0.04,,,,,,,,,,,300
+,,truglo_glock_tfx_rs,Truglo TFX,1,1,0.01,,,,,,,,,,,500
+,,glock20_lf_rear_sight,PF940 20 Factory Large Frame,1,1,0.01,,,,,,,,,,,0
+,,virticon_glock_supp_height_rear_sights_wh_sf,Virticon Suppressor / Optic Height White Outline Std. Frame,1,1,0.01,,,,,,,,,,,300
 ,,glock17_gen4_sf_rear_sight,PF940 17 Gen4 Factory Small Frame,1,1,0.01,,,,,,,,,,,100
+,,glock17_gen5_sf_rear_sight,PF940 17 Gen5 Factory Small Frame,1,1,0.01,,,,,,,,,,,0
 ,,kosch_default_rear_sight,KOSCH Default Rear Sight,1,1,0.01,,,,,,,,,,,0
-,,hughnitions_company_extra_high_rear_sight,Hughnitions Company Extra High,1,1,0.03,,,,,,,,,,,500
-,,sof_industries_aim_glock_rear_sight,SOF Industries A.I.M. PF940,1,1,0.05,,,,,,,,,,,600
+,,hughnitions_company_extra_high_rear_sight,Hughnitions Company Extra High,1,1,0.01,,,,,,,,,,,500
+,,sof_industries_aim_glock_rear_sight,SOF Industries A.I.M. PF940,1,1,0.01,,,,,,,,,,,600
 ,edc_x9_front_sight,,,,,,,,,,,,,,,,
 ,,whitner_defense_edc_x9_snagfree_front_sight_red,Whitner Defense EDC X9 Snag-Free Red Fiber,1,1,0.01,,,,,,,,,,,0
 ,,whitner_defense_edc_x9_snagfree_front_sight_green,Whitner Defense EDC X9 Snag-Free Green Fiber,1,1,0.01,,,,,,,,,,,0

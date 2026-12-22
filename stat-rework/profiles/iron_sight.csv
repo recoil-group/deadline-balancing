@@ -44,6 +44,7 @@ firm_#40_rear_sight_folded,handling,,,,,,A.R.M.S. #40 rear sight (folded),medium
 fnb_precision_far_crosshair_front_sight,handling,,,,,,FAL aftermarket crosshair front sight post,low,"FAL front post variant; sight picture only, handling",
 fnb_precision_far_duplex_front_sight,handling,,,,,,FAL aftermarket duplex front sight post,low,"FAL front post variant; sight picture only, handling",
 glock17_gen4_sf_rear_sight,handling,,,,,,Glock 17 Gen4 factory rear sight,high,Factory pistol rear sight; handling,
+glock17_gen5_sf_rear_sight,handling,,,,,,Glock 17 Gen5 factory rear sight,high,Factory pistol rear sight; handling,
 harmony_fast_micro_mount,mount,,,,,,Unity Tactical FAST Micro mount,high,raised Aimpoint T-series mount; mount profile,"misfiled: optic mount, not iron sight"
 hart_633_doe_ironsight,handling,,,,,,,medium,Folding sight like the other folding irons (PR 73); handling,
 hart_633_doe_ironsight_folded,handling,,,,,,,medium,Folded sight like the other folding irons (PR 73); handling,

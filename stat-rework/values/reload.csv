@@ -20,11 +20,11 @@ novacek_love_ar15_charging_handle,4,-0.04,0,4,8,"extended latch, low profile"
 tactispec_victory_charging_handle,2,-0.06,0,4,8,"large latch, a bit in the way"
 tc_enforcer_charging_handle,2,-0.05,0,3.5,7,extended latch
 tc_enforcer_small_charging_handle,4,-0.02,0,3,6,"small extended latch, stays out of the way"
-magtap_223_mag_assist_misc1,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_misc2,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_misc3,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_pmag,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_straightstanag,0,-0.02,0,1,2,pull loop
+magtap_223_mag_assist_misc1,0,-0.06,0,1,2,pull loop: -6% set by Tezu 2026-12-22
+magtap_223_mag_assist_misc2,0,-0.06,0,1,2,pull loop: -6% set by Tezu 2026-12-22
+magtap_223_mag_assist_misc3,0,-0.06,0,1,2,pull loop: -6% set by Tezu 2026-12-22
+magtap_223_mag_assist_pmag,0,-0.06,0,1,2,pull loop: -6% set by Tezu 2026-12-22
+magtap_223_mag_assist_straightstanag,0,-0.06,0,1,2,pull loop: -6% set by Tezu 2026-12-22
 precision_intercontinental_at_aics_gen2_mag_release,0,0,0,0,0,own E 0
 aquila_defensio_aug_charging_handle,0,-0.02,0,1,2,own E 1
 arid_concepts_aug_45d_adjustable_charging_handle,0,0,0,0,0,own E 0
@@ -71,7 +71,7 @@ kf_416a5_enhanced_ambi_bolt_catch,0,-0.015,0,1,1.5,empty reloads only
 kf_416d_bolt_catch,0,0,0,0,0,own E 0
 dragoon_systems_l5awm_gen2_bottom_plate,0,0,0,0,0,own E 0
 dragoon_systems_l7awm_bottom_plate,0,-0.02,0,1,2,own E 1
-magtap_223_mag_assist_l7awm,0,-0.02,0,1,2,pull loop
+magtap_223_mag_assist_l7awm,0,-0.06,0,1,2,pull loop: -6% set by Tezu 2026-12-22
 m4a1_std_mag_release_scar,0,0,0,0,0,own E 0
 ardian_weapons_ar15_extended_bolt_catch,1,-0.015,0,1,1.5,empty reloads only
 m4a1_std_bolt_catch,0,0,0,0,0,own E 0
@@ -308,3 +308,4 @@ aft_mk_16_std_magplate,0,0,0,0,0,slot default
 sic_sturmer_p_series_oem_slide_release,0,0,0,,0,own E blank
 izhevsk_pm_mag_release_spring,0,0,0,,0,own E blank
 r870_serbu_shorty_receiver,11,-0.1,5,,,"Tezu 2026-12-19: profile result (even V 4 + compact role, 7/1) plus 4 handling and 4 stability; 10% faster reload to help the weakest 870 receiver"
+magtap_9mm_mag_assist,0,-0.06,0,,,PR 86 part; pull loop: -6% set by Tezu 2026-12-22

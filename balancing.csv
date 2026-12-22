@@ -837,11 +837,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,windham_weaponry_mount,,,,,,,,,,,,,,,,
 ,,windsor_armory_sling_swivel,Windsor Armory Sling,1,1,0.03,,,,,,,,,,,100
 ,ar_mag_assists,,,,,,,,,,,,,,,,
-,,magtap_223_mag_assist_misc2,Magtap 223,0,0,0.03,,,,,,,,,,-0.02,200
-,,magtap_223_mag_assist_misc1,Magtap 223,0,0,0.03,,,,,,,,,,-0.02,200
-,,magtap_223_mag_assist_misc3,Magtap 223,0,0,0.03,,,,,,,,,,-0.02,200
-,,magtap_223_mag_assist_pmag,Magtap 223,0,0,0.03,,,,,,,,,,-0.02,200
-,,magtap_223_mag_assist_straightstanag,Magtap 223,0,0,0.03,,,,,,,,,,-0.02,200
+,,magtap_223_mag_assist_misc2,Magtap 223,0,0,0.03,,,,,,,,,,-0.06,200
+,,magtap_223_mag_assist_misc1,Magtap 223,0,0,0.03,,,,,,,,,,-0.06,200
+,,magtap_223_mag_assist_misc3,Magtap 223,0,0,0.03,,,,,,,,,,-0.06,200
+,,magtap_223_mag_assist_pmag,Magtap 223,0,0,0.03,,,,,,,,,,-0.06,200
+,,magtap_223_mag_assist_straightstanag,Magtap 223,0,0,0.03,,,,,,,,,,-0.06,200
 ,ar_bolt,,,,,,,,,,,,,,,,
 ,,ar_bolt,M4 Bolt,,,,,,,,,,,,,,0
 ,ar15_plastic_handguard_bottom_mount,,,,,,,,,,,,,,,,
@@ -1286,7 +1286,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,mp5_magazine_bottom_plate,,,,,,,,,,,,,,,,
 ,,hk_mp5_std_mag_plate,MPi-54 Std. Curved Mag,0,0,0.02,,,,,,,,,,,0
 ,9mm_mag_assist,,,,,,,,,,,,,,,,
-,,magtap_9mm_mag_assist,Magtap 9mm,0,0,0.02,,,,,,,,,,-0.02,200
+,,magtap_9mm_mag_assist,Magtap 9mm,0,0,0.03,,,,,,,,,,-0.06,200
 ,magazine_9x19_pp19,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_vityaz_9x19_30r_mag,Kazarov PP-19-01 Vityaz 9x19 30R,0,0,0.34,,,30,,,,,,,,0
 ,,kazarov_saiga_9_9x19_pinned_10r_mag,Kazarov Saiga-9 9x19 Pinned 10R,11,0,0.15,,,10,,,,,,,-0.2,200
@@ -1400,7 +1400,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,dragoon_systems_l7awm_translucent_7.62x51_20r,Dragoon Systems L7AWM Translucent 7.62x51 20R,0,0,0.58,,,20,,,,,,,,1250
 ,,dragoon_systems_l7awm_7.62x51_20r,Dragoon Systems L7AWM 7.62x51 20R,0,0,0.58,,,20,,,,,,,,1250
 ,l7awm_mag_assist,,,,,,,,,,,,,,,,
-,,magtap_223_mag_assist_l7awm,Magtap 223,0,0,0.03,,,,,,,,,,-0.02,200
+,,magtap_223_mag_assist_l7awm,Magtap 223,0,0,0.03,,,,,,,,,,-0.06,200
 ,magazine_7.62x51_g3,,,,,,,,,,,,,,,,
 ,,hk_g3_std_20r_magazine,KG-31 Standard 20R,0,0,0.64,,,20,,,,,,,,1000
 ,,custom_g3_welded_30r_magazine,Custom KG-31 Welded 30R,-7,0,0.94,,,30,,,,,,,0.08,2000

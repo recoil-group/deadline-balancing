@@ -2363,9 +2363,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kf_416d_fire_selector,KF416D Ambi,0,0,0.01,,,,,,,,,,,0
 ,,kf_416a5_ambi_fire_selector,KF416A5 Ambi,1,1,0.03,,,,,,,,,,,200
 ,,kf_416d_bolt_catch,KF416D,0,0,0.01,,,,,,,,,,,0
-,,kf_416a5_enhanced_ambi_bolt_catch,KF416A5 Enhanced Ambi,0,0,0.02,,,,,,,,,,-0.015,200
+,,kf_416a5_enhanced_ambi_bolt_catch,KF416A5 Enhanced Ambi,1,0,0.02,,,,,,,,,,-0.015,200
 ,,kf_416_mag_release,KF416,0,0,0.01,,,,,,,,,,,0
-,,kf_416a5_ambi_mag_release,KF416A5 Ambi,0,0,0.02,,,,,,,,,,-0.02,200
+,,kf_416a5_ambi_mag_release,KF416A5 Ambi,1,0,0.02,,,,,,,,,,-0.02,200
 ,,kf_416_forward_assist,KF416,0,0,0.01,,,,,,,,,,,0
 ,kf_416_trigger,,,,,,,,,,,,,,,,
 ,,kf_416_trigger,KF416,3,3,0.04,,,,,,,,,,,0

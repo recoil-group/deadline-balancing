@@ -10,4 +10,6 @@ hart_m4a1_trigger_guard,internals,1,1,2,AntonALog67 PR 82 (Tezu 2026-12-22)
 strikon_scr_rifle_bcg,internals,2,2,3,AntonALog67 PR 82 (Tezu 2026-12-22)
 ews_bufferless_system_ar15_bcg,internals,3,4,4,AntonALog67 PR 82 (Tezu 2026-12-22)
 ardian_weapons_ar15_enhanced_bcg,internals,0,0,2,AntonALog67 PR 82 (Tezu 2026-12-22)
-talvern_enhanced_ar15_trigger_guard,internals,2.5,2.5,2.5,"Unchanged; pinned so rounding keeps it above the Magtap (PR 82)"
+talvern_enhanced_ar15_trigger_guard,internals,2.5,2.5,2.5,Unchanged; pinned so rounding keeps it above the Magtap (PR 82)
+kf_416a5_enhanced_ambi_bolt_catch,internals,1,0,1,Had no effect. AoG 12/22/26
+kf_416a5_ambi_mag_release,internals,1,0,1,Had no effect. AoG 12/22/26

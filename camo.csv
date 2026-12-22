@@ -157,7 +157,7 @@ order,name,display_name,color,pbr_material,unlock_type,unlock_value,gamepass_id,
 155,od_green,OD Green,#709954,default,experience_based,3000,,sopmod cloth
 156,topography_black,Topography Black,#161616,default,experience_based,3500,,sopmod cloth
 157,topography_grey,Topography Grey,#888885,default,experience_based,4000,,sopmod cloth
-158,topograhy_desert,Topography Desert,#D3B58C,default,experience_based,4500,,sopmod cloth
+158,topography_desert,Topography Desert,#D3B58C,default,experience_based,4500,,sopmod cloth
 159,topography_olive_green,Topography Olive Green,#3F603D,default,experience_based,5000,,sopmod cloth
 160,flecktarn,Flecktarn,#3F603D,default,experience_based,7000,,sopmod cloth
 161,acu_ucp,UCP,#C9BAA9,default,experience_based,8000,,sopmod cloth

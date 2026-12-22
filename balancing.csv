@@ -2935,7 +2935,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,hk_mag_plate,,,,,,,,,,,,,,,,
 ,,hk_mag_plate,Mag,0,0,0.02,,,,,,,,,,,0
 ,l7awm_bottom_plate,,,,,,,,,,,,,,,,
-,,dragoon_systems_l7awm_bottom_plate,Dragoon Systems L7AWM,0,0,0.02,,,,,,,,,,-0.02,0
+,,dragoon_systems_l7awm_bottom_plate,Dragoon Systems L7AWM,0,0,0.02,,,,,,,,,,,0
 ,l5awm_bottom_plate,,,,,,,,,,,,,,,,
 ,,dragoon_systems_l5awm_gen2_bottom_plate,Dragoon Systems L5AWM Gen2,0,0,0.02,,,,,,,,,,,0
 ,1p29_cup,,,,,,,,,,,,,,,,

@@ -41,3 +41,7 @@ iwrm_vulcan_paragon_mk7_slide,receiver,-1,-1,,AbsolvedOfGuilt 3c7692f: the great
 iwrm_vulcan_rogue_paragon_rubber_pistol_grip,pistol_grip,-1,,,AbsolvedOfGuilt 3c7692f: the great deagleenning
 iwrm_vulcan_paragon_mk7_pistol_grip,pistol_grip,0.5,0.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning
 iwrm_vulcan_paragon_modified_hammer_housing,internals,-1,-1,,AbsolvedOfGuilt 3c7692f: the great deagleenning
+cag_ak_folding_buffer_tube_adapter,stock,0,0,0,PR #85 value
+eld_defense_akt_el_trigger,internals,0,3,1.5,PR #85 value; vertical recoil -1 removed by Tezu
+crabs_customs_mk6_enhanced_safety_fire_selector,internals,2,0,1,PR #85 value
+cag_ak_sl_pistol_grip,pistol_grip,6,5,5.5,PR #85 value

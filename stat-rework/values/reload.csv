@@ -194,7 +194,7 @@ izhevsk_pm_9x18_8r_magazine,0,0,0,0,0,9x18 Makarov magwell: reload 1% per round 
 9x19_sgmt_50r_drum,-5,0.09,0,-7,-14,9mm 50R drum
 pf940_gen5_9x19_17r_magazine,0,0,0,0,0,slot default
 custom_hart_smg_9x19_50r_mag,-12,0.15,0,-15,-27,very long 50R stick; handling at the stick floor
-evermag_hart_ar9_10r_mag,8,-0.12,0,10,20,10R tier
+evermag_hart_ar9_10r_mag,10,-0.12,0,10,22,10R tier; handling +10 (set by Tezu 2026-12-22)
 evermag_hart_ar9_20r_mag,6,-0.06,0,6,12,much shorter than the 32R stick
 hart_32rd,0,0,0,0,0,slot default
 roch_custom_steyr_aug_9x19_40r_mag,-8,0.12,0,-8,-20,9x19 AUG Para magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
@@ -215,7 +215,7 @@ bd_mp9_9x19_25r_mag,2,-0.02,0,2,4,mag in grip: length matters for handling
 bd_mp9_9x19_30r_mag,0,0,0,0,0,slot default
 kalashnikov_usa_kp9_9x19_50r_drum_mag,-6,0.16,0,-6,-22,9x19 PP-19 / AK-9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 kazarov_pp-19-01_vityaz_9x19_30r_mag,0,0,0,0,0,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kazarov_saiga_9_9x19_pinned_10r_mag,9,-0.2,0,9,29,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
+kazarov_saiga_9_9x19_pinned_10r_mag,11,-0.2,0,9,31,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling +11 (set by Tezu 2026-12-22)
 hk_ump9_9x19_30r_mag,0,0,0,0,0,9x19 UMK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
 nbs_ar15_9x19_hart_mag_adapter,0,0,0,0,0,slot default
 kalis_kosch_10mm_18r_magex2,-8,0.144,0,-8,-22.4,10mm KOSCH / SCALAR 10mm magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)

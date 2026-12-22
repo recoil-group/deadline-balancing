@@ -325,7 +325,7 @@ agr_870_protection_cap,"optic (misfiled, stock cap)",12,-13,,14,-0.5,No stock: w
 mp133_153_plastic_pistol_grip,pistol_grip,13,-12,,14,0.5,"No stock: handiest real stock (mp133_153_plastic_stock 18) -5, stability -12 (shotgun)"
 r870_earthquake_raptor_pistol_grip,pistol_grip,13,-12,,14,0.5,"No stock: handiest real stock (r870_sps_polymer_stock 18) -5, stability -12 (shotgun)"
 thorsden_frs15_gen3_ar15_endplate,receiver,17,-20,0,2,-1.5,"No stock: one under the EWS as old E (2 against 3), stability -20; deviation moved into stability"
-aft_sc_stock_adapter,stock,18,12,,15,15,"1:1: lean kept, h+s = 2E"
+aft_sc_stock_adapter,stock,18,4,,15,15,"Tezu 2026-12-22: stability -8 (was 18/12)"
 aft_sc_stock_adjustment_rail,stock,0,0,,0,0,No value
 aft_sc_stock_buttpad,stock,0,0,,0,0,No value
 aft_sc_stock_cheekpad,stock,0,0,,0,0,No value

@@ -942,7 +942,7 @@ z_rail_side_mount1,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even spl
 z_rail_side_mount2,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 zt_ap_cap,optic,7,3,5,"Default 3/4 handling, 1/4 stability"
 af_far_std_dust_cover,receiver,6,2,4,"Default 3/4 handling, 1/4 stability"
-rsa_extreme_duty_extended_dust_cover,receiver,5,3,3,"Mount, riser or rail: even split, then +2 handling (Tezu 2026-12-20)"
+rsa_extreme_duty_extended_dust_cover,receiver,6,5,3,Set by Tezu 2026-12-22
 archient_technologies_elysium_flashlight_module,tactical,-1,-1,-1,"Laser or light: side weight, even split"
 archient_technologies_elysium_laser_module,tactical,-2,-2,-2,"Laser or light: side weight, even split"
 armytek_predator_prov3_xhp35_hi,tactical,0,0,0,E 0 stays 0/0

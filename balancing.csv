@@ -596,7 +596,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,jp_enterprises_5b_gasblock,JP Enterprises 5B,-1,-1,0.08,-2,-2,,,,,,,,,750
 ,,axtell_defense_mk12_low_profile_gasblock,Axtell Defense MK12 Low Profile,0,0,0.06,-1,-1,,,,,,,,,1200
 ,,windsor_armory_railed_ar15_gasblock,Windsor Armory AR-15 Railed,0,0,0.1,0,-1,,,,,,,,,1000
-,,hart_m4fs_gasblock,Hart M4 Standard,3,1,0.11,0,0,,,,,,,,,0
+,,hart_m4fs_gasblock,Hart M4 Standard,4,2,0.11,0,0,,,,,,,,,0
 ,ar15_front_sight_post,,,,,,,,,,,,,,,,
 ,,hart_front_ironsight_post,Hart Standard,1,1,0.01,,,,,,,,,,,0
 ,,virticon_ar15_night_fighter_front_sight_post,Virticon AR-15 Night Fighter,1,1,0.01,,,,,,,,,,,200

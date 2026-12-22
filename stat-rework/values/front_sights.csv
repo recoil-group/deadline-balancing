@@ -318,7 +318,7 @@ hart_633_doe_ironsight_folded,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 h
 hart_ca2r,iron_sight,0,0,0,E 0 stays 0/0
 hart_front_ironsight_post,iron_sight,1,1,1,"Counts as the iron on the Hart M4 gas block: 1/1 moved from the block"
 hart_m4a1_carry_handle,iron_sight,4,2,3,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
-hart_m4fs_gasblock,iron_sight,3,1,2,"Gas block only: 1/1 moved to its front sight post, which counts as the iron"
+hart_m4fs_gasblock,iron_sight,4,2,3,"Tezu 2026-12-22: gas block kept at 4/2; its front posts also carry 1/1"
 hart_rear_ironsight_200m,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hk_g3_rear_drum_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 hk_ump_front_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"

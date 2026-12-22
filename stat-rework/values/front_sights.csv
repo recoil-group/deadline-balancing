@@ -614,8 +614,8 @@ abom_cnc_works_picatinny_susat_adapter,optic,0,0,0,E 0 stays 0/0
 adron_cobra_mount,optic,-3,-3,-3,"Mount, riser or rail: weight on top, even split"
 adron_kobra_ekp_8_02_mount,optic,0,0,0,E 0 stays 0/0
 adron_kobra_ekp_8_18_mount,optic,0,0,0,E 0 stays 0/0
-adron_kobra_ekp_8_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-adron_kobra_ekp_8_sunshade,misc,2,0,1,Tezu 2026-12-22: sunshade gives +2 handling
+adron_kobra_ekp_8_sight,optic,0,0,-1,Tezu 2026-12-22: 0/0 with the sunshade at +1 handling
+adron_kobra_ekp_8_sunshade,misc,1,0,1,Tezu 2026-12-22: sunshade gives +1 handling
 alistair_ar332_prism_3x_sight,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 alistair_ar332_prism_3x_sight_carry_handle,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 alistair_ar536_prism_5x_sight,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"

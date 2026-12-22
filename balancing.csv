@@ -1143,7 +1143,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,5.56x45_whtnls_stanag_25r,Whitnalls STANAG Mag 5.56x45 25R,3,0,0.34,,,25,,,,,,,-0.05,750
 ,,5.56x45_whtnls_stanag_ss_20r,Whitnalls STANAG SS Mag 5.56x45 20R,5,0,0.25,,,20,,,,,,,-0.1,600
 ,,5.56x45_magtap_pmag_m3_windowed_30r,Magtap PMAG M3 5.56x45 Windowed 30R,2,0,0.4,,,30,,,,,,,,1500
-,,5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,Magtap PMAG AUS Gen M3 5.56x45 Windowed 30R,0.5,0,0.41,,,30,,,,,,,,1500
+,,5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,Magtap PMAG AUS Gen M3 5.56x45 Windowed 30R,1,0,0.41,,,30,,,,,,,,1500
 ,,5.56x45_magtap_pmag_m3_40r,Magtap PMAG M3 5.56x45 40R,-6,0,0.54,,,40,,,,,,,0.08,1600
 ,,5.56x45_steyr_aug_austrian_10r,Löwenherz AUG A3 Austrian 5.56x45 10R,11,0,0.16,,,10,,,,,,,-0.2,500
 ,,5.56x45_steyr_aug_austrian_42r,Löwenherz AUG A3 Austrian 5.56x45 42R,-6,0,0.58,,,42,,,,,,,0.096,1600

@@ -120,7 +120,7 @@ magazine_5.8x42mm_qbz95,0,0,0,,0,slot default
 5.56x45_hk_polymer_transparent_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
 5.56x45_kf_416_gen_3_magazine,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
 5.56x45_magtap_pmag_60r,-10,0.24,0,-10,-34,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,0.5,0,0,1,0.5,5.56 AUG well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
+5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,1,0,0,1,1,5.56 AUG well: reload 1% per round vs the 30R; handling: set to 1 by Tezu 2026-12-22
 5.56x45_magtap_pmag_m3_10r,11,-0.2,0,11,31,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
 5.56x45_magtap_pmag_m3_20r,7,-0.1,0,6,17,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
 5.56x45_magtap_pmag_m3_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)

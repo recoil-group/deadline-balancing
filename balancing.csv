@@ -859,7 +859,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,axtell_defense_m4_carbine_lower_receiver_ar9,Axtell Defense M4 Carbine,3,3,0.33,,,,,,,,,,,1000
 ,,novacek_n4_gen3_ar15_lower_receiver_ar9,Novacek N4 Gen3 AR-15,3,3,0.35,-2,-1,,,,,,,,-0.03,2000
 ,mk9_dust_cover,,,,,,,,,,,,,,,,
-,,cmmg_mk9_dust_cover,CmmG MK9,0,0,0.03,0,0,,,,,,,,,0
+,,cmmg_mk9_dust_cover,CmmG MK9,1.5,0,0.03,0,0,,,,,,,,,0
 ,ar9_bolt,,,,,,,,,,,,,,,,
 ,,ar9_bolt,CmmG MK9,0,0,0.07,,,,,,,,,,,0
 ,mk9_barrel,,,,,,,,,,,,,,,,

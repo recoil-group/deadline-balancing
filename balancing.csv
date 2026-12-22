@@ -908,7 +908,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,aft_fire_selector,AFT MK-17 Standard,0,0,0.02,,,,,,,,,,,0
 ,,dynamic_development_group_talon_ambi_scar_45_90_safety_selector,Dynamic Development Group Talon Ambi FANG 45/90,2,1,0.02,,,,,,,,,,,300
 ,fn_scar_h_barrel,,,,,,,,,,,,,,,,
-,,aft_mk20_508mm_barrel,AFT Mk20 508mm,-10,2,1.01,2,2,,-0.3,0.09,308,,,,,1500
+,,aft_mk20_508mm_barrel,AFT Mk20 508mm,-10,2,1.01,-2,-2,,-0.3,0.09,308,,,,,1500
 ,,barreltech_scar20_spiral_508mm_threaded_barrel,"Barreltech AFT 20 Spiral 20"" Threaded",-10,-4,0.94,-4,-2,,-0.15,0.07,358,,,,,2000
 ,,aft_mk_17_508mm_barrel,AFT MK-17 508mm,-7,-3,0.96,-3,-3,,-0.1,0.06,208,,,,,1500
 ,,barreltech_scar20_spiral_406mm_threaded_barrel,"Barreltech AFT 20 Spiral 16"" Threaded",-1,-1,0.79,-1,1,,-0.05,0.01,171,,,,,1500
@@ -926,7 +926,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,m4a1_std_mag_release_scar,Hart M4A1,0,0,0.03,,,,,,,,,,,0
 ,fn_scar_h_upper_receiver,,,,,,,,,,,,,,,,
 ,,aft_mk_17_upper_receiver,AFT MK-17 Standard,0,0,0.6,0,0,,,,,,,,,0
-,,aft_mk20_upper_receiver,AFT Mk20,2,8,0.85,3,4,,,,,,,,,4000
+,,aft_mk20_upper_receiver,AFT Mk20,2,8,0.85,-2,-2,,,,,,,,,4000
 ,,monarch_ballistics_cypher_x_standard_scar_h_upper_receiver,Monarch Ballistics CypherX Standard FANG-H,3,3,0.62,0,1,,,,,,,,,3000
 ,fn_scar_l_barrel,,,,,,,,,,,,,,,,
 ,,aft_mk_16_254mm_barrel,AFT MK-16 254mm,3,1,0.47,1,1,,0.2,-0.08,-135,,,,,1200
@@ -954,7 +954,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,aft_stock_cheek_piece,AFT,,,0.16,,,,,,,,,,,0
 ,fn_scar_stock_connector,,,,,,,,,,,,,,,,
 ,,aft_stock_connector,AFT,10,12,0.07,-10,-13,,,,,,,,,0
-,,aft_ssr_stock_assembly,AFT SSR,10,26,0.36,-4,-4,,-0.05,,,,,,,600
+,,aft_ssr_stock_assembly,AFT SSR,10,26,0.36,-7,-9,,-0.05,,,,,,,600
 ,,aft_ssr_std_stock_riser,AFT SSR,,,0.08,,,,,,,,,,,0
 ,,aft_ssr_std_stock_buttpad,AFT SSR,,,0.07,,,,,,,,,,,0
 ,,dynamic_development_group_sas_acr_stock_scar_adapter,Dynamic Development Group SAS Adaptive ACR,-1,-1,0.07,0,0,,,,,,,,,300
@@ -977,7 +977,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,scar47_pistol_grip,HILT DEFENSE FANG 47,7,7,0.07,-2,-2,,,,,,,,,0
 ,scar47_upper_receiver,,,,,,,,,,,,,,,,
 ,,aft_mk_17_upper_receiver_for_scar47,AFT MK-17 Standard,0,0,0.6,0,0,,,,,,,,,0
-,,aft_mk20_upper_receiver_for_scar47,AFT Mk20,2,8,0.85,3,4,,,,,,,,,4000
+,,aft_mk20_upper_receiver_for_scar47,AFT Mk20,2,8,0.85,-2,-2,,,,,,,,,4000
 ,,monarch_ballistics_cypher_x_standard_scar_h_upper_receiver_for_scar47,Monarch Ballistics CypherX Standard FANG-H,3,3,0.65,0,0,,,,,,,,,3000
 ,scar_handguard,,,,,,,,,,,,,,,,
 ,,hilt_defense_scar47_mlok_handguard,Hilt Defense FANG47 MLOK,1.5,2.5,0.22,-1,-4,,,,,,,,,1200

@@ -325,7 +325,7 @@ agr_870_protection_cap,"optic (misfiled, stock cap)",12,-13,,14,-0.5,No stock: w
 mp133_153_plastic_pistol_grip,pistol_grip,13,-12,,14,0.5,"No stock: handiest real stock (mp133_153_plastic_stock 18) -5, stability -12 (shotgun)"
 r870_earthquake_raptor_pistol_grip,pistol_grip,13,-12,,14,0.5,"No stock: handiest real stock (r870_sps_polymer_stock 18) -5, stability -12 (shotgun)"
 thorsden_frs15_gen3_ar15_endplate,receiver,17,-20,0,2,-1.5,"No stock: one under the EWS as old E (2 against 3), stability -20; deviation moved into stability"
-aft_sc_stock_adapter,stock,18,4,,15,15,"Tezu 2026-12-22: stability -8 (was 18/12)"
+aft_sc_stock_adapter,stock,18,4,,15,15,Tezu 2026-12-22: stability -8 (was 18/12)
 aft_sc_stock_adjustment_rail,stock,0,0,,0,0,No value
 aft_sc_stock_buttpad,stock,0,0,,0,0,No value
 aft_sc_stock_cheekpad,stock,0,0,,0,0,No value
@@ -564,8 +564,16 @@ fad_defense_pr870_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; sh
 mp133_beechwood_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 mp133_plastic_handguard,foregrip,5,5,,6,5,"Pump forend: 1 above the beechwood (4/4, +3% fire_rate) on handling and stability (Tezu 2026-12-19)"
 roosevelt_870_mod_rmp3_receiver,receiver,1,1,,1,1,"Tezu 2026-12-19: standard 870 receiver (0/0) plus the integral dovetail rail, +1/+1 like the AK side rails (Kazarov RMP-3/RMP-5/74M-P)"
-sg58_std_grip,pistol_grip,1,1,,1,1,"FAL grip roles (Tezu 2026-12-20): Standard is the all-rounder"
-rsa_sg58_m249_saw_style_pistol_grip,pistol_grip,5,1,,3,3,"FAL grip roles (Tezu 2026-12-20): SAW has the most handling"
-protac_ergonomic_ag_far_pistol_grip,pistol_grip,0,4,,1,2,"FAL grip roles (Tezu 2026-12-20): Ergonomic AG-FAR has the most stability"
-dexgrip_far_truegrip_pistol_grip,pistol_grip,0,3,,2,1.5,"FAL grip roles (Tezu 2026-12-20): FIT TrueGrip: stability and recoil just under Ergonomic/Wooden"
-rsa_sg58_wooden_grip,pistol_grip,0,0,,0,0,"FAL grip roles (Tezu 2026-12-20): Wooden has the most recoil control"
+sg58_std_grip,pistol_grip,1,1,,1,1,FAL grip roles (Tezu 2026-12-20): Standard is the all-rounder
+rsa_sg58_m249_saw_style_pistol_grip,pistol_grip,5,1,,3,3,FAL grip roles (Tezu 2026-12-20): SAW has the most handling
+protac_ergonomic_ag_far_pistol_grip,pistol_grip,0,4,,1,2,FAL grip roles (Tezu 2026-12-20): Ergonomic AG-FAR has the most stability
+dexgrip_far_truegrip_pistol_grip,pistol_grip,0,3,,2,1.5,FAL grip roles (Tezu 2026-12-20): FIT TrueGrip: stability and recoil just under Ergonomic/Wooden
+rsa_sg58_wooden_grip,pistol_grip,0,0,,0,0,FAL grip roles (Tezu 2026-12-20): Wooden has the most recoil control
+kf_416_extended_length_quad_rail_handguard,handguard,4,11,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_dmr_extra_long_handguard,handguard,2,14,-0.05,6,6,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_long_qd_hkey_handguard,handguard,5,9,,6,6,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_11.5i_qd_mlok_handguard,handguard,13,6,,10,10,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_12.5i_qd_mlok_handguard,handguard,10,9,,9,9,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_14.5i_qd_mlok_handguard,handguard,6,11,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+northeast_industries_416_mlok_9inch_handguard,handguard,12,8,,10,10,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+northeast_industries_416_mlok_13.5inch_handguard,handguard,7,10,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26

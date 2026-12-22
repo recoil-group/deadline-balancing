@@ -9,8 +9,8 @@ rsa_sg58_metric_mlok_pistol_length_top_handguard,0,0,0,Upper half: stats merged 
 target_sports_universal_11.3inch_hg_mlok,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
 target_sports_universal_11.3inch_hg_picatinny,0,0,0,Upper half: stats merged into its lower handguard (Tezu 2026-12-20)
 kalis_scalar_mk3_handguard,-1,-2,,"2 HRec/VRec moved to the top and bottom rails, 1 each (Tezu 2026-12-21)"
-kalis_scalar_mk3_handguard_top_rail,-2,-2,,"1 HRec/VRec moved here from the Mk3 handguard (Tezu 2026-12-21)"
-kalis_scalar_mk3_handguard_bottom_rail,-2,-2,,"1 HRec/VRec moved here from the Mk3 handguard (Tezu 2026-12-21)"
+kalis_scalar_mk3_handguard_top_rail,-2,-2,,1 HRec/VRec moved here from the Mk3 handguard (Tezu 2026-12-21)
+kalis_scalar_mk3_handguard_bottom_rail,-2,-2,,1 HRec/VRec moved here from the Mk3 handguard (Tezu 2026-12-21)
 usgi_m16a1_triangle_handguard,-10,-14,,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 ad_m4a1_raf_3_9.5_handguard,-9,-12,,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 ad_m4a1_raf_3_10.5_handguard,-11,-13,,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
@@ -51,3 +51,11 @@ northeast_industries_ak74_extended_gen1_handguard,-11,,,AbsolvedOfGuilt 8b040aa:
 5.45_design_aggressor_ak_lower_handguard,-7,,,AbsolvedOfGuilt 8b040aa: ak handguards EPIC
 kazarov_ak74_polymer_6p20_sb9_lower_handguard,-8,,,AbsolvedOfGuilt 8b040aa: ak handguards EPIC
 kazarov_ak74_polymer_6p20_sb9_lower_handguard_alt,-8,,,Matches its twin (AbsolvedOfGuilt 8b040aa: ak handguards EPIC)
+kf_416_extended_length_quad_rail_handguard,-12,-16,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_dmr_extra_long_handguard,-15,-15,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_long_qd_hkey_handguard,-12,-19,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_11.5i_qd_mlok_handguard,-13,-10,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_12.5i_qd_mlok_handguard,-14,-10,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+kf_416_14.5i_qd_mlok_handguard,-16,-12,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+northeast_industries_416_mlok_9inch_handguard,-10,-11,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+northeast_industries_416_mlok_13.5inch_handguard,-12,-16,,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26

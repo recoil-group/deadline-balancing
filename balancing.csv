@@ -495,8 +495,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,holotec_eolad_2_civilian_sighting_system,Holotec EOLAD 2 Civilian Sighting System ,0,0,0.13,,,,,,,,,,,2500
 ,,holotec_eolad_2vi_socom_sighting_system,Holotec EOLAD 2VI SOCOM Sighting System,0,0,0.14,,,,,,,,,,,3250
 ,g33_magnifier_riser,,,,,,,,,,,,,,,,
-,,holotec_magn_7mm_riser_1,HOLOTEC Magnifier 7mm Riser,0,-1,0.01,,,,,,,,,,,50
-,,holotec_magn_7mm_riser_2,HOLOTEC Magnifier 7mm Riser,0,-1,0.01,,,,,,,,,,,50
+,,holotec_magn_7mm_riser_1,HOLOTEC Magnifier 7mm Riser,0,0,0.01,,,,,,,,,,,50
+,,holotec_magn_7mm_riser_2,HOLOTEC Magnifier 7mm Riser,0,0,0.01,,,,,,,,,,,50
 ,,holotec_g33_3x_magnifier,HOLOTEC G33 3X,-1,-1,0.09,,,,,,,,,,,2000
 ,1p90_magnifier,,,,,,,,,,,,,,,,
 ,,volhov_zt310_offset_mount,Volhov JSC Optics ZT-310 Picatinny,0,0,0.02,,,,,,,,,,,100
@@ -909,7 +909,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,dynamic_development_group_talon_ambi_scar_45_90_safety_selector,Dynamic Development Group Talon Ambi FANG 45/90,2,1,0.02,,,,,,,,,,,300
 ,fn_scar_h_barrel,,,,,,,,,,,,,,,,
 ,,aft_mk20_508mm_barrel,AFT Mk20 508mm,-10,2,1.01,-2,-2,,-0.3,0.09,308,,,,,1500
-,,barreltech_scar20_spiral_508mm_threaded_barrel,"Barreltech AFT 20 Spiral 20"" Threaded",-6,-8,0.94,-4,-2,,-0.15,0.07,358,,,,,2000
+,,barreltech_scar20_spiral_508mm_threaded_barrel,"Barreltech AFT 20 Spiral 20"" Threaded",-5,-7,0.94,-4,-2,,-0.15,0.07,358,,,,,2000
 ,,aft_mk_17_508mm_barrel,AFT MK-17 508mm,-4,-6,0.96,-3,-3,,-0.1,0.06,208,,,,,1500
 ,,barreltech_scar20_spiral_406mm_threaded_barrel,"Barreltech AFT 20 Spiral 16"" Threaded",-0.5,-1.5,0.79,-1,1,,-0.05,0.01,171,,,,,1500
 ,,aft_mk_17_406mm_barrel,AFT MK-17 406mm,0,0,0.81,0,0,,0,0,70,,,,,0
@@ -987,9 +987,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,northpoint_industries_fang_socom_extended_mlok_handguard,Northpoint Industries FANG SOCOM Extended MLOK,5,3,0.26,-2,-1,,,,,,,,,1600
 ,,northpoint_industries_fang_quad_rail_handguard,Northpoint Industries FANG Quad Rail Extension,2,4,0.3,-2,-4,,,,,,,,,1500
 ,,chillset_scar_rail_extension,Chillset FANG Rail Extension,0,2,0.2,-2,-2,,,,,,,,,1300
-,,ddg_scar_mrex_mk2_mlok_2.2inch_handguard,"DDG FANG MREX MkII MLOK 2.2""",5,3,0.19,-1,0,,,,,,,,,1250
+,,ddg_scar_mrex_mk2_mlok_2.2inch_handguard,"DDG FANG MREX MkII MLOK 2.2""",6,2,0.19,-1,0,,,,,,,,,1250
 ,,ddg_scar_mrex_mk2_mlok_4.25inch_handguard,"DDG FANG MREX MkII MLOK 4.25""",3,3,0.23,-2,-2,,,,,,,,,1750
-,,ddg_scar_mrex_mk2_mlok_6.5inch_handguard,"DDG FANG MREX MkII MLOK 6.5""",1.5,2.5,0.27,-4,-2,,,,,,,,,2000
+,,ddg_scar_mrex_mk2_mlok_6.5inch_handguard,"DDG FANG MREX MkII MLOK 6.5""",0,4,0.27,-4,-2,,,,,,,,,2000
 ,fn_scar_gas_selector,,,,,,,,,,,,,,,,
 ,,edinburg_engineering_scarburator_gen3,Edinburg Engineering FANGburator Gen3,0,0,0.04,0,-2,,,,,,,,,400
 ,,aft_oem_gas_selector,AFT OEM,0,0,0.02,0,0,,,,,,,,,0
@@ -3364,8 +3364,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sig_sauer_p320_9x19_21r_mag,Sic Stürmer P320 9x19 21R,-2,0,0.28,,,21,,,,,,,0.032,2000
 ,,sig_sauer_p320_9x19_30r_mag,Sic Stürmer P320 9x19 30R,-8,0,0.4,,,30,,,,,,,0.104,4000
 ,sig_sauer_p320_mag_sleeve,,,,,,,,,,,,,,,,
-,,sig_sauer_p320_mag_short_sleeve,Sic Stürmer P320 Short,1,1,0.06,,,,,,,,,,,500
-,,sig_sauer_p320_mag_long_sleeve,Sic Stürmer P320 Long,1.5,1.5,0.08,,,,,,,,,,,1000
+,,sig_sauer_p320_mag_short_sleeve,Sic Stürmer P320 Short,2,0,0.06,,,,,,,,,,,500
+,,sig_sauer_p320_mag_long_sleeve,Sic Stürmer P320 Long,3,0,0.08,,,,,,,,,,,1000
 ,sig_sauer_p320_barrel,,,,,,,,,,,,,,,,
 ,,sig_sauer_p320_compact_3.9inch_9x19_barrel,"Sic Stürmer Compact-Size 3.9"" 9x19",3,5,0.09,3,3,,0.1,-0.02,-70,,,,,1000
 ,,sig_sauer_p320_compact_4.6inch_threaded_9x19_barrel,"Sic Stürmer Compact-Size 4.6"" Threaded 9x19",0.5,1.5,0.11,1,1,,0.05,0,-50,,,,,3000

@@ -4,7 +4,7 @@ M67,0,0,0,,,,,,,,,,,
 ExplosiveRadio,0,0,0,,,,,,,,,,,
 TestFlash,0,0,0,,,,,,,,,,,
 TestSmoke,0,0,0,,,,,,,,,,,
-Makarov,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
+Makarov,0,0,5,,,,,,0,0,0,,"+5 stability (Tezu 2026-12-22); otherwise no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
 TT33,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
 EDC_X9,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
 KOSCH,0,0,0,,,,,,0,0,0,,"no identity offset: typical build keeps today's feel (contract v2 keeps the short-barrel strafe-sway factor in code, so the earlier +10 pistol / +6 SMG compensation is gone)",
@@ -17,7 +17,7 @@ AUG_A3,1,0.022,4,,,,,,0.5,0,0,,bullpup: magazine sits behind the grip and is slo
 AK12,0,0,0,,,,,,0.5,-4,7,rpk16;kazarov_group_rpk16,no identity offset: typical build keeps today's feel,"stock build stability 38 to floor 45: +7 stability, half taken from handling (-4)"
 AK308,-2,0,3,,,,,,1,-4,4,,"battle rifle: mass steadies the hold (+3 stability), slower onto target (-2 handling)","stock build stability 41 to floor 45: +4 stability, all taken from handling (-4)"
 M4A1,0,0,0,,,,,,0.5,0,0,,no identity offset: typical build keeps today's feel,
-QBZ95,1,0.022,4,,,,,,0.5,-2,3,,bullpup: magazine behind the grip (+2.2% reload time); mass at the shoulder (+4 stability); compact (+1 handling),"stock build stability 42 to floor 45: +3 stability, half taken from handling (-2)"
+QBZ95,-5,0.022,21,,,,,,0.5,-2,3,,bullpup: magazine behind the grip (+2.2% reload time); mass at the shoulder (+4 stability); compact (+1 handling); 2026-12-21 QBZ pass (42/53) then +1 handling (Tezu 2026-12-22),"stock build stability 42 to floor 45: +3 stability, half taken from handling (-2)"
 SA58,-1,0,4,,,,,,1,-2,2,,"battle rifle: heavy receiver steadies the hold (+3 stability), slower onto target (-2 handling); +1/+1 from the std charging handle's old +1 ergo (Tezu 2026-12-20)","stock build stability 43 to floor 45: +2 stability, all taken from handling (-2)"
 SCAR47,0,0,0,,,,,,0.5,-1,1,,no identity offset: typical build keeps today's feel,"stock build stability 44 to floor 45: +1 stability, half taken from handling (-1)"
 SCARH,-2,0,3,,,,,,1,0,0,aft_mk20_ssr,"battle rifle: mass steadies the hold (+3 stability), slower onto target (-2 handling)",

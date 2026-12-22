@@ -325,7 +325,7 @@ agr_870_protection_cap,"optic (misfiled, stock cap)",12,-13,,14,-0.5,No stock: w
 mp133_153_plastic_pistol_grip,pistol_grip,13,-12,,14,0.5,"No stock: handiest real stock (mp133_153_plastic_stock 18) -5, stability -12 (shotgun)"
 r870_earthquake_raptor_pistol_grip,pistol_grip,13,-12,,14,0.5,"No stock: handiest real stock (r870_sps_polymer_stock 18) -5, stability -12 (shotgun)"
 thorsden_frs15_gen3_ar15_endplate,receiver,17,-20,0,2,-1.5,"No stock: one under the EWS as old E (2 against 3), stability -20; deviation moved into stability"
-aft_sc_stock_adapter,stock,18,12,,15,15,"1:1: lean kept, h+s = 2E"
+aft_sc_stock_adapter,stock,18,4,,15,15,"Tezu 2026-12-22: stability -8 (was 18/12)"
 aft_sc_stock_adjustment_rail,stock,0,0,,0,0,No value
 aft_sc_stock_buttpad,stock,0,0,,0,0,No value
 aft_sc_stock_cheekpad,stock,0,0,,0,0,No value
@@ -387,7 +387,7 @@ hera_arms_cqr_gen2_stock,stock,8,14,,11,11,"1:1: lean kept, h+s = 2E"
 hera_hrs_light_stock,stock,13,19,,16,16,"1:1: lean kept, h+s = 2E"
 hk_g3_endplate,stock,0,0,,0,0,No value
 hk_g3_std_fixed_plastic_stock,stock,8,14,,11,11,"1:1: lean kept, h+s = 2E"
-hk_g3a3_stock_endplate,stock,19,13,,16,16,"1:1: lean kept, h+s = 2E"
+hk_g3a3_stock_endplate,stock,21,3,,16,16,Tezu 2026-12-22: +2 handling -2 stability (was 19/5 in sheet)
 hk_g3a3_stock_extendable_part,stock,0,0,,0,0,No value
 hk_mp5_endcap_sling_swivel,stock,10,-20,0,12,-5,"No stock: handiest real stock (hk_mp5a3_early_gen_collapsible_stock 15) -5, stability -20; deviation moved into stability"
 hk_mp5_hk94_cartman_stock,stock,11,7,,9,9,"1:1: lean kept, h+s = 2E"

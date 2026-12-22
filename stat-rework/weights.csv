@@ -110,3 +110,7 @@ ardian_weapons_ar15_flat_vertex_fb_trigger,0.07,AntonALog67 PR 82 (Tezu 2026-12-
 magtap_ar15_bar_lever,0.06,AntonALog67 PR 82 (Tezu 2026-12-22)
 ardian_weapons_ar15_enhanced_bcg,0.13,AntonALog67 PR 82 (Tezu 2026-12-22)
 fristadt_arms_5.56x45_406mm_oracle_barrel,0.64,AntonALog67 PR 82 (Tezu 2026-12-22)
+veles_b_31l_sport_rail_mount,0.14,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"
+veles_b_31lv_sport_rail_mount,0.15,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"
+veles_dl_1_sport_handguard_extension,0.05,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"
+veles_dl_2_gen2_sport_handguard_extension,0.06,"Sport L/LV weights swapped: LV + DL-2 is the longer set, so 0.02 heavier than L + DL-1"

@@ -21,16 +21,16 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,corvus_mounts_comm_34mm_mount_body,"Corvus Mounts C.O.M.M. 34mm 1.54"" Height",0,-1,0.07,,,,,,,,,,,1000
 ,,alistair_ar_prb_mount,Alistair AR PRB,0,0,0.06,,,,,,,,,,,400
 ,,alistair_ar_pepr_30mm_mount,Alistair AR-P.E.P.R.™,0,0,0.11,,,,,,,,,,,800
-,,adron_kobra_ekp_8_sight,Adron Kobra EKP-8,-1,-1,0.16,,,,,,,,,,,700
+,,adron_kobra_ekp_8_sight,Adron Kobra EKP-8,0,0,0.16,,,,,,,,,,,700
 ,,adron_kobra_ekp_8_18_mount,Adron Kobra EKP-8-18 Picatinny,0,0,0.03,,,,,,,,,,,400
-,,adron_kobra_ekp_8_sunshade,Adron Kobra EKP-8,0,0,0.02,,,,,,,,,,,50
+,,adron_kobra_ekp_8_sunshade,Adron Kobra EKP-8,1,0,0.02,,,,,,,,,,,50
 ,,hart_ca2r,Hart CA2R,0,0,0.01,,,,,,,,,,,400
 ,,hart_m4a1_carry_handle,Hart M4A1 Carry Handle,4,2,0.14,,,,,,,,,,,0
 ,,hera_arms_cqr_gen1_foregrip,CQR FG,3,9,0.23,-1,-3,,,,,,,,,1000
 ,,hera_arms_cqr_gen2_foregrip,Eris Arms CQR Gen2,3,9,0.23,-3,0,,,,,,,,,1500
-,,elcan_c79a2,RECAN C79A2 3.4x,-2,-3,0.33,,-3,,,,,,,,,3000
-,,elcan_specter_os4x_sfov4,RECAN Specter OS4X Fixed-Magn. SFOV4,-3,-3,0.24,,-2,,,,,,,,,3000
-,,elcan_specterdr_1_4x_dfov14_t1,RECAN SpecterDR 1-4x DFOV14-T1,-3,-4,0.28,,-2,,,,,,,,,4000
+,,elcan_c79a2,RECAN C79A2 3.4x,-4,-1,0.33,,-3,,,,,,,,,3000
+,,elcan_specter_os4x_sfov4,RECAN Specter OS4X Fixed-Magn. SFOV4,-4,-2,0.24,,-2,,,,,,,,,3000
+,,elcan_specterdr_1_4x_dfov14_t1,RECAN SpecterDR 1-4x DFOV14-T1,-5,-2,0.28,,-2,,,,,,,,,4000
 ,,holotec_553_holo_sight,HOLOTEC 553,-1,-1,0.18,,,,,,,,,,,1400
 ,,holotec_552_holo_sight,HOLOTEC 552,-1,-1,0.17,,,,,,,,,,,1300
 ,,holotec_512_holo_sight,HOLOTEC 512,-1,-1,0.17,,,,,,,,,,,1100
@@ -102,7 +102,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,target_sports_mt012l_riser_mount,"Target Sports MT012L 0.5""",0,0,0.06,,,,,,,,,,,200
 ,,target_sports_mt012m_riser_mount,"Target Sports MT012M 0.83""",0,0,0.06,,,,,,,,,,,300
 ,,cosmotac_blue_lam_module,CosmoTac Blue LAM Module,-2,-2,0.05,,,,,,,,,,,750
-,,cosmotac_mark_3_tactical_gen2_3_9x42,CosmoTac Mark III Tactical Gen 2 3-9x42,-5,-5,0.26,,-2,,,,,,,,,2000
+,,cosmotac_mark_3_tactical_gen2_3_9x42,CosmoTac Mark III Tactical Gen 2 3-9x42,-7,-3,0.26,,-2,,,,,,,,,2000
 ,,cosmotac_mpr45_offset_mount,CosmoTac Mpr45 Offset,0,-1,0.03,,,,,,,,,,,200
 ,,npz_1p78_kashtan_p1_picatinny_adapter,NPZ 1P78 Kashtan P-1 Picatinny Adapter,0,0,0.06,,,,,,,,,,,300
 ,,okb_crazy_romanian_picatinny_full_grip,OKB Crazy Romanian Picatinny Full,-2,5,0.11,-5,-4,,,,,,,,,800
@@ -126,7 +126,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,vectorworks_leap01_swo120_1.93_mount,"Vectorworks LEAP/01 SWO120 1.93"" Mount",0,0,0.06,,,,,,,,,,,600
 ,,vectorworks_leap13_sw1510_1.57_mount,"Vectorworks LEAP/01 SW1510 1.57""",0,0,0.04,,,,,,,,,,,400
 ,,vectorworks_leap13_sw1520_1.93_mount,"Vectorworks LEAP/01 SW1520 1.93""",0,0,0.06,,,,,,,,,,,600
-,,sig_sauer_bravo4_4x30,Sic Stürmer GAIUS4 4X30,-2,-3,0.27,,-2,,,,,,,,,2000
+,,sig_sauer_bravo4_4x30,Sic Stürmer GAIUS4 4X30,-4,-1,0.27,,-2,,,,,,,,,2000
 ,,sig_sauer_qd_1.41_cowitness_romeo3_riser,Sic Stürmer QD 1.41 co-witness Scipio3,0,0,0.04,,,,,,,,,,,300
 ,,sig_sauer_romeo3_low_rise_mount,Sic Stürmer Scipio3 Low-Rise,0,0,0.02,,,,,,,,,,,200
 ,,sig_sauer_romeo_cowitness_qd_mount,Sic Stürmer Scipio Co-witness QD Mount,0,0,0.05,,,,,,,,,,,400
@@ -235,10 +235,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,whitehouse_rush_qe_front_caps,Whitehouse RUSH Qe Front,0,0,0.01,,,,,,,,,,,0
 ,,pac_azimuth_micro_nvg_high_rise_picatinny_mount,PAC Azimuth Micro NVG High Rise Picatinny Mount,0,0,0.1,,,,,,,,,,,1300
 ,,sig_sauer_foxtrot1_flashlight,Sic Stürmer RICIMER1,0,0,0.05,,,,,,,,,,,900
-,,npz_pso_1_4x24_picatinny_scope,NPZ PSO-1 4x24 Picatinny,-3,-3,0.21,,-1,,,,,,,,,1200
-,,npz_pso_rear_cup,NPZ PSO,2,2,0.02,,,,,,,,,,,0
+,,npz_pso_1_4x24_picatinny_scope,NPZ PSO-1 4x24 Picatinny,-4,-2,0.21,,-1,,,,,,,,,1200
+,,npz_pso_rear_cup,NPZ PSO,3,1,0.02,,,,,,,,,,,0
 ,,npz_pso_front_cup,NPZ PSO Front Cup,1,1,0.02,,,,,,,,,,,0
-,,stupid_camera,FujiFilm X-T20,-10,-10,0.3,,,,,,,,,,,4000
+,,stupid_camera,FujiFilm X-T20,-15,-5,0.3,,,,,,,,,,,4000
 ,,cgr_klra,CGR Klra,0.5,0.5,0.02,,,,,,,,,,,1000
 ,,cgr_klra_flipped,CGR Klra Flipped,0.5,0.5,0.02,,,,,,,,,,,1000
 ,,cgr_jolly_roger,CGR Jolly Roger,0.5,0.5,0.02,,,,,,,,,,,1000
@@ -373,29 +373,29 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,theoretical_barrel,Technically a barrel,,,,,,,,,,,,,,0
 ,thumbscrew_flattop_mount,,,,,,,,,,,,,,,,
 ,,alistair_ar332_prism_3x_sight,Alistair AR-332 Prism 3x,-4,-2,0.18,,-1,,,,,,,,,1500
-,,alistair_ar536_prism_5x_sight,Alistair AR-536 Prism 5x,-3,-3,0.2,,-2,,,,,,,,,3000
-,,virticon_arcs_ta11d_bac,Virticon ARCS TA11D BAC,-3,-3,0.2,,-2,,,,,,,,,1900
-,,virticon_arcs_ta01_4x_scope,Virticon ARCS TA01 4x Scope,-3,-3,0.16,,-1,,,,,,,,,1500
-,,virticon_arcs_ta31_comspec_4x_scope,Virticon ARCS TA31 Comspec 4x Scope,-3,-3,0.16,,-1,,,,,,,,,1800
-,,virticon_arcs_ta31_milspec_4x_scope,Virticon ARCS TA31 Milspec 4x Scope,-3,-3,0.16,,-1,,,,,,,,,1600
+,,alistair_ar536_prism_5x_sight,Alistair AR-536 Prism 5x,-4,-2,0.2,,-2,,,,,,,,,3000
+,,virticon_arcs_ta11d_bac,Virticon ARCS TA11D BAC,-4,-2,0.2,,-2,,,,,,,,,1900
+,,virticon_arcs_ta01_4x_scope,Virticon ARCS TA01 4x Scope,-4,-2,0.16,,-1,,,,,,,,,1500
+,,virticon_arcs_ta31_comspec_4x_scope,Virticon ARCS TA31 Comspec 4x Scope,-4,-2,0.16,,-1,,,,,,,,,1800
+,,virticon_arcs_ta31_milspec_4x_scope,Virticon ARCS TA31 Milspec 4x Scope,-4,-2,0.16,,-1,,,,,,,,,1600
 ,carry_handle_mount,,,,,,,,,,,,,,,,
 ,,firm_#02_m16_scope_mount,F.I.R.M. #02 M16,-1,-1,0.08,,,,,,,,,,,500
-,,virticon_arcs_ta01_4x_scope_carry_handle,Virticon ARCS TA01 4x Scope,-3,-3,0.16,,-1,,,,,,,,,1500
-,,virticon_arcs_ta31_comspec_4x_scope_carry_handle,Virticon ARCS TA31 Comspec 4x Scope,-3,-3,0.16,,-1,,,,,,,,,1800
-,,virticon_arcs_ta31_milspec_4x_scope_carry_handle,Virticon ARCS TA31 Milspec 4x Scope,-3,-3,0.16,,-1,,,,,,,,,1600
+,,virticon_arcs_ta01_4x_scope_carry_handle,Virticon ARCS TA01 4x Scope,-4,-2,0.16,,-1,,,,,,,,,1500
+,,virticon_arcs_ta31_comspec_4x_scope_carry_handle,Virticon ARCS TA31 Comspec 4x Scope,-4,-2,0.16,,-1,,,,,,,,,1800
+,,virticon_arcs_ta31_milspec_4x_scope_carry_handle,Virticon ARCS TA31 Milspec 4x Scope,-4,-2,0.16,,-1,,,,,,,,,1600
 ,,alistair_ar332_prism_3x_sight_carry_handle,Alistair AR-332 Prism 3x,-4,-2,0.18,,-1,,,,,,,,,1300
-,,alistair_ar536_prism_5x_sight_carry_handle,Alistair AR-536 Prism 5x,-3,-3,0.2,,-1,,,,,,,,,2700
+,,alistair_ar536_prism_5x_sight_carry_handle,Alistair AR-536 Prism 5x,-4,-2,0.2,,-1,,,,,,,,,2700
 ,,pri_ar15_std_carry_handle_mount,PRI AR-15 Standard Carry Handle,-4,-4,0.11,,,,,,,,,,,300
 ,,m16_m4_carryhandle_z_rail,M16/M4 Carry Handle Z-Rail,-4,-5,0.13,,,,,,,,,,,200
 ,,virticon_rx10_gooseneck_mount,Virticon RX10 Gooseneck,-1,-1,0.07,,,,,,,,,,,200
 ,,strauss_mark_4_carry_handle_mount,Strauss Mark 4 Carry Handle Mount,-2,-2,0.06,,,,,,,,,,,300
-,,virticon_arcs_ta11d_bac_carry_handle,Virticon ARCS TA11D BAC,-3,-3,0.2,,-2,,,,,,,,,1900
+,,virticon_arcs_ta11d_bac_carry_handle,Virticon ARCS TA11D BAC,-4,-2,0.2,,-2,,,,,,,,,1900
 ,,hart_retro_a1_scope_carry_handle_mount,Hart Retro A1 Scope Carry Handle,-1,-1,0.05,,,,,,,,,,,0
 ,,ultracross_4x20_scope_carry_handle_mount,UltraCROSS 4x20 Scope Carry Handle,-1,-1,0.05,,,,,,,,,,,300
 ,,percept_technology_an_paq_4a_carry_handle_mount,Percept Technology AN/PAQ-4A Carry Handle,0,0,0.08,,,,,,,,,,,200
 ,cosmic_tactical_saturn_mount,,,,,,,,,,,,,,,,
-,,stellartac_saturn_4x_red_scope,StellarTAC SATURN 4x Red Fiber Scope,-3,-3,0.2,,-1,,,,,,,,,1000
-,,stellartac_saturn_4x_green_scope,StellarTAC SATURN 4x Green Fiber Scope,-3,-3,0.2,,-1,,,,,,,,,1200
+,,stellartac_saturn_4x_red_scope,StellarTAC SATURN 4x Red Fiber Scope,-4,-2,0.2,,-1,,,,,,,,,1000
+,,stellartac_saturn_4x_green_scope,StellarTAC SATURN 4x Green Fiber Scope,-4,-2,0.2,,-1,,,,,,,,,1200
 ,insight_tech_anpaq4a,,,,,,,,,,,,,,,,
 ,,percept_technology_an_paq_4a_ir_laser,Percept Technology AN/PAQ-4A,-1,-1,0.14,,-2,,,,,,,,,1000
 ,magtap_mbus_frontsight_post,,,,,,,,,,,,,,,,
@@ -547,7 +547,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,steinbach_mps_pistol_sight,Steinbach MPS Pistol,-3,-1,0.04,,,,,,,,,,,1100
 ,,steinbach_mps_sight_side_panels,Steinbach MPS Side Panels,,,,,,,,,,,,,,0
 ,susat_scope_footprint,,,,,,,,,,,,,,,,
-,,usi_l12a1_susat_combat_optic,"United Scientific Industries L12A1 ""SUSAT"" Combat Optic",-3,-3,0.25,,-2,,,,,,,,,950
+,,usi_l12a1_susat_combat_optic,"United Scientific Industries L12A1 ""SUSAT"" Combat Optic",-4,-2,0.25,,-2,,,,,,,,,950
 ,susat_backup_sights,,,,,,,,,,,,,,,,
 ,,susat_backup_sights,SUSAT,0,0,0,,,,,,,,,,,0
 ,asr_mounts,,,,,,,,,,,,,,,,
@@ -555,11 +555,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,asr_suppressors,,,,,,,,,,,,,,,,
 ,,suppressors_inc_omega_300_suppressor,Suppressors Inc. OMEGA 300,-5,-7,0.18,-13,-13,,-0.12,0.04,150,,,-0.17,,1000
 ,hetzel_zf_6x42_scope_eye_cup,,,,,,,,,,,,,,,,
-,,hetzel_zf_6x42_eye_cup,Hetzel AG ZF 6x42,4,5,0.05,0,0,,,,,,,,,0
+,,hetzel_zf_6x42_eye_cup,Hetzel AG ZF 6x42,6,3,0.05,0,0,,,,,,,,,0
 ,dual_ring_30mm_sight_mount,,,,,,,,,,,,,,,,
-,,holotec_vudu_1_6x24,Holotec Vudu 1-6x24,-6,-6,0.27,,-2,,,,,,,,,4000
+,,holotec_vudu_1_6x24,Holotec Vudu 1-6x24,-9,-3,0.27,,-2,,,,,,,,,4000
 ,dual_ring_34mm_sight_mount,,,,,,,,,,,,,,,,
-,,nightforce_atacr7_35x56_f1,Nightforce ATACR 7-35x56 F1,-7,-7,0.42,,-4,,,,,,,,,5000
+,,nightforce_atacr7_35x56_f1,Nightforce ATACR 7-35x56 F1,-10,-4,0.42,,-4,,,,,,,,,5000
 ,single_ring_30mm_sight_mount,,,,,,,,,,,,,,,,
 ,,azimuth_duty2_sight,Azimuth DutyM2,-1,-1,0.11,,,,,,,,,,,800
 ,25mm_ring_mount,,,,,,,,,,,,,,,,
@@ -578,8 +578,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,nariakira_momentary_tailcap,Nariakira Momentary Tailcap,0,0,0.01,,,,,,,,,,,100
 ,,centrefire_z68_clicky_tailcap,Centrefire Z68 Clicky Tailcap,0,0,0.02,,,,,,,,,,,250
 ,carry_handle_scope_mount,,,,,,,,,,,,,,,,
-,,hart_retro_a1_4x21_scope,Hart Retro A1 4x21,-3,-3,0.17,,,,,,,,,,,0
-,,ultracross_electro_4x20_bdc_scope,UltraCROSS Electro 4x20 BDC Turret,-3,-3,0.18,,,,,,,,,,,1000
+,,hart_retro_a1_4x21_scope,Hart Retro A1 4x21,-4,-2,0.17,,,,,,,,,,,0
+,,ultracross_electro_4x20_bdc_scope,UltraCROSS Electro 4x20 BDC Turret,-4,-2,0.18,,,,,,,,,,,1000
 ,sc_irregulars_omm_front_mount,,,,,,,,,,,,,,,,
 ,,sc_irregulars_cap_front,AT Refine OMM Front,0,0,0.01,,,,,,,,,,,0
 ,,sc_irregulars_omm_3_slot_board_front,AT Refine OMM 3 Slot Board,0,0,0.03,,,,,,,,,,,200
@@ -908,7 +908,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,aft_fire_selector,AFT MK-17 Standard,0,0,0.02,,,,,,,,,,,0
 ,,dynamic_development_group_talon_ambi_scar_45_90_safety_selector,Dynamic Development Group Talon Ambi FANG 45/90,2,1,0.02,,,,,,,,,,,300
 ,fn_scar_h_barrel,,,,,,,,,,,,,,,,
-,,aft_mk20_508mm_barrel,AFT Mk20 508mm,-10,2,1.01,2,2,,-0.3,0.09,308,,,,,1500
+,,aft_mk20_508mm_barrel,AFT Mk20 508mm,-10,2,1.01,-2,-2,,-0.3,0.09,308,,,,,1500
 ,,barreltech_scar20_spiral_508mm_threaded_barrel,"Barreltech AFT 20 Spiral 20"" Threaded",-10,-4,0.94,-4,-2,,-0.15,0.07,358,,,,,2000
 ,,aft_mk_17_508mm_barrel,AFT MK-17 508mm,-7,-3,0.96,-3,-3,,-0.1,0.06,208,,,,,1500
 ,,barreltech_scar20_spiral_406mm_threaded_barrel,"Barreltech AFT 20 Spiral 16"" Threaded",-1,-1,0.79,-1,1,,-0.05,0.01,171,,,,,1500
@@ -926,7 +926,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,m4a1_std_mag_release_scar,Hart M4A1,0,0,0.03,,,,,,,,,,,0
 ,fn_scar_h_upper_receiver,,,,,,,,,,,,,,,,
 ,,aft_mk_17_upper_receiver,AFT MK-17 Standard,0,0,0.6,0,0,,,,,,,,,0
-,,aft_mk20_upper_receiver,AFT Mk20,2,8,0.85,3,4,,,,,,,,,4000
+,,aft_mk20_upper_receiver,AFT Mk20,2,8,0.85,-2,-2,,,,,,,,,4000
 ,,monarch_ballistics_cypher_x_standard_scar_h_upper_receiver,Monarch Ballistics CypherX Standard FANG-H,3,3,0.62,0,1,,,,,,,,,3000
 ,fn_scar_l_barrel,,,,,,,,,,,,,,,,
 ,,aft_mk_16_254mm_barrel,AFT MK-16 254mm,3,1,0.47,1,1,,0.2,-0.08,-135,,,,,1200
@@ -954,12 +954,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,aft_stock_cheek_piece,AFT,,,0.16,,,,,,,,,,,0
 ,fn_scar_stock_connector,,,,,,,,,,,,,,,,
 ,,aft_stock_connector,AFT,10,12,0.07,-10,-13,,,,,,,,,0
-,,aft_ssr_stock_assembly,AFT SSR,10,26,0.36,-4,-4,,-0.05,,,,,,,600
+,,aft_ssr_stock_assembly,AFT SSR,10,26,0.36,-7,-9,,-0.05,,,,,,,600
 ,,aft_ssr_std_stock_riser,AFT SSR,,,0.08,,,,,,,,,,,0
 ,,aft_ssr_std_stock_buttpad,AFT SSR,,,0.07,,,,,,,,,,,0
 ,,dynamic_development_group_sas_acr_stock_scar_adapter,Dynamic Development Group SAS Adaptive ACR,-1,-1,0.07,0,0,,,,,,,,,300
 ,,mesa_tactical_faro_scar_buffer_tube_adapter,Canyon Tactical FARO FANG Buffer Tube,-5,-3,0.14,0,0,,,,,,,,,450
-,,aft_sc_stock_adapter,AFT SC Rear,18,12,0.08,-8,-8,,,,,,,,,1500
+,,aft_sc_stock_adapter,AFT SC Rear,18,4,0.08,-8,-8,,,,,,,,,1500
 ,scar_sc_stock,,,,,,,,,,,,,,,,
 ,,aft_sc_stock_adjustment_lever,AFT SC Stock,,,0.02,,,,,,,,,,,
 ,,aft_sc_stock_cheekpad,AFT SC Stock,,,0.04,,,,,,,,,,,
@@ -977,7 +977,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,scar47_pistol_grip,HILT DEFENSE FANG 47,7,7,0.07,-2,-2,,,,,,,,,0
 ,scar47_upper_receiver,,,,,,,,,,,,,,,,
 ,,aft_mk_17_upper_receiver_for_scar47,AFT MK-17 Standard,0,0,0.6,0,0,,,,,,,,,0
-,,aft_mk20_upper_receiver_for_scar47,AFT Mk20,2,8,0.85,3,4,,,,,,,,,4000
+,,aft_mk20_upper_receiver_for_scar47,AFT Mk20,2,8,0.85,-2,-2,,,,,,,,,4000
 ,,monarch_ballistics_cypher_x_standard_scar_h_upper_receiver_for_scar47,Monarch Ballistics CypherX Standard FANG-H,3,3,0.65,0,0,,,,,,,,,3000
 ,scar_handguard,,,,,,,,,,,,,,,,
 ,,hilt_defense_scar47_mlok_handguard,Hilt Defense FANG47 MLOK,1.5,2.5,0.22,-1,-4,,,,,,,,,1200
@@ -1138,30 +1138,30 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,5.56x45_magtap_pmag_60r,Magtap PMAG D60 60R Drum,-10,0,1.12,,,60,,,,,,,0.24,4000
 ,,5.56x45_x15m_drum_50r,X-15M Drum,-5,0,1.05,,,50,,,,,,,0.16,3000
 ,,5.56x45_magtap_pmag_m3_10r,Magtap PMAG M3 5.56x45 10R,11,0,0.15,,,10,,,,,,,-0.2,500
-,,5.56x45_magtap_pmag_m3_20r,Magtap PMAG M3 5.56x45 20R,6,0,0.28,,,20,,,,,,,-0.1,750
+,,5.56x45_magtap_pmag_m3_20r,Magtap PMAG M3 5.56x45 20R,7,0,0.28,,,20,,,,,,,-0.1,750
 ,,5.56x45_hart_ar15_stanag_30r,Hart STANAG AR-15 30R,0,0,0.39,,,30,,,,,,,,0
 ,,5.56x45_whtnls_stanag_25r,Whitnalls STANAG Mag 5.56x45 25R,3,0,0.34,,,25,,,,,,,-0.05,750
 ,,5.56x45_whtnls_stanag_ss_20r,Whitnalls STANAG SS Mag 5.56x45 20R,5,0,0.25,,,20,,,,,,,-0.1,600
-,,5.56x45_magtap_pmag_m3_windowed_30r,Magtap PMAG M3 5.56x45 Windowed 30R,1,0,0.4,,,30,,,,,,,,1500
-,,5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,Magtap PMAG AUS Gen M3 5.56x45 Windowed 30R,1,0,0.41,,,30,,,,,,,,1500
+,,5.56x45_magtap_pmag_m3_windowed_30r,Magtap PMAG M3 5.56x45 Windowed 30R,2,0,0.4,,,30,,,,,,,,1500
+,,5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,Magtap PMAG AUS Gen M3 5.56x45 Windowed 30R,0.5,0,0.41,,,30,,,,,,,,1500
 ,,5.56x45_magtap_pmag_m3_40r,Magtap PMAG M3 5.56x45 40R,-6,0,0.54,,,40,,,,,,,0.08,1600
 ,,5.56x45_steyr_aug_austrian_10r,Löwenherz AUG A3 Austrian 5.56x45 10R,11,0,0.16,,,10,,,,,,,-0.2,500
 ,,5.56x45_steyr_aug_austrian_42r,Löwenherz AUG A3 Austrian 5.56x45 42R,-6,0,0.58,,,42,,,,,,,0.096,1600
 ,,5.56x45_steyr_aug_austrian_30r,Löwenherz AUG A3 Austrian 5.56x45 30R,1.5,0,0.44,,,30,,,,,,,,0
-,,5.56x45_magtap_pmag_m3_30r,Magtap PMAG M3 5.56x45 30R,1,0,0.41,,,30,,,,,,,,1000
-,,5.56x45_adapt2_mod3_30r,ADAPT2 MOD3 5.56x45 30R,2,0,0.45,,,30,,,,,,,,2000
-,,5.56x45_kf_416_gen_3_magazine,KF-416 30R Gen 3,1,0,0.41,,,30,,,,,,,,1500
-,,5.56x45_hk_polymer_transparent_30r,Polymer 30R Transparent Mag,1,0,0.41,,,30,,,,,,,,1300
-,,5.56x45_aft_30r,AF Tournai 30R,1,0,0.42,,,30,,,,,,,,1200
+,,5.56x45_magtap_pmag_m3_30r,Magtap PMAG M3 5.56x45 30R,2,0,0.41,,,30,,,,,,,,1000
+,,5.56x45_adapt2_mod3_30r,ADAPT2 MOD3 5.56x45 30R,4,0,0.45,,,30,,,,,,,,2000
+,,5.56x45_kf_416_gen_3_magazine,KF-416 30R Gen 3,2,0,0.41,,,30,,,,,,,,1500
+,,5.56x45_hk_polymer_transparent_30r,Polymer 30R Transparent Mag,2,0,0.41,,,30,,,,,,,,1300
+,,5.56x45_aft_30r,AF Tournai 30R,2,0,0.42,,,30,,,,,,,,1200
 ,,5.56x45_centrefire_mag560_60r_mag,Centrefire MAG560 60R,-17,0,0.87,,,60,,,,,,,0.24,4000
 ,,5.56x45_centrefire_mag5100_100r_mag,Centrefire MAG5100 100R,-25,0,1.29,,,100,,,,,,,0.56,5500
-,,5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,Dragoon Systems L5AWM Gen2 Opaque 5.56x45 30R,-1.5,0,0.28,,,30,,,,,,,,1500
-,,5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,Dragoon Systems L5AWM Gen2 Translucent 5.56x45 30R,-1.5,0,0.28,,,30,,,,,,,,1700
+,,5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,Dragoon Systems L5AWM Gen2 Opaque 5.56x45 30R,-3,0,0.28,,,30,,,,,,,,1500
+,,5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,Dragoon Systems L5AWM Gen2 Translucent 5.56x45 30R,-3,0,0.28,,,30,,,,,,,,1700
 ,magazine_762x39_akm,,,,,,,,,,,,,,,,
-,,7.62x39_akms_aluminium_30r_mag,AKMS Aluminium 7.62x39 30R,0,0,0.58,,,30,,,,,,,,750
+,,7.62x39_akms_aluminium_30r_mag,AKMS Aluminium 7.62x39 30R,-1,0,0.58,,,30,,,,,,,,750
 ,,7.62x39_kazarov_akm_6l10_30r_mag,Kazarov AKM 6L10 7.62x39 30R,1,0,0.63,,,30,,,,,,,,800
-,,7.62x39_magtap_pmag_akm_30r,Magtap PMAG AK/AKM 7.62x39 30R,0,0,0.55,,,30,,,,,,,,1200
-,,7.62x39_promag_ak47_polymer_mag_30r,ProClip AK-47 7.62x39 Polymer 30R,0.5,0,0.6,,,30,,,,,,,,1000
+,,7.62x39_magtap_pmag_akm_30r,Magtap PMAG AK/AKM 7.62x39 30R,-1.5,0,0.55,,,30,,,,,,,,1200
+,,7.62x39_promag_ak47_polymer_mag_30r,ProClip AK-47 7.62x39 Polymer 30R,0,0,0.6,,,30,,,,,,,,1000
 ,,7.62x39_promag_ak47_polymer_mag_40r,ProClip AK-47 7.62x39 Polymer 40R,-6,0,0.78,,,40,,,,,,,0.08,1500
 ,,7.62x39_kazarov_akm_ribbed_1955_30r_mag,Kazarov AKM Ribbed 1955 7.62x39 30R,1,0,0.65,,,30,,,,,,,,500
 ,,7.62x39_ati_schmeisser_ak47_windowed_60r_mag,ATI Schmeisser AK47 Windowed 7.62x39 60R,-8,0,1.09,,,60,,,,,,,0.24,3500
@@ -1263,7 +1263,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,5.45x39_6l31,6L31,-12,0,0.8,,,60,,,,,,,0.24,3000
 ,,5.45x39_rpk16_mag,RPK 16 95R,-18,0,1.16,,,95,,,,,,,0.52,6000
 ,,5.45x39_saiga10r,Saiga 5.45 10R,9,0,0.16,,,10,,,,,,,-0.2,300
-,,5.45x39_romanian30r,Romanian Steel 30R,1,0,0.49,,,30,,,,,,,,750
+,,5.45x39_romanian30r,Romanian Steel 30R,2,0,0.49,,,30,,,,,,,,750
 ,,kazarov_ak74_5.45x39_6l20_30r_mag,Kazarov AK-74 Bakelite 6L20,0,0,0.41,,,30,,,,,,,,500
 ,,kuvalda_rpk_5.45x39_6l18_45r_mag,Kuvalda 5.45x39 AK74/RPK 6L18 45R,-6.5,0,0.66,,,45,,,,,,,0.12,1600
 ,,5.45x39_magtap_pmag_ak74_30r,Magtap PMAG 5.45x39 30R,-0.5,0,0.38,,,30,,,,,,,,1200
@@ -1486,14 +1486,14 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,npz_po1x20_1p76_rakurs_a,NPZ PO 1X20 (1P76) Rakurs-A,-3,-1,0.21,,,,,,,,,,,1200
 ,,npz_po1x20_rakurs_pm,NPZ PO1X20 Rakurs-PM,-3,-1,0.1,,,,,,,,,,,1200
 ,,adron_cobra_mount,Adron Cobra,-3,-3,0.23,0,-1,,,,,,,,,750
-,,npz_usp_1_4x_1p29_tulip,NPZ USP-1 4X (1P29) Tulip,-2,-2,0.34,0,-2,,,,,,,,,1000
-,,veles_chelomo_pso1,Veles ChelOMO PSO-1 4x24,-3,-3,0.27,0,-1,,,,,,,,,900
+,,npz_usp_1_4x_1p29_tulip,NPZ USP-1 4X (1P29) Tulip,-3,-1,0.34,0,-2,,,,,,,,,1000
+,,veles_chelomo_pso1,Veles ChelOMO PSO-1 4x24,-4,-2,0.27,0,-1,,,,,,,,,900
 ,,cag_bit_low_profile_dovetail_mount,CAG Bit Low Profile Dovetail Mount,-2,-2,0.08,0,-1,,,,,,,,,1200
 ,,sag_bit_rail,SAG Bit Low Profile Dovetail Mount,,,,,,,,,,,,,,0
-,,geiss_zfk_4x25_scope,Geiss ZFK 4x25 Scope,-3,-3,0.27,0,-1,,,,,,,,,1300
+,,geiss_zfk_4x25_scope,Geiss ZFK 4x25 Scope,-4,-2,0.27,0,-1,,,,,,,,,1300
 ,,chelomo_pk_a_1x20_dovetail_scope,ChelOMO PK-A 1x20 Scope,-3,-1,0.19,,,,,,,,,,,1000
 ,,veles_chelomo_pk_aw_1x20_red_dot,Veles ChelOMO PK-AW 1x20,-1,-1,0.16,,,,,,,,,,,1200
-,,npz_nspu_m_3.5x_1pn58,NPZ NSPU-M 3.5x (1PN58),-7,-7,0.45,0,-2,,,,,,,,,2500
+,,npz_nspu_m_3.5x_1pn58,NPZ NSPU-M 3.5x (1PN58),-10,-4,0.45,0,-2,,,,,,,,,2500
 ,ak_gas_tube,,,,,,,,,,,,,,,,
 ,,kazarov_akm_6p1_sb1_2_gastube,Kazarov AKM 6P1 Sb.1-2,0,0,0.08,,,,,,,,,,,0
 ,,ultimak_m1_b_gastube,UltiMAK M1-B,0,0,0.12,-1,-1,,,,,,,,,800
@@ -1704,8 +1704,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_b_31_leader_rail_mount,"Veles ""Leader"" Rail Mount",1,1,0.13,-2,-1,,,,,,,,,1600
 ,,6p20_polymer_sb9_upper_piece,AK74 Std. Polymer 6P20 Sb.9 Upper Piece,0,0,0.03,0,-1,,,,,,,,,300
 ,,veles_b_32_klassika_rail_mount,"Veles B-32 Klassika Extra Long ""Space Blaster"" Rail Mount",-3,-3,0.23,-3,-4,,,,,,,,,2000
-,,veles_b_31lv_sport_rail_mount,"Veles B-31LV ""Sport"" Rail Mount",1,1,0.14,-2,-3,,,,,,,,,1200
-,,veles_b_31l_sport_rail_mount,"Veles B-31L ""Sport"" Rail Mount",1,1,0.15,-2,-3,,,,,,,,,1100
+,,veles_b_31lv_sport_rail_mount,"Veles B-31LV ""Sport"" Rail Mount",1,1,0.15,-2,-3,,,,,,,,,1200
+,,veles_b_31l_sport_rail_mount,"Veles B-31L ""Sport"" Rail Mount",1,1,0.14,-2,-3,,,,,,,,,1100
 ,,veles_b_18_klassika_dust_cover_mount,"Veles B-18 ""Klassika"" Dust Cover Mount",0,0,0.06,,,,,,,,,,,750
 ,,northeast_industries_alpha_ak_series_6inch_mlok_upper_handguard,Northeast Industries ALPHA AK Series 6 Inch MLOK Upper,0,0,0.04,-2,0,,,,,,,,,800
 ,,northeast_industries_alpha_ak_series_10inch_mlok_upper_handguard,Northeast Industries ALPHA AK Series 10 Inch MLOK Upper,0,0,0.07,-2,-1,,,,,,,,,800
@@ -1780,8 +1780,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_b_10l_sport_lower_handguard_alt,"Veles B-10L ""Sport"" Lower",9,13,0.09,-7,-6,,,,,,,,,1100
 ,,tas_rs47_lower_handguard_alt,TAS RS47 Lower,7,13,0.14,-7,-7,,,,,,,,,750
 ,zenitco_rail_extension,,,,,,,,,,,,,,,,
-,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0.05,0,-1,,,,,,,,,600
-,,veles_dl_1_sport_handguard_extension,"Veles DL-1 ""Sport"" Handguard",0,0,0.06,0,-1,,,,,,,,,500
+,,veles_dl_2_gen2_sport_handguard_extension,"Veles DL-2 Gen2 ""Sport"" Handguard",0,0,0.06,0,-1,,,,,,,,,600
+,,veles_dl_1_sport_handguard_extension,"Veles DL-1 ""Sport"" Handguard",0,0,0.05,0,-1,,,,,,,,,500
 ,ak_magwell,,,,,,,,,,,,,,,,
 ,,iron_claw_tactical_gen2_ak_magwell_system,Iron Claw Tactical Gen2 AK,2,0,0.08,,,,,,,,,,-0.02,1000
 ,mp133_barrel,,,,,,,,,,,,,,,,
@@ -2390,7 +2390,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_g3_cocking_support,KG-31 Cocking Support,0,0,0.02,,,,,,,,,,,0
 ,hk_g3_endplate,,,,,,,,,,,,,,,,
 ,,hk_g3_endplate,KG-31 Endplate,0,0,0.1,,,,,,,,,,,0
-,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,19,5,0.14,-7,-11,,,,,,,,,750
+,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,21,3,0.14,-7,-11,,,,,,,,,750
 ,hk_g3_fire_selector,,,,,,,,,,,,,,,,
 ,,hk_g3_fire_selector,KG-31 Fire Selector,0,0,0.02,,,,,,,,,,,0
 ,hk_g3_front_sight_assembly,,,,,,,,,,,,,,,,
@@ -2429,7 +2429,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,hk_psg1_stock_assembly,,,,,,,,,,,,,,,,
 ,,hk_psg1_stock_buttpad,SKG-31 Stock,,,0.07,,,,,,,,,,,0
 ,,hk_psg1_stock_cheek_rest,SKG-31 Stock,,,0.08,,,,,,,,,,,0
-,,hk_psg1_stock_base,Sniper SKG-31 Version 2,11,29,0.35,-4,-6,,-0.05,,,,,,,2000
+,,hk_psg1_stock_base,Sniper SKG-31 Version 2,11,29,0.35,-7,-9,,-0.05,,,,,,,2000
 ,spuhr_stock,,,,,,,,,,,,,,,,
 ,,spuhr_g3_r410_stock_assembly_stock,Spuhr KG-31 R-410,,,0.25,,,,,,,,,,,0
 ,,spuhr_g3_r410_stock_assembly_cheek_pad,Spuhr KG-31 R-410 Stock Assembly,,,0.04,,,,,,,,,,,0
@@ -2450,7 +2450,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,ferro_ordnance_mc51_211mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 211mm 7.62x51,7,3,0.51,9,9,,0.45,-0.09,-331,,,,,3500
 ,,ferro_ordnance_mc51k_145mm_7.62x51_barrel,Ferro Ordnance Group KG-51C 145mm 7.62x51,20,5,0.42,10,10,,0.55,-0.15,-561,,,,,1500
 ,,ferro_ordnance_mc51sd_125mm_7.62x51_barrel,Ferro Ordnance Group KG-51SD 125mm 7.62x51,21,7,0.39,13,13,,0.6,-0.17,-652,,,,,2500
-,,hk_psg1_bull_650mm_barrel,SKG-31 Bull 650mm 7.62x51,-13,1,1.17,-1,-1,,-0.35,0.14,509,,,,,4500
+,,hk_psg1_bull_650mm_barrel,SKG-31 Bull 650mm 7.62x51,-13,1,1.17,-3,-3,,-0.35,0.14,509,,,,,4500
 ,ptr_32_barrel,,,,,,,,,,,,,,,,
 ,,ptr_32_7.62x39_457mm_m14x1lh_barrel,CTR-32 457mm 7.62x39,-5,-2,0.81,-2,-2,,-0.1,0.02,-25,,,,,3000
 ,,ptr_32_7.62x39_457mm_5-8x24_barrel,CTR-32 457mm 7.62x39 5/8x24 Thread,-4,-2,0.81,-2,-2,,-0.1,0.02,-25,,,,,3250
@@ -2486,7 +2486,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,hk_psg_trigger_shoe,,,,,,,,,,,,,,,,
 ,,hk_psg1_trigger_shoe,SKG-31,1,1,0.03,,,,,,,,,,,0
 ,psg1_scope,,,,,,,,,,,,,,,,
-,,hetzel_zf_6x42_psg1_scope,Hetzel AG ZF 6x42 SKG-31 Scope,-5,-5,0.34,,-4,,,,,,,,,4000
+,,hetzel_zf_6x42_psg1_scope,Hetzel AG ZF 6x42 SKG-31 Scope,-7,-3,0.34,,-4,,,,,,,,,4000
 ,aug_para_9x19_gasblock,,,,,,,,,,,,,,,,
 ,,steyr_aug_para_9x19_gasblock,Löwenherz AUG Para 9x19,0,0,0.1,,,,,,,,,,,0
 ,,steyr_aug_z_9x19_gasblock,Löwenherz AUG Z Shortened 9x19,0,0,0.06,,,,,,,,,,,600
@@ -2933,12 +2933,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,l5awm_bottom_plate,,,,,,,,,,,,,,,,
 ,,dragoon_systems_l5awm_gen2_bottom_plate,Dragoon Systems L5AWM Gen2,0,0,0.02,,,,,,,,,,,0
 ,1p29_cup,,,,,,,,,,,,,,,,
-,,1p29_eye_cup,1P29,2,2,0.01,,,,,,,,,,,0
+,,1p29_eye_cup,1P29,3,1,0.01,,,,,,,,,,,0
 ,zeiss_zfk_cup,,,,,,,,,,,,,,,,
-,,geiss_zfk_front_cup,Geiss ZFK Front,2,2,0.02,,,,,,,,,,,0
-,,geiss_zfk_rear_eye_cup,Geiss ZFK Rear,5,5,0.02,,,,,,,,,,,0
+,,geiss_zfk_front_cup,Geiss ZFK Front,3,1,0.02,,,,,,,,,,,0
+,,geiss_zfk_rear_eye_cup,Geiss ZFK Rear,7,3,0.02,,,,,,,,,,,0
 ,1pn58_cup,,,,,,,,,,,,,,,,
-,,1pn58_eye_cup,NPZ NSPU,2,2,0.04,,,,,,,,,,,0
+,,1pn58_eye_cup,NPZ NSPU,3,1,0.04,,,,,,,,,,,0
 ,orion_cup,,,,,,,,,,,,,,,,
 ,,squadsight_orion_eye_cup,Squadsight Orion Front Cup,3,1,0.04,,,,,,,,,,,
 ,leupold_deltapoint_pro_attachment,,,,,,,,,,,,,,,,
@@ -2988,12 +2988,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,prs_adjustment,,,,,,,,,,,,,,,,
 ,,prs_adjustable_piece,Magtap PRS Gen3,0,0,0.05,,,,,,,,,,,0
 ,pso_cup,,,,,,,,,,,,,,,,
-,,chelomo_cup,PSO belamo,5,5,0.04,,,,,,,,,,,0
+,,chelomo_cup,PSO belamo,7,3,0.04,,,,,,,,,,,0
 ,pu_scope,,,,,,,,,,,,,,,,
-,,pu_3.5x_scope,PU 3.5x,-3,-4,0.14,,,,,,,,,,,750
-,,nomz_pilad_p3.5x20c_scope,NOMZ Pilad P3.5x20 C,-3,-3,0.16,,,,,,,,,,,800
+,,pu_3.5x_scope,PU 3.5x,-5,-2,0.14,,,,,,,,,,,750
+,,nomz_pilad_p3.5x20c_scope,NOMZ Pilad P3.5x20 C,-4,-2,0.16,,,,,,,,,,,800
 ,z24_scope,,,,,,,,,,,,,,,,
-,,hetzel_z24_fero_4x24,Hetzel AG Z24 Fero 4x24mm,-2,-2,0.16,,,,,,,,,,,750
+,,hetzel_z24_fero_4x24,Hetzel AG Z24 Fero 4x24mm,-3,-1,0.16,,,,,,,,,,,750
 ,romeo3_mount,,,,,,,,,,,,,,,,
 ,,sig_sauer_romeo3,Sic Stürmer Scipio3 Sight,-3,-1,0.05,,,,,,,,,,,900
 ,scipio4t_cap,,,,,,,,,,,,,,,,
@@ -3067,7 +3067,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,xtm_short_handstop,,,,,,,,,,,,,,,,
 ,,magtap_xtm_enhanced_short_handstop_2,Magtap XTM Enhanced Short Handstop Piece,,,,,,,,,,,,,,0
 ,z24_covers,,,,,,,,,,,,,,,,
-,,z24_covers,Z24,4,4,0.03,,,,,,,,,,,0
+,,z24_covers,Z24,6,2,0.03,,,,,,,,,,,0
 ,pac_qd_suppressor,,,,,,,,,,,,,,,,
 ,,pac_qdss_nt4_5.56x45_suppressor,PAC QDSS NT-4 5.56x45,-4,-6,0.33,-16,-20,,-0.12,0.1,70,,,-0.15,,1900
 ,grip_pod_gps_02_legs,,,,,,,,,,,,,,,,
@@ -3197,9 +3197,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,roosevelt_model_700_508mm_.308_heavy_barrel,Roosevelt Model 700 Factory 508mm Heavy .308,-3,5,1,1,1,,0.05,-0.05,-100,,,,,3000
 ,,roosevelt_model_700_508mm_.308_heavy_threaded_barrel,Roosevelt Model 700 Factory 508mm Heavy Threaded .308,-3,5,0.99,1,1,,0.07,-0.05,-100,,,,,4000
 ,,roosevelt_model_700_559mm_.308_barrel,Roosevelt Model 700 559mm .308,0,0,1.1,0,0,,0,0,0,,,,,0
-,,roosevelt_model_700_610mm_.308_barrel,Roosevelt Model 700 610mm .308,-1,-1,1.2,-1,-1,,-0.05,0.05,100,,,,,5000
-,,roosevelt_model_700_610mm_.308_threaded_barrel,Roosevelt Model 700 610mm .308,-1,-1,1.19,-1,-1,,-0.03,0.05,100,,,,,6000
-,,roosevelt_model_700_660mm_.308_barrel,Roosevelt Model 700 660mm .308,-3,-1,1.3,-2,-2,,-0.1,0.1,200,,,,,8000
+,,roosevelt_model_700_610mm_.308_barrel,Roosevelt Model 700 610mm .308,-0.5,-1.5,1.2,-1,-1,,-0.05,0.05,100,,,,,5000
+,,roosevelt_model_700_610mm_.308_threaded_barrel,Roosevelt Model 700 610mm .308,-0.5,-1.5,1.19,-1,-1,,-0.03,0.05,100,,,,,6000
+,,roosevelt_model_700_660mm_.308_barrel,Roosevelt Model 700 660mm .308,-1.5,-2.5,1.3,-2,-2,,-0.1,0.1,200,,,,,8000
 ,r700_bolt_handle,,,,,,,,,,,,,,,,
 ,,r700_std_bolt_handle,Roosevelt Std.,0,0,0.1,,,,,,,,,,,0
 ,r700_mcs_tac21,,,,,,,,,,,,,,,,
@@ -3542,7 +3542,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,TestFlash,TestFlash,,,,,,,,,,,,,,5000
 ,,TestSmoke,TestSmoke,,,,,,,,,,,,,,2000
 ,pistol,,,,,,,,,,,,,,,,
-,,Makarov,Pistolet Makarova,75,49,0,25,25,0,1,1,900,,,1,-0.169,2000
+,,Makarov,Pistolet Makarova,75,54,0,25,25,0,1,1,900,,,1,-0.169,2000
 ,,TT33,Tokarev TT-33,77,50,0,40,40,0,0.9,0.98,1300,,,1,-0.172,5000
 ,,EDC_X9,Whitner Defense EDC X9,85,45,0,25,45,0,0.9,1,1200,,,1,-0.206,40000
 ,,KOSCH,KOSCH,71,48,0,25,35,0,1,1,1200,,,1,-0.161,0
@@ -3556,7 +3556,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,AK12,Kazarov Group AK-12,31,16,0,50,55,0,0.4,1,2300,,,1,-0.097,25000
 ,,AK308,Kazarov Group AK-308,17,17,0,80,100,0,0.75,1,2100,,,1,-0.017,65000
 ,,M4A1,AR-15,20,6,0,65,85,0,0.6,1,2450,,,1,-0.094,0
-,,QBZ95,Sanxian QBZ-95,42,53,0,55,55,0,0.4,1,2500,,,1,-0.134,25000
+,,QBZ95,Sanxian QBZ-95,43,53,0,55,55,0,0.4,1,2500,,,1,-0.134,25000
 ,,SA58,RSA SG58,15,23,0,85,105,0,0.75,1,1900,,,1,-0.01,20000
 ,,SCAR47,HILT Defense MK-76,51,24,0,60,70,0,0.65,1,1800,,,1,-0.071,60000
 ,,SCARH,AFT MK-17,8,25,0,75,80,0,0.6,1,1900,,,1,0.056,75000

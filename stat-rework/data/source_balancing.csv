@@ -162,6 +162,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,atg_super_slim_vertical_foregrip,ATG Super Slim Vertical,5,0.1,-1,-5,,,,,,,,300
 ,,volhov_1p87,Volhov JSC optics PK-120 (1P87),-2,0.16,,,,,,,,,,1000
 ,,viking_tactical_uvg_grip,Viking Tactical UVG,5,0.09,-2,-4,,,,,,,,800
+,,white_dove_handstopper_picatinny_foregrip,White Dove Handstopper Picatinny,6.5,0.05,-1,-1,,,,,,,,600
+,,white_dove_handstopper_mini_picatinny_foregrip,White Dove Handstopper Mini Picatinny,5.5,0.03,-1,-2,,,,,,,,400
 ,,vortex_optics_razor_amg_uh1_gen1_sight,Cyclone Optics Razor AMG UH-1 Gen I,-1.5,0.17,,,,,,,,,,1600
 ,,vortex_optics_sport_cantilever_cm_102_30mm_2inch_offset,"Cyclone Optics Sport Cantilever 30mm CM-102 2"" Offset",0,0.09,,,,,,,,,,500
 ,,vortex_optics_sport_cantilever_cm_203_30mm_3inch_offset,"Cyclone Optics Sport Cantilever 30mm CM-203 3"" Offset",0,0.1,,,,,,,,,,500
@@ -465,6 +467,8 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,magtap_mlok_hand_stop,Magtap MLOK Handstop,6,0.03,-2,1,,,,,,,,400
 ,,magtap_mlok_index_panel,Magtap MLOK Index Panel,6,0.02,0,-2,,,,,,,,300
 ,,magtap_mlok_index_panel_flipped,Magtap MLOK Index Panel Flipped,6,0.02,0,-2,,,,,,,,300
+,,white_dove_handstopper_mlok_foregrip,White Dove Handstopper MLOK,6.5,0.05,-1,-1,,,,,,,,600
+,,white_dove_handstopper_mini_mlok_foregrip,White Dove Handstopper Mini MLOK,5.5,0.03,-1,-2,,,,,,,,400
 ,zenit_basis,,,,,,,,,,,,,,
 ,,veles_npn_2_rail_cover,Veles NPN-2,1,0.04,,,,,,,,,,750
 ,,veles_npn_2_half_rail_cover,Veles NPN-2 Half,0.5,0.02,,,,,,,,,,300

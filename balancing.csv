@@ -114,9 +114,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,azimuth_qrp1_30mm_mount_w_spacer,Azimuth QRP 30mm w 39mm Spacer,0,0,0.09,,,,,,,,,,,400
 ,,whitehouse_duty_30mm_mount,Whitehouse Duty 30mm,0,0,0.06,,,,,,,,,,,600
 ,,azimuth_qrp2_modular_base_mount,Azimuth QRP2 Modular Base,0,0,0.03,,,,,,,,,,,300
-,,rk_b25_angled_mount,Rk B25 angled,-1,-1,0.03,0,0,,,,,,,,,500
-,,rk_foregrip_mount,Rk foregrip,0,-1,0.03,0,0,,,,,,,,,200
-,,rk_short_foregrip_mount,Rk short foregrip,0,-1,0.02,0,0,,,,,,,,,200
+,,rk_b25_angled_mount,Rk B25 angled,0,0,0.03,0,0,,,,,,,,,500
+,,rk_foregrip_mount,Rk foregrip,0,0,0.03,0,0,,,,,,,,,200
+,,rk_short_foregrip_mount,Rk short foregrip,0,-0.5,0.02,0,0,,,,,,,,,200
 ,,firm_#23_quick_detach_pistol_grip_mount,F.I.R.M. #23 QD Pistol Grip,0,-1,0.04,0,0,,,,,,,,,400
 ,,hart_a2_foregrip_version_pistol_grip,Hart A2 Foregrip,6,6,0.08,-3,-3,,,,,,,,,300
 ,,virticon_dr33_mount,Virticon DR33 DRD,0,0,0.02,,,,,,,,,,,300
@@ -162,6 +162,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,atg_super_slim_vertical_foregrip,ATG Super Slim Vertical,3,7,0.1,-1,-5,,,,,,,,,300
 ,,volhov_1p87,Volhov JSC optics PK-120 (1P87),-3,-1,0.16,,,,,,,,,,,1000
 ,,viking_tactical_uvg_grip,Viking Tactical UVG,3,7,0.09,-2,-4,,,,,,,,,800
+,,white_dove_handstopper_picatinny_foregrip,White Dove Handstopper Picatinny,7,6,0.05,-1,-1,,,,,,,,,600
+,,white_dove_handstopper_mini_picatinny_foregrip,White Dove Handstopper Mini Picatinny,7,4,0.03,-1,-2,,,,,,,,,400
 ,,vortex_optics_razor_amg_uh1_gen1_sight,Cyclone Optics Razor AMG UH-1 Gen I,-2,-1,0.17,,,,,,,,,,,1600
 ,,vortex_optics_sport_cantilever_cm_102_30mm_2inch_offset,"Cyclone Optics Sport Cantilever 30mm CM-102 2"" Offset",0,0,0.09,,,,,,,,,,,500
 ,,vortex_optics_sport_cantilever_cm_203_30mm_3inch_offset,"Cyclone Optics Sport Cantilever 30mm CM-203 3"" Offset",0,0,0.1,,,,,,,,,,,500
@@ -311,9 +313,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ak_hera_stock,,,,,,,,,,,,,,,,
 ,,hera_arms_cqr_gen1_ak_stock,Eris Arms CQR Gen1 AK,8,12,0.42,-15,-20,,,,,,,,,2000
 ,,hera_arms_cqr_ak_buttpad,Eris Arms CQR Gen1 AK,0,2,0.03,-1,-1,,,,,,,,,0
-,,hera_arms_cqr_ak_15mm_spacer,Eris Arms CQR Gen1 AK 15mm,0,1,0.03,,,,,,,,,,,250
-,,hera_arms_cqr_ak_30mm_spacer,Eris Arms CQR Gen1 AK 30mm,0,2,0.06,,,,,,,,,,,500
-,,hera_arms_cqr_ak_45mm_spacer,Eris Arms CQR Gen1 AK 45mm,0,3,0.09,,,,,,,,,,,750
+,,hera_arms_cqr_ak_15mm_spacer,Eris Arms CQR Gen1 AK 15mm,0,1.5,0.03,,,,,,,,,,,250
+,,hera_arms_cqr_ak_30mm_spacer,Eris Arms CQR Gen1 AK 30mm,0,3,0.06,,,,,,,,,,,500
+,,hera_arms_cqr_ak_45mm_spacer,Eris Arms CQR Gen1 AK 45mm,0,4.5,0.09,,,,,,,,,,,750
 ,zenit_belomo_pkas_sight,,,,,,,,,,,,,,,,
 ,,veles_chelomo_pk_as,Veles ChelOMO PK-AS Red Dot Sight,-3,-1,0.17,,,,,,,,,,,1000
 ,rs_regulate_rail,,,,,,,,,,,,,,,,
@@ -465,6 +467,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,magtap_mlok_hand_stop,Magtap MLOK Handstop,7,5,0.03,-2,1,,,,,,,,,400
 ,,magtap_mlok_index_panel,Magtap MLOK Index Panel,7,5,0.02,0,-2,,,,,,,,,300
 ,,magtap_mlok_index_panel_flipped,Magtap MLOK Index Panel Flipped,7,5,0.02,0,-2,,,,,,,,,300
+,,white_dove_handstopper_mlok_foregrip,White Dove Handstopper MLOK,7,6,0.05,-1,-1,,,,,,,,,600
+,,white_dove_handstopper_mini_mlok_foregrip,White Dove Handstopper Mini MLOK,7,4,0.03,-1,-2,,,,,,,,,400
 ,zenit_basis,,,,,,,,,,,,,,,,
 ,,veles_npn_2_rail_cover,Veles NPN-2,1,1,0.04,,,,,,,,,,,750
 ,,veles_npn_2_half_rail_cover,Veles NPN-2 Half,0.5,0.5,0.02,,,,,,,,,,,300
@@ -1589,7 +1593,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ak_folding_stock,,,,,,,,,,,,,,,,
 ,,kazarov_aks74u_6p26_sb5_skeletonized_stock,Kazarov AKS-74U 6P26 Sb.5 Folding Skeletonized,17,11,0.19,-8,-10,,,,,,,,,0
 ,,kazarov_ak74m_polymer_6p34_sb15,Kazarov AK-74M Polymer 6P34 Sb.15 Folding,12,18,0.22,-8,-11,,,,,,,,,600
-,,kazarov_pp-19-01_vityaz_folding_stock,Kazarov PP-19-01 Vityaz Folding,12,18,0.2,-7,-10,,,,,,,,,300
+,,kazarov_pp-19-01_vityaz_folding_stock,Kazarov PP-19-01 Vityaz Folding,18,12,0.2,-7,-10,,,,,,,,,300
 ,,veles_ak74m/ak100_pt_lock,Veles AK74M/AK100 PT Lock,0,0,0.02,,,,,,,,,,,700
 ,,ak12_gen1_buffer_tube,Kazarov Group AK-12 Gen 1,-1,-1,0.11,0,-1,,,,,,,,,500
 ,,tas_aksfsa_ak74m/ak100_buffer_tube,TAS AKSFSA AK74M/AK100 Buffer Tube,0,0,0.12,0,0,,,,,,,,,750

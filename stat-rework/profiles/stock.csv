@@ -106,7 +106,7 @@ kazarov_aks74u_6p26_sb5_skeletonized_stock,stock_compact,,,,,,Kalashnikov AKS-74
 kazarov_group_ak12_gen3_stock_cheekpad,cheek_riser,,,,,,Kalashnikov AK-12 (2020) stock cheek pad,high,Cheek pad on the AK-12 stock; cheek weld.,
 kazarov_group_ak12_gen3_stock_cheekpad_extended,cheek_riser,,,,,,Kalashnikov AK-12 (2020) stock extended/raised cheek pad,high,Taller cheek pad for optics; cheek weld.,"other: (round 8) Recoil 1/2 on the taller cheek pad while the standard pad has none, no physical reason a taller pad adds recoil."
 kazarov_group_rpl_20_stock,stock_adjustable,,,,,,Kalashnikov RPL-20 folding telescoping stock,medium,"Folding, length-adjustable LMG stock with cheek rest, AK-12/AK-19 derived; ordinary adjustable, not fixed.",special: round 6 treated it as fixed; real part telescopes
-kazarov_pp-19-01_vityaz_folding_stock,stock_fixed,,,,,,Kalashnikov PP-19-01 Vityaz side-folding stock,medium,"AK-74M-style solid polymer side folder, fixed length when open; behaves as a fixed stock.",special: round 6 leaned it as folding toward handling; it is a full solid stock
+kazarov_pp-19-01_vityaz_folding_stock,stock_compact,,,,,,Kalashnikov PP-19-01 Vityaz side-folding stock,medium,Side folder treated like the AKS-74U 6P26 Sb.5 (Tezu 2026-12-22); compact type.,
 kf_416_e1_stock,stock_adjustable,,,,,,HK E1 stock,high,Ordinary collapsible carbine stock,
 kf_416_enhanced_buffer_tube,even,,,,,,HK416 enhanced receiver extension,high,Buffer tube host with small negative value; no lean.,
 kf_416_slim_line_stock,stock_adjustable,,,,,,HK Slim Line stock,high,Ordinary collapsible carbine stock,

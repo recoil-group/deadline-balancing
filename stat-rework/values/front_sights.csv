@@ -796,9 +796,9 @@ pu_scope_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 pup_light_25mm_flashlight_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 r870_std_rear_sight,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
 resolute_ind_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
-rk_b25_angled_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
-rk_foregrip_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-rk_short_foregrip_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
+rk_b25_angled_mount,optic,0,0,-1,"RK grip mount: handling and stability cost removed (Tezu 2026-12-22)"
+rk_foregrip_mount,optic,0,0,-0.5,"RK grip mount: stability cost cut (Tezu 2026-12-22)"
+rk_short_foregrip_mount,optic,0,-0.5,-0.5,"RK grip mount: stability cost cut (Tezu 2026-12-22)"
 rs_regulate_ak_301m_front_biased_lower_mount,optic,0,0,0,E 0 stays 0/0
 rs_regulate_ak_303m_full_length_lower_mount,optic,0,0,0,E 0 stays 0/0
 rs_regulate_akm_30mm_scope_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"

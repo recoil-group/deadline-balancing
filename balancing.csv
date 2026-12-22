@@ -2390,7 +2390,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_g3_cocking_support,KG-31 Cocking Support,0,0,0.02,,,,,,,,,,,0
 ,hk_g3_endplate,,,,,,,,,,,,,,,,
 ,,hk_g3_endplate,KG-31 Endplate,0,0,0.1,,,,,,,,,,,0
-,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,19,5,0.14,-7,-11,,,,,,,,,750
+,,hk_g3a3_stock_endplate,KG-31a3 Stock Endplate,21,3,0.14,-7,-11,,,,,,,,,750
 ,hk_g3_fire_selector,,,,,,,,,,,,,,,,
 ,,hk_g3_fire_selector,KG-31 Fire Selector,0,0,0.02,,,,,,,,,,,0
 ,hk_g3_front_sight_assembly,,,,,,,,,,,,,,,,

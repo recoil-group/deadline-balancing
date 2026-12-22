@@ -2806,7 +2806,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,brevon_bers_50_suppressor,Brevon Group BERS 50,-7,-6,0.31,-13,-15,,-0.12,0.07,60,,,-0.15,,2900
 ,,brevon_bers_3_4-24_suppressor_adapter,Brevon Group BERS 3/4-24,,,0.02,,,,,,,,,,,100
 ,sa58_upper_receiver,,,,,,,,,,,,,,,,
-,,sg58_type1_upper_receiver,RSA SG58 Type 1,0,0,0.5,-2,-2,,,,,,,,,500
+,,sg58_type1_upper_receiver,RSA SG58 Type 1,3,2,0.5,0,0,,,,,,,,,500
 ,,sg58_type1_upper_receiver_with_carry_handle,RSA SG58 Type 1 (w/ Carry Handle Mount),0,0,0.49,0,0,,,,,,,,,0
 ,sa58_bolt,,,,,,,,,,,,,,,,
 ,,rsa_sg58_7.62x51_bolt,RSA SG58 7.62x51,0,0,0.24,,,,,,,,,,,0

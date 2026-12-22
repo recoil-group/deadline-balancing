@@ -1,310 +1,312 @@
-name,handling,reload_time,stability,old_E_relative,new_total,why
-iwrm_vulcan_paragon_mk19_slide_release,0.5,0,0,,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was 0/0/0)
-iwrm_vulcan_paragon_mk1_slide_release,0,0,0,,0,own E blank
-iwrm_vulcan_paragon_oem_mag_release,0,0,0,,0,own E blank
-tss_custom_ak_bolt_on_oversize_gen3_charging_handle,1,-0.02,0,1.5,3,"oversize knob, compact"
-veles_rp1_ak_charging_handle,1,-0.03,0,2,4,large handle
-kazarov_ak74_mag_release,0,0,0,0,0,own E 0
-iron_claw_tactical_gen2_ak_magwell_system,2,-0.02,0,2,4,"flared well, something to index on"
-kazarov_akm_mag_release,0,0,0,0,0,own E 0
-kazarov_akm_steel_magazine_bottom_plate,0,0,0,0,0,own E 0
-veg_amd65_hungarian_20r_magazine_bottom_plate,0,0,0,0,0,slot default
-ardian_weapons_raptor_ambi_ar15_charging_handle,4,-0.06,0,5,10,"oversized ambi latch, easy from either side"
-combat_arms_rack_charging_handle,2,-0.07,0,4.5,9,"oversized latch, in the way"
-diemaco_c7_ambi_charging_handle,2,-0.04,0,3,6,modest ambi latch
-ecm_gunslinger_charging_handle,2,-0.03,0,2.5,5,"small latch, slightly extended"
-hart_m4a1_charging_handle,2,-0.02,0,2,4,plain milspec latch; own E 2
-hera_arms_straight_pull_charging_handle,3,-0.07,0,5,10,"side charger: fast, sticks out"
-kf_416_e1_ambi_charging_handle,2,-0.04,0,3,6,modest ambi latch
-novacek_love_ar15_charging_handle,4,-0.04,0,4,8,"extended latch, low profile"
-tactispec_victory_charging_handle,2,-0.06,0,4,8,"large latch, a bit in the way"
-tc_enforcer_charging_handle,2,-0.05,0,3.5,7,extended latch
-tc_enforcer_small_charging_handle,4,-0.02,0,3,6,"small extended latch, stays out of the way"
-magtap_223_mag_assist_misc1,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_misc2,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_misc3,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_pmag,0,-0.02,0,1,2,pull loop
-magtap_223_mag_assist_straightstanag,0,-0.02,0,1,2,pull loop
-precision_intercontinental_at_aics_gen2_mag_release,0,0,0,0,0,own E 0
-aquila_defensio_aug_charging_handle,0,-0.02,0,1,2,own E 1
-arid_concepts_aug_45d_adjustable_charging_handle,0,0,0,0,0,own E 0
-arid_concepts_aug_90d_adjustable_charging_handle,0,0,0,0,0,own E 0
-arid_concepts_charging_handle_mount,2,-0.01,0,1.5,3,"angled handle, less snag"
-aug_a1_std_charging_handle,0,0,0,0,0,own E 0
-aug_a3_std_charging_handle,0,0,0,0,0,own E 0
-cerberus_arms_aug_raptor_charging_handle,1,-0.03,0,2,4,oversized handle
-aquila_defensio_aug_enhanced_release_button,0,-0.02,0,1,2,enhanced release
-arid_concepts_aug_improved_mag_release,0,-0.02,0,1,2,improved release
-arid_concepts_aug_mag_release_large_paddle,0,-0.015,0,1,1.5,"stacks on the improved release, so below other E1 releases"
-arid_concepts_aug_mag_release_std_paddle,0,-0.01,0,0.5,1,own E 0.5
-aug_a3_std_mag_release,0,0,0,0,0,own E 0
-wfortungsten_3d_printed_aug_nato_magwell,3,-0.01,0,2,4,"adapter well, bullpup so little reload gain"
-whitner_defense_edc_x9_mag_bottomplate,0,0,0,0,0,own E 0
-aft_bolt_release,0,0,0,0,0,own E 0
-pmm_scar_battery_control_bolt_release,0,-0.035,0,2,3.5,"large paddle, reachable from the trigger hand"
-aft_charging_handle,0,-0.02,0,1,2,own E 1
-apex_bolt_handle_for_scar,1,-0.02,0,1.5,3,extended bolt handle
-dynamic_development_group_ambi_scarging_handle,1,-0.03,0,2,4,ambi handle
-aft_mag_release,0,0,0,0,0,own E 0
-pmm_scar_oversized_mag_release_button,0,-0.02,0,1,2,oversized release
-glock20_std_magazine_release,0,0,0,0,0,own E 0
-kosch_ambidextrous_mag_catch,0,-0.01,0,0.5,1,default upgrade; own E 0.5
-kosch_default_mag_catch,0,0,0,0,0,own E 0
-kosch_ambidextrous_slide_catch,0,-0.015,0,1,1.5,slide catch: empty reloads only
-9x19_kriss_magex2_vector,-8,0.184,0,-8,-26.4,SCALAR / PF940 9x19 extension: reload 0.8% per added round; handling = old ergo 1:1 (raw)
-custom_hart_smg_9x19_50r_extension,-18,0.18,0,-45,-36,old -45 anomaly; ~82R stick priced like the 95R drum
-custom_hart_smg_mag_coupler,-4,0,0,-2,-4,bulk of a coupled second mag
-dante_freelance_hart_smg_10r_mag_extension,-6,0.08,0,-6,-14,Hart SMG 9x19 extension: reload 0.8% per added round; handling = old ergo 1:1 (raw)
-hk_g3_us_made_10r_bottom_plate,0,0,0,0,0,slot default
-hk_g3_button_mag_release,0,0,0,0,0,own E 0
-hk_g3_charging_handle,0,0,0,0,0,own E 0
-hk_g3_paddle_mag_release,0,0,0,0,0,own E 0
-hk_mag_plate,0,0,0,0,0,own E 0
-corvus_mounts_m4_trigger_guard,7,0,0,7,7,"R700 internal 5R bottom plate: same 5 rounds as the PMAG AC 5R, reload 0; handling old ergo 1:1"
-magtap_hunter_ac_magwell,0,0,0,0,0,own E 0
-fireline_5_rnd_545_223_ak_mag_extension,-2,0.04,0,-2,-6,5.45 AK-74 well extension: reload 0.8% per added round; handling = old ergo 1:1 (raw)
-kazarov_ak74_mag_bottomplate,0,0,0,0,0,own E 0
-kf_416_forward_assist,0,0,0,0,0,own E 0
-kf_416_mag_release,0,0,0,0,0,own E 0
-kf_416a5_ambi_mag_release,0,-0.02,0,1,2,ambi release
-kf_416a5_enhanced_ambi_bolt_catch,0,-0.015,0,1,1.5,empty reloads only
-kf_416d_bolt_catch,0,0,0,0,0,own E 0
-dragoon_systems_l5awm_gen2_bottom_plate,0,0,0,0,0,own E 0
-dragoon_systems_l7awm_bottom_plate,0,-0.02,0,1,2,own E 1
-magtap_223_mag_assist_l7awm,0,-0.02,0,1,2,pull loop
-m4a1_std_mag_release_scar,0,0,0,0,0,own E 0
-ardian_weapons_ar15_extended_bolt_catch,1,-0.015,0,1,1.5,empty reloads only
-m4a1_std_bolt_catch,0,0,0,0,0,own E 0
-magtap_ar15_bar_lever,1,-0.015,0,1,1.5,empty reloads only
-ardian_weapons_adac15_mag_release,0,-0.02,0,1,2,only choice; keeps own value
-m4a1_std_mag_release,0,0,0,0,0,own E 0
-cosmotac_blastar_vkarmw_magwell,1,-0.01,0,1,2,magwell grip to hold; keeps its recoil bonus
-hpf_concepts_rcm_ar15_milspec_magwell,2,-0.02,0,2,4,"flared well, something to index on"
-tactispec_rhino_r23_tactical_magwell,3,-0.03,1,3,6,"big flared well, also a support-hand hold"
-glock20_10mm_15r,0,0,0,0,0,slot default
-kosch_10mm_15r_magazine,0,0,0,0,0,10mm KOSCH / SCALAR 10mm magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-dragoon_systems_lsx_2rnd_extension,-3,0,0,-2,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-dragoon_systems_lsx_3rnd_extension,-4,0,0,-3,-4,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-dragoon_systems_lsx_4rnd_extension,-6,0,0,-4,-6,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-dragoon_systems_lsx_5rnd_extension,-9,0,0,-6,-9,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-dragoon_systems_lsx_6rnd_extension,-12,0,0,-8,-12,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-dragoon_systems_lsx_7rnd_extension,-15,0,0,-10,-15,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-dragoon_systems_lsx_8rnd_extension,-18,0,0,-12,-18,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)"
-r870_2rnd_extension,-3,0,0,-2,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870"
-r870_4rnd_extension,-6,0,0,-4,-6,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870"
-r870_std_4r_mag_cap,0,0,0,0,0,slot default
-kosch_40sv_10r_magazine,2.5,0,0,2.5,2.5,.40 SV KOSCH .40 SV magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kosch_40sv_15r_magazine,0,0.04,0,0,-4,.40 SV KOSCH .40 SV magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kosch_45acp_10r_magazine,1.5,0,0,1.5,1.5,.45 ACP KOSCH .45 ACP magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kosch_45acp_13r_magazine,0,0.024,0,0,-2.4,.45 ACP KOSCH .45 ACP magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-hk_ump45_45acp_25r_mag,0,0,0,0,0,.45 ACP UMK45 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-5.45x39_6l26,-7,0.12,0,-7,-19,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.45x39_6l31,-12,0.24,0,-12,-36,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.45x39_kazarov_ak12_magazine_30r,0,0,0,0,0,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.45x39_magtap_pmag_ak74_30r,-0.5,0,0,-0.5,-0.5,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.45x39_romanian30r,2,0,0,1,2,5.45: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.45x39_rpk16_mag,-18,0.52,0,-18,-70,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.45x39_saiga10r,9,-0.2,0,9,29,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-banan_magazine,0,0,0,0,0,"standard part, same as default"
-kazarov_ak74_5.45x39_6l20_30r_mag,0,0,0,0,0,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-kazarov_ak74m_5.45x39_6l23_30r_mag,0,0,0,0,0,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-kuvalda_rpk_5.45x39_6l18_45r_mag,-6.5,0.12,0,-6.5,-18.5,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-magazine_5.8x42mm_qbz95,0,0,0,,0,slot default
-5.56x45_adapt2_mod3_30r,4,0,0,2,4,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_aft_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_centrefire_mag5100_100r_mag,-25,0.56,0,-25,-81,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_centrefire_mag560_60r_mag,-17,0.24,0,-17,-41,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-3,0,0,-1.5,-3,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-3,0,0,-1.5,-3,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_hart_ar15_stanag_30r,0,0,0,0,0,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_hk_polymer_transparent_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_kf_416_gen_3_magazine,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_magtap_pmag_60r,-10,0.24,0,-10,-34,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,0.5,0,0,1,0.5,5.56 AUG well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_magtap_pmag_m3_10r,11,-0.2,0,11,31,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_magtap_pmag_m3_20r,7,-0.1,0,6,17,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_magtap_pmag_m3_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_magtap_pmag_m3_40r,-6,0.08,0,-6,-14,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_magtap_pmag_m3_windowed_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-5.56x45_steyr_aug_austrian_10r,11,-0.2,0,11,31,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_steyr_aug_austrian_30r,1.5,0,0,1.5,1.5,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_steyr_aug_austrian_42r,-6,0.096,0,-6,-15.6,5.56 AUG well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_whtnls_stanag_25r,3,-0.05,0,3,8,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_whtnls_stanag_ss_20r,5,-0.1,0,5,15,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-5.56x45_x15m_drum_50r,-5,0.16,0,-5,-21,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-cartesia_productions_x_far_drum_mag_50r,-14,0.24,0,-14,-38,FAL rule: handling = old ergo 1:1; reload 1% per round under / 0.8% per round over vs the 20R
-enfield_l1a1_slr_pattern_mag_30r,-6,0.08,0,-6,-14,FAL rule: handling = old ergo 1:1; reload 1% per round under / 0.8% per round over vs the 20R
-nm_far_polymer_mag_20r,-1,0,0,-1,-1,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-rsa_sg58_far_metric_magazine_10r,7,-0.1,0,7,17,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-rsa_sg58_far_metric_magazine_20r,0,0,0,0,0,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-rsa_sg58_far_metric_magazine_30r,-7,0.08,0,-7,-15,FAL rule: handling = old ergo 1:1; reload 1% per round under / 0.8% per round over vs the 20R
-rsa_sg58_far_metric_magazine_5r,11,-0.15,0,11,26,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-rsa_sg58_far_metric_polymer_magazine_10r,5,-0.1,0,5,15,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-rsa_sg58_far_metric_polymer_magazine_20r,-3,0,0,-3,-3,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-custom_g3_welded_30r_magazine,-7,0.08,0,-7,-15,"G3: reload 1% per round under / 0.8% per round over vs the 20R; handling steel 30R, matched to the FAL Metric 30R and Sheffield L4 30R"
-hk_g3_10r_magazine,7,-0.1,0,7,17,"G3: reload 1% per round vs the 20R; handling steel 10R, matched to the FAL Metric 10R (0.32)"
-hk_g3_std_20r_magazine,0,0,0,0,0,slot default
-aft_mk_17_7.62x51_10r,6,-0.1,0,6,16,"SCAR-H: reload 1% per round vs the 20R; handling steel 10R, 1 above the FANG-H Polymer 10R (set by lead)"
-aft_mk_17_7.62x51_20r,0,0,0,0,0,SCAR-H: reload 1% per round vs the 20R; handling slot default
-carpe_diem_industries_scar_7.62x51_polymer_10r,5,-0.1,0,5.5,15,"SCAR-H: reload 1% per round vs the 20R; handling polymer 10R, matched to the FAL Polymer Metric 10R"
-carpe_diem_industries_scar_7.62x51_polymer_15r,2,-0.05,0,1,7,"SCAR-H: reload 1% per round vs the 20R; handling polymer 15R, matched to the Saiga .308 15R"
+name,handling,reload_time,stability,old_E_relative,new_total,why,
+iwrm_vulcan_paragon_mk19_slide_release,0.5,0,0,,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was 0/0/0),
+iwrm_vulcan_paragon_mk1_slide_release,0,0,0,,0,own E blank,
+iwrm_vulcan_paragon_oem_mag_release,0,0,0,,0,own E blank,
+tss_custom_ak_bolt_on_oversize_gen3_charging_handle,1,-0.02,0,1.5,3,"oversize knob, compact",
+veles_rp1_ak_charging_handle,1,-0.03,0,2,4,large handle,
+kazarov_ak74_mag_release,0,0,0,0,0,own E 0,
+iron_claw_tactical_gen2_ak_magwell_system,2,-0.02,0,2,4,"flared well, something to index on",
+kazarov_akm_mag_release,0,0,0,0,0,own E 0,
+kazarov_akm_steel_magazine_bottom_plate,0,0,0,0,0,own E 0,
+veg_amd65_hungarian_20r_magazine_bottom_plate,0,0,0,0,0,slot default,
+ardian_weapons_raptor_ambi_ar15_charging_handle,4,-0.06,0,5,10,"oversized ambi latch, easy from either side",
+combat_arms_rack_charging_handle,2,-0.07,0,4.5,9,"oversized latch, in the way",
+diemaco_c7_ambi_charging_handle,2,-0.04,0,3,6,modest ambi latch,
+ecm_gunslinger_charging_handle,2,-0.03,0,2.5,5,"small latch, slightly extended",
+hart_m4a1_charging_handle,2,-0.02,0,2,4,plain milspec latch; own E 2,
+hera_arms_straight_pull_charging_handle,3,-0.07,0,5,10,"side charger: fast, sticks out",
+kf_416_e1_ambi_charging_handle,2,-0.04,0,3,6,modest ambi latch,
+novacek_love_ar15_charging_handle,4,-0.04,0,4,8,"extended latch, low profile",
+tactispec_victory_charging_handle,2,-0.06,0,4,8,"large latch, a bit in the way",
+tc_enforcer_charging_handle,2,-0.05,0,3.5,7,extended latch,
+tc_enforcer_small_charging_handle,4,-0.02,0,3,6,"small extended latch, stays out of the way",
+magtap_223_mag_assist_misc1,0,-0.02,0,1,2,pull loop,
+magtap_223_mag_assist_misc2,0,-0.02,0,1,2,pull loop,
+magtap_223_mag_assist_misc3,0,-0.02,0,1,2,pull loop,
+magtap_223_mag_assist_pmag,0,-0.02,0,1,2,pull loop,
+magtap_223_mag_assist_straightstanag,0,-0.02,0,1,2,pull loop,
+precision_intercontinental_at_aics_gen2_mag_release,0,0,0,0,0,own E 0,
+aquila_defensio_aug_charging_handle,0,-0.02,0,1,2,own E 1,
+arid_concepts_aug_45d_adjustable_charging_handle,0,0,0,0,0,own E 0,
+arid_concepts_aug_90d_adjustable_charging_handle,0,0,0,0,0,own E 0,
+arid_concepts_charging_handle_mount,2,-0.01,0,1.5,3,"angled handle, less snag",
+aug_a1_std_charging_handle,0,0,0,0,0,own E 0,
+aug_a3_std_charging_handle,0,0,0,0,0,own E 0,
+cerberus_arms_aug_raptor_charging_handle,1,-0.03,0,2,4,oversized handle,
+aquila_defensio_aug_enhanced_release_button,0,-0.02,0,1,2,enhanced release,
+arid_concepts_aug_improved_mag_release,0,-0.02,0,1,2,improved release,
+arid_concepts_aug_mag_release_large_paddle,0,-0.015,0,1,1.5,"stacks on the improved release, so below other E1 releases",
+arid_concepts_aug_mag_release_std_paddle,0,-0.01,0,0.5,1,own E 0.5,
+aug_a3_std_mag_release,0,0,0,0,0,own E 0,
+wfortungsten_3d_printed_aug_nato_magwell,3,-0.01,0,2,4,"adapter well, bullpup so little reload gain",
+whitner_defense_edc_x9_mag_bottomplate,0,0,0,0,0,own E 0,
+aft_bolt_release,0,0,0,0,0,own E 0,
+pmm_scar_battery_control_bolt_release,0,-0.035,0,2,3.5,"large paddle, reachable from the trigger hand",
+aft_charging_handle,0,-0.02,0,1,2,own E 1,
+apex_bolt_handle_for_scar,1,-0.02,0,1.5,3,extended bolt handle,
+dynamic_development_group_ambi_scarging_handle,1,-0.03,0,2,4,ambi handle,
+aft_mag_release,0,0,0,0,0,own E 0,
+pmm_scar_oversized_mag_release_button,0,-0.02,0,1,2,oversized release,
+glock20_std_magazine_release,0,0,0,0,0,own E 0,
+kosch_ambidextrous_mag_catch,0,-0.01,0,0.5,1,default upgrade; own E 0.5,
+kosch_default_mag_catch,0,0,0,0,0,own E 0,
+kosch_ambidextrous_slide_catch,0,-0.015,0,1,1.5,slide catch: empty reloads only,
+9x19_kriss_magex2_vector,-8,0.184,0,-8,-26.4,SCALAR / PF940 9x19 extension: reload 0.8% per added round; handling = old ergo 1:1 (raw),
+custom_hart_smg_9x19_50r_extension,-18,0.18,0,-45,-36,old -45 anomaly; ~82R stick priced like the 95R drum,
+custom_hart_smg_mag_coupler,-4,0,0,-2,-4,bulk of a coupled second mag,
+dante_freelance_hart_smg_10r_mag_extension,-6,0.08,0,-6,-14,Hart SMG 9x19 extension: reload 0.8% per added round; handling = old ergo 1:1 (raw),
+hk_g3_us_made_10r_bottom_plate,0,0,0,0,0,slot default,
+hk_g3_button_mag_release,0,0,0,0,0,own E 0,
+hk_g3_charging_handle,0,0,0,0,0,own E 0,
+hk_g3_paddle_mag_release,0,0,0,0,0,own E 0,
+hk_mag_plate,0,0,0,0,0,own E 0,
+corvus_mounts_m4_trigger_guard,7,0,0,7,7,"R700 internal 5R bottom plate: same 5 rounds as the PMAG AC 5R, reload 0; handling old ergo 1:1",
+magtap_hunter_ac_magwell,0,0,0,0,0,own E 0,
+fireline_5_rnd_545_223_ak_mag_extension,-2,0.04,0,-2,-6,5.45 AK-74 well extension: reload 0.8% per added round; handling = old ergo 1:1 (raw),
+kazarov_ak74_mag_bottomplate,0,0,0,0,0,own E 0,
+kf_416_forward_assist,0,0,0,0,0,own E 0,
+kf_416_mag_release,0,0,0,0,0,own E 0,
+kf_416a5_ambi_mag_release,0,-0.02,0,1,2,ambi release,
+kf_416a5_enhanced_ambi_bolt_catch,0,-0.015,0,1,1.5,empty reloads only,
+kf_416d_bolt_catch,0,0,0,0,0,own E 0,
+dragoon_systems_l5awm_gen2_bottom_plate,0,0,0,0,0,own E 0,
+dragoon_systems_l7awm_bottom_plate,0,-0.02,0,1,2,own E 1,
+magtap_223_mag_assist_l7awm,0,-0.02,0,1,2,pull loop,
+m4a1_std_mag_release_scar,0,0,0,0,0,own E 0,
+ardian_weapons_ar15_extended_bolt_catch,1,-0.015,0,1,1.5,empty reloads only,
+m4a1_std_bolt_catch,0,0,0,0,0,own E 0,
+magtap_ar15_bar_lever,1,-0.015,0,1,1.5,empty reloads only,
+ardian_weapons_adac15_mag_release,0,-0.02,0,1,2,only choice; keeps own value,
+m4a1_std_mag_release,0,0,0,0,0,own E 0,
+cosmotac_blastar_vkarmw_magwell,1,-0.01,0,1,2,magwell grip to hold; keeps its recoil bonus,
+hpf_concepts_rcm_ar15_milspec_magwell,2,-0.02,0,2,4,"flared well, something to index on",
+tactispec_rhino_r23_tactical_magwell,3,-0.03,1,3,6,"big flared well, also a support-hand hold",
+glock20_10mm_15r,0,0,0,0,0,slot default,
+kosch_10mm_15r_magazine,0,0,0,0,0,10mm KOSCH / SCALAR 10mm magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+dragoon_systems_lsx_2rnd_extension,-3,0,0,-2,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+dragoon_systems_lsx_3rnd_extension,-4,0,0,-3,-4,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+dragoon_systems_lsx_4rnd_extension,-6,0,0,-4,-6,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+dragoon_systems_lsx_5rnd_extension,-9,0,0,-6,-9,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+dragoon_systems_lsx_6rnd_extension,-12,0,0,-8,-12,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+dragoon_systems_lsx_7rnd_extension,-15,0,0,-10,-15,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+dragoon_systems_lsx_8rnd_extension,-18,0,0,-12,-18,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19)",
+r870_2rnd_extension,-3,0,0,-2,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870",
+r870_4rnd_extension,-6,0,0,-4,-6,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870",
+r870_std_4r_mag_cap,0,0,0,0,0,slot default,
+kosch_40sv_10r_magazine,2.5,0,0,2.5,2.5,.40 SV KOSCH .40 SV magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kosch_40sv_15r_magazine,0,0.04,0,0,-4,.40 SV KOSCH .40 SV magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kosch_45acp_10r_magazine,1.5,0,0,1.5,1.5,.45 ACP KOSCH .45 ACP magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kosch_45acp_13r_magazine,0,0.024,0,0,-2.4,.45 ACP KOSCH .45 ACP magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+hk_ump45_45acp_25r_mag,0,0,0,0,0,.45 ACP UMK45 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+5.45x39_6l26,-7,0.12,0,-7,-19,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.45x39_6l31,-12,0.24,0,-12,-36,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.45x39_kazarov_ak12_magazine_30r,0,0,0,0,0,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.45x39_magtap_pmag_ak74_30r,-0.5,0,0,-0.5,-0.5,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.45x39_romanian30r,2,0,0,1,2,5.45: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.45x39_rpk16_mag,-18,0.52,0,-18,-70,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.45x39_saiga10r,9,-0.2,0,9,29,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+banan_magazine,0,0,0,0,0,"standard part, same as default",
+kazarov_ak74_5.45x39_6l20_30r_mag,0,0,0,0,0,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+kazarov_ak74m_5.45x39_6l23_30r_mag,0,0,0,0,0,5.45: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+kuvalda_rpk_5.45x39_6l18_45r_mag,-6.5,0.12,0,-6.5,-18.5,5.45: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+magazine_5.8x42mm_qbz95,0,0,0,,0,slot default,
+5.56x45_adapt2_mod3_30r,4,0,0,2,4,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_aft_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_centrefire_mag5100_100r_mag,-25,0.56,0,-25,-81,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_centrefire_mag560_60r_mag,-17,0.24,0,-17,-41,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_dragoon_systems_l5awm_gen2_30r_opaque_mag,-3,0,0,-1.5,-3,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_dragoon_systems_l5awm_gen2_30r_translucent_mag,-3,0,0,-1.5,-3,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_hart_ar15_stanag_30r,0,0,0,0,0,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_hk_polymer_transparent_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_kf_416_gen_3_magazine,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_magtap_pmag_60r,-10,0.24,0,-10,-34,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_magtap_pmag_aus_gen_m3_windowed_30r,0.5,0,0,1,0.5,5.56 AUG well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_magtap_pmag_m3_10r,11,-0.2,0,11,31,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_magtap_pmag_m3_20r,7,-0.1,0,6,17,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_magtap_pmag_m3_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_magtap_pmag_m3_40r,-6,0.08,0,-6,-14,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_magtap_pmag_m3_windowed_30r,2,0,0,1,2,5.56 AR-15 well: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+5.56x45_steyr_aug_austrian_10r,11,-0.2,0,11,31,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_steyr_aug_austrian_30r,1.5,0,0,1.5,1.5,5.56 AUG well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_steyr_aug_austrian_42r,-6,0.096,0,-6,-15.6,5.56 AUG well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_whtnls_stanag_25r,3,-0.05,0,3,8,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_whtnls_stanag_ss_20r,5,-0.1,0,5,15,5.56 AR-15 well: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+5.56x45_x15m_drum_50r,-5,0.16,0,-5,-21,5.56 AR-15 well: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+cartesia_productions_x_far_drum_mag_50r,-14,0.24,0,-14,-38,FAL rule: handling = old ergo 1:1; reload 1% per round under / 0.8% per round over vs the 20R,
+enfield_l1a1_slr_pattern_mag_30r,-6,0.08,0,-6,-14,FAL rule: handling = old ergo 1:1; reload 1% per round under / 0.8% per round over vs the 20R,
+nm_far_polymer_mag_20r,-1,0,0,-1,-1,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+rsa_sg58_far_metric_magazine_10r,7,-0.1,0,7,17,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+rsa_sg58_far_metric_magazine_20r,0,0,0,0,0,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+rsa_sg58_far_metric_magazine_30r,-7,0.08,0,-7,-15,FAL rule: handling = old ergo 1:1; reload 1% per round under / 0.8% per round over vs the 20R,
+rsa_sg58_far_metric_magazine_5r,11,-0.15,0,11,26,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+rsa_sg58_far_metric_polymer_magazine_10r,5,-0.1,0,5,15,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+rsa_sg58_far_metric_polymer_magazine_20r,-3,0,0,-3,-3,FAL rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+custom_g3_welded_30r_magazine,-7,0.08,0,-7,-15,"G3: reload 1% per round under / 0.8% per round over vs the 20R; handling steel 30R, matched to the FAL Metric 30R and Sheffield L4 30R",
+hk_g3_10r_magazine,7,-0.1,0,7,17,"G3: reload 1% per round vs the 20R; handling steel 10R, matched to the FAL Metric 10R (0.32)",
+hk_g3_std_20r_magazine,0,0,0,0,0,slot default,
+aft_mk_17_7.62x51_10r,6,-0.1,0,6,16,"SCAR-H: reload 1% per round vs the 20R; handling steel 10R, 1 above the FANG-H Polymer 10R (set by lead)",
+aft_mk_17_7.62x51_20r,0,0,0,0,0,SCAR-H: reload 1% per round vs the 20R; handling slot default,
+carpe_diem_industries_scar_7.62x51_polymer_10r,5,-0.1,0,5.5,15,"SCAR-H: reload 1% per round vs the 20R; handling polymer 10R, matched to the FAL Polymer Metric 10R",
+carpe_diem_industries_scar_7.62x51_polymer_15r,2,-0.05,0,1,7,"SCAR-H: reload 1% per round vs the 20R; handling polymer 15R, matched to the Saiga .308 15R",
 carpe_diem_industries_scar_7.62x51_polymer_20r,-2,0,0,-2,-2,SCAR-H: reload 1% per round vs the 20R; handling polymer 20R: 2 below the steel AFT 20R, set by lead
-carpe_diem_industries_scar_7.62x51_polymer_30r,-8,0.08,0,-8,-16,"SCAR-H: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 30R: steel 30R (-7), polymer -1"
-promag_scar17_7.62x51_50r_drum,-14,0.24,0,-16,-38,"SCAR-H: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum"
-cartesia_productions_x25_7.62x51_drum_50r,-14,0.24,0,-14,-38,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum"
-dragoon_systems_l7awm_7.62x51_20r,0,0,0,0,0,SR-25: reload 1% per round vs the 20R; handling slot default
-dragoon_systems_l7awm_7.62x51_25r,-4,0.04,0,-4,-8,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 25R, matched to the Saiga .308 25R"
-dragoon_systems_l7awm_translucent_7.62x51_20r,0,0,0,0,0,SR-25: reload 1% per round vs the 20R; handling same as opaque 20R
-dragoon_systems_l7awm_translucent_7.62x51_25r,-4,0.04,0,-4,-8,SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling same as opaque 25R
-magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,-14,0.24,0,-15,-38,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum"
-magtap_pmag_ac_10r,-5,0.04,0,-5,-9,R700 PMAG well: reload 1% per round under / 0.8% per round over vs the 5R; handling old ergo 1:1; 10R box hangs below the stock line
-magtap_pmag_ac_5r,0,0,0,0,0,R700 PMAG well: slot default (zero point)
-scrubs_outdoors_roosevelt_700_.308_10r_mag,-5,0.04,0,-5,-9,R700: reload 1% per round under / 0.8% per round over vs the 5R; handling 10R box hangs below the stock line; old ergo 1:1
-scrubs_outdoors_roosevelt_700_.308_5r_mag,0,0,0,0,0,slot default
-7.62x54_mosin_5r,0,0,0,0,0,slot default
-7.62x54_promag_10r,-7,0.04,0,-7,-11,Mosin: reload 1% per round under / 0.8% per round over vs the 5R; handling 10R box hangs well below; old ergo 1:1
-7.62x54_promag_5r,-3,0,0,-3,-3,Mosin: reload 1% per round vs the 5R; handling detachable box protrudes; old ergo 1:1
-tt33_extended_16r_mag,-7,0.064,0,-7,-13.4,7.62x25 TT-33 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-tt33_std_8rnd,0,0,0,0,0,7.62x25 TT-33 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-7.62x39_akms_aluminium_30r_mag,-1,0,0,0,-1,7.62x39: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-7.62x39_ati_schmeisser_ak47_windowed_60r_mag,-8,0.24,0,-8,-32,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_kazarov_akm_6l10_30r_mag,1,0,0,1,1,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_kazarov_akm_ribbed_1955_30r_mag,1,0,0,1,1,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_magtap_pmag_akm_30r,-1.5,0,0,0,-1.5,7.62x39: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-7.62x39_promag_ak47_polymer_mag_30r,0,0,0,0.5,0,7.62x39: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22)
-7.62x39_promag_ak47_polymer_mag_40r,-6,0.08,0,-6,-14,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_rkm_korean_ak_10r_mag,9,-0.2,0,9,29,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_rwb_ak47_100r_drum_mag,-15,0.56,0,-15,-71,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_rwb_ak47_75r_drum_mag,-11,0.36,0,-11,-47,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw)
-7.62x39_veg_amd65_hungarian_20r_mag,4.5,-0.1,0,4.5,14.5,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw)
-7.62x51_kazarov_group_ak308_20r_mag,0,0,0,0,0,AK-308 rule: handling = old ergo 1:1; reload 1% per round vs the 20R
-promag_saiga308_sai_a5_polymer_mag_24r,-4,0.032,0,-2.5,-7.2,"AK-308: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 24R: FAL 20R-30R steel curve, polymer -1"
-sgm_tactical_saiga308_10r_mag,5,-0.1,0,6.5,15,"AK-308: reload 1% per round vs the 20R; handling polymer 10R, matched to the FAL Polymer Metric 10R (0.28)"
-sgm_tactical_saiga308_15r_mag,2,-0.05,0,2.5,7,AK-308: reload 1% per round vs the 20R; handling polymer 15R: halfway between the polymer 10R and 20R
-sgm_tactical_saiga308_20r_mag,-1,0,0,-0.5,-1,"AK-308: reload 1% per round vs the 20R; handling polymer 20R, matched to the Noah Polymer 20R (0.55)"
-sgm_tactical_saiga308_25r_mag,-4,0.04,0,-3,-8,"AK-308: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 25R: FAL 20R-30R steel curve, polymer -1"
-sgm_tactical_saiga308_3r_mag,15,-0.17,0,19,32,AK-308: reload 1% per round vs the 20R; handling 3R: set by lead
-sgm_tactical_saiga308_5r_mag,11,-0.15,0,13,26,AK-308: reload 1% per round vs the 20R; handling 5R: matched to the FAL 5R
-springfield_armory_m14_7.62x51_modified_20r_mag,1,0,0,0.5,1,"AK-308: reload 1% per round vs the 20R; handling steel 20R, +1 by lead (heavier than the other 20Rs)"
-springfield_armory_m14_7.62x51_modified_30r_mag,-7,0.08,0,-6,-15,"AK-308: reload 1% per round under / 0.8% per round over vs the 20R; handling steel 30R, matched to the FAL Metric 30R (0.92)"
-custom_pm_ppsh_9x18_84r_drum_mag,-12,0.608,0,-12,-72.8,9x18 Makarov magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-izhevsk_pm_9x18_8r_magazine,0,0,0,0,0,9x18 Makarov magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-9x19_glock_stick_31r,-2,0.04,0,-3,-6,31R stick inside a carbine well
-9x19_glock_stick_31r_vector,-2,0.04,0,16,-6,old +16 anomaly; set like the 31R stick
-9x19_sgmt_50r_drum,-5,0.09,0,-7,-14,9mm 50R drum
-pf940_gen5_9x19_17r_magazine,0,0,0,0,0,slot default
-custom_hart_smg_9x19_50r_mag,-12,0.15,0,-15,-27,very long 50R stick; handling at the stick floor
-evermag_hart_ar9_10r_mag,10,-0.12,0,10,22,10R tier; handling +10 (set by Tezu 2026-12-22)
-evermag_hart_ar9_20r_mag,6,-0.06,0,6,12,much shorter than the 32R stick
-hart_32rd,0,0,0,0,0,slot default
-roch_custom_steyr_aug_9x19_40r_mag,-8,0.12,0,-8,-20,9x19 AUG Para magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-steyr_aug_para_mp88_9x19_25r_mag,0,0,0,0,0,9x19 AUG Para magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-steyr_mpi_69_81_9x19_32r_mag,-4,0.056,0,-4,-9.6,9x19 AUG Para magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-whitner_defense_edc_x9_10r_magazine,0,0,0,0,0,9x19 EDC X9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-whitner_defense_edc_x9_15r_magazine,-2,0.04,0,-2,-6,9x19 EDC X9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-whitner_defense_edc_x9_18r_magazine,-3,0.064,0,-3,-9.4,9x19 EDC X9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-fst_kosch_9x19_50r_drum_magazine,-6,0.264,0,-6,-32.4,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kosch_9x19_17r_magazine,0,0,0,0,0,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kosch_9x19_31r_stick_magazine,-8,0.112,0,-8,-19.2,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-cartesia_productions_mp5_50r_9x19_drum,-6,0.16,0,-6,-22,9x19 MPi-54 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-hk_mp5_std_curved_30r_9x19_magazine,0,0,0,0,0,9x19 MPi-54 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-hk_mp5_straight_30r_9x19_magazine,1,0,0,1,1,9x19 MPi-54 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-bd_mp9_9x19_15r_mag,7,-0.05,0,6,12,"mag in grip: length matters for handling, reload stays easy"
-bd_mp9_9x19_20r_mag,5,-0.03,0,4,8,mag in grip: length matters for handling
-bd_mp9_9x19_25r_mag,2,-0.02,0,2,4,mag in grip: length matters for handling
-bd_mp9_9x19_30r_mag,0,0,0,0,0,slot default
-kalashnikov_usa_kp9_9x19_50r_drum_mag,-6,0.16,0,-6,-22,9x19 PP-19 / AK-9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kazarov_pp-19-01_vityaz_9x19_30r_mag,0,0,0,0,0,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kazarov_saiga_9_9x19_pinned_10r_mag,11,-0.2,0,9,31,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling +11 (set by Tezu 2026-12-22)
-hk_ump9_9x19_30r_mag,0,0,0,0,0,9x19 UMK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-nbs_ar15_9x19_hart_mag_adapter,0,0,0,0,0,slot default
-kalis_kosch_10mm_18r_magex2,-8,0.144,0,-8,-22.4,10mm KOSCH / SCALAR 10mm magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-dante_freelance_kosch_40sv_10r_carbine_magex,-3,0.08,0,-3,-11,.40 SV KOSCH .40 SV magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-dante_freelance_kosch_40sv_10r_pistol_magex,-3.5,0.08,0,-3.5,-11.5,.40 SV KOSCH .40 SV magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kalis_kosch_45acp_17r_magex2,-8,0.136,0,-8,-21.6,.45 ACP KOSCH .45 ACP magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kalis_kosch_9x19_23r_magex2,-10,0.184,0,-10,-28.4,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-kosch_default_large_mag_plate,0,0,0,0,0,own E 0
-kosch_default_small_mag_plate,0,0,0,0,0,own E 0
-custom_paragon_357_44mag_2r_mag_extension,-2,0,0,-2.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was -2.5/0.016/0)
-custom_paragon_50ae_1r_mag_extension,-2,0,0,-3,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was -3/0.008/0); before: .357 / .44 / .50 AE Paragon magwells: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-iwrm_vulcan_paragon_mag_bottom_plate,0,0,0,0,0,own E 0
-proclip_paragon_mag_bottom_plate,0.5,0,0,0.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was 0/-0.01/0)
-iwrm_vulcan_paragon_357mag_9r_mag,0,0,0,0,0,"standard part, same as default"
-iwrm_vulcan_paragon_44mag_8r_mag,0,0,0,0,0,"standard part, same as default"
-iwrm_vulcan_paragon_50ae_7r_mag,0,0,0,0,0,"standard part, same as default"
-mp133_+2r_mag_ex,-3,0,0,-3,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870"
-mp133_+4r_mag_ex,-6,0,0,-5,-6,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870"
-mp153_4r_mag_cap,0,0,0,0,0,slot default
-mp133_shell_feeder,0,0,0,0,0,slot default
-hk_mp5_std_charging_handle,0,0,0,0,0,own E 0
-kfp_knurled_extended_mpi54_charging_handle,0,-0.02,0,1,2,easier HK slap
-hk_mp5_std_mag_plate,0,0,0,0,0,own E 0
-bd_mp9n_oem_bolt_release,0,-0.01,0,0.5,1,old E +0.5
-lowenherz_tmp_mp9_oem_bolt_release,0,0,0,0,0,own E 0
-lowenherz_tmp_mp9_oem_charging_handle,0,0,0,0,0,own E 0
-bd_mp9n_oem_mag_release,0,-0.01,0,0.5,1,old E +0.5
-lowenherz_tmp_mp9_oem_mag_release,0,0,0,0,0,own E 0
-bd_mp9_oem_mag_bottom_plate,0,0,0,0,0,own E 0
-sic_sturmer_p226_std_two_piece_magwell_grip,0,-0.02,1,1,,AbsolvedOfGuilt 0f14c4a: small p226 tweaks (was 0/-0.02/0)
-ravaryn_arms_sic_p_series_extended_mag_release,0,-0.02,0.5,1,,AbsolvedOfGuilt 0f14c4a: small p226 tweaks (was 0/-0.02/0)
-sic_sturmer_p_series_oem_mag_release,0,0,0,0,0,own E 0
-nexa_tactical_p226_4r_mag_extension,-2,0.032,0,-2,-5.2,9x19 P226 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-sic_sturmer_p226_mag_bottom_plate,0,0,0,0,0,slot default
-fireline_+2r_ext_pm_mag_plate,-2,0.01,0,-2,,AbsolvedOfGuilt 1b4fff7: remove irrelevant zeros in the reload_time column (was -2/0.016/0)
-izhevsk_pm_mag_bottomplate,0,0,0,0,0,own E 0
-equinox_plus_5_pmag_mag_extension,-2,0.04,0,-2,-6,5.56 AR-15 well extension: reload 0.8% per added round; handling = old ergo 1:1 (raw)
-magtap_pmag_ak74/akm_bottom_plate,0,0,0,0,0,own E 0
-magtap_ranger_ak74/akm_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch
-magtap_ranger_m3_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch
-magtap_std_m3_bottom_plate,0,0,0,0,0,own E 0
-kazarov_pp-19-01_mag_bottom_plate,0,0,0,0,0,own E 0
-kazarov_pp-19-01_vityaz_mag_release,0,0,0,0,0,own E 0
-kazarov_pp-19-01_vityaz_magwell,0,0,0,0,0,own E 0
-scrubs_outdoors_roosevelt_700_.308_magwell,0,0,0,0,0,own E 0
-mcs_rev21_gen2_r700_mag_release,0,-0.02,0,1,2,only choice; keeps own value
-r870_shell_carrier,0,0,0,0,0,slot default
-rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat
-rsa_sg58_mag_bottom_plate,0,0,0,0,0,own E 0
-sg58_std_charging_handle,0,0,0,1,0,"only choice; its old +1 ergo moved to the SA58 base as +1/+1 (Tezu 2026-12-20)"
-sanxian_qbz95_mag_release,0,0,0,,0,own E 0
-scar47_mag_release,0,0,0,0,0,own E 0
-pmm_scar_16_magwell,2,-0.02,0,2,4,"flared well, something to index on"
-pmm_scar_17_magwell_type1,2,-0.02,0,2,4,"flared well, something to index on"
-pmm_scar_17_magwell_type2,3,-0.02,0,2.5,5,"larger flare, more to hold"
-sig_sauer_p320_9x19_17r_mag,0,0,0,0,0,9x19 P320 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-sig_sauer_p320_9x19_21r_mag,-2,0.032,0,-2,-5.2,9x19 P320 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-sig_sauer_p320_9x19_30r_mag,-8,0.104,0,-8,-18.4,9x19 P320 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-sig_sauer_p320_mag_bottom_plate,0,0,0,0,0,slot default
-sig_sauer_p320_mag_long_sleeve,1.5,0,1.5,1.5,3,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged"
-sig_sauer_p320_mag_short_sleeve,1,0,1,1,2,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged"
-sig_sauer_p320_x_mag_funnel,0,-0.02,0,1,2,pistol funnel: no support-hand hold
-adapt2_mod3_mag_bottom_plate,0,0,0,0,0,own E 0
-stanag_30r_plate,0,0,0,0,0,slot default
-steyr_aug_austrian_mag_bottom_plate,0,0,0,0,0,own E 0
-allpistolsprings_tt33_+1r_mag_extension,-1,0.01,0,-1,,AbsolvedOfGuilt 1b4fff7: remove irrelevant zeros in the reload_time column (was -1/0.008/0)
-tt33_std_mag_btmplt,0,0,0,0,0,own E 0
-tt33_mag_release,0,0,0,0,0,own E 0
-hk_ump_bolt_catch,0,0,0,0,0,own E 0
-hk_ump_charging_handle,0,0,0,0,0,own E 0
-hk_ump_paddle_mag_release,0,0,0,0,0,own E 0
-kalis_scalar_gen3_bolt_catch,0,0,0,0,0,own E 0
-kalis_scalar_std_bolt_catch,0,0,0,0,0,own E 0
-kalis_scalar_std_bolt_catch_block,0,0,0,0,0,own E 0
-kalis_scalar_std_charging_handle,0,0,0,1,0,"only choice; its -0.02 reload moved to the SCALAR base (Tezu 2026-12-20)"
-kalis_scalar_std_charging_handle_support,0,0,0,0,0,own E 0
-kalis_scalar_std_grip_bottom_plate,0,0,0,0,0,own E 0
-sic_sturmer_p226_9x19_15r_mag,0,0,0,0,0,9x19 P226 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw)
-tt33_slide_catch,0,0,0,0,0,own E 0
-kosch_default_slide_catch,0,0,0,0,0,own E 0
-glock20_std_slide_release,0,0,0,0,0,own E 0
-sig_sauer_p320_mag_release,0,0,0,0,0,own E 0
-sig_sauer_p320_slide_release,0,0,0,0,0,own E 0
-hk_mp5_std_mag_release,0,0,0,0,0,own E 0
-kalis_scalar_std_mag_release,0,0,0,0,0,own E 0
-kalis_scalar_gen3_mag_release,0,0,0,0,0,own E 0
-kalis_scalar_gen3_mag_release_cover,0,0,0,0,0,own E 0
-stanag_bottom_plate,0,0,0,0,0,own E 0
-aft_mk_16_std_magplate,0,0,0,0,0,slot default
-sic_sturmer_p_series_oem_slide_release,0,0,0,,0,own E blank
-izhevsk_pm_mag_release_spring,0,0,0,,0,own E blank
-r870_serbu_shorty_receiver,11,-0.1,5,,,"Tezu 2026-12-19: profile result (even V 4 + compact role, 7/1) plus 4 handling and 4 stability; 10% faster reload to help the weakest 870 receiver"
+carpe_diem_industries_scar_7.62x51_polymer_30r,-8,0.08,0,-8,-16,"SCAR-H: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 30R: steel 30R (-7), polymer -1",
+promag_scar17_7.62x51_50r_drum,-14,0.24,0,-16,-38,"SCAR-H: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum",
+cartesia_productions_x25_7.62x51_drum_50r,-14,0.24,0,-14,-38,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum",
+dragoon_systems_l7awm_7.62x51_20r,0,0,0,0,0,SR-25: reload 1% per round vs the 20R; handling slot default,
+dragoon_systems_l7awm_7.62x51_25r,-4,0.04,0,-4,-8,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 25R, matched to the Saiga .308 25R",
+dragoon_systems_l7awm_translucent_7.62x51_20r,0,0,0,0,0,SR-25: reload 1% per round vs the 20R; handling same as opaque 20R,
+dragoon_systems_l7awm_translucent_7.62x51_25r,-4,0.04,0,-4,-8,SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling same as opaque 25R,
+magtap_pmag_d50_lr_sr_gen_m3_7.62x51_50r,-14,0.24,0,-15,-38,"SR-25: reload 1% per round under / 0.8% per round over vs the 20R; handling .308 50R drum, matched to the X-FAR drum",
+magtap_pmag_ac_10r,-5,0.04,0,-5,-9,R700 PMAG well: reload 1% per round under / 0.8% per round over vs the 5R; handling old ergo 1:1; 10R box hangs below the stock line,
+magtap_pmag_ac_5r,0,0,0,0,0,R700 PMAG well: slot default (zero point),
+scrubs_outdoors_roosevelt_700_.308_10r_mag,-5,0.04,0,-5,-9,R700: reload 1% per round under / 0.8% per round over vs the 5R; handling 10R box hangs below the stock line; old ergo 1:1,
+scrubs_outdoors_roosevelt_700_.308_5r_mag,0,0,0,0,0,slot default,
+7.62x54_mosin_5r,0,0,0,0,0,slot default,
+7.62x54_promag_10r,-7,0.04,0,-7,-11,Mosin: reload 1% per round under / 0.8% per round over vs the 5R; handling 10R box hangs well below; old ergo 1:1,
+7.62x54_promag_5r,-3,0,0,-3,-3,Mosin: reload 1% per round vs the 5R; handling detachable box protrudes; old ergo 1:1,
+tt33_extended_16r_mag,-7,0.064,0,-7,-13.4,7.62x25 TT-33 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+tt33_std_8rnd,0,0,0,0,0,7.62x25 TT-33 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+7.62x39_akms_aluminium_30r_mag,-1,0,0,0,-1,7.62x39: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+7.62x39_ati_schmeisser_ak47_windowed_60r_mag,-8,0.24,0,-8,-32,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_kazarov_akm_6l10_30r_mag,1,0,0,1,1,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_kazarov_akm_ribbed_1955_30r_mag,1,0,0,1,1,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_magtap_pmag_akm_30r,-1.5,0,0,0,-1.5,7.62x39: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+7.62x39_promag_ak47_polymer_mag_30r,0,0,0,0.5,0,7.62x39: reload 1% per round vs the 30R; handling: same-size gap widened (set by Tezu 2026-12-22),
+7.62x39_promag_ak47_polymer_mag_40r,-6,0.08,0,-6,-14,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_rkm_korean_ak_10r_mag,9,-0.2,0,9,29,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_rwb_ak47_100r_drum_mag,-15,0.56,0,-15,-71,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_rwb_ak47_75r_drum_mag,-11,0.36,0,-11,-47,7.62x39: reload 1% per round under / 0.8% per round over vs the 30R; handling = old ergo 1:1 (raw),
+7.62x39_veg_amd65_hungarian_20r_mag,4.5,-0.1,0,4.5,14.5,7.62x39: reload 1% per round vs the 30R; handling = old ergo 1:1 (raw),
+7.62x51_kazarov_group_ak308_20r_mag,0,0,0,0,0,AK-308 rule: handling = old ergo 1:1; reload 1% per round vs the 20R,
+promag_saiga308_sai_a5_polymer_mag_24r,-4,0.032,0,-2.5,-7.2,"AK-308: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 24R: FAL 20R-30R steel curve, polymer -1",
+sgm_tactical_saiga308_10r_mag,5,-0.1,0,6.5,15,"AK-308: reload 1% per round vs the 20R; handling polymer 10R, matched to the FAL Polymer Metric 10R (0.28)",
+sgm_tactical_saiga308_15r_mag,2,-0.05,0,2.5,7,AK-308: reload 1% per round vs the 20R; handling polymer 15R: halfway between the polymer 10R and 20R,
+sgm_tactical_saiga308_20r_mag,-1,0,0,-0.5,-1,"AK-308: reload 1% per round vs the 20R; handling polymer 20R, matched to the Noah Polymer 20R (0.55)",
+sgm_tactical_saiga308_25r_mag,-4,0.04,0,-3,-8,"AK-308: reload 1% per round under / 0.8% per round over vs the 20R; handling polymer 25R: FAL 20R-30R steel curve, polymer -1",
+sgm_tactical_saiga308_3r_mag,15,-0.17,0,19,32,AK-308: reload 1% per round vs the 20R; handling 3R: set by lead,
+sgm_tactical_saiga308_5r_mag,11,-0.15,0,13,26,AK-308: reload 1% per round vs the 20R; handling 5R: matched to the FAL 5R,
+springfield_armory_m14_7.62x51_modified_20r_mag,1,0,0,0.5,1,"AK-308: reload 1% per round vs the 20R; handling steel 20R, +1 by lead (heavier than the other 20Rs)",
+springfield_armory_m14_7.62x51_modified_30r_mag,-7,0.08,0,-6,-15,"AK-308: reload 1% per round under / 0.8% per round over vs the 20R; handling steel 30R, matched to the FAL Metric 30R (0.92)",
+custom_pm_ppsh_9x18_84r_drum_mag,-12,0.608,0,-12,-72.8,9x18 Makarov magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+izhevsk_pm_9x18_8r_magazine,0,0,0,0,0,9x18 Makarov magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+9x19_glock_stick_31r,-2,0.04,0,-3,-6,31R stick inside a carbine well,
+9x19_glock_stick_31r_vector,-2,0.04,0,16,-6,old +16 anomaly; set like the 31R stick,
+9x19_sgmt_50r_drum,-5,0.09,0,-7,-14,9mm 50R drum,
+pf940_gen5_9x19_17r_magazine,0,0,0,0,0,slot default,
+custom_hart_smg_9x19_50r_mag,-12,0.15,0,-15,-27,very long 50R stick; handling at the stick floor,
+evermag_hart_ar9_10r_mag,10,-0.12,0,10,22,10R tier; handling +10 (set by Tezu 2026-12-22),
+evermag_hart_ar9_20r_mag,6,-0.06,0,6,12,much shorter than the 32R stick,
+hart_32rd,0,0,0,0,0,slot default,
+roch_custom_steyr_aug_9x19_40r_mag,-8,0.12,0,-8,-20,9x19 AUG Para magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+steyr_aug_para_mp88_9x19_25r_mag,0,0,0,0,0,9x19 AUG Para magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+steyr_mpi_69_81_9x19_32r_mag,-4,0.056,0,-4,-9.6,9x19 AUG Para magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+whitner_defense_edc_x9_10r_magazine,0,0,0,0,0,9x19 EDC X9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+whitner_defense_edc_x9_15r_magazine,-2,0.04,0,-2,-6,9x19 EDC X9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+whitner_defense_edc_x9_18r_magazine,-3,0.064,0,-3,-9.4,9x19 EDC X9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+fst_kosch_9x19_50r_drum_magazine,-6,0.264,0,-6,-32.4,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kosch_9x19_17r_magazine,0,0,0,0,0,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kosch_9x19_31r_stick_magazine,-8,0.112,0,-8,-19.2,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+cartesia_productions_mp5_50r_9x19_drum,-6,0.16,0,-6,-22,9x19 MPi-54 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+hk_mp5_std_curved_30r_9x19_magazine,0,0,0,0,0,9x19 MPi-54 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+hk_mp5_straight_30r_9x19_magazine,1,0,0,1,1,9x19 MPi-54 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+bd_mp9_9x19_15r_mag,7,-0.05,0,6,12,"mag in grip: length matters for handling, reload stays easy",
+bd_mp9_9x19_20r_mag,5,-0.03,0,4,8,mag in grip: length matters for handling,
+bd_mp9_9x19_25r_mag,2,-0.02,0,2,4,mag in grip: length matters for handling,
+bd_mp9_9x19_30r_mag,0,0,0,0,0,slot default,
+kalashnikov_usa_kp9_9x19_50r_drum_mag,-6,0.16,0,-6,-22,9x19 PP-19 / AK-9 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kazarov_pp-19-01_vityaz_9x19_30r_mag,0,0,0,0,0,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kazarov_saiga_9_9x19_pinned_10r_mag,11,-0.2,0,9,31,9x19 PP-19 / AK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling +11 (set by Tezu 2026-12-22),
+hk_ump9_9x19_30r_mag,0,0,0,0,0,9x19 UMK-9 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+nbs_ar15_9x19_hart_mag_adapter,0,0,0,0,0,slot default,
+kalis_kosch_10mm_18r_magex2,-8,0.144,0,-8,-22.4,10mm KOSCH / SCALAR 10mm magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+dante_freelance_kosch_40sv_10r_carbine_magex,-3,0.08,0,-3,-11,.40 SV KOSCH .40 SV magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+dante_freelance_kosch_40sv_10r_pistol_magex,-3.5,0.08,0,-3.5,-11.5,.40 SV KOSCH .40 SV magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kalis_kosch_45acp_17r_magex2,-8,0.136,0,-8,-21.6,.45 ACP KOSCH .45 ACP magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kalis_kosch_9x19_23r_magex2,-10,0.184,0,-10,-28.4,9x19 KOSCH / SCALAR 9x19 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+kosch_default_large_mag_plate,0,0,0,0,0,own E 0,
+kosch_default_small_mag_plate,0,0,0,0,0,own E 0,
+custom_paragon_357_44mag_2r_mag_extension,-2,0,0,-2.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was -2.5/0.016/0),
+custom_paragon_50ae_1r_mag_extension,-2,0,0,-3,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was -3/0.008/0); before: .357 / .44 / .50 AE Paragon magwells: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+iwrm_vulcan_paragon_mag_bottom_plate,0,0,0,0,0,own E 0,
+proclip_paragon_mag_bottom_plate,0.5,0,0,0.5,,AbsolvedOfGuilt 3c7692f: the great deagleenning (was 0/-0.01/0),
+iwrm_vulcan_paragon_357mag_9r_mag,0,0,0,0,0,"standard part, same as default",
+iwrm_vulcan_paragon_44mag_8r_mag,0,0,0,0,0,"standard part, same as default",
+iwrm_vulcan_paragon_50ae_7r_mag,0,0,0,0,0,"standard part, same as default",
+mp133_+2r_mag_ex,-3,0,0,-3,-3,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870",
+mp133_+4r_mag_ex,-6,0,0,-5,-6,"Tube extension: front weight makes it harder to shoulder, handling only (Tezu 2026-12-19); MP-133 matched to R870",
+mp153_4r_mag_cap,0,0,0,0,0,slot default,
+mp133_shell_feeder,0,0,0,0,0,slot default,
+hk_mp5_std_charging_handle,0,0,0,0,0,own E 0,
+kfp_knurled_extended_mpi54_charging_handle,0,-0.02,0,1,2,easier HK slap,
+hk_mp5_std_mag_plate,0,0,0,0,0,own E 0,
+bd_mp9n_oem_bolt_release,0,-0.01,0,0.5,1,old E +0.5,
+lowenherz_tmp_mp9_oem_bolt_release,0,0,0,0,0,own E 0,
+lowenherz_tmp_mp9_oem_charging_handle,0,0,0,0,0,own E 0,
+bd_mp9n_oem_mag_release,0,-0.01,0,0.5,1,old E +0.5,
+lowenherz_tmp_mp9_oem_mag_release,0,0,0,0,0,own E 0,
+bd_mp9_oem_mag_bottom_plate,0,0,0,0,0,own E 0,
+sic_sturmer_p226_std_two_piece_magwell_grip,0,-0.02,1,1,,AbsolvedOfGuilt 0f14c4a: small p226 tweaks (was 0/-0.02/0),
+ravaryn_arms_sic_p_series_extended_mag_release,0,-0.02,0.5,1,,AbsolvedOfGuilt 0f14c4a: small p226 tweaks (was 0/-0.02/0),
+sic_sturmer_p_series_oem_mag_release,0,0,0,0,0,own E 0,
+nexa_tactical_p226_4r_mag_extension,-2,0.032,0,-2,-5.2,9x19 P226 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+sic_sturmer_p226_mag_bottom_plate,0,0,0,0,0,slot default,
+fireline_+2r_ext_pm_mag_plate,-2,0.01,0,-2,,AbsolvedOfGuilt 1b4fff7: remove irrelevant zeros in the reload_time column (was -2/0.016/0),
+izhevsk_pm_mag_bottomplate,0,0,0,0,0,own E 0,
+equinox_plus_5_pmag_mag_extension,-2,0.04,0,-2,-6,5.56 AR-15 well extension: reload 0.8% per added round; handling = old ergo 1:1 (raw),
+magtap_pmag_ak74/akm_bottom_plate,0,0,0,0,0,own E 0,
+magtap_ranger_ak74/akm_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch,
+magtap_ranger_m3_bottom_plate,0,-0.02,0,1,2,pull tab: faster draw from pouch,
+magtap_std_m3_bottom_plate,0,0,0,0,0,own E 0,
+kazarov_pp-19-01_mag_bottom_plate,0,0,0,0,0,own E 0,
+kazarov_pp-19-01_vityaz_mag_release,0,0,0,0,0,own E 0,
+kazarov_pp-19-01_vityaz_magwell,0,0,0,0,0,own E 0,
+scrubs_outdoors_roosevelt_700_.308_magwell,0,0,0,0,0,own E 0,
+mcs_rev21_gen2_r700_mag_release,0,-0.02,0,1,2,only choice; keeps own value,
+r870_shell_carrier,0,0,0,0,0,slot default,
+rsa_sg58_enhanced_bumper_magazine_bottom_plate,0,-0.02,0,1,2,bumper plate: easier to grab and seat,
+,,,,,,,
+rsa_sg58_mag_bottom_plate,0,0,0,0,0,own E 0,
+sg58_std_charging_handle,0,0,0,1,0,only choice; its old +1 ergo moved to the SA58 base as +1/+1 (Tezu 2026-12-20),
+sanxian_qbz95_mag_release,0,0,0,,0,own E 0,
+scar47_mag_release,0,0,0,0,0,own E 0,
+pmm_scar_16_magwell,2,-0.02,0,2,4,"flared well, something to index on",
+pmm_scar_17_magwell_type1,2,-0.02,0,2,4,"flared well, something to index on",
+pmm_scar_17_magwell_type2,3,-0.02,0,2.5,5,"larger flare, more to hold",
+sig_sauer_p320_9x19_17r_mag,0,0,0,0,0,9x19 P320 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+sig_sauer_p320_9x19_21r_mag,-2,0.032,0,-2,-5.2,9x19 P320 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+sig_sauer_p320_9x19_30r_mag,-8,0.104,0,-8,-18.4,9x19 P320 magwell: reload 1% per round under / 0.8% per round over vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+sig_sauer_p320_mag_bottom_plate,0,0,0,0,0,slot default,
+sig_sauer_p320_mag_long_sleeve,1.5,0,1.5,1.5,3,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged",
+sig_sauer_p320_mag_short_sleeve,1,0,1,1,2,"grip sleeve: h+s part, (h+s)/1.87 = E, unchanged",
+sig_sauer_p320_x_mag_funnel,0,-0.02,0,1,2,pistol funnel: no support-hand hold,
+adapt2_mod3_mag_bottom_plate,0,0,0,0,0,own E 0,
+stanag_30r_plate,0,0,0,0,0,slot default,
+steyr_aug_austrian_mag_bottom_plate,0,0,0,0,0,own E 0,
+allpistolsprings_tt33_+1r_mag_extension,-1,0.01,0,-1,,AbsolvedOfGuilt 1b4fff7: remove irrelevant zeros in the reload_time column (was -1/0.008/0),
+tt33_std_mag_btmplt,0,0,0,0,0,own E 0,
+tt33_mag_release,0,0,0,0,0,own E 0,
+hk_ump_bolt_catch,0,0,0,0,0,own E 0,
+hk_ump_charging_handle,0,0,0,0,0,own E 0,
+hk_ump_paddle_mag_release,0,0,0,0,0,own E 0,
+kalis_scalar_gen3_bolt_catch,0,0,0,0,0,own E 0,
+kalis_scalar_std_bolt_catch,0,0,0,0,0,own E 0,
+kalis_scalar_std_bolt_catch_block,0,0,0,0,0,own E 0,
+kalis_scalar_std_charging_handle,0,0,0,1,0,only choice; its -0.02 reload moved to the SCALAR base (Tezu 2026-12-20),
+kalis_scalar_std_charging_handle_support,0,0,0,0,0,own E 0,
+kalis_scalar_std_grip_bottom_plate,0,0,0,0,0,own E 0,
+sic_sturmer_p226_9x19_15r_mag,0,0,0,0,0,9x19 P226 magwell: reload 1% per round vs the standard mag (extensions: per added round); handling = old ergo 1:1 (raw),
+tt33_slide_catch,0,0,0,0,0,own E 0,
+kosch_default_slide_catch,0,0,0,0,0,own E 0,
+glock20_std_slide_release,0,0,0,0,0,own E 0,
+sig_sauer_p320_mag_release,0,0,0,0,0,own E 0,
+sig_sauer_p320_slide_release,0,0,0,0,0,own E 0,
+hk_mp5_std_mag_release,0,0,0,0,0,own E 0,
+kalis_scalar_std_mag_release,0,0,0,0,0,own E 0,
+kalis_scalar_gen3_mag_release,0,0,0,0,0,own E 0,
+kalis_scalar_gen3_mag_release_cover,0,0,0,0,0,own E 0,
+stanag_bottom_plate,0,0,0,0,0,own E 0,
+aft_mk_16_std_magplate,0,0,0,0,0,slot default,
+sic_sturmer_p_series_oem_slide_release,0,0,0,,0,own E blank,
+izhevsk_pm_mag_release_spring,0,0,0,,0,own E blank,
+r870_serbu_shorty_receiver,11,-0.1,5,,,"Tezu 2026-12-19: profile result (even V 4 + compact role, 7/1) plus 4 handling and 4 stability; 10% faster reload to help the weakest 870 receiver",
+bd_mp9n_oem_mag_release,0,-0.03,0,,,MP9 parts pass AoG,

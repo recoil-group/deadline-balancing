@@ -492,6 +492,10 @@ rounded. Their rules:
   catches −1.5%, no handling. Shotgun tubes split 2 E like barrels, 3/4 handling and 1/4
   stability, with no reload (LSX 8-round −18/−6). No larger magazine beats a smaller one on both
   stats.
+- **Barrels** (Tezu, 22 December 2026): h + s = 2 E (or the hand-set total) split 40/60
+  handling/stability, long and short, whole points, half points when the total is 4 or less. Not
+  shotgun barrels (stability per inch), nor the Mk20, PSG-1 and R700 heavy barrels. This replaces
+  the barrel split in the next item.
 - **Front-end parts** (`values/front_sights.csv`): h + s = 2 E in whole points. Barrels, muzzle
   devices, bayonets and suppressor shields 3/4 handling, 1/4 stability, and marksman barrels then
   move 4 points from handling to stability; irons, dots, holos, 1× prisms and controls 3/4, 1/4;

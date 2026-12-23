@@ -681,7 +681,7 @@ eaw_paragon_drd_mount,optic,0,0,0,E 0 stays 0/0
 elcan_c79a2,optic,-4,-1,-2.5,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 elcan_specter_os4x_sfov4,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 elcan_specterdr_1_4x_dfov14_t1,optic,-5,-2,-3.5,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
-emberfield_mg_kemper_xl_reflex_sight,optic,-10,-4,-7,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+emberfield_mg_kemper_xl_reflex_sight,optic,-7,-3,-7,Tezu 2026-12-23: penalty eased from -10/-4
 etmi_019_rib_mount,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 firm_#02_m16_scope_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
 firm_no5_mount,optic,-1,-1,-1,"Mount, riser or rail: weight on top, even split"
@@ -694,7 +694,7 @@ geiss_zfk_4x25_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 st
 geiss_zfk_front_cup,optic,3,1,2,"Scope cup or cover: follows its scope, about 3/4 handling, 1/4 stability"
 geiss_zfk_rear_eye_cup,optic,7,3,5,"Scope cup or cover: follows its scope, about 3/4 handling, 1/4 stability"
 glock20_lf_rear_sight,optic,1,1,1,"Default 3/4 handling, 1/4 stability"
-gunther_mrs_red_dot_sight,optic,-9,-3,-6,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+gunther_mrs_red_dot_sight,optic,-4,-2,-6,Tezu 2026-12-23: penalty eased from -9/-3
 harmony_fast_lpvo_30mm_mount,optic,0,0,0,E 0 stays 0/0
 harmony_fast_offset_optic_base,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
 harmony_fast_optics_riser,optic,0,0,0,E 0 stays 0/0

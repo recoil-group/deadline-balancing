@@ -21,11 +21,13 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Merge upstream main
+      - name: Fast-forward main from upstream
         run: |
-          git config user.name "${{ github.repository_owner }}"
-          git config user.email "306224463+johnbachspec@users.noreply.github.com"
           git remote add upstream https://github.com/recoil-group/deadline-balancing.git
           git fetch upstream main
-          git merge --no-edit upstream/main
+          if ! git merge-base --is-ancestor HEAD upstream/main; then
+            echo "::error::Fork main has diverged from upstream/main. Open PRs from feature branches instead of main, then reset fork main to upstream/main."
+            exit 1
+          fi
+          git merge --ff-only upstream/main
           git push origin HEAD:main

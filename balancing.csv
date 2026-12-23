@@ -2352,7 +2352,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,kf_416_bcg,,,,,,,,,,,,,,,,
 ,,kf_416_bolt_carrier_group,KF416,0,0,0.11,,,,,,,,,,,0
 ,,kf_416a5_bolt_carrier_group,KF416A5,0,0,0.11,,,,,,,,,,,0
-,,kf_416c_bolt_carrier_group,KF416C,0,0,0.11,,,,,,,,,,,0
+,,kf_416c_bolt_carrier_group,KF416C,0,0,0.1,,,,,,,,,,,0
 ,kf_416a5_upper_receiver,,,,,,,,,,,,,,,,
 ,,kf_416d_upper_receiver,KF416D,0,0,0.26,0,0,,,,,,,,,0
 ,,kf_416a5_upper_receiver,KF416A5,1,1,0.23,0,1,,,,,,,,,1000

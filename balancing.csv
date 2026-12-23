@@ -2946,7 +2946,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,1pn58_cup,,,,,,,,,,,,,,,,
 ,,1pn58_eye_cup,NPZ NSPU,3,1,0.04,,,,,,,,,,,0
 ,orion_cup,,,,,,,,,,,,,,,,
-,,squadsight_orion_eye_cup,Squadsight Orion Front Cup,2,2,0.04,,,,,,,,,,,
+,,squadsight_orion_eye_cup,Squadsight Orion Front Cup,3,1,0.04,,,,,,,,,,,
 ,leupold_deltapoint_pro_attachment,,,,,,,,,,,,,,,,
 ,,deltapoint_attachment,Strauss DeltaPoint Cap,0,0,0.01,,,,,,,,,,,0
 ,,strauss_cq_deltapoint_pro_rear_ironsight,Strauss CQ DeltaPoint Pro Rear,1,1,0.02,,,,,,,,,,,200

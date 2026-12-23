@@ -834,7 +834,7 @@ sig_sauer_romeo4_mount,optic,0,0,0,E 0 stays 0/0
 sig_sauer_romeo4t_1/3_cowitness_mount,optic,0,0,0,E 0 stays 0/0
 sig_sauer_romeo_cowitness_qd_mount,optic,0,0,0,E 0 stays 0/0
 squadsight_orion_3x_gen1_plus_nv_scope,optic,-12,-4,-8,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-squadsight_orion_eye_cup,optic,2,2,2,Tezu 2026-12-23: old ergo 2 split evenly (was 3/1)
+squadsight_orion_eye_cup,optic,3,1,2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 standalone_front_sight_mount,optic,0,0,0,"Sight mount: the 33mm front sight on it counts as the iron and has its own 1/1"
 stellartac_saturn_4x_green_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 stellartac_saturn_4x_red_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"

@@ -2313,8 +2313,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,standalone_front_sight_mount,Standalone,,,0.02,,,,,,,,,,,0
 ,,custom_bayonet_mount+_front_sight_mount,Custom (Bayonet + Front Sight),,,0.03,,,,,,,,,,,500
 ,kf_416_barrel_nut,,,,,,,,,,,,,,,,
-,,kf_416_barrel_nut,KF416,,,0.05,,,,,,,,,,,0
-,,kf_416_a5_barrel_nut,KF416A5,,,0.05,,,,,,,,,,,0
+,,kf_416_barrel_nut,KF416,1,,0.05,,,,,,,,,,,0
+,,kf_416_a5_barrel_nut,KF416A5,1,,0.05,,,,,,,,,,,0
 ,kf_416_gas_block,,,,,,,,,,,,,,,,
 ,,kf_416a5_adjustable_gas_block,KF416A5 Adjustable,,,0.1,,,,,,,,,,,0
 ,,kf_416c_adjustable_gas_block,KF416C Adjustable,,,0.11,,,,,,,,,,,200
@@ -2356,7 +2356,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,kf_416a5_upper_receiver,,,,,,,,,,,,,,,,
 ,,kf_416d_upper_receiver,KF416D,0,0,0.26,0,0,,,,,,,,,0
 ,,kf_416a5_upper_receiver,KF416A5,1,1,0.23,0,1,,,,,,,,,1000
-,,kf_m27_iar_upper_receiver,KF M27 IAR,-4,2,0.28,-1,-1,,-0.05,,,,,,,2000
+,,kf_m27_iar_upper_receiver,KF M27 IAR,-2,2,0.28,-1,-1,,-0.05,,,,,,,2000
 ,kf_416a5_lower_receiver,,,,,,,,,,,,,,,,
 ,,kf_416c_lower_receiver,KF416C,2,2,0.3,1,1,,,,,,,,,1000
 ,,kf_416d_lower_receiver,KF416D,0,0,0.35,0,0,,,,,,,,,0
@@ -2364,7 +2364,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kf_m38_sdmr_lower_receiver,KF M38 SDMR,2,2,0.4,0,0,,-0.05,,,,,,,2000
 ,,kf_416a5_lower_receiver,KF416A5,1,1,0.33,0,-1,,,,,,,,,1000
 ,kf_416_dust_cover,,,,,,,,,,,,,,,,
-,,kf_416_dust_cover,KF416,,,0.04,,,,,,,,,,,0
+,,kf_416_dust_cover,KF416,1,,0.04,,,,,,,,,,,0
 ,kf_416_controls,,,,,,,,,,,,,,,,
 ,,kf_416d_fire_selector,KF416D Ambi,0,0,0.01,,,,,,,,,,,0
 ,,kf_416a5_ambi_fire_selector,KF416A5 Ambi,1,1,0.03,,,,,,,,,,,200

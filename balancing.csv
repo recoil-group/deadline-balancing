@@ -3228,7 +3228,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,r700_stock,,,,,,,,,,,,,,,,
 ,,rogue_roosevelt_model_700_overmolded_bdl_full_bed_block_stock,Rogue Roosevelt 700 Overmolded BDL Full Bed Block,23,61,0.7,-2,-5,,,,,,,,,0
 ,,magtap_hunter700_short_action,Magtap Hunter 700 Short Action,26,66,0.8,-4,-5,,0,,,,,,,1000
-,,mcs_lss_gen2_carbine_chassis,MCS LSS-XL Gen II Carbine,18,40,0.55,-3,-4,,,,,,,,,3000
+,,mcs_lss_gen2_carbine_chassis,MCS LSS-XL Gen II Carbine,3,40,0.55,-3,-4,,,,,,,,,3000
 ,,precision_intercontinental_roosevelt_700_sa_at_aics_gen2_folding_chassis_frame,Precision Intercontinental Rem700 SA AT AICS 2.0 Folding Chassis,25,25,0.47,-3,-3,,-0.05,,,,,,,6000
 ,r700_stock_pad,,,,,,,,,,,,,,,,
 ,,rogue_roosevelt_model_700_stock_pad,Rogue Roosevelt Model 700,,,0.05,,,,,,,,,,,0

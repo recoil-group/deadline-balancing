@@ -337,18 +337,18 @@ aft_stock_connector,stock,10,12,,11,11,"1:1: lean kept, h+s = 2E"
 aft_stock_shoulder_piece,stock,0,0,,0,0,No value
 agr_870_buffer_tube,stock,0,0,,0,0,No value
 ak12_gen1_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
-ak12_gen1_std_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
+ak12_gen1_std_stock,stock,13,14,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
 ak12_gen2_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
 al_qadissiya_tabuk_sniper_buttpad,stock,0,0,,0,0,No value
 al_qadissiya_tabuk_sniper_cloth,stock,0,0,,0,0,No value
 al_qadissiya_tabuk_sniper_wooden_stock,stock,11,31,,21,21,"1:1: lean kept, h+s = 2E"
 ar_tr2_pad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-ar_tr2_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
+ar_tr2_stock,stock,11,19,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
 atg_ak_rb_k7btp01_combat_rubber_stock_buttpad_ak74,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 atg_ak_rb_k7btp01_combat_rubber_stock_buttpad_pp19,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 aug_a3_stock_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-axtell_defense_collapsible_milspec_buttstock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
-axtell_defense_concave_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
+axtell_defense_collapsible_milspec_buttstock,stock,16,11,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
+axtell_defense_concave_buttpad,stock,0,0,,1,1,AntonALog67 PR 89 (Tezu 2026-12-23)
 b7_tactical_tp9_folding_stock,stock,18,12,,15,15,"New: folding stock, compact lean"
 b7_tactical_tp9_stock_buttpad,stock,0,0,,0,0,No value
 b7_tactical_tp9_stock_cheek_pad,stock,0,0,,0,0,No value
@@ -370,12 +370,12 @@ gxw_tailhook_mod1_brace_small,stock,14,8,,11,11,"1:1: lean kept, h+s = 2E"
 haga_defense_hk_g3_acr_stock_adapter,stock,0,0,,0,0,No value
 haga_defense_scar_acr_tailhook_adapter,stock,0,0,,0,0,No value
 haka_tp9_stock_1913_rail_adapter,stock,0,0,,0,0,No value
-hart_607_car15_buffer_tube,stock,17,11,,14,14,"1:1: lean kept, h+s = 2E"
-hart_607_car15_stock,stock,0,0,,0,0,No value
-hart_a2_buffer,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
+hart_607_car15_buffer_tube,stock,17,9,,14,14,AntonALog67 PR 89 (Tezu 2026-12-23)
+hart_607_car15_stock,stock,-1,4,,0,0,AntonALog67 PR 89 (Tezu 2026-12-23)
+hart_a2_buffer,stock,0,1,,-2,-2,AntonALog67 PR 89 (Tezu 2026-12-23)
 hart_buffer_tube,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
-hart_m4ss_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
-hera_arms_ccs_stock,stock,15,15,,15,15,"1:1: lean kept, h+s = 2E"
+hart_m4ss_stock,stock,16,12,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
+hera_arms_ccs_stock,stock,14,13,,15,15,AntonALog67 PR 89 (Tezu 2026-12-23)
 hera_arms_cqr_ak_15mm_spacer,stock,0,1.5,,0.5,0.5,Hand-set by Tezu: +1.5 stability per 15mm
 hera_arms_cqr_ak_30mm_spacer,stock,0,3,,1,1,Hand-set by Tezu: +1.5 stability per 15mm
 hera_arms_cqr_ak_45mm_spacer,stock,0,4.5,,1.5,1.5,Hand-set by Tezu: +1.5 stability per 15mm
@@ -383,8 +383,8 @@ hera_arms_cqr_ak_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 hera_arms_cqr_gen1_ak_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"
 hera_arms_cqr_gen1_pistol_grip_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"
 hera_arms_cqr_gen2_buttpad,stock,0,0,,0,0,No value
-hera_arms_cqr_gen2_stock,stock,8,14,,11,11,"1:1: lean kept, h+s = 2E"
-hera_hrs_light_stock,stock,13,19,,16,16,"1:1: lean kept, h+s = 2E"
+hera_arms_cqr_gen2_stock,stock,9,17,,11,11,AntonALog67 PR 89 (Tezu 2026-12-23)
+hera_hrs_light_stock,stock,12,19,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
 hk_g3_endplate,stock,0,0,,0,0,No value
 hk_g3_std_fixed_plastic_stock,stock,8,14,,11,11,"1:1: lean kept, h+s = 2E"
 hk_g3a3_stock_endplate,stock,21,3,,16,16,Tezu 2026-12-22: +2 handling -2 stability (was 19/5 in sheet)
@@ -435,9 +435,9 @@ kazarov_group_ak12_gen3_stock_cheekpad,stock,1,3,,2,2,"Unchanged, already 1:1 wi
 kazarov_group_ak12_gen3_stock_cheekpad_extended,stock,1,7,,4,4,"1:1: lean kept, h+s = 2E"
 kazarov_group_rpl_20_stock,stock,7,9,,8,8,"1:1: lean kept, h+s = 2E"
 kazarov_pp-19-01_vityaz_folding_stock,stock,18,12,,15,15,"1:1: AKS-74U 6P26 Sb.5 lean (+6 handling), h+s = 2E"
-kf_416_e1_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
+kf_416_e1_stock,stock,9,20,,17,17,AntonALog67 PR 89 (Tezu 2026-12-23)
 kf_416_enhanced_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
-kf_416_slim_line_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
+kf_416_slim_line_stock,stock,11,16,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
 kf_416a5_extended_castlenut,stock,1,1,,0.5,0.5,Tezu 2026-12-23: 0.5/0.5 raised to 1/1
 kf_416a5_sling_eyelet_endplate,stock,0,0,,0,0,No value
 kf_416c_endplate,stock,0,0,,0,0,No value
@@ -445,9 +445,9 @@ kf_416c_stock_body,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
 kf_416c_type_1_buttstock,stock,26,16,,21,21,"1:1: lean kept, h+s = 2E"
 kf_416c_type_2_buttstock,stock,27,17,,22,22,"1:1: lean kept, h+s = 2E"
 kf_416d_endplate,stock,0,0,,0,0,No value
-leopard_atg_model_15_fixed_a2_ar15_stock,stock,8,14,,11,11,"1:1: lean kept, h+s = 2E"
+leopard_atg_model_15_fixed_a2_ar15_stock,stock,8,22,,11,11,AntonALog67 PR 89 (Tezu 2026-12-23)
 smt_sopmod_stock_oem_buttpad,stock,,,,,,PR #81: always attached; stats moved into the stock
-smt_sopmod_ar15_stock,stock,18,20,,18,18,PR #81: carries the always-attached buttpad (+2 stability)
+smt_sopmod_ar15_stock,stock,12,18,,18,18,AntonALog67 PR 89 (Tezu 2026-12-23)
 lowenherz_aug_a3_austrian_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
 lowenherz_aug_a3_nato_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
 lowenherz_aug_a3_para_9x19_stock,stock,43,37,,40,40,"1:1: lean kept, h+s = 2E"
@@ -456,24 +456,24 @@ magtap_hunter700_short_action,stock,20,56,,38,38,"1:1: lean kept, h+s = 2E"
 magtap_moa_a_frame_fixed_ak_stock,stock,14,20,,17,17,"1:1: lean kept, h+s = 2E"
 magtap_moa_a_frame_stock_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 magtap_moa_butt_pad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-magtap_moa_carbine_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
-magtap_moa_sl_k_carbine_stock,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
+magtap_moa_carbine_stock,stock,16,14,,17,17,AntonALog67 PR 89 (Tezu 2026-12-23)
+magtap_moa_sl_k_carbine_stock,stock,20,13,,18,18,AntonALog67 PR 89 (Tezu 2026-12-23)
 magtap_moa_sl_k_carbine_stock_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 magtap_moe_870_sga_polymer_stock,stock,18,26,,22,22,"1:1: lean kept, h+s = 2E"
-magtap_prs_gen2_stock,stock,11,29,,20,20,"1:1: lean kept, h+s = 2E"
-magtap_prs_gen3_stock,stock,10,26,,18,18,"1:1: lean kept, h+s = 2E"
-magtap_rts_carbine_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
+magtap_prs_gen2_stock,stock,7,25,,20,20,AntonALog67 PR 89 (Tezu 2026-12-23)
+magtap_prs_gen3_stock,stock,5,25,,18,18,AntonALog67 PR 89 (Tezu 2026-12-23)
+magtap_rts_carbine_stock,stock,12,19,,17,17,AntonALog67 PR 89 (Tezu 2026-12-23)
 magtap_str_butt_pad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-magtap_ubr_gen2_buffer,stock,0,0,,0,0,No value
+magtap_ubr_gen2_buffer,stock,0,2,,0,0,AntonALog67 PR 89 (Tezu 2026-12-23)
 magtap_zhukov_s_extendable_part,stock,0,0,,0,0,No value
 magtap_zhukov_s_hinge_part,stock,0,0,,0,0,No value
 magtap_zhukov_s_main_body,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
 magtap_zhukov_s_press_part,stock,0,0,,0,0,No value
-mcs_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
+mcs_buttpad,stock,0,0,,1,1,AntonALog67 PR 89 (Tezu 2026-12-23)
 mcs_lss_stock_adapter,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
 mcs_rev21_gen2_r700_buffer_tube_adapter,stock,1,1,,1,1,"Unchanged, already 1:1 within 0.5"
-mcs_v5_skeleton_rifle_stock,stock,12,32,,22,22,"1:1: lean kept, h+s = 2E"
-mcs_v5_skeleton_rifle_stock_short,stock,12,32,,22,22,"1:1: lean kept, h+s = 2E"
+mcs_v5_skeleton_rifle_stock,stock,8,27,,22,22,AntonALog67 PR 89 (Tezu 2026-12-23)
+mcs_v5_skeleton_rifle_stock_short,stock,10,24,,22,22,AntonALog67 PR 89 (Tezu 2026-12-23)
 me_adapter,stock,0,0,,0,0,No value
 merv_arms_tmp_stock_1913_rail_adapter,stock,0,0,,0,0,No value
 mesa_tactical_faro_scar_buffer_tube_adapter,stock,-5,-3,,-4,-4,"1:1: lean kept, h+s = 2E"
@@ -522,31 +522,31 @@ rsa_sg58_pistol_qd_sling_endplate,stock,14,-20,0,5,-3,"No stock: handiest real s
 rsa_sg58_polymer_humpback_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"
 rsa_sg58_wood_humpback_stock,stock,7,11,,9,9,"1:1: lean kept, h+s = 2E"
 rsa_sg58_x_series_stock,stock,10,14,,12,12,"1:1: lean kept, h+s = 2E"
-sb_tactical_vector_brace,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
+sb_tactical_vector_brace,stock,20,10,,18,18,AntonALog67 PR 89 (Tezu 2026-12-23)
 sg58_wood_stock_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 si_ar_are_t7_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
-si_viper_mod1_stock,stock,22,14,,18,18,"1:1: lean kept, h+s = 2E"
+si_viper_mod1_stock,stock,21,11,,18,18,AntonALog67 PR 89 (Tezu 2026-12-23)
 sigma_tek_plank,stock,-1,0,,-0.5,-0.5,"Tezu 2026-12-19: -1 handling (extra length and joints), no stability effect"
 spuhr_g3_r410_stock_assembly_adapter,stock,7,17,,12,12,"1:1: lean kept, h+s = 2E"
 spuhr_g3_r410_stock_assembly_cheek_pad,stock,0,0,,0,0,No value
 spuhr_g3_r410_stock_assembly_stock,stock,0,0,,0,0,No value
-starsurp_apex_m4_socom_gen4_stock,stock,11,17,,14,14,"1:1: lean kept, h+s = 2E"
+starsurp_apex_m4_socom_gen4_stock,stock,17,8,,14,14,AntonALog67 PR 89 (Tezu 2026-12-23)
 starsurp_starsurp_apex_0.5_recoil_pad,stock,0,4,,2,2,"Unchanged, already 1:1 within 0.5"
 strikon_scr_high_impact_polymer_stock,stock,13,19,,16,16,"1:1: lean kept, h+s = 2E"
 strikon_scr_rubber_buttpad,stock,0,4,,2,2,"Unchanged, already 1:1 within 0.5"
 strikon_scr_wooden_rifle_stock,stock,15,23,,19,19,"1:1: lean kept, h+s = 2E"
 t_frs15_pad,stock,0,4,,2,2,"Unchanged, already 1:1 within 0.5"
-talvern_m7a1_pdw_base_stock,stock,23,15,,19,19,"1:1: lean kept, h+s = 2E"
-talvern_m7a1_pdw_extendable_stock,stock,0,0,,0,0,No value
+talvern_m7a1_pdw_base_stock,stock,21,9,,19,19,AntonALog67 PR 89 (Tezu 2026-12-23)
+talvern_m7a1_pdw_extendable_stock,stock,-2,6,,0,0,AntonALog67 PR 89 (Tezu 2026-12-23)
 tas_aksfsa_ak74m/ak100_buffer_tube,stock,0,0,,0,0,No value
 tas_akts_akm_ak74_buffer_tube,stock,0,0,,0,0,No value
 tas_cbs_ar15_stock,stock,18,18,,18,18,"1:1: lean kept, h+s = 2E"
-thordsen_frs15_cover_stock,stock,4,6,,5,5,"1:1: lean kept, h+s = 2E"
+thordsen_frs15_cover_stock,stock,3,3,,5,5,AntonALog67 PR 89 (Tezu 2026-12-23)
 thordsen_frs_15_stock,stock,11,17,,14,14,"1:1: lean kept, h+s = 2E"
 tommybuilt_ump_tailhook_brace_adapter,stock,0,0,,0,0,No value
 tsa_g,stock,-15,-15,,-15,-15,"1:1: lean kept, h+s = 2E"
-ubr_gen2_stock,stock,11,15,,13,13,"1:1: lean kept, h+s = 2E"
-validus_la_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
+ubr_gen2_stock,stock,9,22,,13,13,AntonALog67 PR 89 (Tezu 2026-12-23)
+validus_la_stock,stock,19,9,,17,17,AntonALog67 PR 89 (Tezu 2026-12-23)
 veles_ak74m/ak100_pt_lock,stock,0,0,,0,0,No value
 veles_akm_ak74_pt_lock,stock,0,0,,0,0,No value
 veles_pt_1_klassika_base_part,stock,0,0,,0,0,No value
@@ -555,9 +555,9 @@ veles_pt_1_klassika_cheekpad,stock,0,0,,0,0,No value
 veles_pt_3_buttpad,stock,23,21,,22,22,"1:1: lean kept, h+s = 2E"
 veles_pt_3_cheekpad,stock,0,0,,0,0,No value
 viper_rubber_pad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
-vyctor_emod_stock,stock,14,14,,14,14,"1:1: lean kept, h+s = 2E"
+vyctor_emod_stock,stock,10,18,,14,14,AntonALog67 PR 89 (Tezu 2026-12-23)
 weapon_dynamics_ak_to_m4_gen2_stock_adapter,stock,0,0,,0,0,No value
-whtnls_xm177_car,stock,19,13,,16,16,"1:1: lean kept, h+s = 2E"
+whtnls_xm177_car,stock,17,15,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
 r870_speedfeed_handguard,foregrip,4,4,,4,4,"Pump forend (default): h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 r870_magtap_moe_handguard,foregrip,8,8,,8,8,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
 fad_defense_pr870_handguard,foregrip,6,6,,6,6,"Pump forend: h = s = old ergo; shotguns take no grip, so no no-grip bonus"
@@ -580,3 +580,4 @@ northeast_industries_416_mlok_13.5inch_handguard,handguard,7,10,,7,7,0.6/0.4. Ad
 add_ivory_lanyard_grip,pistol_grip,5,3,,4,4,TT33 grip set by Tezu 2026-12-23
 razor_arms_g02,pistol_grip,4,6,,6,5,TT33 grip set by Tezu 2026-12-23
 tt33_std_grip,pistol_grip,3,3,,0,3,TT33 grip set by Tezu 2026-12-23
+cordura_sopmod_stock_wrap,stock,0,2,,,,AntonALog67 PR 89 (Tezu 2026-12-23)

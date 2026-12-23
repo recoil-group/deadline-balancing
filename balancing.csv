@@ -258,24 +258,24 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kf_416_2mm_flip_up_sight_aperture_folded,Folded,1,1,0.01,,,,,,,,,,,0
 ,,centrefire_r300u_b_flashlight,Centrefire R300U-B,0,0,0.07,,,,,,,,,,,2000
 ,stock,,,,,,,,,,,,,,,,
-,,validus_la_stock,Validus LA,17,17,0.2,-12,-6,,,,,,,,,900
-,,kf_416_slim_line_stock,KF416 Slim Line,16,16,0.26,-5,-19,,,,,,,,,1000
-,,kf_416_e1_stock,KF416 E1,17,17,0.3,-7,-16,,,,,,,,,1200
-,,si_viper_mod1_stock,Smite Industries Viper MOD1,22,14,0.14,-6,-7,,,,,,,,,500
-,,magtap_moa_carbine_stock,Magtap MOA Carbine,17,17,0.19,-9,-8,,,,,,,,,800
-,,ar_tr2_stock,AR TR2,16,16,0.22,-7,-12,,,,,,,,,800
-,,vyctor_emod_stock,VLtor Emod,14,14,0.26,-10,-11,,,,,,,,,700
-,,magtap_prs_gen3_stock,Magtap PRS Gen3,10,26,0.33,-4,-16,,-0.05,,,,,,,1500
-,,hera_arms_ccs_stock,Eris Arms CSS,15,15,0.21,-9,-12,,,,,,,,,600
-,,ak12_gen1_std_stock,Kazarov Group AK-12 Gen 1,16,16,0.22,-12,-7,,,,,,,,,750
-,,hart_m4ss_stock,Hart M4SS,16,16,0.2,-9,-7,,,,,,,,,0
-,,smt_sopmod_ar15_stock,SMT SOPMOD AR-15,18,20,0.24,-6,-14,,,,,,,,,700
-,,whtnls_xm177_car,Whitnalls XM177 CAR,19,13,0.14,-6,-11,,,,,,,,,500
-,,thordsen_frs15_cover_stock,Thordsen FRS-15 Cover,4,6,0.1,0,0,,,,,,,,,600
-,,magtap_rts_carbine_stock,Magtap RTS Carbine,17,17,0.23,-9,-9,,,,,,,,,900
-,,magtap_moa_sl_k_carbine_stock,Magtap MOA SL-K Carbine,22,14,0.17,-7,-8,,,,,,,,,800
-,,axtell_defense_collapsible_milspec_buttstock,Axtell Defense Collapsible Milspec,16,16,0.18,-8,-10,,,,,,,,,900
-,,axtell_defense_concave_buttpad,Axtell Defense Concave,,2,0.02,-1,-1,,,,,,,,,0
+,,validus_la_stock,Validus LA,19,9,0.2,-10,-8,,,,,,,,,900
+,,kf_416_slim_line_stock,KF416 Slim Line,11,16,0.26,-6,-19,,,,,,,,,1000
+,,kf_416_e1_stock,KF416 E1,9,20,0.28,-8,-16,,,,,,,,,1200
+,,si_viper_mod1_stock,Smite Industries Viper MOD1,21,11,0.14,-6,-9,,,,,,,,,500
+,,magtap_moa_carbine_stock,Magtap MOA Carbine,16,14,0.2,-11,-8,,,,,,,,,800
+,,ar_tr2_stock,AR TR2,11,19,0.13,-8,-11,,,,,,,,,800
+,,vyctor_emod_stock,VLtor Emod,10,18,0.26,-12,-12,,,,,,,,,700
+,,magtap_prs_gen3_stock,Magtap PRS Gen3,5,25,0.35,-8,-20,,-0.05,,,,,,,1500
+,,hera_arms_ccs_stock,Eris Arms CSS,14,13,0.21,-10,-12,,,,,,,,,600
+,,ak12_gen1_std_stock,Kazarov Group AK-12 Gen 1,13,14,0.22,-12,-10,,,,,,,,,750
+,,hart_m4ss_stock,Hart M4SS,16,12,0.2,-11,-9,,,,,,,,,0
+,,smt_sopmod_ar15_stock,SMT SOPMOD AR-15,12,18,0.23,-8,-14,,,,,,,,,700
+,,whtnls_xm177_car,Whitnalls XM177 CAR,17,15,0.14,-6,-11,,,,,,,,,500
+,,thordsen_frs15_cover_stock,Thordsen FRS-15 Cover,3,3,0.09,0,0,,,,,,,,,600
+,,magtap_rts_carbine_stock,Magtap RTS Carbine,12,19,0.23,-10,-12,,,,,,,,,900
+,,magtap_moa_sl_k_carbine_stock,Magtap MOA SL-K Carbine,20,13,0.17,-8,-8,,,,,,,,,800
+,,axtell_defense_collapsible_milspec_buttstock,Axtell Defense Collapsible Milspec,16,11,0.18,-8,-13,,,,,,,,,900
+,,axtell_defense_concave_buttpad,Axtell Defense Concave,,,0.02,,,,,,,,,,,0
 ,ak_rear_trunnions,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_rear_trunnion,Kazarov AK-74,,,0.03,,,,,,,,,,,0
 ,,kazarov_akm_rear_trunnion,Kazarov AKM,,,0.03,,,,,,,,,,,0
@@ -508,8 +508,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,30mm_cqr,CQR 30mm,,4,0.1,-1,,,,,,,,,,500
 ,,45mm_cqr,CQR 45mm,,5,0.15,-2,-1,,,,,,,,,750
 ,cqr_gen2_stock,,,,,,,,,,,,,,,,
-,,hera_arms_cqr_gen2_stock,Eris Arms CQR Gen2,8,14,0.33,-8,-12,,,,,,,,,1500
-,,hera_arms_cqr_gen2_buttpad,Eris Arms CQR Gen2 Extendable,,,0.05,,,,,,,,,,,0
+,,hera_arms_cqr_gen2_stock,Eris Arms CQR Gen2,9,17,0.3,-9,-16,,,,,,,,,1500
+,,hera_arms_cqr_gen2_buttpad,Eris Arms CQR Gen2 Extendable,,,0.02,,,,,,,,,,,0
 ,leupold_deltapoint_footprint,,,,,,,,,,,,,,,,
 ,,strauss_deltapoint_reflex_sight,Strauss DeltaPoint Reflex,-2,-1,0.04,,,,,,,,,,,800
 ,,strauss_deltapoint_pro_sight,Strauss DeltaPoint Pro,-2,-1,0.05,,,,,,,,,,,1200
@@ -683,8 +683,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,taclite_mrac_low_profile_mounting_plates,TACLITE M-RAC Low Profile,,1,0.03,,,,,,,,,,,200
 ,,taclite_mrac_picatinny_rail_mounting_plates,TACLITE M-RAC Picatinny Rail,,-1,0.04,,,,,,,,,,,400
 ,ar15_buffer,,,,,,,,,,,,,,,,
-,,sb_tactical_vector_brace,SB Tactical Vector Brace,22,14,0.28,-4,-4,,,,,,,,,500
-,,starsurp_apex_m4_socom_gen4_stock,StarSurp APEX M4 SOCOM Gen4,11,17,0.32,-9,-9,,,,,,,,,1000
+,,sb_tactical_vector_brace,SB Tactical Vector Brace,20,10,0.28,-8,-11,,,,,,,,,500
+,,starsurp_apex_m4_socom_gen4_stock,StarSurp APEX M4 SOCOM Gen4,17,8,0.27,-10,-13,,,,,,,,,1000
 ,,kf_416_enhanced_buffer_tube,KF416 Enhanced,-1,-1,0.15,,-3,,,,,,,,,400
 ,,si_ar_are_t7_buffer_tube,Smite Industries Advanced Receiver Extension T7,-1,-1,0.13,-1,-1,,,,,,,,,600
 ,,hart_buffer_tube,Hart,-2,-2,0.15,-2,-2,,,,,,,,,0
@@ -693,11 +693,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_m4a1_castlenut_for_all,Hart M4A1 Castle Nut,0,0,0.02,,,,,,,,,,,0
 ,,hart_m4a1_castlenut_hk,Hart M4A1 Castle Nut,0,0,0.02,,,,,,,,,,,0
 ,,mcs_lss_stock_adapter,MCS LSS Fixed,-1,-1,0.04,,,,,,,,,,,100
-,,leopard_atg_model_15_fixed_a2_ar15_stock,ATG A2 fixed stock,8,14,0.44,-12,-18,,,,,,,,,700
+,,leopard_atg_model_15_fixed_a2_ar15_stock,ATG A2 fixed stock,8,22,0.3,-10,-17,,,,,,,,,700
 ,,kf_416d_castlenut,KF416D,0,0,0.02,,,,,,,,,,,0
 ,,kf_416a5_extended_castlenut,KF416A5 Extended,1,1,0.03,,,,,,,,,,,100
-,,magtap_ubr_gen2_buffer,Magtap UBR GEN2,,,0.14,,,,,,,,,,,400
-,,hart_a2_buffer,Hart A2,-2,-2,0.15,-1,-1,,,,,,,,,300
+,,magtap_ubr_gen2_buffer,Magtap UBR GEN2,,2,0.1,-1,-1,,,,,,,,,400
+,,hart_a2_buffer,Hart A2,0,1,0.12,-1,-1,,,,,,,,,300
 ,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,18,-20,0.08,5,6,,,,,,,,,250
 ,scr_stocks,,,,,,,,,,,,,,,,
 ,,strikon_scr_wooden_rifle_stock,STRIKON SCR Wooden Rifle,15,23,0.38,-12,-15,,,,,,,,,1000
@@ -719,9 +719,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_m4a1_receiver_endplate,Hart M4A1 Receiver Endplate,0,0,0.01,,,,,,,,,,,0
 ,,thorsden_frs15_gen3_ar15_endplate,Thorsden FRS-15 Gen3 AR-15 Endplate,17,-20,0.06,6,6,,,,,,,,,600
 ,,equinox_ex15_endplate,Equinox EX // 15 AR-15 Receiver Endplate,0,0,0.01,,,,,,,,,,,0
-,,hart_607_car15_buffer_tube,Hart 607 CAR-15,17,11,0.13,-9,-15,,,,,,,,,500
-,,hart_607_car15_stock,Hart 607 CAR-15,,,0.23,,,,,,,,,,,500
-,,talvern_m7a1_pdw_base_stock,Talvern M7A1 PDW Base,23,15,0.12,-6,-7,,,,,,,,,1000
+,,hart_607_car15_buffer_tube,Hart 607 CAR-15,17,9,0.13,-8,-11,,,,,,,,,500
+,,hart_607_car15_stock,Hart 607 CAR-15,-1,4,0.14,-1,-1,,,,,,,,,500
+,,talvern_m7a1_pdw_base_stock,Talvern M7A1 PDW Base,21,9,0.16,-6,-7,,,,,,,,,1000
 ,ar15_pistol_grip,,,,,,,,,,,,,,,,
 ,,timber_creek_enforcer_pistol_grip,Lumber River Enforcer,4,4,0.07,-1,-7,,,,,,,,,900
 ,,tactical_dynamics_anodized_skeletonized_ar15_pistol_grip,Tactical Dynamics Anodized Skeletonized AR-15,5,1,0.04,-3,-5,,,,,,,,,700
@@ -762,8 +762,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,strikon_scr_ar15_trigger,STRIKON SCR Rifle,0,0,0.06,-2,-2,,,,,,,,,250
 ,,strikon_scr_ar15_frt_trigger,STRIKON SCR Rifle Forced-Reset,2,2,0.06,0,0,,0.15,,,,,,,2250
 ,ar15_trigger_guard,,,,,,,,,,,,,,,,
-,,magtap_enhanced_ar15_mag1186_polymer_trigger_guard,Magtap Enhanced AR-15 MAG1186 Polymer,2.5,1.5,0.02,,,,,,,,,,,200
-,,talvern_enhanced_ar15_trigger_guard,Talvern Enhanced AR-15,2,3,0.03,,,,,,,,,,,200
+,,magtap_enhanced_ar15_mag1186_polymer_trigger_guard,Magtap Enhanced AR-15 MAG1186 Polymer,3,2.5,0.02,,,,,,,,,,,200
+,,talvern_enhanced_ar15_trigger_guard,Talvern Enhanced AR-15,2.5,3,0.03,,,,,,,,,,,200
 ,,hart_m4a1_trigger_guard,Hart M4 standard,1,1,0.01,,,,,,,,,,,0
 ,,smite_industries_polyflex_ar15_trigger_guard,Smite Industries PolyFlex AR-15,3,3,0.04,,,,,,,,,,,400
 ,m4a1_upper_receiver,,,,,,,,,,,,,,,,
@@ -771,15 +771,15 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,equinox_ex15_upper_receiver,Equinox EX // 15 AR-15,0,0,0.13,0,-1,,,,,,,,,1000
 ,,hart_m16a2_carry_handle_upper_receiver,Hart M16A2 Carry Handle,6,6,0.32,0,0,,,,,,,,,750
 ,,lone_star_armory_tx15_light_ar15_upper_receiver,Lone Star Armory TX-15 Light AR-15,2,2,0.16,0,1,,,,,,,,,3000
-,,lone_star_armory_tx15_regular_ar15_upper_receiver,Lone Star Armory TX-15 Regular AR-15,5,5,0.3,1,1,,-0.1,,,,,,,3500
+,,lone_star_armory_tx15_regular_ar15_upper_receiver,Lone Star Armory TX-15 Regular AR-15,5,5,0.3,1,1,,0,,,,,,,3500
 ,,novacek_gen3_ar15_upper_receiver,Novacek N4 Gen3 AR-15,3,3,0.27,-1,0,,,,,,,,,3000
 ,,novacek_marked_vyctor_mur1s_ar15_upper_receiver,Novacek Marked VYCTOR MUR1S AR-15,2,2,0.26,-1,-1,,,,,,,,,2500
 ,,vyctor_mur1s_ar15_upper_receiver,VYCTOR MUR1S AR-15,1,1,0.25,-1,-2,,,,,,,,,2000
-,,ardian_weapons_ar15_model_1_m1curgh_upper_receiver,Ardian Weapons AR-15 Model 1 M1CURGH,4,4,0.34,-1,-1,,-0.05,,,,,,,4000
+,,ardian_weapons_ar15_model_1_m1curgh_upper_receiver,Ardian Weapons AR-15 Model 1 M1CURGH,4,4,0.34,-1,-1,,0,,,,,,,4000
 ,,axtell_defense_adm4v7_upper_receiver,Axtell Defense ADM4V7,1,1,0.23,-1,-1,,,,,,,,,1000
 ,,axtell_defense_m4a1_upper_receiver,Axtell Defense M4A1,0,0,0.24,-2,-2,,,,,,,,,1500
-,,axtell_defense_mk12_upper_receiver,Axtell Defense MK12,1,7,0.25,1,2,,-0.1,,100,,,,,2000
-,,axtell_defense_mk18_upper_receiver,Axtell Defense MK18,6,0,0.23,0,-1,,0.15,,-100,,,,,2500
+,,axtell_defense_mk12_upper_receiver,Axtell Defense MK12,1,7,0.25,1,2,,-0.05,,100,,,,,2000
+,,axtell_defense_mk18_upper_receiver,Axtell Defense MK18,6,0,0.23,0,-1,,0.05,,-100,,,,,2500
 ,m4a1_bolt_catch,,,,,,,,,,,,,,,,
 ,,m4a1_std_bolt_catch,Hart M4 Standard,0,,0.01,,,,,,,,,,,0
 ,,ardian_weapons_ar15_extended_bolt_catch,Ardian Weapons AR-15 Extended,1,,0.03,,,,,,,,,,-0.015,300
@@ -793,17 +793,17 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,m4a1_lower_receiver,,,,,,,,,,,,,,,,
 ,,hart_m4a1_std_lower_receiver,Hart M4A1,0,0,0.3,,,,,,,,,,,0
 ,,strikon_scr_rifle_lower_receiver,STRIKON SCR Rifle,6,6,0.26,-6,12,,,,,,,,,3000
-,,ardian_weapons_ax556_adac15_lower_receiver,Ardian Weapons AX556 ADAC-15,6,6,0.42,-2,-3,,,,,,,,,4000
-,,novacek_n4_gen3_ar15_lower_receiver,Novacek N4 Gen3 AR-15,3,3,0.35,-1,-1,,,,,,,,-0.03,2000
-,,equinox_ex15_lower_receiver,Equinox EX // 15 AR-15,3,3,0.25,-1,0,,,,,,,,,1500
-,,axtell_defense_m4_carbine_lower_receiver,Axtell Defense M4 Carbine,3,3,0.33,,,,,,,,,,,1000
+,,ardian_weapons_ax556_adac15_lower_receiver,Ardian Weapons AX556 ADAC-15,1,9,0.42,-2,-2,,,,,,,,-0.01,4000
+,,novacek_n4_gen3_ar15_lower_receiver,Novacek N4 Gen3 AR-15,3,6,0.35,-1,-1,,,,,,,,-0.03,2000
+,,equinox_ex15_lower_receiver,Equinox EX // 15 AR-15,4,0,0.25,0,0,,,,,,,,-0.02,1500
+,,axtell_defense_m4_carbine_lower_receiver,Axtell Defense M4 Carbine,1,2,0.33,,,,,,,,,,,1000
 ,m4a1_mag_release,,,,,,,,,,,,,,,,
 ,,m4a1_std_mag_release,Hart M4A1,,,0.01,,,,,,,,,,,0
 ,,ardian_weapons_adac15_mag_release,Ardian Weapons ADAC15 Mag Release,,,0.02,,,,,,,,,,-0.02,200
 ,m4a1_mag_well,,,,,,,,,,,,,,,,
-,,tactispec_rhino_r23_tactical_magwell,Tactispec Rhino R-23 Tactical,3,1,0.13,,,,,,,,,,-0.03,750
-,,cosmotac_blastar_vkarmw_magwell,CosmoTac BlastAR VKARMW,1,0,0.07,-1,-1,,,,,,,,-0.01,500
-,,hpf_concepts_rcm_ar15_milspec_magwell,HPF Concepts RCM AR-15 Milspec,2,0,0.05,,,,,,,,,,-0.02,250
+,,tactispec_rhino_r23_tactical_magwell,Tactispec Rhino R-23 Tactical,2,2,0.09,,,,,,,,,,-0.03,750
+,,cosmotac_blastar_vkarmw_magwell,CosmoTac BlastAR VKARMW,0,0,0.1,-1,-1,,,,,,,,-0.01,500
+,,hpf_concepts_rcm_ar15_milspec_magwell,HPF Concepts RCM AR-15 Milspec,2,1,0.05,,,,,,,,,,-0.05,250
 ,m4a1_bolt,,,,,,,,,,,,,,,,
 ,,m4a1_556_bolt,Hart M4 Standard,0,0,0.1,0,0,,,,,,,,,0
 ,,strikon_scr_rifle_bcg,STRIKON SCR Rifle BCG,2,2,0.07,2,5,,,,,,,,,750
@@ -2970,13 +2970,13 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,aug_a3sf_top_rail_1,AUG A3SF Top,1,1,,,,,,,,,,,,0
 ,,aug_a3sf_top_rail_2,AUG A3SF Top,1,1,,,,,,,,,,,,0
 ,mcs_buttpad,,,,,,,,,,,,,,,,
-,,mcs_buttpad,MCS V5,,2,0.05,-1,-1,,,,,,,,,0
+,,mcs_buttpad,MCS V5,,,0.02,,,,,,,,,,,0
 ,mcs_hood,,,,,,,,,,,,,,,,
 ,,mcs_lss_nv_hood,MCS LSS Night Vision,-2,-2,0.04,,,,,,,,,,,500
 ,,mcs_lss_xl_nv_hood_oversize,MCS LSS-XL Gen II Night Vision,-2,-2,0.06,,,,,,,,,,,750
 ,mcs_stock,,,,,,,,,,,,,,,,
-,,mcs_v5_skeleton_rifle_stock,MCS Skeleton V5,12,32,0.32,0,0,,-0.05,,,,,,,1200
-,,mcs_v5_skeleton_rifle_stock_short,MCS Skeleton V5 Short,12,32,0.3,0,0,,-0.05,,,,,,,1200
+,,mcs_v5_skeleton_rifle_stock,MCS Skeleton V5,8,27,0.24,-8,-10,,,,,,,,,1200
+,,mcs_v5_skeleton_rifle_stock_short,MCS Skeleton V5 Short,10,24,0.21,-8,-9,,,,,,,,,1200
 ,mk10_bottom,,,,,,,,,,,,,,,,
 ,,mk10_bottom_adapter_large,MK10RL Large,,-1,0.1,2,2,,,,,,,,,0
 ,,mk10_bottom_adapter_small,MK10RL Small,,-1,0.04,2,2,,,,,,,,,0
@@ -3027,8 +3027,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,stanag_plate,,,,,,,,,,,,,,,,
 ,,stanag_bottom_plate,STANAG Straight Mag,,,0.02,,,,,,,,,,,0
 ,stocka2,,,,,,,,,,,,,,,,
-,,magtap_prs_gen2_stock,Magtap PRS Gen2,11,29,0.38,-4,-15,,-0.05,,,,,,,1200
-,,hera_hrs_light_stock,Hera HRS Light Fixed,13,19,0.16,-7,-10,,,,,,,,,1000
+,,magtap_prs_gen2_stock,Magtap PRS Gen2,7,25,0.31,-8,-19,,,,,,,,,1200
+,,hera_hrs_light_stock,Hera HRS Light Fixed,12,19,0.18,-8,-13,,,,,,,,,1000
 ,surefire_handguard_light,,,,,,,,,,,,,,,,
 ,,lm2,SureFire LM2,,-1,0.1,,,,,,,,,,,500
 ,surefire_rc,,,,,,,,,,,,,,,,
@@ -3051,9 +3051,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tb_7,Thunder Beast Ultra 7,-2,-4,0.15,-15,-14,,-0.08,0.06,60,,,-0.15,,1300
 ,,tb_9,Thunder Beast Ultra 9,-4,-6,0.18,-17,-14,,-0.12,0.08,70,,,-0.19,,1400
 ,troy_m7a1_pdw_extendable_stock,,,,,,,,,,,,,,,,
-,,talvern_m7a1_pdw_extendable_stock,Talvern M7A1 PDW Extendable,,,0.15,,,,,,,,,,,800
+,,talvern_m7a1_pdw_extendable_stock,Talvern M7A1 PDW Extendable,-2,6,0.08,-2,-3,,,,,,,,,800
 ,ubr_stock,,,,,,,,,,,,,,,,
-,,ubr_gen2_stock,Magtap UBR GEN2,11,15,0.29,-15,-10,,,,,,,,,700
+,,ubr_gen2_stock,Magtap UBR GEN2,9,22,0.2,-9,-12,,,,,,,,,700
 ,unity_fast_30mm_offset_mount,,,,,,,,,,,,,,,,
 ,,harmony_fast_offset_optic_base,Harmony Fast LPVO Offset,,-1,0.05,,,,,,,,,,,200
 ,unity_offset_base_adapter,,,,,,,,,,,,,,,,
@@ -3120,10 +3120,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,lmt_stock_pad,,,,,,,,,,,,,,,,
 ,,smt_sopmod_stock_oem_buttpad,SMT SOPMOD OEM,,,0.02,,,,,,,,,,,0
 ,,sq_refine_deer_sopmod25_stock_riser,SQ Refine DEER SOPMOD .25,,1,0.03,,,,,,,,,,,100
-,,sq_refine_deer_sopmod50_stock_riser,SQ Refine DEER SOPMOD .50,,2,0.04,,,,,,,,,,,150
-,,sq_refine_deer_sopmod75_stock_riser,SQ Refine DEER SOPMOD .75,,3,0.05,,,,,,,,,,,200
-,,sopmod_stock_ranger_band,SOPMOD Ranger Band,,0,0,,,,,,,,,,,50
-,,cordura_sopmod_stock_wrap,Cordura SOPMOD Wrap,,,,,,,,,,,,,,0
+,,sq_refine_deer_sopmod50_stock_riser,SQ Refine DEER SOPMOD .50,,1.5,0.04,,,,,,,,,,,120
+,,sq_refine_deer_sopmod75_stock_riser,SQ Refine DEER SOPMOD .75,,2,0.05,,,,,,,,,,,140
+,,sopmod_stock_ranger_band,SOPMOD Ranger Band,,1,0.01,,,,,,,,,,,20
+,,cordura_sopmod_stock_wrap,Cordura SOPMOD Wrap,,2,0.03,,,,,,,,,,,60
 ,emod_stock_pad,,,,,,,,,,,,,,,,
 ,,emod_pad,Emod,,2,0.02,-1,-1,,,,,,,,,0
 ,xm177_buttpad,,,,,,,,,,,,,,,,

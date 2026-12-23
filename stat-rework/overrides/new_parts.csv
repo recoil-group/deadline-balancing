@@ -1,5 +1,5 @@
 name,horizontal_recoil,vertical_recoil,barrel_deviation,bullet_damage,bullet_velocity,fire_rate,muzzle_loudness,price,note
-smt_sopmod_ar15_stock,-6,-14,,,,,,,PR #81: buttpad recoil moved into the stock
+smt_sopmod_ar15_stock,-8,-14,,,,,,,AntonALog67 PR 89 (Tezu 2026-12-23)
 iwrm_vulcan_paragon_mk19_50ae_barrel,7,7,,0,,,,21500,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
 iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,8,8,,,,,,22500,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"
 iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,6,6,,,,,,22000,"PR #81: .50 AE conversion price; AbsolvedOfGuilt 3c7692f: the great deagleenning (might revisit the barrels, testing pending)"

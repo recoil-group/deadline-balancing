@@ -1,5 +1,11 @@
-name,horizontal_recoil,muzzle_loudness,note
-egs_orthocone_suppressor,-9,,"1 less horizontal recoil reduction, paired with the value -4 buff (Tezu 2026-12-20)"
-suppressors_inc_osprey45_gen1_45acp_suppressor,,-0.15,"Quieter on .45 ACP (Tezu 2026-12-20)"
-suppressors_inc_osprey45_gen1_45acp_suppressor_flipped,,-0.15,"Quieter on .45 ACP (Tezu 2026-12-20)"
-suppressors_inc_omega45k_45acp_suppressor,,-0.1,"Quieter (Tezu 2026-12-20)"
+name,horizontal_recoil,muzzle_loudness,barrel_deviation,note
+egs_orthocone_suppressor,-9,,,"1 less horizontal recoil reduction, paired with the value -4 buff (Tezu 2026-12-20)"
+suppressors_inc_osprey45_gen1_45acp_suppressor,,-0.15,,"Quieter on .45 ACP (Tezu 2026-12-20)"
+suppressors_inc_osprey45_gen1_45acp_suppressor_flipped,,-0.15,,"Quieter on .45 ACP (Tezu 2026-12-20)"
+suppressors_inc_omega45k_45acp_suppressor,,-0.1,,"Quieter (Tezu 2026-12-20)"
+lantac_dgnak47b_7.62x39_muzzle_brake,,,0,7.62x39 brakes and comps no longer add barrel deviation (Tezu 2026-12-23)
+smite_industries_jcomp_gen2_7.62x39_muzzle_brake,,,0,7.62x39 brakes and comps no longer add barrel deviation (Tezu 2026-12-23)
+alr_rifleworks_sr47_single_port_muzzle_brake,,,0,7.62x39 brakes and comps no longer add barrel deviation (Tezu 2026-12-23)
+alr_rifleworks_sr47_dual_port_muzzle_brake,,,0,7.62x39 brakes and comps no longer add barrel deviation (Tezu 2026-12-23)
+jmac_laf_14_1lh_muzzle_brake,,,0,7.62x39 brakes and comps no longer add barrel deviation (Tezu 2026-12-23)
+veles_dtk_1l_muzzle_brake,,,0,7.62x39 brakes and comps no longer add barrel deviation (Tezu 2026-12-23)

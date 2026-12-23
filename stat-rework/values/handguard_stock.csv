@@ -381,7 +381,7 @@ hera_arms_cqr_ak_30mm_spacer,stock,0,3,,1,1,Hand-set by Tezu: +1.5 stability per
 hera_arms_cqr_ak_45mm_spacer,stock,0,4.5,,1.5,1.5,Hand-set by Tezu: +1.5 stability per 15mm
 hera_arms_cqr_ak_buttpad,stock,0,2,,1,1,"Unchanged, already 1:1 within 0.5"
 hera_arms_cqr_gen1_ak_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"
-hera_arms_cqr_gen1_pistol_grip_stock,stock,8,12,,10,10,"1:1: lean kept, h+s = 2E"
+hera_arms_cqr_gen1_pistol_grip_stock,stock,6,22,,10,10,AntonALog67 PR 80 (Tezu 2026-12-23)
 hera_arms_cqr_gen2_buttpad,stock,0,0,,0,0,No value
 hera_arms_cqr_gen2_stock,stock,9,17,,11,11,AntonALog67 PR 89 (Tezu 2026-12-23)
 hera_hrs_light_stock,stock,12,19,,16,16,AntonALog67 PR 89 (Tezu 2026-12-23)
@@ -542,7 +542,7 @@ tas_aksfsa_ak74m/ak100_buffer_tube,stock,0,0,,0,0,No value
 tas_akts_akm_ak74_buffer_tube,stock,0,0,,0,0,No value
 tas_cbs_ar15_stock,stock,18,18,,18,18,"1:1: lean kept, h+s = 2E"
 thordsen_frs15_cover_stock,stock,3,3,,5,5,AntonALog67 PR 89 (Tezu 2026-12-23)
-thordsen_frs_15_stock,stock,11,17,,14,14,"1:1: lean kept, h+s = 2E"
+thordsen_frs_15_stock,stock,9,15,,14,14,AntonALog67 PR 80 (Tezu 2026-12-23)
 tommybuilt_ump_tailhook_brace_adapter,stock,0,0,,0,0,No value
 tsa_g,stock,-15,-15,,-15,-15,"1:1: lean kept, h+s = 2E"
 ubr_gen2_stock,stock,9,22,,13,13,AntonALog67 PR 89 (Tezu 2026-12-23)
@@ -581,3 +581,18 @@ add_ivory_lanyard_grip,pistol_grip,5,3,,4,4,TT33 grip set by Tezu 2026-12-23
 razor_arms_g02,pistol_grip,4,6,,6,5,TT33 grip set by Tezu 2026-12-23
 tt33_std_grip,pistol_grip,3,3,,0,3,TT33 grip set by Tezu 2026-12-23
 cordura_sopmod_stock_wrap,stock,0,2,,,,AntonALog67 PR 89 (Tezu 2026-12-23)
+timber_creek_enforcer_pistol_grip,pistol_grip,4,3,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+tactical_dynamics_anodized_skeletonized_ar15_pistol_grip,pistol_grip,3,1,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+behemoth_tacticals_featureless_grip,pistol_grip,1,1,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+gral_s_pistol_grip,pistol_grip,4,2,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+dexgrip_deluxe_ar15_truegrip,pistol_grip,5,6,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+mcs_premier_avp_grip,pistol_grip,2,10,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+kf_ar15_battlegrip_beavertail,pistol_grip,5,6,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+hart_a2_pistol_grip,pistol_grip,5,5,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+hart_a1_pistol_grip,pistol_grip,5,4,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+hart_a1_chopped_pistol_grip,pistol_grip,4,1,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+magtap_moa_ar15_pistol_grip,pistol_grip,6,8,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+magtap_moa_k2_scar_pistol_grip,pistol_grip,6,8,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+hera_arms_cqr_gen2_pistol_grip,pistol_grip,4,4,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+equinox_ex15_orion_pistol_grip,pistol_grip,9,7,,,,AntonALog67 PR 80 (Tezu 2026-12-23)
+axtell_defense_pistol_grip_with_trigger_guard,pistol_grip,9,10,,,,AntonALog67 PR 80 (Tezu 2026-12-23)

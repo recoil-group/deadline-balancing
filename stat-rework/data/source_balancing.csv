@@ -741,7 +741,7 @@ id,class,name,pretty_name,ergonomics,weight,horizontal_recoil,vertical_recoil,ma
 ,,magtap_moa_ar15_pistol_grip,Magtap MOA AR-15,7,0.1,-3,-4,,,,,,,,800
 ,,magtap_moa_k2_ar15_pistol_grip,Magtap MOA-K2,7,0.1,-4,-3,,,,,,,,800
 ,,magtap_moa_k2_scar_pistol_grip,Magtap MOA-K2 Modified,7,0.11,-4,-3,,,,,,,,800
-,,magtap_moa_scar_pistol_grip,Magtap MOA AR-15,7,0.11,-3,-4,,,,,,,,800
+,,magtap_moa_scar_pistol_grip,Magtap MOA AR-15 Modified,7,0.11,-3,-4,,,,,,,,800
 ,,hera_arms_cqr_gen2_pistol_grip,Eris Arms CQR Gen2,3,0.14,-1,-6,,,,,,,,1200
 ,,equinox_ex15_orion_pistol_grip,Equinox EX // 15 ORION AR-15,9,0.09,-2,-1,,,,,,,,1000
 ,,ecm_gunslinger_mod3_ar15_pistol_grip,ECM Gunslinger Mod 3 AR-15,8,0.09,-3,-2,,,,,,,,750

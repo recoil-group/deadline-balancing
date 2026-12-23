@@ -12,8 +12,8 @@ kept as history; where they say how handling and stability are split, section 15
 
 Reload parts, handguards, stocks and the stockless options take final values from `values/`
 (section 17). **One strength formula** (section 18, `strength.py`) is the measure of every part:
-0.6 h + 0.4 s + 0.5 × % reload saved = old E. Handling counted the same as stability until
-22 December 2026; it now counts 0.6 against 0.4.
+0.6 h + 0.4 s + 0.25 × % reload saved = old E. Handling counted the same as stability until
+22 December 2026; it now counts 0.6 against 0.4. 1% of reload counted 0.5 until 23 December 2026.
 
 ## 1. What the three stats own
 
@@ -61,9 +61,9 @@ reload ≈ 30%, stability priced at ≈ 35%), normalised so that `h = r = E, s =
 - A family's default split vector has EV ≈ 1, so the first pass neither inflates nor deflates.
 - Typical builds therefore keep their old total value, and weapon-to-weapon balance survives.
 
-Rebalance 2 replaces EV with the strength formula of section 18: handling, stability and 1% of
-reload saved each count half an old ergonomics point. The family rules above still split in EV, but
-profiles, values and rounding no longer use it.
+Rebalance 2 replaces EV with the strength formula of section 18, which weighs handling, stability
+and % of reload saved. The family rules above still split in EV, but profiles, values and rounding
+no longer use it.
 
 ## 3. Weight: no double charge to remove
 
@@ -88,7 +88,7 @@ So the weight credit is **0 in every family** (`rules.credit_for`, kept as a kno
 `DEFAULT_VECTORS`), weight values are unchanged, and the strength formula keeps its weight term:
 
 ```text
-strength = 0.5·handling + 0.5·stability + 0.5·(% reload saved) − 20·weight − 0.8·h_recoil − …
+strength = 0.6·handling + 0.4·stability + 0.25·(% reload saved) − 20·weight − 0.8·h_recoil − …
 ```
 
 ## 4. Trade-offs inside competing sets (history; round 7 replaces the lean, section 15)
@@ -385,9 +385,9 @@ optional `value` (V, when the old ergonomics is a known anomaly), optional expli
 say "(lead)" in `why`. The review sheets carry these columns, and `review/research_flags.csv`
 collects what the review found outside handling and stability.
 
-**Value.** V is the part's old ergonomics, less what it already carries as reload (0.5 per % saved;
-reload hardware outside the magazine families) or as cycling fire rate. The profile splits it, with
-the leans of the earlier 1.87 V splits scaled to 2 V:
+**Value.** V is the part's old ergonomics, less what it already carries as reload (still 0.5 per % saved,
+section 18; reload hardware outside the magazine families) or as cycling fire rate. The profile
+splits it, with the leans of the earlier 1.87 V splits scaled to 2 V:
 
 | Profile | Handling | Stability | Used for |
 |---|---|---|---|
@@ -485,8 +485,8 @@ rounded. Their rules:
 
 - A blank old E stays blank in the sheet: a 0 in `values/` for such a part is written as blank.
 - **Reload parts** (`values/reload.csv`): h + s + % reload saved = 2 E against the slot's default
-  (`old_E_relative`). Magazines take reload by capacity tier against a 30-round gun (10R −12%,
-  20R −6%, 40R +6%, drums and quad stacks +8 to +18%) and handling for length and shape, sticks
+  (`old_E_relative`), built at the 2% rate (section 18). Magazines take reload by capacity tier
+  against a 30-round gun (10R −12%, 20R −6%, 40R +6%, drums and quad stacks +8 to +18%) and handling for length and shape, sticks
   within ±12, drums and caskets −10 to −25. Charging handles are mostly reload with 1 to 4
   handling; magwells 2 to 3 handling and −1 to −3%; releases, assists, plates and funnels −2%,
   catches −1.5%, no handling. Shotgun tubes split 2 E like barrels, 3/4 handling and 1/4
@@ -526,20 +526,20 @@ the same amount. TMP and PARAGON keep fixed rows.
 
 ## 18. One strength formula
 
-Agreed with the owner on 18 December 2026 and reweighted on 22 December 2026, in old ergonomics
-units (`strength.py`):
+Agreed with the owner on 18 December 2026 and reweighted on 22 and 23 December 2026, in old
+ergonomics units (`strength.py`):
 
 ```text
-strength = 0.6·h + 0.4·s + 0.5·(% reload saved)
+strength = 0.6·h + 0.4·s + 0.25·(% reload saved)
            − 20·weight − 0.8·h_recoil − 0.6·v_recoil − 10·barrel_deviation
            + 15·bullet_damage + 0.005·bullet_velocity − 5·muzzle_loudness
 ```
 
 The first three terms are the **stat term**. A part is in line when its stat term equals its old
 ergonomics E from `data/source_balancing.csv` (the pre-split sheet; never the current values):
-0.6 h + 0.4 s + 0.5 × % reload saved = E, negative E included, blank E left blank. An even part is
+0.6 h + 0.4 s + 0.25 × % reload saved = E, negative E included, blank E left blank. An even part is
 still h = s = E. Leaning a part trades 2 handling for 3 stability, so the two no longer add up to
-a fixed total. Magazines are measured
+a fixed total. 4% of reload time saved is worth 1 old ergonomics point. Magazines are measured
 against the slot's default magazine and controls against a plain part (`old_E_relative` in
 `values/`). The review sheets show `stat_term` next to `old_ergo`, and `check_strength.py` lists,
 per family, every part more than 0.5 away with the special case it falls under.
@@ -553,6 +553,11 @@ still divide a 2 E total; they were not regenerated. A leaning part is re-split 
 next reviewed, and until then `check_strength.py` lists it as "split at the old 0.5/0.5 weights".
 Bullet damage counts 15 and fire rate has no term, as in the change sheets, so the template's
 strength column and `strength.py` are the same formula.
+
+**Reload 4% per point (23 December 2026).** 1% of reload saved counted 0.5 (2% per point) until the
+owner halved it. No values were re-statted, and `profiles.py` still takes 0.5 per % off V, so a part
+that fitted the old rate is now off by a quarter point per 1%. It is re-priced when its family is
+next reviewed; until then `check_strength.py` lists it as "priced at the old 2% reload rate".
 
 **Stated special cases** (the formula "can be deviated from in special cases"):
 
@@ -571,9 +576,12 @@ strength column and `strength.py` are the same formula.
   for example the Archangel stock (4 for 1) and some bayonets, sights and spacers.
 - **Weapon rows** are calibrated (section 8), not priced.
 
-## 19. Owner decisions (22 December 2026)
+## 19. Owner decisions (22 and 23 December 2026)
 
 - **Weights.** Handling 0.6, stability 0.4, bullet damage 15, no fire rate term (section 18).
+- **Reload rate** (23 December 2026). 4% of reload time saved is worth 1 old ergonomics point, down
+  from 2%. The owner: "Have [halve] the reload weight, so basically 4% reload is equal to one score
+  or one old ergonomic point", and "set 4% to the official rule too". No part values change.
 - **Budget after a hand pass.** The budget of section 18 is the default and what
   `check_strength.py` measures. A hand-set part may sit off it when its source row says why: a
   role in its slot, a drawback paid back, a deliberate buff. A part more than 1 off with no reason

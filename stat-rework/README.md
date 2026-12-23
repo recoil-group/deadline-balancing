@@ -34,8 +34,8 @@ category agents, validated only by build simulation. Nothing here has been playt
 ### Reading a value
 
 - **Total.** One formula (`strength.py`, RULES.md section 18): a point of handling, a point of
-  stability and 1% of reload saved are worth 0.6, 0.4 and 0.5 of an old ergonomics point, so
-  0.6 h + 0.4 s + 0.5 × % reload saved = old E. The review sheets' **stat_term** column is that
+  stability and 1% of reload saved are worth 0.6, 0.4 and 0.25 of an old ergonomics point, so
+  0.6 h + 0.4 s + 0.25 × % reload saved = old E. The review sheets' **stat_term** column is that
   sum, next to `old_ergo`; `check_strength.py`
   lists every part more than 0.5 away and the special case it falls under.
 - **reload_time** is a fraction of the weapon's base reload time; lower is better. `-0.03` is 3%

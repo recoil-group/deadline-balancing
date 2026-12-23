@@ -6,9 +6,9 @@ stability. It replaces the family rules' handling/stability splits, the weight-i
 x2 lean pass; nothing leans by weight.
 
 The part's value V is its old ergonomics (or the row's `value`, when the old number is a known
-anomaly), less what it already carries as reload_time (0.5 per % saved, strength.py; reload hardware
-outside the magazine families) or fire_rate (cycling parts). Handling and stability count the same:
-a split keeps h + s = 2 V (rebalance 2). The profile splits V:
+anomaly), less what it already carries as reload_time (0.5 per % saved, RULES.md section 18; reload
+hardware outside the magazine families) or fire_rate (cycling parts). Handling and stability count
+the same: a split keeps h + s = 2 V (rebalance 2). The profile splits V:
 
     even                     h = s = V
     handling, optic_compact,

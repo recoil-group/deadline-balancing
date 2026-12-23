@@ -601,7 +601,7 @@ vai_9x19_thread_protector,muzzle,5,0,3,"Thread protector: handling only, about t
 veles_dtk_1_muzzle_brake,muzzle,-3,-1,-2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 veles_dtk_1l_muzzle_brake,muzzle,-3,-1,-2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 vs_05,muzzle,-1,0,-0.5,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
-vyctor_vc9_9x19_compensator,muzzle,-3,-1,-2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
+vyctor_vc9_9x19_compensator,muzzle,-2,0,-2,"Compensator: handling only, equal to old ergo (Tezu)"
 watcher_armory_kosch_10mm_comp_weight_compensator,muzzle,-4,-2,-3,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 whitner_defense_9x19_thread_protector,muzzle,5,0,3,"Thread protector: handling only, about the same strength as the old 4/2 (Tezu)"
 zetac_cqb_suppressor,muzzle,-3,-5,-4,"Suppressor: 2E split 40/60 handling/stability, whole points"

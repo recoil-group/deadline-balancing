@@ -2734,7 +2734,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,vai_9x19_thread_protector,VAI 9x19,5,0,0.01,0,0,,0,0,0,,,,,100
 ,,suppressors_inc_osprey9_gen1_9x19_suppressor,Suppressors Inc. Osprey 9 Gen 1 9x19,-5,-7,0.19,-8,-12,,-0.06,0.15,75,,,-0.1,,1500
 ,,suppressors_inc_osprey9_gen1_9x19_suppressor_flipped,Suppressors Inc. Osprey 9 Gen 1 9x19 Flipped,-5,-7,0.19,-8,-12,,-0.06,0.15,75,,,-0.1,,1500
-,,vyctor_vc9_9x19_compensator,VYCTOR VC-9 9x19,-3,-1,0.05,-7,-9,,0,0,20,,,0.03,,1800
+,,vyctor_vc9_9x19_compensator,VYCTOR VC-9 9x19,-2,0,0.05,-7,-9,,0,0,20,,,0.03,,1800
 ,,ips_9x19_1inch_barrel_extension,"IPS 1"" 9x19",-1,-1,0.03,1,1,,0.06,0.01,30,,,,,500
 ,,resiliant_suppressors_obsidian_9_9x19_piston,Resiliant Suppressors Obsidian9 9x19 Piston,0,0,0.03,0,0,,0,0,0,,,,,300
 ,,resiliant_suppressors_obsidian_9_3lug_piston,Resiliant Suppressors Obsidian9 3-Lug Piston,0,0,0.03,0,0,,0,0,0,,,,,300

@@ -695,7 +695,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,mcs_lss_stock_adapter,MCS LSS Fixed,-1,-1,0.04,,,,,,,,,,,100
 ,,leopard_atg_model_15_fixed_a2_ar15_stock,ATG A2 fixed stock,8,14,0.44,-12,-18,,,,,,,,,700
 ,,kf_416d_castlenut,KF416D,0,0,0.02,,,,,,,,,,,0
-,,kf_416a5_extended_castlenut,KF416A5 Extended,0.5,0.5,0.03,,,,,,,,,,,100
+,,kf_416a5_extended_castlenut,KF416A5 Extended,1,1,0.03,,,,,,,,,,,100
 ,,magtap_ubr_gen2_buffer,Magtap UBR GEN2,,,0.14,,,,,,,,,,,400
 ,,hart_a2_buffer,Hart A2,-2,-2,0.15,-1,-1,,,,,,,,,300
 ,,ews_bufferless_system_ar15_castlenut,EWS Bufferless System AR-15,18,-20,0.08,5,6,,,,,,,,,250
@@ -1575,7 +1575,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_ak_front_sight_post,Kazarov AK,1,1,0.01,,,,,,,,,,,0
 ,ak74_fs_block,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_front_sight_block,Kazarov AK-74,,,0.06,,,,,,,,,,,0
-,,kazarov_ak74m_front_sight_block,Kazarov AK-74M,,,0.08,,,,,,,,,,,500
+,,kazarov_ak74m_front_sight_block,Kazarov AK-74M,1,1,0.08,,,,,,,,,,,500
 ,ak74_trigger,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_trigger,Kazarov AK-74,,,0.02,,,,,,,,,,,0
 ,ak74_trigger_guard,,,,,,,,,,,,,,,,
@@ -1587,11 +1587,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,kazarov_ak74_415mm_5.45x39_barrel,Kazarov AK-74 415mm 5.45x39,-1.5,-2.5,0.5,-7,-8,,0,0,43,,,,,0
 ,ak_gas_block,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_gasblock,Kazarov AK-74,,,0.06,,,,,,,,,,,0
-,,kazarov_ak105_gasblock,Kazarov AK-105,,,0.1,,,,,,,,,,,500
+,,kazarov_ak105_gasblock,Kazarov AK-105,1,1,0.1,,,,,,,,,,,500
 ,ak105_barrel,,,,,,,,,,,,,,,,
 ,,kazarov_ak105_314mm_5.45x39_barrel,Kazarov AK-105 314mm 5.45x39,2,4,0.4,-3,-4,,0.1,-0.05,-35,,,,,3000
 ,ak100_front_trunnion,,,,,,,,,,,,,,,,
-,,kazarov_ak100_series_front_trunnion,Kazarov AK-100 series,,,0.14,,,,,,,,,,,200
+,,kazarov_ak100_series_front_trunnion,Kazarov AK-100 series,1,1,0.14,,,,,,,,,,,200
 ,ak100_rear_trunnion,,,,,,,,,,,,,,,,
 ,,kazarov_ak100_series_rear_trunnion,Kazarov AK-100 series,1,1,0.05,,,,,,,,,,,200
 ,ak_folding_stock,,,,,,,,,,,,,,,,
@@ -1873,9 +1873,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tt33_std_frame,TT33 Standard,0,0,0.3,,,,,,,,,,,0
 ,,tt33_std_frame_with_lanyard_loop,TT33 w/ Lanyard Loop,1,1,0.34,,,,,,,,,,,500
 ,tt33_grip,,,,,,,,,,,,,,,,
-,,add_ivory_lanyard_grip,ADD Ivory Lanyard,4,4,0.06,0,1,,,,,,,,,2000
-,,razor_arms_g02,Razor Arms G02,6,6,0.08,1,2,,,,,,,,,1000
-,,tt33_std_grip,TT33 Std.,0,0,0.06,,,,,,,,,,,0
+,,add_ivory_lanyard_grip,ADD Ivory Lanyard,5,3,0.08,0,1,,,,,,,,,2000
+,,razor_arms_g02,Razor Arms G02,4,6,0.12,2,1,,,,,,,,,1000
+,,tt33_std_grip,TT33 Std.,3,3,0.06,,,,,,,,,,,0
 ,tt33_hammer,,,,,,,,,,,,,,,,
 ,,tt33_hammer,TT33,,,0.03,,,,,,,,,,,0
 ,tt33_hammer_group,,,,,,,,,,,,,,,,
@@ -1903,7 +1903,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,model_213_fire_selector,,,,,,,,,,,,,,,,
 ,,sanxian_model_213_fire_selector,Sanxian Model 213,,,0.01,,,,,,,,,,,0
 ,model_213_stock,,,,,,,,,,,,,,,,
-,,sanxian_model_213_knife_sleeve_stock,Sanxian Model 213 Knife Sleeve,-17,5,0.1,-3,-7,,-0.03,,,,,,,800
+,,sanxian_model_213_knife_sleeve_stock,Sanxian Model 213 Knife Sleeve,-17,20,0.1,-3,-7,,,,,,,,,800
 ,model_213_knife,,,,,,,,,,,,,,,,
 ,,sanxian_model_213_knife,Sanxian Model 213,-3,-1,0.15,,,,,,,,,,,0
 ,,sanxian_model_213_knife_alt,Sanxian Model 213,-3,-1,0.15,,,,,,,,,,,0

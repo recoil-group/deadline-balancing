@@ -331,7 +331,7 @@ izhevsk_pm_std_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handl
 kazarov_ak74_6p1_sb2_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_ak74_front_sight_block,iron_sight,0,0,0,E 0 stays 0/0
 kazarov_ak74_rear_sight_block,iron_sight,0,0,0,E 0 stays 0/0
-kazarov_ak74m_front_sight_block,iron_sight,0,0,1,E 0 stays 0/0; round-8 value 0
+kazarov_ak74m_front_sight_block,iron_sight,1,1,1,Tezu 2026-12-23: old ergo 1 restored as 1/1
 kazarov_ak_front_sight_post,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_akm_front_sight_block,iron_sight,0,0,0,E 0 stays 0/0
 kazarov_akm_rear_sight_block,iron_sight,0,0,0,E 0 stays 0/0

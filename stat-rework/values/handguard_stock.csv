@@ -268,7 +268,7 @@ rsa_sg58_wood_full_length_handguard,handguard,5,13,,9,9,"FAL handguards per seri
 russian_tuning_ak12_megatron_handguard,handguard,5,7,,6,6,Longer/worse than standard: 4/5 of the gap off handling
 sai_ar15_qd_10inch_handguard,handguard,7,12,,9,9.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
 sai_ar15_qd_14.5inch_handguard,handguard,1,16,,6,8.5,AntonALog67 PR 79 (2026-12-21): AR-15 handguards spread by length
-sanxian_model_213_knife_sleeve_stock,stock,-17,5,,-6,-6,"Shoulder stock on a pistol like the GLR-17: stability its job, the rest off handling"
+sanxian_model_213_knife_sleeve_stock,stock,-17,20,,-6,-6,"Stability 5 -> 20 (Tezu 2026-12-23), off the 2E rule on purpose"
 sc_irregulars_omm_3_slot_board_front,handguard,0,0,,0,0,No value
 sc_irregulars_omm_3_slot_board_rear,handguard,0,0,,0,0,No value
 sc_irregulars_omm_4_slot_board_front,handguard,0,0,,0,0,No value
@@ -438,7 +438,7 @@ kazarov_pp-19-01_vityaz_folding_stock,stock,18,12,,15,15,"1:1: AKS-74U 6P26 Sb.5
 kf_416_e1_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
 kf_416_enhanced_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
 kf_416_slim_line_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
-kf_416a5_extended_castlenut,stock,0.5,0.5,,0.5,0.5,"Unchanged, already 1:1 within 0.5"
+kf_416a5_extended_castlenut,stock,1,1,,0.5,0.5,Tezu 2026-12-23: 0.5/0.5 raised to 1/1
 kf_416a5_sling_eyelet_endplate,stock,0,0,,0,0,No value
 kf_416c_endplate,stock,0,0,,0,0,No value
 kf_416c_stock_body,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"
@@ -577,3 +577,6 @@ kf_416_12.5i_qd_mlok_handguard,handguard,10,9,,9,9,0.6/0.4. Adjust stability and
 kf_416_14.5i_qd_mlok_handguard,handguard,6,11,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
 northeast_industries_416_mlok_9inch_handguard,handguard,12,8,,10,10,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
 northeast_industries_416_mlok_13.5inch_handguard,handguard,7,10,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+add_ivory_lanyard_grip,pistol_grip,5,3,,4,4,TT33 grip set by Tezu 2026-12-23
+razor_arms_g02,pistol_grip,4,6,,6,5,TT33 grip set by Tezu 2026-12-23
+tt33_std_grip,pistol_grip,3,3,,0,3,TT33 grip set by Tezu 2026-12-23

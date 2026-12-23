@@ -16,7 +16,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,azimuth_amm_dovetail_11mm_mount,Azimuth AMM Dovetail Groove 11mm,0,0,0.02,,,,,,,,,,,200
 ,,azimuth_electronic_g2_red_dot,Azimuth Electronic G2,0,0,0.17,,,,,,,,,,,500
 ,,azimuth_micro_lrp_qd_mount,Azimuth Micro LRP QD,0,0,0.03,,,,,,,,,,,300
-,,be_meyers_mawl_c1+,B.E. Meyers MAWL-C1+,0,0,0.16,,-2,,,,,,,,,3000
+,,be_meyers_mawl_c1+,B.E. Meyers MAWL-C1+,0,,0.16,,-2,,,,,,,,,3000
 ,,corvus_mounts_comm_30mm_mount_body,"Corvus Mounts C.O.M.M. 30mm 1.54"" Height",0,0,0.06,,,,,,,,,,,1000
 ,,corvus_mounts_comm_34mm_mount_body,"Corvus Mounts C.O.M.M. 34mm 1.54"" Height",0,-1,0.07,,,,,,,,,,,1000
 ,,alistair_ar_prb_mount,Alistair AR PRB,0,0,0.06,,,,,,,,,,,400
@@ -55,10 +55,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,aft_rear_sight_base,AFT Standard,0,0,0.01,,,,,,,,,,,200
 ,,gbrs_group_azimuth_hydra_mount_kit,GBRS Group Hydra Mount Kit For Azimuth,0,0,0.17,,,,,,,,,,,1000
 ,,grip_pod_gps_02_body,Grip Pod Systems GPS-02,0,0,0.15,0,0,,,,,,,,,1100
-,,holosun_hs401g5,HoloStar HS401G5,-3,-1,0.2,,,,,,,,,,,800
-,,holosun_ls321g,HoloStar LS321G,-1,-1,0.13,,-1,,,,,,,,,800
-,,percept_technology_an_peq_5_cvl,Percept Technology CVL AN/PEQ-5,-1,-1,0.07,,,,,,,,,,,600
-,,percept_technology_an_peq_2a_tpial,Percept Technology TPIAL AN/PEQ-2A,-1,-1,0.11,,-1,,,,,,,,,750
+,,holosun_hs401g5,HoloStar HS401G5,-4,0,0.2,,,,,,,,,,,800
+,,holosun_ls321g,HoloStar LS321G,-2,,0.13,,-1,,,,,,,,,800
+,,percept_technology_an_peq_5_cvl,Percept Technology CVL AN/PEQ-5,-4,,0.07,,,,,,,,,,,600
+,,percept_technology_an_peq_2a_tpial,Percept Technology TPIAL AN/PEQ-2A,-2,,0.11,,-1,,,,,,,,,750
 ,,percept_technology_wmx200_fixed_mount_tactical_illuminator,Percept Technology WMX200 Tactical Illuminator w/ Fixed Non-Rotating Mount,0,0,0.1,,,,,,,,,,,1200
 ,,percept_technology_m3x_tactical_flashlight,Percept Technology M3X Tactical,0,0,0.06,,,,,,,,,,,600
 ,,pac_11rib_railpanel,PAC 11 Rib,1.5,2,0.07,,,,,,,,,,,600
@@ -73,10 +73,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,pac_rear_sight_base,PAC Rear Base,0,0,0.01,,,,,,,,,,,200
 ,,pac_vpg,PAC VPG,1,3,0.09,-6,-3,,,,,,,,,700
 ,,khf_34mm_iea,KHF I-E-A 34mm,-1,-1,0.11,,,,,,,,,,,500
-,,l3harrison_atpial_an_peq_15,N4 Harrison ATPIAL AN/PEQ-15,0,-1,0.11,,-1,,,,,,,,,1200
-,,l3harrison_mipim_an_peq_16b,N4 Harrison MIPIM AN/PEQ-16B,0,-1,0.15,,-2,,,,,,,,,2000
-,,steinbach_dlam_a3_n_green_laser,Steinbach DLAM-A3-N Green,0,-1,0.1,,-1,,,,,,,,,1400
-,,steinbach_dlam_a3_n_red_laser,Steinbach DLAM-A3-N Red,0,-1,0.1,,-1,,,,,,,,,1100
+,,l3harrison_atpial_an_peq_15,N4 Harrison ATPIAL AN/PEQ-15,-1,,0.11,,-1,,,,,,,,,1200
+,,l3harrison_mipim_an_peq_16b,N4 Harrison MIPIM AN/PEQ-16B,-1,,0.15,,-2,,,,,,,,,2000
+,,steinbach_dlam_a3_n_green_laser,Steinbach DLAM-A3-N Green,-1,,0.1,,-1,,,,,,,,,1400
+,,steinbach_dlam_a3_n_red_laser,Steinbach DLAM-A3-N Red,-1,,0.1,,-1,,,,,,,,,1100
 ,,steinbach_ht_laser_mount,Steinbach HT Laser Mount,0,0,0.02,,,,,,,,,,,100
 ,,leroux_qd_lt_101,LeRoux QD LT-101,0,0,0.04,,,,,,,,,,,1000
 ,,las_tac_2,LAS/TAC 2,0,0,0.05,,,,,,,,,,,750
@@ -101,7 +101,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,target_sports_mt012h_riser_mount,"Target Sports MT012H 1""",0,0,0.06,,,,,,,,,,,400
 ,,target_sports_mt012l_riser_mount,"Target Sports MT012L 0.5""",0,0,0.06,,,,,,,,,,,200
 ,,target_sports_mt012m_riser_mount,"Target Sports MT012M 0.83""",0,0,0.06,,,,,,,,,,,300
-,,cosmotac_blue_lam_module,CosmoTac Blue LAM Module,-2,-2,0.05,,,,,,,,,,,750
+,,cosmotac_blue_lam_module,CosmoTac Blue LAM Module,-4,,0.05,,,,,,,,,,,750
 ,,cosmotac_mark_3_tactical_gen2_3_9x42,CosmoTac Mark III Tactical Gen 2 3-9x42,-7,-3,0.26,,-2,,,,,,,,,2000
 ,,cosmotac_mpr45_offset_mount,CosmoTac Mpr45 Offset,0,-1,0.03,,,,,,,,,,,200
 ,,npz_1p78_kashtan_p1_picatinny_adapter,NPZ 1P78 Kashtan P-1 Picatinny Adapter,0,0,0.06,,,,,,,,,,,300
@@ -136,8 +136,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sic_sturmer_scipio5_low_mount,Sic Stürmer Scipio5 Low,0,0,0.02,,,,,,,,,,,200
 ,,sic_sturmer_i_beam_1.41inch_mount,"Sic Stürmer I-Beam 1.41""",0,0,0.03,,,,,,,,,,,400
 ,,sic_sturmer_i_beam_1.93inch_mount,"Sic Stürmer I-Beam 1.93""",0,0,0.04,,,,,,,,,,,500
-,,sightmark_lopro_combo,Sightmark Lopro Combo,-1,-1,0.2,,-2,,,,,,,,,500
-,,sightmark_lopro_mini_combo,Sightmark Lopro Mini Combo,-1,-1,0.11,,,,,,,,,,,600
+,,sightmark_lopro_combo,Sightmark Lopro Combo,-2,,0.2,,-2,,,,,,,,,500
+,,sightmark_lopro_mini_combo,Sightmark Lopro Mini Combo,-2,,0.11,,,,,,,,,,,600
 ,,stark_se_5_express_forward_grip,Stark SE-5 Express Forward,1,3,0.1,-5,-5,,,,,,,,,400
 ,,swampfox_picatinny_drd_footprint_mount,Swampfox Picatinny DRD,0,0,0.02,,,,,,,,,,,200
 ,,swampfox_trihawk_3x30_prism_scope,Swampfox Trihawk 3x30 Prism,-4,-2,0.22,,-1,,,,,,,,,1000
@@ -172,7 +172,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,veles_chelomo_prc_red_dot,Veles ChelOMO PRC,-1,-1,0.16,,,,,,,,,,,1200
 ,,veles_chelomo_picatinny_mount_pkas,Veles ChelOMO PK-AS,0,0,0.05,,,,,,,,,,,300
 ,,veles_klesch_2p_lcu,Veles Klesch-2P + LCU,0,0,0.1,,,,,,,,,,,1000
-,,veles_perst_3_classic_gen4_green,"Veles Perst-3 ""Classic"" gen 4.0 (GREEN+)",0,-1,0.16,,-2,,,,,,,,,1000
+,,veles_perst_3_classic_gen4_green,"Veles Perst-3 ""Classic"" gen 4.0 (GREEN+)",-1,,0.16,,-2,,,,,,,,,1000
 ,,paramount_arms_slx_1x_microprism_acss_g2_scope_alt,,-1,-1,0.08,,,,,,,,,,,1300
 ,,paramount_arms_slx_1.53inch_straight_spacer_alt,,,,0.05,,,,,,,,,,,100
 ,,gbrs_group_lerna_picatinny_holotec_mount,GBRS Group Lerna Picatinny HOLOTEC,0,0,0.07,,,,,,,,,,,900
@@ -223,14 +223,14 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,dams_mangonel_front_sight_base,DAMS Mangonel Base,0,0,0.01,,,,,,,,,,,400
 ,,stellartac_saturn_scope_mount,StellarTAC SATURN Scope,,,0.04,,,,,,,,,,,100
 ,,cosmotac_vism_gen2_carry_handle,CosmoTac VISM Gen2,1,1,0.13,,,,,,,,,,,1000
-,,cosmotac_vism_micro_green_dot_red_laser_vdgrlb,CosmoTac VISM Micro Green Dot w/ Red Laser VDGRLB,-4,-2,0.06,,,,,,,,,,,700
+,,cosmotac_vism_micro_green_dot_red_laser_vdgrlb,CosmoTac VISM Micro Green Dot w/ Red Laser VDGRLB,-6,0,0.06,,,,,,,,,,,700
 ,,cosmotac_vism_carry_handle_front_sight,CosmoTac VISM Carry Handle,1,1,0.01,,,,,,,,,,,0
 ,,cosmotac_vism_carry_handle_front_sight_folded,CosmoTac VISM Carry Handle Folded,1,1,0.01,,,,,,,,,,,0
-,,holotec_owl_tactical_laser_module,HOLOTEC OWL Tactical,0,0,0.12,,-1,,,,,,,,,2500
+,,holotec_owl_tactical_laser_module,HOLOTEC OWL Tactical,0,,0.12,,-1,,,,,,,,,2500
 ,,holotec_owl_access_point_cap,HOLOTEC OWL,,,0.01,,,,,,,,,,,0
 ,,holotec_owl_lens_caps,HOLOTEC OWL,1,1,0.01,,,,,,,,,,,0
-,,whitehouse_rush_qe_g18_high_power_laser_aiming_device,Whitehouse RUSH Qe G14 High Power,0,0,0.1,,-1,,,,,,,,,4000
-,,whitehouse_rush_qe_g14_high_power_laser_aiming_device,Whitehouse RUSH Qe G14 High Power,0,0,0.1,,-1,,,,,,,,,4000
+,,whitehouse_rush_qe_g18_high_power_laser_aiming_device,Whitehouse RUSH Qe G14 High Power,0,,0.1,,-1,,,,,,,,,4000
+,,whitehouse_rush_qe_g14_high_power_laser_aiming_device,Whitehouse RUSH Qe G14 High Power,0,,0.1,,-1,,,,,,,,,4000
 ,,whitehouse_rush_qe_junction_box_legacy_crane_connector,Whitehouse RUSH Qe Legacy Crane Connector,,,0.01,,,,,,,,,,,0
 ,,whitehouse_rush_qe_front_caps,Whitehouse RUSH Qe Front,,,0.01,,,,,,,,,,,0
 ,,pac_azimuth_micro_nvg_high_rise_picatinny_mount,PAC Azimuth Micro NVG High Rise Picatinny Mount,0,0,0.1,,,,,,,,,,,1300
@@ -397,7 +397,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,stellartac_saturn_4x_red_scope,StellarTAC SATURN 4x Red Fiber Scope,-4,-2,0.2,,-1,,,,,,,,,1000
 ,,stellartac_saturn_4x_green_scope,StellarTAC SATURN 4x Green Fiber Scope,-4,-2,0.2,,-1,,,,,,,,,1200
 ,insight_tech_anpaq4a,,,,,,,,,,,,,,,,
-,,percept_technology_an_paq_4a_ir_laser,Percept Technology AN/PAQ-4A,-1,-1,0.14,,-2,,,,,,,,,1000
+,,percept_technology_an_paq_4a_ir_laser,Percept Technology AN/PAQ-4A,-2,,0.14,,-2,,,,,,,,,1000
 ,magtap_mbus_frontsight_post,,,,,,,,,,,,,,,,
 ,,magtap_mbus_gen2_frontsight_post,Magtap MBUS Gen2 Sight,,,0,,,,,,,,,,,0
 ,magtap_mbus_rearsight_post,,,,,,,,,,,,,,,,
@@ -1517,7 +1517,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,archient_technologies_ak_gastube_mount_type1,Archient Technologies AK Gastube Type 1,2,2,0.05,,,,,,,,,,,200
 ,,archient_technologies_ak_gastube_mount_type2,Archient Technologies AK Gastube Type 2,1,1,0.03,,,,,,,,,,,200
 ,,archient_technologies_elysium_flashlight_module,Archient Technologies Elysium Flashlight,-1,-1,0.1,,-1,,,,,,,,,500
-,,archient_technologies_elysium_laser_module,Archient Technologies Elysium Laser,-2,-2,0.15,-1,-3,,,,,,,,,1000
+,,archient_technologies_elysium_laser_module,Archient Technologies Elysium Laser,-4,0,0.15,-1,-3,,,,,,,,,1000
 ,ak12_barrel,,,,,,,,,,,,,,,,
 ,,ak12_std_415mm_barrel,AK-12 415mm 5.45x39,0,0,1,0,0,,0,0,43,,,,,0
 ,,kazarov_group_std_rpk16_559mm_barrel,Kazarov Group RPK-16 559mm 5.45x39,-16,0,1.18,-5,-4,,-0.1,0.1,185,,,,,1000
@@ -1866,7 +1866,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tt33_124mm_threaded_barrel,TT33 124mm Threaded,-0.5,-1.5,0.17,-2,-4,,0.02,,30,,,,,2000
 ,tt33_barrel_bushing,,,,,,,,,,,,,,,,
 ,,tt33_barrel_bushing,TT33,0,0,0.02,,,,,,,,,,,0
-,,tt_pmlaser_dtk_compensator,TT PM-Laser DTK-TT,-1,-1,0.05,-3,-10,,0,0,-100,,,,,500
+,,tt_pmlaser_dtk_compensator,TT PM-Laser DTK-TT,-2,0,0.05,-3,-10,,0,0,-100,,,,,500
 ,tt33_frame,,,,,,,,,,,,,,,,
 ,,tt33_std_frame,TT33 Standard,0,0,0.3,,,,,,,,,,,0
 ,,tt33_std_frame_with_lanyard_loop,TT33 w/ Lanyard Loop,1,1,0.34,,,,,,,,,,,500
@@ -1893,7 +1893,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tt33_trigger,TT33,,,0.02,,,,,,,,,,,0
 ,tt33_underbarrel,,,,,,,,,,,,,,,,
 ,,3d_printed_triggerguard_rail_mount,3D Printed Trigger Guard,-1,-1,0.03,,,,,,,,,,,800
-,,tt_virginia_gear_tactical_lam_module_tt33,TT Virginia Gear Tactical Precision LAM-module,-2,-2,0.05,,,,,,,,,,,600
+,,tt_virginia_gear_tactical_lam_module_tt33,TT Virginia Gear Tactical Precision LAM-module,-4,0,0.05,,,,,,,,,,,600
 ,tt33_upper_rail_adapter,,,,,,,,,,,,,,,,
 ,,tt_c_optic_rail,TT-C Optic,,,0.03,,,,,,,,,,,1000
 ,model_213_frame,,,,,,,,,,,,,,,,
@@ -1940,7 +1940,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,izhevsk_pm_std_rear_sight,Izhevsk PM Standard,1,1,0.01,,,,,,,,,,,0
 ,,rtm_pm1_makarov_rear_sight,RTM PM-1 Makarov,1,1,0.03,,,,,,,,,,,500
 ,makarov_laser,,,,,,,,,,,,,,,,
-,,est_pm_laser_sight,EST PM-Laser,-1,-1,0.04,,,,,,,,,,,700
+,,est_pm_laser_sight,EST PM-Laser,-2,,0.04,,,,,,,,,,,700
 ,glock_slide,,,,,,,,,,,,,,,,
 ,,kosch_mk1_sight_cutout_slide,KOSCH MK1 Sight Cutout Slide,3,3,0.24,-2,-3,,,,,,,,,600
 ,,kosch_mk2_sight_cutout_slide,KOSCH MK2 Sight Cutout Slide,2,2,0.23,-3,-4,,,,,,,,,1500

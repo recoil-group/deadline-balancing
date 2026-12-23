@@ -501,8 +501,9 @@ rounded. Their rules:
 - **Front-end parts** (`values/front_sights.csv`): h + s = 2 E in whole points. Barrels, muzzle
   devices, bayonets and suppressor shields 3/4 handling, 1/4 stability, and marksman barrels then
   move 4 points from handling to stability; irons, dots, holos, 1× prisms and controls 3/4, 1/4;
-  magnified scopes with their cups and covers about 3/4, 1/4 (Tezu, 22 December 2026; even before); mounts, risers, rail sections, lasers and
-  lights even. Seventeen round-8 values replace E (`profiles/`), the Ivan and Resolute bolts take
+  magnified scopes with their cups and covers about 3/4, 1/4 (Tezu, 22 December 2026; even before); mounts, risers, rail sections and
+  lights even. Lasers, laser sights and the PM-Laser compensator put it all
+  on handling (Tezu, 23 December 2026; even before). Seventeen round-8 values replace E (`profiles/`), the Ivan and Resolute bolts take
   3/1 after their fire rate, and the AUG folded grip takes 12/2, less steady than the deployed grip.
 - **Handguards** (`values/handguard_stock.csv`, written by `values_handguard_stock.py`): the gun's
   standard handguard splits evenly; for the others 4/5 of the difference from it goes to handling,

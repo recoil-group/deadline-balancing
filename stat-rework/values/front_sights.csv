@@ -591,7 +591,7 @@ tb_mount_223_mb,muzzle,0,0,0,E 0 stays 0/0
 tiger_rock_ar10_7.62x51_barrett_style_muzzle_brake_with_jam_nut,muzzle,-9,-3,-6,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 tsniitochmash_pbs_1_7.62x39_suppressor,muzzle,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
 tsniitochmash_pbs_4_5.45x39_suppressor,muzzle,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
-tt_pmlaser_dtk_compensator,muzzle,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
+tt_pmlaser_dtk_compensator,muzzle,-2,0,-1,Laser: whole penalty on handling (Tezu 2026-12-23)
 v762_vr04_mb,muzzle,-2,-1,-1.5,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 v762_vr05_mb,muzzle,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 v762_vr05t_mb,muzzle,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
@@ -674,7 +674,7 @@ cosmotac_mark_3_tactical_gen2_3_9x42,optic,-7,-3,-5,"Magnified scope: about 3/4 
 cosmotac_marsv2_bottom,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 cosmotac_marsv2_top,optic,-2,-2,-2,"Mount, riser or rail: weight on top, even split"
 cosmotac_mpr45_offset_mount,optic,0,-1,-0.5,"Mount, riser or rail: weight on top, even split"
-cosmotac_vism_micro_green_dot_red_laser_vdgrlb,optic,-4,-2,-3,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+cosmotac_vism_micro_green_dot_red_laser_vdgrlb,optic,-6,0,-3,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 custom_bayonet_mount+_front_sight_mount,optic,0,0,0,"Sight mount: the 33mm front sight on it counts as the iron and has its own 1/1"
 dynamic_development_group_scar_fs_replacement_rail,optic,0,0,0,E 0 stays 0/0
 eaw_paragon_drd_mount,optic,0,0,0,E 0 stays 0/0
@@ -717,7 +717,7 @@ holostar_hx508t_gr_x2_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 
 holostar_hx508t_rd_x2_reflex,optic,-2,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_hx510c_gr_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holostar_hx510c_reflex,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-holosun_hs401g5,optic,-3,-1,-2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+holosun_hs401g5,optic,-4,0,-2,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 holotec_512_holo_sight,optic,-1,-1,-1,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
 holotec_552_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
 holotec_553_holo_sight,optic,-1,-1,-1.5,"Set by hand: bulky full-size holo, but easy to maintain and snag-free, so -1/-1 like the 512"
@@ -944,7 +944,7 @@ zt_ap_cap,optic,7,3,5,"Default 3/4 handling, 1/4 stability"
 af_far_std_dust_cover,receiver,6,2,4,"Default 3/4 handling, 1/4 stability"
 rsa_extreme_duty_extended_dust_cover,receiver,6,5,3,Set by Tezu 2026-12-22
 archient_technologies_elysium_flashlight_module,tactical,-1,-1,-1,"Laser or light: side weight, even split"
-archient_technologies_elysium_laser_module,tactical,-2,-2,-2,"Laser or light: side weight, even split"
+archient_technologies_elysium_laser_module,tactical,-4,0,-2,Laser: whole penalty on handling (Tezu 2026-12-23)
 armytek_predator_prov3_xhp35_hi,tactical,0,0,0,E 0 stays 0/0
 be_meyers_mawl_c1+,tactical,0,0,0,E 0 stays 0/0
 centrefire_km1_e_ir_scout_light_head,tactical,0,0,0,E 0 stays 0/0
@@ -953,30 +953,30 @@ centrefire_lm1_bk_flashlight,tactical,0,0,0,E 0 stays 0/0
 centrefire_lm2_b_bk_flashlight,tactical,0,0,0,E 0 stays 0/0
 centrefire_lm2_bk_flashlight,tactical,0,0,0,E 0 stays 0/0
 centrefire_r300u_b_flashlight,tactical,0,0,0,E 0 stays 0/0
-cosmotac_blue_lam_module,tactical,-2,-2,-2,"Laser or light: side weight, even split"
-est_pm_laser_sight,tactical,-1,-1,-1,"Laser or light: side weight, even split"
-holosun_ls321g,tactical,-1,-1,-1,"Laser or light: side weight, even split"
+cosmotac_blue_lam_module,tactical,-4,0,-2,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
+est_pm_laser_sight,tactical,-2,0,-1,Laser: whole penalty on handling (Tezu 2026-12-23)
+holosun_ls321g,tactical,-2,0,-1,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 holotec_eolad_2_civilian_sighting_system,tactical,0,0,0,E 0 stays 0/0
 holotec_eolad_2vi_socom_sighting_system,tactical,0,0,0,E 0 stays 0/0
 holotec_owl_tactical_laser_module,tactical,0,0,0,E 0 stays 0/0
-percept_technology_an_paq_4a_ir_laser,tactical,-1,-1,-1,"Laser or light: side weight, even split"
-percept_technology_an_peq_2a_tpial,tactical,-1,-1,-1,"Laser or light: side weight, even split"
-percept_technology_an_peq_5_cvl,tactical,-1,-1,-2,"Laser or light: side weight, even split; round-8 value -1"
+percept_technology_an_paq_4a_ir_laser,tactical,-2,0,-1,Laser: whole penalty on handling (Tezu 2026-12-23)
+percept_technology_an_peq_2a_tpial,tactical,-2,0,-1,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
+percept_technology_an_peq_5_cvl,tactical,-4,0,-2,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 percept_technology_wmx200_fixed_mount_tactical_illuminator,tactical,0,0,0,E 0 stays 0/0
-l3harrison_atpial_an_peq_15,tactical,0,-1,-0.5,"Laser or light: side weight, even split"
-l3harrison_mipim_an_peq_16b,tactical,0,-1,-0.5,"Laser or light: side weight, even split"
+l3harrison_atpial_an_peq_15,tactical,-1,0,-0.5,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
+l3harrison_mipim_an_peq_16b,tactical,-1,0,-0.5,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 las_tac_2,tactical,0,0,0,E 0 stays 0/0
 lasevex_p226_green_laser_guide_rod,tactical,,,,Blank E stays blank
 lasevex_p229_green_laser_guide_rod,tactical,,,,Blank E stays blank
 nariakira_18650_series_light_body,tactical,0,0,0,E 0 stays 0/0
 nariakira_300_series_light_body,tactical,0,0,0,E 0 stays 0/0
 sig_sauer_foxtrot1_flashlight,tactical,0,0,0,E 0 stays 0/0
-sightmark_lopro_combo,tactical,-1,-1,-1,"Laser or light: side weight, even split"
-sightmark_lopro_mini_combo,tactical,-1,-1,-1,"Laser or light: side weight, even split"
-tt_virginia_gear_tactical_lam_module_tt33,tactical,-2,-2,-2,"Laser or light: side weight, even split"
+sightmark_lopro_combo,tactical,-2,0,-1,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
+sightmark_lopro_mini_combo,tactical,-2,0,-1,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
+tt_virginia_gear_tactical_lam_module_tt33,tactical,-4,0,-2,Laser: whole penalty on handling (Tezu 2026-12-23)
 ultrafire_wf501b_flashlight,tactical,0,0,0,E 0 stays 0/0
 veles_klesch_2p_lcu,tactical,0,0,0,E 0 stays 0/0
-veles_perst_3_classic_gen4_green,tactical,0,-1,-0.5,"Laser or light: side weight, even split"
+veles_perst_3_classic_gen4_green,tactical,-1,0,-0.5,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 wepmod_plhv2_light_head,tactical,0,0,0,E 0 stays 0/0
 whitehouse_rush_qe_g14_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0
 whitehouse_rush_qe_g18_high_power_laser_aiming_device,tactical,0,0,0,E 0 stays 0/0

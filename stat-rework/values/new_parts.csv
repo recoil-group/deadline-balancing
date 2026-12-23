@@ -1,7 +1,7 @@
 name,family,handling,stability,old_E,why
 percept_technology_m3x_tactical_flashlight,tactical,0,0,0,PR #81 value
-steinbach_dlam_a3_n_green_laser,tactical,0,-1,-0.5,PR #81 value
-steinbach_dlam_a3_n_red_laser,tactical,0,-1,-0.5,PR #81 value
+steinbach_dlam_a3_n_green_laser,tactical,-1,0,-0.5,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
+steinbach_dlam_a3_n_red_laser,tactical,-1,0,-0.5,Laser: whole penalty on handling (Tezu and Chloe 2026-12-23)
 steinbach_ht_laser_mount,tactical,0,0,0,PR #81 value
 firm_#23_quick_detach_pistol_grip_mount,foregrip,0,-1,-0.5,PR #81 value
 hart_a2_foregrip_version_pistol_grip,foregrip,6,6,6,PR #81 value

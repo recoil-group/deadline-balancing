@@ -252,7 +252,7 @@ arid_concepts_aug_improved_safety,internals,1,0,0.5,"Control: 3/4 handling, 1/4 
 bd_mp9n_oem_fire_selector,internals,1,0,0.5,"Control: 3/4 handling, 1/4 stability"
 dynamic_development_group_talon_ambi_scar_45_90_safety_selector,internals,2,1,1.5,"Control: 3/4 handling, 1/4 stability"
 fireline_ak_enhanced_safety_fire_selector,internals,2,1,1.5,"Control: 3/4 handling, 1/4 stability"
-ivan_bolt_handle,internals,3,1,5,"Control: 3/4 handling, 1/4 stability; 3 E is its +1% fire rate"
+ivan_bolt_handle,internals,-7,1,5,"Tezu 2026-12-23: pays handling for +40% fire rate"
 iwrm_vulcan_paragon_mk19_safety,internals,0.5,,,AbsolvedOfGuilt 3c7692f: the great deagleenning
 iwrm_vulcan_paragon_mk1_safety,internals,,,,Blank E stays blank
 iwrm_vulcan_paragon_mk7_safety,internals,,1,,AbsolvedOfGuilt 3c7692f: the great deagleenning
@@ -269,9 +269,9 @@ lockwood_impact_700_safety,internals,1,1,1,"Control: 3/4 handling, 1/4 stability
 lowenherz_tmp_mp9_oem_fire_selector,internals,0,0,0,E 0 stays 0/0
 m4a1_std_fire_selector,internals,0,0,0,E 0 stays 0/0
 mosin_default_bolt,internals,3,1,2,"Control: 3/4 handling, 1/4 stability"
-mosin_infantry_bolt_handle,internals,4,2,3,"Control: 3/4 handling, 1/4 stability"
+mosin_infantry_bolt_handle,internals,5,2,3,"Tezu 2026-12-23: 5/2"
 r700_std_bolt_handle,internals,0,0,0,E 0 stays 0/0
-resolute_bolt,internals,3,1,5,"Control: 3/4 handling, 1/4 stability; 3 E is its +1% fire rate"
+resolute_bolt,internals,4,3,5,"Tezu 2026-12-23: 4/3, no fire rate"
 retrospect_cnc_ak_model_a_fire_selector,internals,1,1,1,"Control: 3/4 handling, 1/4 stability"
 sanxian_model_213_fire_selector,internals,0,0,0,E 0 stays 0/0
 sic_sturmer_sic_p_series_oem_takedown_lever,internals,1,1,1,"Control: 3/4 handling, 1/4 stability"

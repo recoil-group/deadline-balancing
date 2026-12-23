@@ -35,9 +35,9 @@ PARTS = {  # name: (fire_rate, action, reason)
     "fad_defense_pr870_handguard": (0.06, "pump", "Tezu: largest pump bonus, +6%"),
     # MP-133 pump forends (default: beechwood, old ergo 4; plastic 6 gets no fire_rate)
     "mp133_beechwood_handguard": (0.03, "pump", "Tezu: +3% on the wood forend instead of the plastic"),
-    # Mosin bolts (default: Mosin Default with its own handle) and bolt handles (on the infantry bolt)
-    "resolute_bolt": (0.01, "bolt", "smoother aftermarket bolt: quicker to work"),
-    "ivan_bolt_handle": (0.01, "bolt", "enlarged bolt knob: quicker to work"),
+    # Mosin bolt handles (on the infantry bolt). 2026-12-23, Tezu: only the Crazy Ivan carries fire_rate;
+    # handling and stability are fixed in values/front_sights.csv.
+    "ivan_bolt_handle": (0.4, "bolt", "Tezu: +40%, paid for with -7 handling"),
 }
 
 

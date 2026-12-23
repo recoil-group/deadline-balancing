@@ -111,7 +111,7 @@ kf_spi54l_9x19_421mm_barrel,barrel,-5,-7,-6,"2E split 40/60 handling/stability (
 kosch_10mm_114mm_barrel,barrel,0,0,0,E 0 stays 0/0
 kosch_9x19_114mm_barrel,barrel,0,0,0,E 0 stays 0/0
 krb_9x19_406mm_kosch_match_grade_polygonal_threaded_barrel,barrel,-4,-6,-5,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
-krn_10mm_117mm_kosch_match_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+krn_10mm_117mm_kosch_match_barrel,barrel,0,0,-1,"No penalty: 40/60 pays for length, and this is within 3mm of stock (Tezu 2026-12-23)"
 krn_10mm_132mm_kosch_match_threaded_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 lowenherz_aug_hbar_620mm_heavy_barrel,barrel,-16,0,-8,"Marksman barrel: back to its split before the 40/60 pass, more stability than ordinary barrels (Tezu 2026-12-22)"
 lowenherz_spp_sdf_432mm_9x19_barrel,barrel,-6,-10,-8,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
@@ -199,7 +199,7 @@ tt33_116mm_barrel,barrel,0,0,0,E 0 stays 0/0
 tt33_124mm_threaded_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 tubewerx_m15x1rh_to_5_8x24_thread_adapter,barrel,-1,-1,-1,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 uk_vz59_546mm_straight_profile_barrel,barrel,5,7,6,"Marksman barrel: barrel rule, then 4 points handling to stability"
-vai_9x19_114mm_kosch_match_grade_fluted_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
+vai_9x19_114mm_kosch_match_grade_fluted_barrel,barrel,0,0,-1,"No penalty: 40/60 pays for length, and this is stock length (Tezu 2026-12-23)"
 vai_9x19_127mm_kosch_match_grade_fluted_threaded_barrel,barrel,-1.5,-2.5,-2,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 val_bor_p229_4.4inch_threaded_9x19_barrel,barrel,-0.5,-1.5,-1,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 wesson_slug_610mm_cantilever,barrel,-5,3,-1,"Marksman barrel: barrel rule, then 4 points handling to stability"

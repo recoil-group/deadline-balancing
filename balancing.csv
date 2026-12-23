@@ -1871,9 +1871,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tt33_std_frame,TT33 Standard,0,0,0.3,,,,,,,,,,,0
 ,,tt33_std_frame_with_lanyard_loop,TT33 w/ Lanyard Loop,1,1,0.34,,,,,,,,,,,500
 ,tt33_grip,,,,,,,,,,,,,,,,
-,,add_ivory_lanyard_grip,ADD Ivory Lanyard,4,4,0.06,0,1,,,,,,,,,2000
-,,razor_arms_g02,Razor Arms G02,6,6,0.08,1,2,,,,,,,,,1000
-,,tt33_std_grip,TT33 Std.,0,0,0.06,,,,,,,,,,,0
+,,add_ivory_lanyard_grip,ADD Ivory Lanyard,5,3,0.08,0,1,,,,,,,,,2000
+,,razor_arms_g02,Razor Arms G02,4,6,0.12,2,1,,,,,,,,,1000
+,,tt33_std_grip,TT33 Std.,3,3,0.06,,,,,,,,,,,0
 ,tt33_hammer,,,,,,,,,,,,,,,,
 ,,tt33_hammer,TT33,,,0.03,,,,,,,,,,,0
 ,tt33_hammer_group,,,,,,,,,,,,,,,,

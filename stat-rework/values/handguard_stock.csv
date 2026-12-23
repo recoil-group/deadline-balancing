@@ -577,3 +577,6 @@ kf_416_12.5i_qd_mlok_handguard,handguard,10,9,,9,9,0.6/0.4. Adjust stability and
 kf_416_14.5i_qd_mlok_handguard,handguard,6,11,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
 northeast_industries_416_mlok_9inch_handguard,handguard,12,8,,10,10,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
 northeast_industries_416_mlok_13.5inch_handguard,handguard,7,10,,7,7,0.6/0.4. Adjust stability and handling by length. AoG 12/22/26
+add_ivory_lanyard_grip,pistol_grip,5,3,,4,4,TT33 grip set by Tezu 2026-12-23
+razor_arms_g02,pistol_grip,4,6,,6,5,TT33 grip set by Tezu 2026-12-23
+tt33_std_grip,pistol_grip,3,3,,0,3,TT33 grip set by Tezu 2026-12-23

@@ -3482,12 +3482,12 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,iwrm_vulcan_paragon_l5_44mag_barrel,IWRM & Vulcan Paragon L5 .44MAG,0.5,1.5,0.18,5,5,,0.18,-0.03,100,,,,,1500
 ,,iwrm_vulcan_paragon_l6_44mag_barrel,IWRM & Vulcan Paragon L6 .44MAG,-4,-5,0.21,3,2,,0.06,-0.01,180,,,,,1000
 ,deagle_50ae_barrel,,,,,,,,,,,,,,,,
-,,iwrm_vulcan_paragon_mk19_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE,-4,-6,0.29,7,7,,0.1,0,180,,,,,1500
-,,iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE Early Threaded,-4,-6,0.4,8,8,,0.09,0.01,190,,,,,2500
-,,iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX 10 Inch .50Ae,-4,-7,0.39,6,6,,0.06,0.05,400,,,,,2000
-,,iwrm_vulcan_paragon_mk7_50ae_barrel,IWRM & Vulcan Paragon Mk. VII .50AE,-3,-5,0.31,8,8,,0.09,0,180,,,,,1500
-,,iwrm_vulcan_paragon_l5_50ae_barrel,IWRM & Vulcan Paragon L5 .50AE,-1,-2,0.15,11,11,,0.23,-0.03,80,,,,,1750
-,,iwrm_vulcan_paragon_l6_50ae_barrel,IWRM & Vulcan Paragon L6 .50AE,-5,-7,0.24,6,6,,0.11,-0.01,160,,,,,1250
+,,iwrm_vulcan_paragon_mk19_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE,-4,-6,0.29,17,17,,0.1,0,180,,,,,1500
+,,iwrm_vulcan_paragon_mk19_50ae_early_threaded_barrel,IWRM & Vulcan Paragon Mk. XIX .50AE Early Threaded,-4,-6,0.4,18,18,,0.09,0.01,190,,,,,2500
+,,iwrm_vulcan_paragon_mk19_10inch_50ae_barrel,IWRM & Vulcan Paragon Mk. XIX 10 Inch .50Ae,-4,-7,0.39,16,16,,0.06,0.05,400,,,,,2000
+,,iwrm_vulcan_paragon_mk7_50ae_barrel,IWRM & Vulcan Paragon Mk. VII .50AE,-3,-5,0.31,18,18,,0.09,0,180,,,,,1500
+,,iwrm_vulcan_paragon_l5_50ae_barrel,IWRM & Vulcan Paragon L5 .50AE,-1,-2,0.15,23,23,,0.23,-0.03,80,,,,,1750
+,,iwrm_vulcan_paragon_l6_50ae_barrel,IWRM & Vulcan Paragon L6 .50AE,-5,-7,0.24,16,16,,0.11,-0.01,160,,,,,1250
 ,deagle_frame,,,,,,,,,,,,,,,,
 ,,iwrm_vulcan_paragon_l6_frame,IWRM & Vulcan Paragon L6,-1,-1,0.4,,,,,,,,,,,1250
 ,,iwrm_vulcan_paragon_l5_frame,IWRM & Vulcan Paragon L5,7,7,0.24,8,8,,,,,,,,,1500

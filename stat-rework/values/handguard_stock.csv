@@ -438,7 +438,7 @@ kazarov_pp-19-01_vityaz_folding_stock,stock,18,12,,15,15,"1:1: AKS-74U 6P26 Sb.5
 kf_416_e1_stock,stock,17,17,,17,17,"1:1: lean kept, h+s = 2E"
 kf_416_enhanced_buffer_tube,stock,-1,-1,,-1,-1,"Unchanged, already 1:1 within 0.5"
 kf_416_slim_line_stock,stock,16,16,,16,16,"1:1: lean kept, h+s = 2E"
-kf_416a5_extended_castlenut,stock,0.5,0.5,,0.5,0.5,"Unchanged, already 1:1 within 0.5"
+kf_416a5_extended_castlenut,stock,1,1,,0.5,0.5,Tezu 2026-12-23: 0.5/0.5 raised to 1/1
 kf_416a5_sling_eyelet_endplate,stock,0,0,,0,0,No value
 kf_416c_endplate,stock,0,0,,0,0,No value
 kf_416c_stock_body,stock,-2,-2,,-2,-2,"Unchanged, already 1:1 within 0.5"

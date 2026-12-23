@@ -331,7 +331,7 @@ izhevsk_pm_std_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handl
 kazarov_ak74_6p1_sb2_rear_sight,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_ak74_front_sight_block,iron_sight,0,0,0,E 0 stays 0/0
 kazarov_ak74_rear_sight_block,iron_sight,0,0,0,E 0 stays 0/0
-kazarov_ak74m_front_sight_block,iron_sight,0,0,1,E 0 stays 0/0; round-8 value 0
+kazarov_ak74m_front_sight_block,iron_sight,1,1,1,Tezu 2026-12-23: old ergo 1 restored as 1/1
 kazarov_ak_front_sight_post,iron_sight,1,1,1,"Iron sight: sight picture, 3/4 handling, 1/4 stability"
 kazarov_akm_front_sight_block,iron_sight,0,0,0,E 0 stays 0/0
 kazarov_akm_rear_sight_block,iron_sight,0,0,0,E 0 stays 0/0
@@ -834,7 +834,7 @@ sig_sauer_romeo4_mount,optic,0,0,0,E 0 stays 0/0
 sig_sauer_romeo4t_1/3_cowitness_mount,optic,0,0,0,E 0 stays 0/0
 sig_sauer_romeo_cowitness_qd_mount,optic,0,0,0,E 0 stays 0/0
 squadsight_orion_3x_gen1_plus_nv_scope,optic,-12,-4,-8,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
-squadsight_orion_eye_cup,optic,3,1,2,"Unmagnified optic: like irons, 3/4 handling, 1/4 stability"
+squadsight_orion_eye_cup,optic,2,2,2,Tezu 2026-12-23: old ergo 2 split evenly (was 3/1)
 standalone_front_sight_mount,optic,0,0,0,"Sight mount: the 33mm front sight on it counts as the iron and has its own 1/1"
 stellartac_saturn_4x_green_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"
 stellartac_saturn_4x_red_scope,optic,-4,-2,-3,"Magnified scope: about 3/4 handling, 1/4 stability (Tezu 2026-12-22)"

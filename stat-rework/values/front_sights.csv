@@ -252,7 +252,7 @@ arid_concepts_aug_improved_safety,internals,1,0,0.5,"Control: 3/4 handling, 1/4 
 bd_mp9n_oem_fire_selector,internals,1,0,0.5,"Control: 3/4 handling, 1/4 stability"
 dynamic_development_group_talon_ambi_scar_45_90_safety_selector,internals,2,1,1.5,"Control: 3/4 handling, 1/4 stability"
 fireline_ak_enhanced_safety_fire_selector,internals,2,1,1.5,"Control: 3/4 handling, 1/4 stability"
-ivan_bolt_handle,internals,-7,1,5,"Tezu 2026-12-23: pays handling for +40% fire rate"
+ivan_bolt_handle,internals,-9,1,5,"Tezu 2026-12-23: pays handling for +50% fire rate"
 iwrm_vulcan_paragon_mk19_safety,internals,0.5,,,AbsolvedOfGuilt 3c7692f: the great deagleenning
 iwrm_vulcan_paragon_mk1_safety,internals,,,,Blank E stays blank
 iwrm_vulcan_paragon_mk7_safety,internals,,1,,AbsolvedOfGuilt 3c7692f: the great deagleenning

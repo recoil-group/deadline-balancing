@@ -173,7 +173,7 @@ Completed RPM also sets bolt and pump cycling speed on manually cycled weapons, 
 Only the cycling interface carries `fire_rate` on these weapons, with the default part at 0:
 
 - Pump forends: Remington 870 Magtap MOE `+0.03`, P.R.O Tactical PR870 `-0.02`; MP-133 plastic `+0.02`.
-- Mosin: Crazy Ivan knob `+0.4`, paid for with -7 handling.
+- Mosin: Crazy Ivan knob `+0.5`, paid for with -9 handling.
 
 Pumps move a few percent either way; the Crazy Ivan is the only bolt part with `fire_rate`, because a faster bolt raises the shot cadence, which is new power on a bolt rifle. For balancing, 1% of fire rate on these weapons is priced at 1.5 old ergonomics points on pumps and 3 on bolt rifles (`stat-rework/RULES.md` section 14).
 

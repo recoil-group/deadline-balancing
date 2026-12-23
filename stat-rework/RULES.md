@@ -349,11 +349,11 @@ weapons are untouched.
 | | plastic forend | +2% | lighter synthetic forend: a quicker stroke |
 | Mosin (50) | Mosin Default bolt (default), infantry bolt and handle | 0 | |
 | | Resolute bolt | 0 | 4/3 handling/stability instead (Tezu, 23 December 2026) |
-| | Crazy Ivan bolt knob (on the infantry bolt) | +40% | pays with -7 handling (Tezu, 23 December 2026) |
+| | Crazy Ivan bolt knob (on the infantry bolt) | +50% | pays with -9 handling (Tezu, 23 December 2026) |
 | R700 (50) | — | — | bolt face, plug and firing pin are single-choice parts |
 
 - **Ranges.** Pumps: a few percent either way (R870 125–132 RPM, MP-133 156–159). Bolts: only
-  the Crazy Ivan (Mosin 50–70 RPM), set by hand, because a faster bolt raises the shot cadence, which ergonomics never
+  the Crazy Ivan (Mosin 50–75 RPM), set by hand, because a faster bolt raises the shot cadence, which ergonomics never
   did, so it is new power. Receivers, stocks, grips, barrels, optics and the rest get nothing.
   The R870 Tampa Shorty receiver changes the tube, not the pump stroke.
 - **Moved from reload.** The Resolute bolt and Crazy Ivan knob carried reload in round 5. Their

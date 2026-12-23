@@ -2619,7 +2619,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,mosin_std_bolt_assembly,Infantry,,,0.24,,,,,,,,,,,0
 ,mosin_bolt_handle,,,,,,,,,,,,,,,,
 ,,mosin_infantry_bolt_handle,Mosin Infantry,5,2,0.02,,,,,,,,,,,0
-,,ivan_bolt_handle,Crazy Ivan,-7,1,0.03,,,,,,,,0.4,,,200
+,,ivan_bolt_handle,Crazy Ivan,-9,1,0.03,,,,,,,,0.5,,,200
 ,mosin_front_sight,,,,,,,,,,,,,,,,
 ,,mosin_front_sight,Mosin Nagant Standard,1,1,0.01,,,,,,,,,,,0
 ,mosin_kochetov_mount,,,,,,,,,,,,,,,,

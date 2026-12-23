@@ -37,7 +37,7 @@ PARTS = {  # name: (fire_rate, action, reason)
     "mp133_beechwood_handguard": (0.03, "pump", "Tezu: +3% on the wood forend instead of the plastic"),
     # Mosin bolt handles (on the infantry bolt). 2026-12-23, Tezu: only the Crazy Ivan carries fire_rate;
     # handling and stability are fixed in values/front_sights.csv.
-    "ivan_bolt_handle": (0.4, "bolt", "Tezu: +40%, paid for with -7 handling"),
+    "ivan_bolt_handle": (0.5, "bolt", "Tezu: +50%, paid for with -9 handling"),
 }
 
 

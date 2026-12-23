@@ -7,3 +7,7 @@ sg58_type1_upper_receiver,receiver,3,2,0,Tezu 2026-12-22
 kf_m27_iar_upper_receiver,receiver,-2,2,,Buddy boy
 mcs_lss_gen2_carbine_chassis,receiver,3,40,,burps loudly
 kazarov_ak100_series_front_trunnion,receiver,1,1,1,Tezu 2026-12-23: old ergo 1 restored as 1/1
+sic_sturmer_p320_optic_slide_cover,receiver,1,0,1,Keeps dirt out: handling as a proxy (Tezu 2026-12-23)
+sic_sturmer_m17_optic_slide_cover,receiver,1,0,1,Keeps dirt out: handling as a proxy (Tezu 2026-12-23)
+sic_sturmer_p226_sight_plate_cover,receiver,0.5,0,0.25,Keeps dirt out: handling as a proxy (Tezu 2026-12-23)
+sic_sturmer_p226_flush_drd_sight_plate_cover,receiver,0.5,0,0.25,Keeps dirt out: handling as a proxy (Tezu 2026-12-23)

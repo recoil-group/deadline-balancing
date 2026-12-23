@@ -3389,8 +3389,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sig_sauer_m18x_9x19_slide,Sic Stürmer M18X 9x19,4,4,0.24,-1,0,,,,,,,,,3000
 ,,sig_sauer_m17x_9x19_slide,Sic Stürmer M17X 9x19,2,2,0.26,-3,-2,,,,,,,,,2000
 ,sig_sauer_p320_slide_cover,,,,,,,,,,,,,,,,
-,,sic_sturmer_m17_optic_slide_cover,Sic Stürmer M17,0,0,0.03,,,,,,,,,,,250
-,,sic_sturmer_p320_optic_slide_cover,Sic Stürmer P320,0,0,0.03,,,,,,,,,,,0
+,,sic_sturmer_m17_optic_slide_cover,Sic Stürmer M17,1,0,0.03,,,,,,,,,,,250
+,,sic_sturmer_p320_optic_slide_cover,Sic Stürmer P320,1,0,0.03,,,,,,,,,,,0
 ,sig_sauer_p320_sight,,,,,,,,,,,,,,,,
 ,,sic_sturmer_xvis3_night_rear_sight,Sic Stürmer X-VIS3 Day/Night,1,1,0.01,,,,,,,,,,,0
 ,,sic_sturmer_xvis3_night_front_sight,Sic Stürmer X-VIS3 Day/Night,1,1,0.01,,,,,,,,,,,0
@@ -3429,11 +3429,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,sic_sturmer_p229_rxp_9x19_slide,Sic Stürmer P229 RXP 9x19,3,3,0.18,0,0,,,,,,,,,800
 ,p226_slide_cover,,,,,,,,,,,,,,,,
 ,,sic_sturmer_p226_flush_sight_plate_cover,Sic Stürmer P226 Flush Sight Plate,0,0,0.03,,,,,,,,,,,225
-,,sic_sturmer_p226_sight_plate_cover,Sic Stürmer P226 Sight Plate,0,0,0.04,,,,,,,,,,,150
+,,sic_sturmer_p226_sight_plate_cover,Sic Stürmer P226 Sight Plate,0.5,0,0.04,,,,,,,,,,,150
 ,,sic_sturmer_p229_flush_sight_plate_cover,Sic Stürmer P229 Flush Sight Plate,0,0,0.03,,,,,,,,,,,150
 ,,dl_precision_p226_229_drd_filler_plate,D&L Precision P226/P229 DRD Filler Plate,0,0,0.03,,,,,,,,,,,300
 ,,sic_sturmer_p226_drd_sight_plate_cover,Sic Stürmer P226 Flush Sight Plate,0,0,0.03,,,,,,,,,,,225
-,,sic_sturmer_p226_flush_drd_sight_plate_cover,Sic Stürmer P226 Sight Plate,0,0,0.04,,,,,,,,,,,150
+,,sic_sturmer_p226_flush_drd_sight_plate_cover,Sic Stürmer P226 Sight Plate,0.5,0,0.04,,,,,,,,,,,150
 ,p226_takedown_lever,,,,,,,,,,,,,,,,
 ,,sic_sturmer_sic_p_series_oem_takedown_lever,Sic Stürmer P-Series OEM,1,1,0.01,,,,,,,,,,,0
 ,,lasevex_sic_p_series_takedown_lever,LaseVex SIC P-Series,-3,-1,0.01,,,,,,,,,,,200

@@ -3582,7 +3582,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,MK9,AR-9,33,5,0,55,70,0,1.05,1,1200,,,1,-0.109,20000
 ,,UMP,KF UMC-45,57,35,0,80,90,0,1.05,1,900,,,1,-0.179,15000
 ,,AK_9,Kazarov Group PP-19-01,33,2,0,50,50,0,0.9,1,1200,,,1,-0.111,11000
-,,TMP,Löwenherz TMP,45,50,0,50,60,0,1.05,1,1050,,,1,-0.074,25000
+,,TMP,Löwenherz TMP,45,50,0,60,72,0,1.05,1,1050,,,1,-0.074,25000
 ,turret,,,,,,,,,,,,,,,,
 ,,Turret,Handheld turret,25,51,3,60,40,200,1.6,1,600,,,1,0.005,100
 ,placer,,,,,,,,,,,,,,,,

@@ -23,6 +23,13 @@ from tree import NEW_COLUMNS, NEW_STATS, REPO, read_sheet  # noqa: E402
 INPUTS = ("ergonomics", "weight", "magazine_capacity")
 
 
+def same(column, a, b):
+    """Equal text, or a zero stat against a blank one: the sheet blanks zeroes a part need not list."""
+    if a == b:
+        return True
+    return column not in ("weight", "price") and {a, b} <= {"", "0"}
+
+
 def items(rows):
     return [r for r in rows if not r["_is_class_row"] and r.get("name")]
 
@@ -56,7 +63,7 @@ def main():
     n_other = 0
     for r in items(src):
         for c in other:
-            if r.get(c, "") != by_name.get(r["name"], {}).get(c, "") and (r["name"], c) not in allowed:
+            if not same(c, r.get(c, ""), by_name.get(r["name"], {}).get(c, "")) and (r["name"], c) not in allowed:
                 print(f"other column changed: {r['name']} {c} {r.get(c, '')!r} -> {by_name[r['name']].get(c, '')!r}")
                 n_other += 1
     print(f"other columns: {n_other} unlisted differences, {len(allowed)} listed changes")
@@ -78,7 +85,7 @@ def main():
         for n, r in by_name.items():
             if n not in old:
                 continue
-            d = [(s, old[n].get(s, ""), r.get(s, "")) for s in NEW_STATS if old[n].get(s, "") != r.get(s, "")]
+            d = [(s, old[n].get(s, ""), r.get(s, "")) for s in NEW_STATS if not same(s, old[n].get(s, ""), r.get(s, ""))]
             if not d:
                 continue
             inp = [c for c in INPUTS if n in osrc and osrc[n].get(c, "") != nsrc[n].get(c, "")]

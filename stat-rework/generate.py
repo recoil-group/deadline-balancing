@@ -300,7 +300,24 @@ def stats_table(ctx, out):
     return st
 
 
+def blank_cells():
+    """(name, column) of the stat cells the current sheet leaves blank."""
+    if not os.path.exists(OUTPUT):
+        return set()
+    _, _, rows = read_sheet(OUTPUT)
+    return {(d["name"], c) for d in rows if d.get("name") for c in NEW_COLUMNS[4:]
+            if c not in ("weight", "price") and d.get(c, "") == ""}
+
+
+def is_zero(text):
+    try:
+        return float(text) == 0
+    except ValueError:
+        return False
+
+
 def write_outputs(ctx, out, log):
+    blanks = blank_cells()  # a zero the sheet leaves blank stays blank, so the part does not list the stat
     rows = []
     for d in ctx.rows:
         r = {"id": d.get("id", ""), "class": d.get("class", ""), "name": d.get("name", ""), "pretty_name": d.get("pretty_name", "")}
@@ -310,6 +327,9 @@ def write_outputs(ctx, out, log):
                 r[c] = fmt(v[c], c) if c in NEW_STATS else v[c]
             if r["reload_time"] == "0":  # the sheet leaves it blank (1b4fff7)
                 r["reload_time"] = ""
+            for c in NEW_COLUMNS[4:]:
+                if (d["name"], c) in blanks and is_zero(r[c]):
+                    r[c] = ""
         rows.append(r)
     with open(OUTPUT, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, lineterminator="\r\n")

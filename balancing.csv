@@ -704,16 +704,16 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,strikon_scr_high_impact_polymer_stock,STRIKON SCR High Impact Polymer,13,19,0.28,-13,-14,,,,,,,,,1100
 ,,strikon_scr_rubber_buttpad,STRIKON SCR Rubber,0,4,0.04,,,,,,,,,,,0
 ,ar15_charging_handle,,,,,,,,,,,,,,,,
-,,combat_arms_rack_charging_handle,Combat arms rack,2,0,0.07,,,,,,,,,,-0.07,600
-,,ecm_gunslinger_charging_handle,ECM Gunslinger,2,0,0.02,,,,,,,,,,-0.03,600
-,,diemaco_c7_ambi_charging_handle,Diemaco C7 Ambi,2,0,0.04,,,,,,,,,,-0.04,400
-,,hera_arms_straight_pull_charging_handle,Eris Arms Straight Pull,3,0,0.11,,,,,,,,,,-0.07,750
-,,ardian_weapons_raptor_ambi_ar15_charging_handle,Ardian Weapons Raptor Ambidextrous,4,0,0.08,,,,,,,,,,-0.06,750
-,,tc_enforcer_small_charging_handle,Lumber River Enforcer Small,4,0,0.03,,,,,,,,,,-0.02,300
-,,tc_enforcer_charging_handle,Lumber River Enforcer,2,0,0.05,,,,,,,,,,-0.05,300
-,,tactispec_victory_charging_handle,Tactispec Victory,2,0,0.06,,,,,,,,,,-0.06,500
-,,hart_m4a1_charging_handle,Hart M4 Standard,2,0,0.03,,,,,,,,,,-0.02,0
-,,novacek_love_ar15_charging_handle,Novacek Love AR-15,4,0,0.05,,,,,,,,,,-0.04,650
+,,combat_arms_rack_charging_handle,Combat arms rack,2,0,0.08,,,,,,,,,,-0.07,600
+,,ecm_gunslinger_charging_handle,ECM Gunslinger,3,0,0.03,,,,,,,,,,-0.04,600
+,,diemaco_c7_ambi_charging_handle,Diemaco C7 Ambi,2,0,0.03,,,,,,,,,,-0.03,400
+,,hera_arms_straight_pull_charging_handle,Eris Arms Straight Pull,2,0,0.13,,,,,,,,,,-0.09,750
+,,ardian_weapons_raptor_ambi_ar15_charging_handle,Ardian Weapons Raptor Ambidextrous,4,0,0.07,,,,,,,,,,-0.05,750
+,,tc_enforcer_small_charging_handle,Lumber River Enforcer Small,2,0,0.03,,,,,,,,,,-0.03,300
+,,tc_enforcer_charging_handle,Lumber River Enforcer,3,0,0.07,,,,,,,,,,-0.06,300
+,,tactispec_victory_charging_handle,Tactispec Victory,3,0,0.05,,,,,,,,,,-0.05,500
+,,hart_m4a1_charging_handle,Hart M4 Standard,1,0,0.03,,,,,,,,,,-0.01,0
+,,novacek_love_ar15_charging_handle,Novacek Love AR-15,3,0,0.05,,,,,,,,,,-0.04,650
 ,,kf_416_e1_ambi_charging_handle,KF416 E1 Ambi,2,0,0.04,,,,,,,,,,-0.04,500
 ,ar15_endplate,,,,,,,,,,,,,,,,
 ,,hart_m4a1_receiver_endplate,Hart M4A1 Receiver Endplate,0,0,0.01,,,,,,,,,,,0

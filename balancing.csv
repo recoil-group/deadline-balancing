@@ -2766,8 +2766,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tubewerx_m15x1rh_to_5_8x24_thread_adapter,Tubewerx M15x1RH to 5/8x24 Thread,-1,-1,0.03,0,0,,0.05,0,0,,,,,1000
 ,,hk_bird_cage_flash_hider_m15x1rh,Bird Cage Style M15x1RH 7.62x51 NATO,1,1,0.05,-11,-10,,0,0,50,,,0,,0
 ,7.62x51nato_muzzle_device,,,,,,,,,,,,,,,,
-,,ak308_7.62x51_muzzle_brake,Kazarov Group AK-308,-1,-1,0.06,-11,-14,,0.05,0,50,,,,,0
-,,tiger_rock_ar10_7.62x51_barrett_style_muzzle_brake_with_jam_nut,Panther Rock AR-10 .308 Barrett Style Muzzle Brake with Jam Nut,-9,-3,0.17,8,-35,,0.1,0,-20,,,0.15,,1500
+,,ak308_7.62x51_muzzle_brake,Kazarov Group AK-308,-1,-1,0.06,-11,-14,,0,0,50,,,,,0
+,,tiger_rock_ar10_7.62x51_barrett_style_muzzle_brake_with_jam_nut,Panther Rock AR-10 .308 Barrett Style Muzzle Brake with Jam Nut,-9,-3,0.17,8,-35,,0,0,-20,,,0.15,,1500
 ,,rsa_3prong_trident_7.62x51_flash_hider,RSA 3-Prong Trident 7.62x51,1,1,0.06,-10,-12,,0,0,0,,,0,,0
 ,,af_far_7.62x51_belgian_flash_hider,AF FAR Belgian Style 7.62x51,0,0,0.08,-13,-11,,0,0,10,,,0,,500
 ,,af_far_austrian_7.62x51_stg58_flash_hider,AF FAR Austrian STG58 7.62x51,1,1,0.12,-10,-14,,0,0,20,,,0,,500
@@ -2790,7 +2790,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,odin_works_tiduro_.338_modular_5_baffle_suppressor,Odin Works Tiduro .338 Modular 5 Baffle,-6,-8,0.18,-12,-10,,-0.12,0.06,200,,,-0.17,,3000
 ,,smite_industries_jcomp_gen2_7.62x51_muzzle_brake,Smite Industries JCOMP Gen2 7.62x51,-1,-1,0.08,-13,-14,,0,0,0,,,0.04,,500
 ,odin_mount,,,,,,,,,,,,,,,,
-,,odin_works_tiduro_modular_compensator,Odin Works Tiduro Modular,-1,-1,0.05,-5,-5,,0.05,-0.01,-30,,,0,,700
+,,odin_works_tiduro_modular_compensator,Odin Works Tiduro Modular,-1,-1,0.05,-5,-5,,0,-0.01,-30,,,0,,700
 ,45acp_muzzle_device,,,,,,,,,,,,,,,,
 ,,direct_thread_adapter_omega45k,.45ACP Direct thread adapter for Omega 45K suppressor,0,0,0.03,0,0,,0.05,0,5,,,,,200
 ,,45acp_thread_protector,.45ACP Thread Protector,5,0,0.01,0,0,,0,0,,,,,,200
@@ -2903,7 +2903,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,z_rail_side_mount2,Z-Rail Side,-1,-1,0.04,,,,,,,,,,,0
 ,,z_rail_side_mount1,Z-Rail Side,-1,-1,0.04,,,,,,,,,,,0
 ,3lug_adapter,,,,,,,,,,,,,,,,
-,,mp5_nowa_style_muzzle_brake,MPi-54 Nowa Style,-1,-1,0.06,-9,-5,,0.1,0,20,,,,,600
+,,mp5_nowa_style_muzzle_brake,MPi-54 Nowa Style,-1,-1,0.06,-9,-5,,0,0,20,,,,,600
 ,,gsd_9x19_3_lug_quick_detach_flash_hider,GSD 9x19 3-Lug QD,1,1,0.05,-6,-6,,0,0,0,,,0,,500
 ,acog_fs,,,,,,,,,,,,,,,,
 ,,acog_fs,Acog Front Backup Sight,1,1,0.01,,,,,,,,,,,0
@@ -2929,7 +2929,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,rsa_sg58_enhanced_bumper_magazine_bottom_plate,RSA FAR SG58 Enhanced Bumper Magazine,0,0,0.03,,,,,,,,,,-0.06,500
 ,,rsa_sg58_mag_bottom_plate,RSA FAR SG58 Magazine,0,0,0.01,,,,,,,,,,,0
 ,fn_fal_halbek,,,,,,,,,,,,,,,,
-,,rhodesian_halbek_muzzle_device,Rhodesian Reproduction Halbek,-4,-2,0.07,10,-22,,0.05,0,0,,,0.06,,1200
+,,rhodesian_halbek_muzzle_device,Rhodesian Reproduction Halbek,-4,-2,0.07,10,-22,,0,0,0,,,0.06,,1200
 ,onyx_adapter,,,,,,,,,,,,,,,,
 ,,onyx_1_762,Onyx One 7.62,-4,-6,0.27,-19,-14,,-0.08,0.06,70,,,-0.18,,1400
 ,hk_mag_plate,,,,,,,,,,,,,,,,

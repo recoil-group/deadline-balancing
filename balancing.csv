@@ -3035,9 +3035,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,centrefire_socom556_rc2_suppressor,CentreFire SOCOM556-RC2 Fast-Attach,-3,-5,0.28,-18,-16,,-0.08,0.08,60,,,-0.17,,1500
 ,qdc_suppressors,,,,,,,,,,,,,,,,
 ,,pac_qdc_crs_prt_5.56x45_suppressor,PAC QDC/CRS-PRT 5.56x45,-4,-6,0.31,-18,-18,,-0.1,0.08,70,,,-0.14,,2000
-,,pac_crs_prt_suppressor_cover,PAC CRS-PRT,,,0.04,,,,,,,,,,,500
+,,pac_crs_prt_suppressor_cover,PAC CRS-PRT,2,,0.04,,,,,,,,,,,500
 ,,pac_qdc_mcq_prt_5.56x45_suppressor,PAC QDC/MCQ-PRT 5.56x45,-1,-1,0.23,-15,-15,,-0.06,0.04,50,,,-0.06,,1800
-,,pac_mcq_prt_suppressor_cover,PAC MCQ-PRT,,,0.03,,,,,,,,,,,500
+,,pac_mcq_prt_suppressor_cover,PAC MCQ-PRT,2,,0.03,,,,,,,,,,,500
 ,strike_oppressor,,,,,,,,,,,,,,,,
 ,,smite_industries_oppressor_blast_shield,Smite Industries Oppressor Blast Shield,-1,-1,0.17,-13,-14,,0,0.01,20,,,0,,1000
 ,bipod,,,,,,,,,,,,,,,,

@@ -544,8 +544,8 @@ odin_works_tiduro_thread_adapter_module,muzzle,-1,-1,-1,"Muzzle device: 3/4 hand
 onyx_1_762,muzzle,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
 onyx_adapter,muzzle,0,0,0,E 0 stays 0/0
 onyx_gmt_halo,muzzle,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
-pac_crs_prt_suppressor_cover,muzzle,0,0,1,E 0 stays 0/0; round-8 value 0
-pac_mcq_prt_suppressor_cover,muzzle,0,0,1,E 0 stays 0/0; round-8 value 0
+pac_crs_prt_suppressor_cover,muzzle,2,0,1,"Suppressor cover: handling only, 2/0 (Tezu 2026-12-23)"
+pac_mcq_prt_suppressor_cover,muzzle,2,0,1,"Suppressor cover: handling only, 2/0 (Tezu 2026-12-23)"
 pac_qdc_3prong_flash_5.56x45_eliminator,muzzle,3,1,2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"
 pac_qdc_crs_prt_5.56x45_suppressor,muzzle,-4,-6,-5,"Suppressor: 2E split 40/60 handling/stability, whole points"
 pac_qdc_m4qd_5.56x56_flash_suppressor,muzzle,3,1,2,"Muzzle device: 3/4 handling, 1/4 stability, like barrels"

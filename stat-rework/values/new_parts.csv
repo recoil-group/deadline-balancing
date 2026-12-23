@@ -19,8 +19,8 @@ veles_b_18_klassika_dust_cover_mount,optic,0,0,0,PR #81 value
 cag_mk3_slim_ak_chassis_4_slot_upper_handguard,handguard,3,3,3,PR #81 value
 cag_mk3_slim_ak_chassis_7_slot_upper_handguard,handguard,1,1,3,AbsolvedOfGuilt 8b040aa: ak handguards EPIC (was 3/3)
 bufgun_a2_rogue_ak_pistol_grip,pistol_grip,4,8,6,PR #81 value
-cag_mk3_slim_ak_chassis_4_slot_lower_handguard,handguard,11,8,9.5,PR #81 value
-cag_mk3_slim_ak_chassis_7_slot_lower_handguard,handguard,5,14,9.5,PR #81 value
+cag_mk3_slim_ak_chassis_4_slot_lower_handguard,handguard,11,15,9.5,stability +7 (was 11/8)
+cag_mk3_slim_ak_chassis_7_slot_lower_handguard,handguard,5,24,9.5,stability +10 (was 5/14)
 veles_dl_1_sport_handguard_extension,misc,0,0,0,PR #81 value
 kazarov_saiga_9_lower_receiver,receiver,4,4,4,PR #81 value
 shock_industries_candy_chipper_556_muzzle_brake,muzzle,-1,-1,-1,PR #81 value

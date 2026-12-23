@@ -1287,6 +1287,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hk_mp5_std_mag_plate,MPi-54 Std. Curved Mag,,,0.02,,,,,,,,,,,0
 ,9mm_mag_assist,,,,,,,,,,,,,,,,
 ,,magtap_9mm_mag_assist,Magtap 9mm,,,0.03,,,,,,,,,,-0.06,200
+,,magtap_9mm_mag_assist_wide_1,Magtap 9mm,,,0.03,,,,,,,,,,-0.06,200
+,,magtap_9mm_mag_assist_wide_2,Magtap 9mm,,,0.03,,,,,,,,,,-0.06,200
 ,magazine_9x19_pp19,,,,,,,,,,,,,,,,
 ,,kazarov_pp-19-01_vityaz_9x19_30r_mag,Kazarov PP-19-01 Vityaz 9x19 30R,0,,0.34,,,30,,,,,,,,0
 ,,kazarov_saiga_9_9x19_pinned_10r_mag,Kazarov Saiga-9 9x19 Pinned 10R,11,,0.15,,,10,,,,,,,-0.2,200

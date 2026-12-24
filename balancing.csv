@@ -1304,10 +1304,10 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,steyr_mpi_69_81_9x19_32r_mag,Löwenherz MPi 69/81 9x19 32R,-4,,0.39,,,32,,,,,,,0.056,750
 ,,roch_custom_steyr_aug_9x19_40r_mag,Roch Custom Löwenherz AUG Para 9x19 40R,-8,,0.5,,,40,,,,,,,0.12,1000
 ,magazine_9x19_mp9,,,,,,,,,,,,,,,,
-,,bd_mp9_9x19_15r_mag,BD MP9 9x19 15R,7,,0.18,,,15,,,,,,,-0.05,200
+,,bd_mp9_9x19_15r_mag,BD MP9 9x19 15R,7,,0.18,,,15,,,,,,,-0.05,0
 ,,bd_mp9_9x19_20r_mag,BD MP9 9x19 20R,5,,0.24,,,20,,,,,,,-0.03,300
 ,,bd_mp9_9x19_25r_mag,BD MP9 9x19 25R,2,,0.3,,,25,,,,,,,-0.02,400
-,,bd_mp9_9x19_30r_mag,BD MP9 9x19 30R,0,,0.36,,,30,,,,,,,,0
+,,bd_mp9_9x19_30r_mag,BD MP9 9x19 30R,0,,0.36,,,30,,,,,,,,500
 ,mp9_magazine_bottom_plate,,,,,,,,,,,,,,,,
 ,,bd_mp9_oem_mag_bottom_plate,BD MP9 OEM Mag,,,0.02,,,,,,,,,,,0
 ,mp9_lower_receiver,,,,,,,,,,,,,,,,

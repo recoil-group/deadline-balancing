@@ -1508,6 +1508,8 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,ak_gastube_retainer,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_gastube_retainer,Kazarov AK-74,,,0.01,,,,,,,,,,,0
 ,,kazarov_akm_gastube_retainer,Kazarov AKM,,,0.01,,,,,,,,,,,0
+,,kazarov_ak74_gastube_retainer_rotated,Kazarov AK-74 Rotated,,,0.01,,,,,,,,,,,0
+,,kazarov_akm_gastube_retainer_rotated,Kazarov AKM Rotated,,,0.01,,,,,,,,,,,0
 ,ak_spring_retainer,,,,,,,,,,,,,,,,
 ,,kazarov_ak74_spring_retainer,Kazarov AK-74,,,0.02,,,,,,,,,,,0
 ,,kazarov_akm_spring_retainer,Kazarov AKM,,,0.02,,,,,,,,,,,0

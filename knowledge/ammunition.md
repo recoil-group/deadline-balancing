@@ -57,6 +57,7 @@ Arm/leg multipliers are set by projectile type, relative to a 0.30 / 0.50 baseli
 
 Outliers in the current sheet. Check these before copying them:
 
+- **`5.56x45_appalachian_mk318_mod0_62gr_sost`** has arm `d` 0.25 instead of 0.30 (Dec 2026). It is tuned to 2HK out to 120 studs from the 7.5" barrel (x0.87), so its cap cannot go below 57.5; the lower arm multiplier keeps torso + arm under 100 on every 5.56 build (highest found: x1.37, limit x1.391).
 - **RIP loads** (9×19, .40 S&W, .45 ACP, .50 AE) sit above the super-JHP tier at 0.45 / 0.65. The 9×19 RIP got it first in `changes/9mm-ammo-super.xlsx` to offset its weak torso damage (cap 42), near-zero penetration (0–0.15) and heavy `velocity_drop` (0.75); every RIP was moved to match in Dec 2026, and this is now the rule for all RIP loads, along with +0.15 deviation (see below). The superchange `strength` score ignores limb multipliers, so this buff doesn't show up there.
 - The .44 Magnum and .50 AE families got their first full pass on 2026-12-17 (`changes/44mag-ammo-super.xlsx`, `changes/50ae-ammo-super.xlsx`). Super JHPs: `44mag_roosevelt_240gr_center_lock_hp` and `50ae_underworld_300gr_bonded_jhp`. `44mag_phoenix_pest_control_9shot_shotshell` is a pellet load (10x `44mag_9shot_piece`) and is not in the superchange sheet.
 

@@ -2524,7 +2524,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,aug_a3_side_rail_mount,,,,,,,,,,,,,,,,
 ,,aug_a3_std_side_rail_mount,AUG A3 Side,,,0.04,,,,,,,,,,,0
 ,aug_a3_sling_mount,,,,,,,,,,,,,,,,
-,,aug_a3_sling_mount,AUG A3 M1,,,0.03,,,,,,,,,,,0
+,,aug_a3_sling_mount,AUG A3 M1,3,1,0.03,,,,,,,,,,,0
 ,aug_a3_stock_buttpad,,,,,,,,,,,,,,,,
 ,,aug_a3_stock_buttpad,AUG A3 Factory Stock,,2,0.06,,,,,,,,,,,0
 ,aug_para_9x19_barrel,,,,,,,,,,,,,,,,

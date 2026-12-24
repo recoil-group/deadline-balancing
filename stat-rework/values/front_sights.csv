@@ -43,6 +43,7 @@ hart_m4a1_5.56x45_317mm_govt_c_barrel,barrel,1.5,2.5,1,"total 4 split 40/60 hand
 hart_m4a1_5.56x45_368mm_govt_c_barrel,barrel,0,0,0,E 0 stays 0/0
 hart_m4a1_5.56x45_368mm_socom_c_barrel,barrel,-0.5,-0.5,-1,"total -1 split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hart_m4a1_front_side_sling_swivel,barrel,3,1,2,"Default 3/4 handling, 1/4 stability"
+aug_a3_sling_mount,optic,3,1,2,Same as the M4 gas block sling (Tezu 2026-12-23)
 hdts_ump45_200mm_threaded_barrel,barrel,0,0,-2,"0/0; old ergo -2 moved to recoil (+0.5 HRec, +1 VRec per point, rounded up) (Tezu 2026-12-20)"
 hi_dog_hdd_tactical_scarh_267mm_7.62x51_barrel,barrel,10,14,12,"2E split 40/60 handling/stability (Tezu 2026-12-22, all barrels)"
 hilt_defense_scar47_394mm_barrel,barrel,0,0,0,E 0 stays 0/0

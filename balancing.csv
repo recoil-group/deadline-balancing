@@ -2207,7 +2207,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,357mag_vmc_bronze_158gr_jsp,.357 Magnum VMC Bronze 158gr JSP,-1,-1,0.07,2,3,,0.05,0,0,,0,0,,500
 ,,357mag_federal_classic_158gr_jhp,.357 Magnum Federal Classic 158gr JHP,-1,-1,0.07,1,3,,0.05,0,0,,0,0,,1500
 ,,357mag_hawthorne_leverocity_140gr_pte,.357 Magnum Hawthorne LEVERocity 140gr PTE,0,0,0.04,0,1,,-0.2,0,100,,0,0,,2000
-,,357mag_federal_premium_verner_expander_140gr_xpb_hp,.357 Magnum Federal Premium Verner Expander 140gr XPB HP,0,0,0.04,0,1,,-0.3,0,100,,0,0,,4000
+,,357mag_federal_premium_verner_expander_140gr_hp,.357 Magnum Federal Premium Verner Expander 140gr XPB HP,0,0,0.04,0,1,,-0.3,0,100,,0,0,,4000
 ,,357mag_roosevelt_htp_125gr_sjhp,.357 Magnum Roosevelt HTP 125gr SJHP,-1,-1,0.01,3,6,,0.05,0,125,,0,0,,3500
 ,,357mag_bison_heavy_outdoorsman_180gr_hcfn,.357 Magnum Bison Heavy Outdoorsman 180gr HCFN,-2,-2,0.11,3,5,,0,0,100,,0,0,,3000
 ,,357mag_ord_180gr_tcsb_tc,.357 Magnum ORD 180gr TCSB TC,-3,-3,0.11,4,7,,-0.15,0,300,,0,0,,6000

@@ -4,9 +4,9 @@ id,name,ir_compatible,ir_fade_start,ir_fade_end,ir_flare_distance,ir_flare_stren
 2,est_pm_laser_sight,false,,,,,true,255,0,0,60,150,3.3333333,0.07
 3,archient_technologies_elysium_laser_module,false,,,,,true,255,0,0,50,150,5,0.06
 4,tt_virginia_gear_tactical_lam_module_tt33,false,,,,,true,255,0,0,50,150,3.3333333,0.06
-5,percept_technology_an_paq_4a_ir_laser,true,600,750,0.33333333,0.2,false,0,255,0,300,450,1,0.12
+5,percept_technology_an_paq_4a_ir_laser,true,500,600,0.33333333,0.2,false,0,255,0,300,450,1,0.12
 6,percept_technology_an_peq_2a_tpial,true,700,1000,1,0.12,false,0,255,0,300,450,1,0.12
-7,l3harrison_atpial_an_peq_15,true,500,600,1,0.12,true,255,0,0,200,350,1,0.12
+7,l3harrison_atpial_an_peq_15,true,600,750,1,0.12,true,255,0,0,200,350,1,0.12
 8,holosun_hs401g5,false,,,,,true,0,255,0,50,150,2.5,0.1
 9,veles_perst_3_classic_gen4_green,true,400,480,1,0.12,true,0,255,0,170,350,1.25,0.1
 10,percept_technology_an_peq_5_cvl,false,500,650,,,true,255,0,0,200,400,1,0.12

@@ -974,6 +974,13 @@
 					"sic_sturmer_p229_elite_9x19_slide"
 				]
 			]
+		},
+		{
+			"name": "Sic Stürmer P226 MK25",
+			"required_attachments": [
+				"sic_sturmer_p226_mk25_frame",
+				"sic_sturmer_p226_mk25_9x19_slide"
+			]
 		}
 	],
 	"TMP": [

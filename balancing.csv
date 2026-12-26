@@ -1,4 +1,4 @@
-﻿0.25.5,Thu Dec 24 02:45:38 2026,,,,,,,,,,,,,,,,
+﻿0.25.5,Fri Dec 25 18:07:14 2026,,,,,,,,,,,,,,,,
 id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_recoil,magazine_capacity,barrel_deviation,bullet_damage,bullet_velocity,buck_barrel_deviation,fire_rate,muzzle_loudness,reload_time,price
 ,picatinny,,,,,,,,,,,,,,,,
 ,,paramount_arms_slx_1x_microprism_acss_g2_scope,Paramount Arms SLx 1x MicroPrism ACSS-G2,-1,-1,0.08,,,,,,,,,,,1300
@@ -3548,6 +3548,11 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,throwable,,,,,,,,,,,,,,,,
 ,,F1,F1 Grenade,,,0.2,,,,,,,,,,,10000
 ,,M67,M67 Grenade,,,0.2,,,,,,,,,,,0
+,,M84,M84 Grenade,,,0.2,,,,,,,,,,,
+,,M8HC,AN-M8HC Grenade,,,0.2,,,,,,,,,,,
+,,RGD2,RGD-2B Grenade,,,0.2,,,,,,,,,,,
+,,Zarya3,Zarya 2 Grenade,,,0.2,,,,,,,,,,,
+,,Molotov,Fire Bottle,,,0.2,,,,,,,,,,,
 ,,ExplosiveRadio,AN/PRC 152 Type A Radio,,,,,,,,,,,,,,100
 ,,TestFlash,TestFlash,,,,,,,,,,,,,,5000
 ,,TestSmoke,TestSmoke,,,,,,,,,,,,,,2000

@@ -2691,7 +2691,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,tb_mount_223_mb,BPAC 223CB,0,0,0.08,-14,-12,,0,0,0,,,0.04,,400
 ,,talvern_claymore_5.56x45_muzzle_brake,Talvern Claymore 5.56x45,3,1,0.1,-10,-15,,0,0,0,,,0.03,,500
 ,,onyx_adapter,Onyx One,0,0,0.06,-4,-5,,0,0.01,10,,,0,,300
-,,adw_adapter,Axtell Defence Wave MB,0,0,0.08,-16,-10,,0,0,0,,,0.06,,500
+,,axtell_defense_tide_5.56x45_muzzle_brake,Axtell Defense Tide 5.56x45,0,0,0.08,-16,-10,,0,0,0,,,0.06,,500
 ,,strelets_st_6012,Strelets ST-6012 5.56x45,-1,-1,0.09,-18,-10,,0,0,0,,,0.07,,400
 ,,kaleva_corvette_556,Kaleva Corvette 5.56x45,0,0,0.08,-15,-11,,0,0,0,,,0,,400
 ,,annihilator_556,Annihilator 5.56,1,1,0.1,-11,-16,,0,0,0,,,0.01,,500
@@ -2793,6 +2793,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,odin_works_tiduro_.338_modular_3_baffle_suppressor,Odin Works Tiduro .338 Modular 3 Baffle,-4,-6,0.15,-11,-9,,-0.09,0.05,160,,,-0.14,,2000
 ,,odin_works_tiduro_.338_modular_5_baffle_suppressor,Odin Works Tiduro .338 Modular 5 Baffle,-6,-8,0.18,-12,-10,,-0.12,0.06,200,,,-0.17,,3000
 ,,smite_industries_jcomp_gen2_7.62x51_muzzle_brake,Smite Industries JCOMP Gen2 7.62x51,-1,-1,0.08,-13,-14,,0,0,0,,,0.04,,500
+,,axtell_defense_tide_7.62x51_muzzle_brake,Axtell Defense Tide 7.62x51,0,0,0.08,-15,-10,,0,0,0,,,0.06,,500
 ,odin_mount,,,,,,,,,,,,,,,,
 ,,odin_works_tiduro_modular_compensator,Odin Works Tiduro Modular,-1,-1,0.05,-5,-5,,0,-0.01,-30,,,0,,700
 ,45acp_muzzle_device,,,,,,,,,,,,,,,,
@@ -2926,7 +2927,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,hart_rear_ironsight_600m,Hart 600m,1,1,0.01,,,,,,,,,,,0
 ,,virticon_ar15_night_fighter_rear_sight_aperture,Virticon AR-15 Night Fighter,1,1,0.01,,,,,,,,,,,200
 ,ddw,,,,,,,,,,,,,,,,
-,,adw_qd,Axtell Defence Wave QD,-5,-7,0.28,-17,-19,,-0.1,0.1,70,,,-0.17,,1200
+,,axtell_defense_tide_qd_suppressor,Axtell Defense Tide QD,-5,-7,0.28,-15,-16,,-0.1,0.1,100,,,-0.17,,1800
 ,starsurp_ace_recoil_pad,,,,,,,,,,,,,,,,
 ,,starsurp_starsurp_apex_0.5_recoil_pad,StarSurp APEX M4 SOCOM Gen4,,4,0.03,-1,-1,,,,,,,,,0
 ,rsa_sa58_mag_plate,,,,,,,,,,,,,,,,

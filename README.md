@@ -24,7 +24,7 @@ Contains information about stats, gameplay, mechanics, and more.
 
 - [Balancing guide](knowledge/balancing.md): goals and design priorities.
 - [Stat reference](knowledge/stats.md): stat behavior, units, formulas, and interactions.
-- [Stat rules](knowledge/rules.md): how handling, reload time, and stability values are set and priced.
+- [Part types](knowledge/parts.md): what each part type trades and why.
 - [Ammunition guide](knowledge/ammunition.md): damage-curve and body-part conventions, real-world translation, superchange sheet layout.
 
 ## demos

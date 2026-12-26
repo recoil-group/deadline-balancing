@@ -7,7 +7,7 @@ How ammunition is modeled, the conventions used when tuning it, and how real-wor
 Each load has two rows keyed by the same `name`:
 
 - **`calibers.csv`**: projectile behavior: damage curve, body-part multipliers, `velocity_drop`, penetration, suppression, tracer, spread.
-- **`balancing.csv`**: the ammo "attachment" stats it adds to the gun: `barrel_deviation`, `bullet_velocity`, recoil, ergonomics, weight, price, and occasionally `bullet_damage` / `fire_rate`.
+- **`balancing.csv`**: the ammo "attachment" stats it adds to the gun: `barrel_deviation`, `bullet_velocity`, recoil, handling, stability, weight, price, and occasionally `bullet_damage` / `fire_rate`.
 
 A per-load change touches both sheets. Superchange workbooks (below) carry both sets of columns in one row for this reason.
 
@@ -47,7 +47,7 @@ Arm/leg multipliers are set by projectile type, relative to a 0.30 / 0.50 baseli
 | AP (−0.05) | 0.25 | 0.45 |
 | Tungsten-carbide subcaliber AP (−0.10) | 0.20 | 0.40 |
 | "Super JHP" | 0.40 | 0.60 |
-| G2 Research RIP (all calibers) | 0.45 | 0.65 |
+| S2 Research RIP (all calibers) | 0.45 | 0.65 |
 
 **Tungsten-carbide AP** (7N39, M995, 7N37, DVC12) takes a double limb penalty on purpose. Otherwise its penetration would make it too strong.
 
@@ -58,8 +58,8 @@ Arm/leg multipliers are set by projectile type, relative to a 0.30 / 0.50 baseli
 Outliers in the current sheet. Check these before copying them:
 
 - **`5.56x45_appalachian_mk318_mod0_62gr_sost`** has arm `d` 0.25 instead of 0.30 (Dec 2026). It is tuned to 2HK out to 120 studs from the 7.5" barrel (x0.87), so its cap cannot go below 57.5; the lower arm multiplier keeps torso + arm under 100 on every 5.56 build (highest found: x1.37, limit x1.391).
-- **RIP loads** (9×19, .40 S&W, .45 ACP, .50 AE) sit above the super-JHP tier at 0.45 / 0.65. The 9×19 RIP got it first in `changes/9mm-ammo-super.xlsx` to offset its weak torso damage (cap 42), near-zero penetration (0–0.15) and heavy `velocity_drop` (0.75); every RIP was moved to match in Dec 2026, and this is now the rule for all RIP loads, along with +0.15 deviation (see below). The superchange `strength` score ignores limb multipliers, so this buff doesn't show up there.
-- The .44 Magnum and .50 AE families got their first full pass on 2026-12-17 (`changes/44mag-ammo-super.xlsx`, `changes/50ae-ammo-super.xlsx`). Super JHPs: `44mag_roosevelt_240gr_center_lock_hp` and `50ae_underworld_300gr_bonded_jhp`. `44mag_phoenix_pest_control_9shot_shotshell` is a pellet load (10x `44mag_9shot_piece`) and is not in the superchange sheet.
+- **RIP loads** (9×19, .40 S&W, .45 ACP, .50 AE) sit above the super-JHP tier at 0.45 / 0.65. The 9×19 RIP got it first in `legacy/changes_old/9mm-ammo-super.xlsx` to offset its weak torso damage (cap 42), near-zero penetration (0–0.15) and heavy `velocity_drop` (0.75); every RIP was moved to match in Dec 2026, and this is now the rule for all RIP loads, along with +0.15 deviation (see below). The superchange `strength` score ignores limb multipliers, so this buff doesn't show up there.
+- The .44 Magnum and .50 AE families got their first full pass on 2026-12-17 (`legacy/changes_old/44mag-ammo-super.xlsx`, `legacy/changes_old/50ae-ammo-super.xlsx`). Super JHPs: `44mag_roosevelt_240gr_center_lock_hp` and `50ae_underworld_300gr_bonded_jhp`. `44mag_phoenix_pest_control_9shot_shotshell` is a pellet load (10x `44mag_9shot_piece`) and is not in the superchange sheet.
 
 ### Caliber positioning
 
@@ -98,7 +98,7 @@ Exceptions are fine but should be written down in the sheet. Current examples:
 
 - **Frangibles** are deliberately accurate low-damage rounds in game, although real frangibles are inaccurate and low-damage.
 - **Tracers** get a fixed `barrel_deviation` penalty by caliber class: **pistol-caliber tracers +0.15**, **rifle-caliber tracers +0.10**. Exception: `5.8x42_sanxian_dbx10_71gr_tracer_apbt` (AP tracer) stays at +0.05. Shotgun rows flagged `is_tracer` (bean bag, Accutip slug) are not tracers and don't follow this rule.
-- **RIP** loads get a fixed `barrel_deviation` of **+0.15** in every caliber, to pay for their 0.45 / 0.65 limb multipliers. `50ae_custom_290gr_rip` has no `balancing.csv` row yet; give it +0.15 when the .50 AE superchange adds one.
+- **RIP** loads get a fixed `barrel_deviation` of **+0.15** in every caliber, to pay for their 0.45 / 0.65 limb multipliers.
 
 Counterintuitive real-world facts that have tripped up past research:
 
@@ -116,7 +116,7 @@ Counterintuitive real-world facts that have tripped up past research:
 
 ## Superchange sheets
 
-An ammunition "superchange" retunes a whole caliber family in one workbook, such as `changes/10mm-super.xlsx`, `45acp-super.xlsx`, `762x25-ammo-super.xlsx` or `40sv-super.xlsx`. New ones should copy the layout of the latest existing superchange and **fill every column**. Empty cells can overwrite live values when ported.
+An ammunition "superchange" retunes a whole caliber family in one workbook, such as `10mm-super.xlsx`, `45acp-super.xlsx`, `762x25-ammo-super.xlsx` or `40sv-super.xlsx` in `legacy/changes_old/`. New ones should copy the layout of the latest existing superchange and **fill every column**. Empty cells can overwrite live values when ported.
 
 The standard layout is one Excel table (`AmmoChangeSheet`) with these column groups:
 

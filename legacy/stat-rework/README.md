@@ -1,7 +1,7 @@
 > **Retired on 25 December 2026.** `balancing.csv` is the source of truth and is edited directly.
 > Do not run `generate.py --write`: it regenerates the whole sheet and would overwrite hand edits.
 > This folder is kept for reference only, and paths inside it are no longer maintained.
-> The rules now live in `knowledge/rules.md`, and the review site's data files in `data/`.
+> The current guidance is in `knowledge/balancing.md` and `knowledge/parts.md`, and the review site's data files in `data/`.
 
 # Stat rework: tentative full rebalance
 

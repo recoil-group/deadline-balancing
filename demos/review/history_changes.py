@@ -8,7 +8,7 @@ import json, os, subprocess, sys, tempfile, shutil
 
 repo, out = sys.argv[1], sys.argv[2]
 here = os.path.dirname(os.path.abspath(__file__))
-DATA = ['balancing.csv', 'lasers.csv', 'flashlights.csv', 'bipods.csv', 'optics.csv', 'stat-rework/data']
+DATA = ['balancing.csv', 'lasers.csv', 'flashlights.csv', 'bipods.csv', 'optics.csv', 'data', 'stat-rework/data']
 LOG = 'demos/review/changes.json'
 
 def git(*a):
@@ -26,6 +26,9 @@ def build(rev, dest):
     have = [p for p in DATA if git('ls-tree', '--name-only', rev, p).strip()]
     arch = subprocess.run(['git', '-C', repo, 'archive', rev, *have], check=True, capture_output=True).stdout
     subprocess.run(['tar', '-x', '-C', d], input=arch, check=True)
+    # commits before the move keep these files in stat-rework/data
+    if not os.path.isdir(os.path.join(d, 'data')):
+        os.rename(os.path.join(d, 'stat-rework', 'data'), os.path.join(d, 'data'))
     subprocess.run([sys.executable, '-I', os.path.join(here, 'build_items.py'), d, dest], check=True, capture_output=True)
 
 prev = os.path.join(tmp, 'prev.json'); cur = os.path.join(tmp, 'cur.json')

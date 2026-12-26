@@ -17,14 +17,17 @@ The root balancing CSVs are authoritative for the stats and fields they define; 
 - `README.md`: quick overview and local script usage.
 - `knowledge/balancing.md`: balancing goals and design priorities. Read before proposing or reviewing balance changes.
 - `knowledge/stats.md`: balance-facing stat behavior, units, formulas, and interactions. Read when a task changes or compares stats.
+- `knowledge/rules.md`: how handling, reload time, and stability values are set and priced. Read before setting those stats.
 - `knowledge/ammunition.md`: damage-curve formula, head/limb multiplier conventions, real-world-to-stat translation, sourcing standards, and superchange sheet layout. Read before any ammunition or caliber work.
-- `balancing.csv`: primary attachment stats sheet.
+- `balancing.csv`: primary attachment stats sheet and source of truth, edited directly. Nothing generates it.
 - `testing.csv`: testing/dev import sheet; ignore unless specifically asked to use it.
 - Root CSVs loaded into Studio include `calibers.csv`, `optics.csv`, `lasers.csv`, `flashlights.csv`, `camo.csv`, and `progression.csv`.
 - `changes/`: focused one-time change sheets, usually paired `.csv` and `.xlsx`. The `.xlsx` files are the human-editing source of truth; `.csv` is simply a temporary file for porting.
 - `archive/`: historical balancing CSVs for changelog generation.
 - `changelogs/` and `diffs/`: generated Markdown changelog outputs.
 - `demos/`: small HTML balancing visualizations/tools.
+- `data/`: inputs for the review site (`demos/review/`). `source_balancing.csv` is the only record of each part's old ergonomics value.
+- `legacy/stat-rework/`: retired generator for the ergonomics split, reference only. Never run it.
 - `renames.csv`: running `old_name,new_name` rename list, applied by
   `rename.py`. Append renames there instead of editing name cells by hand.
 

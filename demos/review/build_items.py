@@ -1,7 +1,7 @@
 import csv,json,collections,re,sys
 D=sys.argv[1]; OUT=sys.argv[2]
 def rd(p): return list(csv.reader(open(f'{D}/{p}',encoding='utf-8-sig')))
-idx={r['name']:r for r in csv.DictReader(open(f'{D}/stat-rework/data/items_index.csv',encoding='utf-8-sig'))}
+idx={r['name']:r for r in csv.DictReader(open(f'{D}/data/items_index.csv',encoding='utf-8-sig'))}
 # renamed items keep their old name in items_index/tree.json/source_balancing: look them up by old name too
 REN={}
 try:
@@ -27,7 +27,7 @@ for r in rows[2:]:
     if r[1] and not r[2]: cls=r[1]; continue
     if not r[2]: continue
     items.append((cls,dict(zip(H,r))))
-OLDR=rd('stat-rework/data/source_balancing.csv'); OH=OLDR[1]
+OLDR=rd('data/source_balancing.csv'); OH=OLDR[1]
 OLD={}
 for r in OLDR[2:]:
     r=r+['']*(len(OH)-len(r))
@@ -45,7 +45,7 @@ DROPC={'theoretical_barrel'}  # the turret's placeholder barrel
 for c,r in items:
     if c in WTYPE and r['name'] not in DROPW|HIDEW: weap[r['name']]={'id':r['name'],'name':r['pretty_name'] or r['name'],'type':WTYPE[c]}
 # native class reachability from tree.json (stop at rails)
-T=json.load(open(f'{D}/stat-rework/data/tree.json',encoding='utf-8'));TC=T['classes'];TA=T['attachments']
+T=json.load(open(f'{D}/data/tree.json',encoding='utf-8'));TC=T['classes'];TA=T['attachments']
 STOP={'picatinny','mlok','ak_dovetail_mount'}
 nat=collections.defaultdict(set)
 natI=collections.defaultdict(set)  # item -> weapons

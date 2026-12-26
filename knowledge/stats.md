@@ -101,14 +101,14 @@ Breath-hold drains the arm-stamina bar (60 for everyone) at `4.5/s` at 0 stabili
 
 Stability replaced the game's hidden barrel-length scaling of moving sway: long barrels carry worse stability in the sheet instead.
 
-For balancing, the rework prices the three against one old ergonomics point (see `stat-rework/RULES.md`):
+For balancing, the rework prices the three against one old ergonomics point (see [the stat rules](rules.md)):
 
 ```text
 EV = 0.60 * handling + 0.40 * reload_points + 0.47 * stability     (in old ergonomics points)
 reload_points = (1.1 / (1 + reload_time) - 1.1) / 0.004              (1% of reload time ~ 2.75 points)
 ```
 
-How the rework set the two stats per part: every part has a profile. The default is an even split (a part that is simply nicer is better at both). Stocks lean by type (precision and fixed towards stability, compact and braces towards handling, no stock very handy and clearly unsteady), foregrips by shape (vertical towards stability, angled towards handling), buttpads and cheek risers towards stability, and optics, sights, mounts, barrels, muzzle devices, lasers and lights hold handling only (large scopes also cost a little stability). Parts built for one kind of gun carry a role on top: marksman parts trade handling for stability, compact parts the reverse. Values are whole numbers; a half point appears only where it keeps two parts of one slot in the right order or apart. Nothing leans by weight, which already pays for mobility. `stat-rework/profiles/` holds each part's profile, role and real-world counterpart.
+How the rework set the two stats per part: every part has a profile. The default is an even split (a part that is simply nicer is better at both). Stocks lean by type (precision and fixed towards stability, compact and braces towards handling, no stock very handy and clearly unsteady), foregrips by shape (vertical towards stability, angled towards handling), buttpads and cheek risers towards stability, and optics, sights, mounts, barrels, muzzle devices, lasers and lights hold handling only (large scopes also cost a little stability). Parts built for one kind of gun carry a role on top: marksman parts trade handling for stability, compact parts the reverse. Values are whole numbers; a half point appears only where it keeps two parts of one slot in the right order or apart. Nothing leans by weight, which already pays for mobility. `legacy/stat-rework/profiles/` holds each part's profile, role and real-world counterpart.
 
 A sheet that still has an `ergonomics` column and none of the three loads with handling and stability equal to its ergonomics and reloads exactly as it does today.
 
@@ -175,7 +175,7 @@ Only the cycling interface carries `fire_rate` on these weapons, with the defaul
 - Pump forends: Remington 870 Magtap MOE `+0.03`, P.R.O Tactical PR870 `-0.02`; MP-133 plastic `+0.02`.
 - Mosin: Crazy Ivan knob `+0.5`, paid for with -9 handling.
 
-Pumps move a few percent either way; the Crazy Ivan is the only bolt part with `fire_rate`, because a faster bolt raises the shot cadence, which is new power on a bolt rifle. For balancing, 1% of fire rate on these weapons is priced at 1.5 old ergonomics points on pumps and 3 on bolt rifles (`stat-rework/RULES.md` section 14).
+Pumps move a few percent either way; the Crazy Ivan is the only bolt part with `fire_rate`, because a faster bolt raises the shot cadence, which is new power on a bolt rifle. For balancing, 1% of fire rate on these weapons is priced at 1.5 old ergonomics points on pumps and 3 on bolt rifles ([stat rules](rules.md) section 14).
 
 ### Muzzle loudness
 

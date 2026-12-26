@@ -24,6 +24,7 @@ Contains information about stats, gameplay, mechanics, and more.
 
 - [Balancing guide](knowledge/balancing.md): goals and design priorities.
 - [Stat reference](knowledge/stats.md): stat behavior, units, formulas, and interactions.
+- [Stat rules](knowledge/rules.md): how handling, reload time, and stability values are set and priced.
 - [Ammunition guide](knowledge/ammunition.md): damage-curve and body-part conventions, real-world translation, superchange sheet layout.
 
 ## demos
@@ -36,7 +37,7 @@ Contains information about stats, gameplay, mechanics, and more.
 
 ### balancing.csv
 
-Master balancing sheet. Should always be up to date with the latest changes.
+Master balancing sheet. Should always be up to date with the latest changes. Edit it directly or port change sheets into it; nothing generates it.
 
 ### testing.csv
 
@@ -80,6 +81,14 @@ changelogs stay reproducible while new diffs stay clean.
 
 Cut the archive and generate the changelog in the same pass. If the snapshot is
 taken days after the changelog, the two disagree by whatever landed in between.
+
+### /data
+
+Data files read by the review site (`demos/review/`). `source_balancing.csv` is the sheet from before the ergonomics split and the only record of each part's old ergonomics value.
+
+### /legacy
+
+Retired tools, kept for reference only. `legacy/stat-rework/` is the generator that split ergonomics into handling, reload time, and stability. Do not run it.
 
 ### port.py
 

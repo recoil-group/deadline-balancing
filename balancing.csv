@@ -2080,9 +2080,9 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,7.62x51_appalachian_m62_142gr_red_tracer,Appalachian M62 142gr Red Tracer,2,2,-0.01,-2,-1,,0.1,,0,,,,,500
 ,,7.62x51_federal_m118lr_175gr_otm,Federal M118LR 175gr OTM,-1,-1,0.08,2,3,,-0.2,,-100,,,,,3000
 ,,7.62x51_appalachian_m80_149gr_fmj,Appalachian M80 149gr FMJ,0,0,0,0,0,,0,,0,,,,,0
-,,7.82x51_lance_308_gold_dot_168gr_bsp,Lance .308 Gold Dot 168gr BSP,0,0,0.04,1,2,,0,,-50,,,,,3000
-,,7.82x51_hawthorne_308_tap_urban_110gr,Hawthorne .308 TAP Urban 110gr,1,1,-0.08,-1,-2,,-0.05,,200,,,,,1500
-,,7.82x51_hawthorne_308_custom_lite_125gr_sst,Hawthorne .308 Custom Lite 125gr SST,3,3,-0.05,-3,-3,,0,,-50,,,,,1000
+,,7.82x51_lance_308_gilded_crown_168gr_bsp,Lance .308 Gilded Crown 168gr BSP,0,0,0.04,1,2,,0,,-50,,,,,3000
+,,7.82x51_hawthorne_308_citywatch_110gr,Hawthorne .308 Citywatch 110gr,1,1,-0.08,-1,-2,,-0.05,,200,,,,,1500
+,,7.82x51_hawthorne_308_featherkick_125gr_pte,Hawthorne .308 Featherkick 125gr PTE,3,3,-0.05,-3,-3,,0,,-50,,,,,1000
 ,ammo_7.62x54r,,,,,,,,,,,,,,,,
 ,,7.62x54r_norilsk_7n1_151gr_ps,Norilsk 7N1 Snaiperskye 151gr PS,-1,-1,0.01,1,2,,-0.2,,-50,,,0,,2500
 ,,7.62x54r_pga_rifle_150gr_spbt,Prva Garda Rifle Line 150gr SP-BT,1,1,0,0,-2,,-0.05,,-100,,,0,,1000

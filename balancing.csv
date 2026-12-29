@@ -2076,7 +2076,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,7.62x51_appalachian_m80a1_130gr_epr,Appalachian M80A1 130gr EPR,-1,-1,-0.04,1,1,,-0.15,,150,,,,,2500
 ,,7.62x51_cae_l59a1_155gr_enhanced_performance,CAe L59A1 155gr Enhanced Performance,-1,-1,0.03,1,2,,-0.1,,0,,,,,2500
 ,,7.82x51_laccio_308app_extrema_leadless_168gr_tipped_tsx_bt,Laccio .308 Appalachian Extrema Leadless 168gr Tipped TSX-BT,0,0,0.05,2,2,,-0.15,,-50,,,,,1000
-,,7.62x51_emmeo_m993_129gr_ap,Emmeo M993 129gr AP,-2,-2,-0.04,1,0,,-0.05,,125,,,,,4000
+,,7.62x51_emmeo_m993_129gr_ap,Emmeo M993 129gr AP,-1,-1,-0.04,1,0,,-0.05,,125,,,,,4000
 ,,7.62x51_appalachian_m62_142gr_red_tracer,Appalachian M62 142gr Red Tracer,2,2,-0.01,-2,-1,,0.1,,0,,,,,500
 ,,7.62x51_federal_m118lr_175gr_otm,Federal M118LR 175gr OTM,-1,-1,0.08,2,3,,-0.2,,-100,,,,,3000
 ,,7.62x51_appalachian_m80_149gr_fmj,Appalachian M80 149gr FMJ,0,0,0,0,0,,0,,0,,,,,0

@@ -2059,7 +2059,7 @@ id,class,name,pretty_name,handling,stability,weight,horizontal_recoil,vertical_r
 ,,whitner_defense_edc_x9_backstrap_small,Whitner Defense EDC X9 Small,1,1,0.03,,,,,,,,,,,0
 ,,whitner_defense_edc_x9_backstrap_large,Whitner Defense EDC X9 Large,2,2,0.05,,,,,,,,,,,200
 ,ammo_556x45,,,,,,,,,,,,,,,,
-,,5.56x45_copperhead_mk262_mod1_77gr,Copperhead Mk.262 Mod1 SMK 77gr,-1,-1,0.08,2,2,,-0.25,,-200,,,,,2500
+,,5.56x45_copperhead_mk262_mod1_77gr,Copperhead Mk.262 Mod1 SMK 77gr,-1,-1,0.08,2,2,,-0.2,,-200,,,,,2500
 ,,5.56x45_emmeo_m995_52gr_ap,Emmeo M995 52gr AP,-1,-1,-0.01,1,0,,-0.05,,50,,,,,3500
 ,,5.56x45_anhalt_patrone_dm51_dea_55gr,Anhalt Patrone DM51/DEA 55gr,1,1,0,2,1,,0.2,,100,,,,,3000
 ,,5.56x45_cae_l31a1_62gr_enhanced_performance,CAe L31A1 62gr Enhanced Performance,-1,-1,0.03,0,1,,-0.1,,-50,,,,,3750

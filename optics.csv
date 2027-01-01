@@ -53,7 +53,7 @@ id,name,aim_fov,brightness_default,brightness_nv,eye_relief_sensitivity,is_black
 51,equinox_ex15_rear_sight_folded,not_magnified, , , ,false,false
 52,target_sports_rear_sight,not_magnified, , , ,false,false
 53,azimuth_ecro_p2_reflex_sight,not_magnified,10,0.2, ,false,false
-54,azimuth_duty4_sight,not_magnified,13,0.15, ,false,false
+54,azimuth_duty4_sight,not_magnified,4,0.15, ,false,false
 55,sic_sturmer_scipio4b_sight,not_magnified,10,0.33, ,false,false
 56,sic_sturmer_scipio4t_sight,not_magnified,10,0.2, ,false,false
 57,azimuth_micro_t1_sight,not_magnified,10,0.5, ,false,false
@@ -158,7 +158,7 @@ id,name,aim_fov,brightness_default,brightness_nv,eye_relief_sensitivity,is_black
 156,holostar_hx510c_reflex,not_magnified,7,0.4, ,false,false
 157,holostar_hx510c_gr_reflex,not_magnified,7,0.4, ,false,false
 158,kf_416_2mm_flip_up_sight_aperture,not_magnified, , , ,false,false
-159,azimuth_duty4s_sight,not_magnified,13,0.15, ,false,false
+159,azimuth_duty4s_sight,not_magnified,5,0.15, ,false,false
 160,veles_chelomo_pk_aw_1x20_red_dot,not_magnified,6,4, ,false,false
 161,kf_std_picatinny_rear_diopter_sight,not_magnified, , , ,false,false
 162,rsa_sg58_ramp_ghost_ring_rear_sight,not_magnified, , , ,false,false

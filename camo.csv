@@ -36,7 +36,7 @@ order,name,display_name,color,pbr_material,unlock_type,unlock_value,gamepass_id,
 36,tamography_olive_green,Tamography Olive Green,#70A55B,default,kills_based,50,,eotech
 37,tamography_grey,Tamography Grey,#888888,default,kills_based,75,,eotech
 38,tamography_black,Tamography Black,#161616,default,kills_based,100,,eotech
-39,black_tigerstripe,Black Tigerstripe,#161616,ROBLOX_METAL,experience_based,18000,,deagle
+39,black_tigerstripe,Black Tigerstripe,#161616,default,experience_based,18000,,deagle
 40,white_tigerstripe,White Tigerstripe,#EEEEEE,ROBLOX_METAL,experience_based,20000,,deagle
 41,golden_tigerstripe,Golden Tigerstripe,#CEA54F,ROBLOX_METAL,kills_based,800,,deagle
 42,l3_eotech_xps,L3 Eotech XPS,#D3B58C,default,experience_based,4000,,xps
